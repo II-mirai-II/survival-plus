@@ -1,0 +1,503 @@
+{
+  "round": 1,
+  "cats": [
+    {
+      "name": "Performance e estabilidade",
+      "items": [
+        {
+          "slug": "colorwheel",
+          "note": "Faz o Iris funcionar com o Flywheel do Create: sem ele, as máquinas do Create ficam erradas ou invisíveis com shader ligado. Como temos Create e Iris, é quase obrigatório."
+        },
+        {
+          "slug": "neruina",
+          "note": "Se uma entidade ou bloco der erro, ele remove só aquilo em vez de corromper o mundo inteiro. Seguro barato para o servidor."
+        },
+        {
+          "slug": "structure-layout-optimizer",
+          "note": "Acelera a geração de estruturas (jigsaw). Temos 13 mods de estrutura: ganho direto ao explorar."
+        },
+        {
+          "slug": "alternate-current",
+          "note": "Redstone muito mais leve, mesmo comportamento. Ajuda o servidor quando alguém faz farms."
+        },
+        {
+          "slug": "get-it-together-drops",
+          "note": "Junta itens dropados no chão com mais eficiência. Menos entidades, menos lag em farms."
+        },
+        {
+          "slug": "notenoughrecipebook",
+          "note": "Remove o livro de receitas vanilla (o JEI já faz isso melhor). Menos dados salvos por jogador e entrada mais rápida no servidor."
+        },
+        {
+          "slug": "lmft",
+          "note": "Impede que uma tag errada de algum mod quebre todas as receitas. Estabilidade para packs grandes."
+        },
+        {
+          "slug": "redirected",
+          "note": "Economia pequena de RAM. Sem efeito visível, sem risco conhecido."
+        },
+        {
+          "slug": "particle-core",
+          "note": "Otimiza partículas (culling, limite). Útil em lutas com chefes cheias de efeitos."
+        },
+        {
+          "slug": "crash-assistant",
+          "note": "Quando o jogo cair, mostra uma tela explicando o crash e qual mod causou. Facilita para os seus amigos te mandarem o erro."
+        }
+      ]
+    },
+    {
+      "name": "Interface",
+      "items": [
+        {
+          "slug": "enchantment-descriptions",
+          "note": "Mostra o que cada encantamento faz no tooltip. Muito útil com encantamentos de mods."
+        },
+        {
+          "slug": "ping-wheel",
+          "note": "Marca um lugar ou mob para os amigos verem (como em jogos de tiro). Ótimo no multiplayer."
+        },
+        {
+          "slug": "just-zoom",
+          "note": "Zoom com uma tecla e luneta melhorada. Leve."
+        },
+        {
+          "slug": "justenoughbreeding",
+          "note": "Plugin do JEI: mostra com o que cada animal se reproduz."
+        },
+        {
+          "slug": "just-enough-effect-descriptions-jeed",
+          "note": "Plugin do JEI: explica cada efeito de poção."
+        },
+        {
+          "slug": "pick-up-notifier",
+          "note": "Mostra no canto o que você acabou de pegar."
+        },
+        {
+          "slug": "neat",
+          "note": "Barra de vida em cima dos mobs. O Jade já mostra a vida de quem você está olhando; este mostra de todos."
+        },
+        {
+          "slug": "overflowing-bars",
+          "note": "Quando a vida ou a armadura passam de 20, empilha em cores em vez de várias fileiras. Útil com equipamentos de chefes."
+        },
+        {
+          "slug": "advanced-loot-info",
+          "note": "Plugin do JEI: mostra o que cada baú de estrutura e cada mob pode dropar."
+        },
+        {
+          "slug": "betterf3",
+          "note": "Tela F3 organizada e colorida. Só para quem usa o F3."
+        }
+      ]
+    },
+    {
+      "name": "Qualidade de vida",
+      "items": [
+        {
+          "slug": "lootr",
+          "note": "Cada jogador tem o seu próprio loot em baús de estrutura. No multiplayer, quem chega depois não acha o baú vazio. Forte recomendação."
+        },
+        {
+          "slug": "crafting-tweaks",
+          "note": "Botões na bancada para girar, distribuir e limpar a grade. Combina com o Visual Workbench."
+        },
+        {
+          "slug": "trashslot",
+          "note": "Um slot de lixeira no inventário. Simples e útil."
+        },
+        {
+          "slug": "easy-anvils",
+          "note": "Bigorna sem o \"Caro demais!\" e com custos mais justos; os itens ficam na bigorna. Mesmo autor do Visual Workbench."
+        },
+        {
+          "slug": "easy-magic",
+          "note": "Mesa de encantamento que guarda os itens e deixa trocar as opções. Mesmo autor do Visual Workbench. Downloads no CurseForge a conferir (muito usado)."
+        },
+        {
+          "slug": "leaves-be-gone",
+          "note": "As folhas caem rápido depois de cortar a árvore."
+        },
+        {
+          "slug": "double-doors",
+          "note": "Portas duplas abrem juntas."
+        },
+        {
+          "slug": "kleeslabs",
+          "note": "Quebra só a metade da laje dupla que você está olhando."
+        },
+        {
+          "slug": "trading-post",
+          "note": "Um bloco para negociar com todos os aldeões próximos de uma vez."
+        },
+        {
+          "slug": "rightclickharvest",
+          "note": "Colhe a plantação com o botão direito e já replanta. Downloads no CurseForge a conferir."
+        }
+      ]
+    },
+    {
+      "name": "Armazenamento",
+      "items": [
+        {
+          "slug": "sophisticated-storage",
+          "note": "Baús, barris e caixas com níveis e upgrades. Usa a mesma base das Sophisticated Backpacks que já temos."
+        },
+        {
+          "slug": "easy-shulker-boxes",
+          "note": "Mexer no conteúdo da shulker direto do inventário, sem colocar no chão."
+        },
+        {
+          "slug": "nether-chested",
+          "note": "Um baú caro que guarda 8 vezes mais. Bom para o meio do jogo."
+        },
+        {
+          "slug": "wider-ender-chests",
+          "note": "Ender chests maiores."
+        },
+        {
+          "slug": "items-displayed-forge",
+          "note": "Colocar itens decorativos no chão ou na mesa. Mais decoração que armazenamento."
+        },
+        {
+          "slug": "superoreblock",
+          "note": "Blocos compactos para guardar minérios. Pouco necessário com o Tom's."
+        },
+        {
+          "slug": "travelersbackpack",
+          "note": "Alternativa às Sophisticated Backpacks. Só se quiser trocar, não somar.",
+          "cf": "travelers-backpack"
+        },
+        {
+          "slug": "refined-storage",
+          "note": "Rede de armazenamento automatizada. Se sobrepõe ao Tom's Storage e é mais pesada."
+        },
+        {
+          "slug": "ae2",
+          "cf": "applied-energistics-2",
+          "note": "O armazenamento digital mais completo, mas é um mod de tecnologia grande. Foge do vanilla+."
+        },
+        {
+          "slug": "clientsort",
+          "note": "Outro organizador de inventário. Redundante com o Inventory Sorter."
+        }
+      ]
+    },
+    {
+      "name": "Conteúdo",
+      "items": [
+        {
+          "slug": "quark",
+          "note": "O clássico do vanilla+: dezenas de pequenas adições no estilo do jogo, cada uma desligável. É grande; dá para desligar o que se sobrepõe ao que já temos."
+        },
+        {
+          "slug": "artifacts",
+          "note": "Itens de tesouro com efeitos (botas de velocidade etc.) achados em baús de estrutura. Dá motivo para explorar."
+        },
+        {
+          "slug": "aquaculture",
+          "note": "Pesca com peixes novos por bioma, varas melhores e comidas."
+        },
+        {
+          "slug": "bountiful",
+          "note": "Quadros de missões nas vilas com recompensas. Bom objetivo para o grupo."
+        },
+        {
+          "slug": "iron-furnaces",
+          "note": "Fornalhas mais rápidas em níveis de metal."
+        },
+        {
+          "slug": "oceans-delight",
+          "note": "Addon do Farmer's Delight com comidas do mar."
+        },
+        {
+          "slug": "immersive-aircraft",
+          "note": "Aviões e dirigíveis rústicos para viajar e carregar coisas. Divertido em grupo."
+        },
+        {
+          "slug": "simply-swords",
+          "note": "Armas novas (lanças, katanas, martelos) em estilo vanilla."
+        },
+        {
+          "slug": "exposure",
+          "note": "Câmera fotográfica de verdade: revelar fotos, montar álbuns. Ótimo para registrar o servidor."
+        },
+        {
+          "slug": "mmmmmmmmmmmm",
+          "note": "Boneco de treino que mostra o dano. Útil para testar armas contra os chefes."
+        }
+      ]
+    },
+    {
+      "name": "Addons do Create",
+      "items": [
+        {
+          "slug": "create-connected",
+          "note": "Blocos de qualidade de vida que faltam no Create. Configurável."
+        },
+        {
+          "slug": "copycats",
+          "note": "Blocos que copiam a textura de outros: decoração fina com o Create."
+        },
+        {
+          "slug": "slice-and-dice",
+          "note": "Automatiza o Farmer's Delight com o Create. Liga dois mods que já temos."
+        },
+        {
+          "slug": "create-enchantment-industry",
+          "note": "Encantamento e XP automatizados com o Create."
+        },
+        {
+          "slug": "create-deco",
+          "note": "Blocos decorativos industriais no estilo do Create."
+        },
+        {
+          "slug": "createaddition",
+          "note": "Ponte entre rotação e eletricidade (fios, motores elétricos). Downloads no CurseForge a conferir."
+        },
+        {
+          "slug": "create-central-kitchen",
+          "note": "Automatiza comida de outros mods com o Create (complementa o Slice & Dice)."
+        },
+        {
+          "slug": "bellsandwhistles",
+          "note": "Enfeites para trens e estações."
+        },
+        {
+          "slug": "interiors",
+          "note": "Assentos e móveis que funcionam em trens e contraptions."
+        },
+        {
+          "slug": "create-new-age",
+          "note": "Energia elétrica e reatores para o Create. Bem mais tecnológico."
+        }
+      ]
+    },
+    {
+      "name": "Chefes e criaturas",
+      "items": [
+        {
+          "slug": "friends-and-foes-forge",
+          "note": "Os mobs que perderam a votação da Mojang (golem de cobre, apicultor, iceologer...). O mais vanilla+ desta lista."
+        },
+        {
+          "slug": "naturalist",
+          "note": "Animais novos com comportamento realista (cervos, ursos, cobras). Não mexe em biomas."
+        },
+        {
+          "slug": "guard-villagers",
+          "note": "Guardas que defendem as vilas. Vilas sobrevivem melhor no multiplayer."
+        },
+        {
+          "slug": "creeper-overhaul",
+          "note": "Creepers com visual de cada bioma. Mesma mecânica, mais variedade."
+        },
+        {
+          "slug": "deeperdarker",
+          "note": "Expande o Deep Dark com uma dimensão nova (Otherside) e equipamentos. Não altera biomas do mundo normal."
+        },
+        {
+          "slug": "illager-invasion",
+          "note": "Illagers novos e estruturas para eles. Mais desafio nas raids."
+        },
+        {
+          "slug": "variants-and-ventures",
+          "note": "Variantes de mobs vanilla no estilo da Mojang."
+        },
+        {
+          "slug": "enderman-overhaul",
+          "note": "Endermen diferentes por bioma, com habilidades próprias."
+        },
+        {
+          "slug": "the-graveyard-fabric",
+          "note": "Cemitérios, criptas e chefes temáticos."
+        },
+        {
+          "slug": "mutant-monsters",
+          "note": "Versões gigantes de mobs vanilla. Mais difícil; menos vanilla+."
+        }
+      ]
+    },
+    {
+      "name": "Mundo (estruturas)",
+      "items": [
+        {
+          "slug": "structory",
+          "note": "Estruturas atmosféricas pequenas e médias, muito no estilo vanilla. Nenhum bioma."
+        },
+        {
+          "slug": "explorify",
+          "note": "Coleção de estruturas simples e vanilla-friendly."
+        },
+        {
+          "slug": "dungeons-and-taverns",
+          "note": "Tavernas, masmorras e prédios no estilo vanilla. Muito bem avaliado. Downloads no CurseForge a conferir."
+        },
+        {
+          "slug": "moogs-voyager-structures",
+          "note": "Mais de 130 estruturas feitas só com blocos vanilla. Puxa a Moog's Structure Lib."
+        },
+        {
+          "slug": "mns-moogs-nether-structures",
+          "note": "O mesmo, para o Nether."
+        },
+        {
+          "slug": "structory-towers",
+          "note": "Torres temáticas por bioma. Par do Structory."
+        },
+        {
+          "slug": "when-dungeons-arise",
+          "note": "Masmorras enormes e difíceis, bom destino de aventura. Mais pesado para gerar. Downloads no CurseForge a conferir."
+        },
+        {
+          "slug": "the-lost-castle",
+          "note": "Um castelo gigante como desafio de fim de jogo."
+        },
+        {
+          "slug": "better-archeology",
+          "note": "Expande a arqueologia com fósseis, artefatos e sítios novos."
+        },
+        {
+          "slug": "sparsestructures",
+          "note": "Não adiciona nada: deixa as estruturas mais espaçadas. Bom para equilibrar se entrarem muitas destas."
+        }
+      ]
+    },
+    {
+      "name": "Visual e som",
+      "items": [
+        {
+          "slug": "not-enough-animations",
+          "note": "Animações em terceira pessoa (comer, mapa, arco). Só cliente, leve."
+        },
+        {
+          "slug": "3dskinlayers",
+          "note": "A segunda camada da skin vira 3D. Só cliente, leve."
+        },
+        {
+          "slug": "travelers-titles",
+          "note": "Título estilo RPG ao entrar em um bioma ou dimensão."
+        },
+        {
+          "slug": "subtle-effects",
+          "note": "Pequenas partículas e sons de ambiente. Leve; mais discreto que o AmbientSounds."
+        },
+        {
+          "slug": "particular-reforged",
+          "note": "Partículas de ambiente (folhas, cachoeiras, vagalumes)."
+        },
+        {
+          "slug": "sound",
+          "note": "Mais de mil sons novos para blocos e ações. Downloads no CurseForge a conferir."
+        },
+        {
+          "slug": "particle-effects",
+          "note": "Partículas com textura própria para cada efeito de poção. Discreto e leve."
+        },
+        {
+          "slug": "particle-rain",
+          "note": "Chuva e neve mais bonitas com partículas."
+        },
+        {
+          "slug": "sound-physics-remastered",
+          "note": "Eco e abafamento realistas. Bonito, mas custa CPU: cuidado com PCs medianos."
+        },
+        {
+          "slug": "distanthorizons",
+          "cf": "distant-horizons",
+          "note": "Distância de visão enorme sem carregar chunks. Impressionante, mas pesado em RAM e disco. Melhor deixar opcional."
+        }
+      ]
+    },
+    {
+      "name": "Decoração",
+      "items": [
+        {
+          "slug": "handcrafted",
+          "note": "Móveis no estilo vanilla (mesas, cadeiras, sofás). O mais equilibrado."
+        },
+        {
+          "slug": "macaws-roofs",
+          "note": "Telhados de verdade em vez de escadas."
+        },
+        {
+          "slug": "macaws-windows",
+          "note": "Janelas, cortinas e persianas."
+        },
+        {
+          "slug": "macaws-doors",
+          "note": "Portas em todas as madeiras."
+        },
+        {
+          "slug": "twigs",
+          "note": "Blocos de construção vanilla+ (gravetos, pedras, mesas)."
+        },
+        {
+          "slug": "macaws-paths-and-pavings",
+          "note": "Caminhos e calçamentos."
+        },
+        {
+          "slug": "another-furniture",
+          "note": "Mais móveis vanilla. Sobrepõe um pouco o Handcrafted."
+        },
+        {
+          "slug": "macaws-bridges",
+          "note": "Pontes de madeira, pedra e corda."
+        },
+        {
+          "slug": "rechiseled",
+          "note": "Cinzel para variações decorativas de blocos vanilla."
+        },
+        {
+          "slug": "macaws-furniture",
+          "note": "Móveis no estilo Macaw. Escolha este ou o Handcrafted."
+        }
+      ]
+    },
+    {
+      "name": "Servidor e multiplayer",
+      "items": [
+        {
+          "slug": "simple-voice-chat",
+          "note": "Chat de voz por proximidade dentro do jogo. Para jogar com amigos é transformador. Precisa abrir uma porta UDP no servidor. Downloads no CurseForge a conferir (é dos mais baixados)."
+        },
+        {
+          "slug": "better-compatibility-checker",
+          "note": "O servidor recusa quem está com a versão errada do pack e explica o motivo. Combina com as atualizações pelo launcher."
+        },
+        {
+          "slug": "chunky",
+          "note": "Pré-gera o mapa no servidor para não ter lag de geração na exploração. Downloads no CurseForge a conferir."
+        },
+        {
+          "slug": "no-chat-reports",
+          "note": "Desativa as denúncias de chat da Microsoft. Comum em servidores de amigos."
+        },
+        {
+          "slug": "starter-kit",
+          "note": "Itens iniciais configuráveis para quem entra pela primeira vez."
+        },
+        {
+          "slug": "playerrevive",
+          "note": "Quando alguém cai, os amigos têm um tempo para reanimar. Muda o jogo em grupo."
+        },
+        {
+          "slug": "servercore",
+          "note": "Otimizações extras de servidor (distância dinâmica, limites de mobs). Testar junto com o Lithium."
+        },
+        {
+          "slug": "krypton-fnp",
+          "note": "Otimiza a rede do servidor."
+        },
+        {
+          "slug": "default-options",
+          "note": "Distribui teclas e opções padrão sem sobrescrever as do jogador. O launcher já faz parte disso pelo options.txt."
+        },
+        {
+          "slug": "log-begone",
+          "note": "Limpa mensagens inúteis do log. Facilita achar erros."
+        }
+      ]
+    }
+  ]
+}

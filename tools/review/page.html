@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mirai Pack: revisão</title>
+<meta name="claude:search" content="Painel de revisão de um modpack de Minecraft 1.21.1 NeoForge, com duas abas. Na lista atual, cada mod mostra versão, lado e downloads, e dá para marcar manter, remover ou trocar e sugerir mods novos; na aba de recomendações, candidatos ranqueados por categoria recebem voto quero, talvez ou não. Visual de grama e terra, como um quadro de triagem.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3efe4,#111813);--card:light-dark(#fffdf8,#19231c);--ink:light-dark(#1c2a1f,#e6ede4);--mute:light-dark(#5b675d,#9db0a1);--line:light-dark(#ddd5c1,#2b392f);--grass:#5ea530;--dirt:#6e4a2d;--dirt2:#5a3c24;--keep:light-dark(#e3f3d6,#1f3a1c);--rem:light-dark(#fbe0da,#46201a);--rep:light-dark(#dde8fb,#1a2946);--remk:#c4412a;--repk:#2e6bd3;--keepk:#3f8a1e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:130px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+header{background:var(--dirt);color:#fff;border-top:20px solid var(--grass);box-shadow:inset 0 6px 0 #4a8a24}
+header .wrap{padding-block:28px 24px;display:grid;gap:20px;grid-template-columns:minmax(0,1fr) auto;align-items:end}
+h1{font:600 clamp(34px,6vw,52px)/1.05 'Pixelify Sans',system-ui,sans-serif;margin:0}
+.sub{margin:8px 0 0;color:#f0e2cf}
+.stats{display:flex;gap:10px;flex-wrap:wrap}
+.stat{background:var(--dirt2);border-radius:10px;padding:10px 14px;min-width:92px}
+.stat b{display:block;font:600 30px/1 'Pixelify Sans',sans-serif}
+.stat span{font-size:13px;color:#e8d6bf}
+.stat.r b{color:#ffb4a4}.stat.t b{color:#b6cdff}.stat.k b{color:#c5f0a4}
+@media(max-width:760px){header .wrap{grid-template-columns:1fr}}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding-block:10px}
+input,textarea,select{font:16px Inter,system-ui,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 11px}
+input:focus-visible,textarea:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--grass);outline-offset:2px}
+#q{flex:1 1 220px;min-height:44px}
+button{font:500 15px Inter,system-ui,sans-serif;min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.go{background:var(--grass);border-color:var(--grass);color:#fff;font-weight:600}
+.jump{display:flex;gap:6px;overflow-x:auto;padding:0 16px 10px;max-width:1240px;margin:0 auto}
+.jump a{flex:none;font-size:14px;color:var(--mute);text-decoration:none;padding:6px 10px;border-radius:99px;border:1px solid var(--line)}
+.jump a:hover{color:var(--ink)}
+#status{font-size:14px;color:var(--mute);padding:12px 0 0}
+section{padding:26px 0 6px}
+h2{font:600 26px/1.1 'Pixelify Sans',system-ui,sans-serif;margin:0 0 4px}
+.lead{margin:0 0 14px;color:var(--mute);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:12px}
+.mod{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:8px;transition:background .15s}
+.mod[data-act=keep],.mod[data-act=out]{background:var(--keep)}
+.mod[data-act=remove]{background:var(--rem)}
+.mod[data-act=replace],.mod[data-act=add]{background:var(--rep)}
+.mod[hidden]{display:none}
+.hd{display:flex;gap:8px;align-items:baseline;justify-content:space-between}
+.hd a{font-weight:600;color:var(--ink);text-decoration:none;font-size:17px;line-height:1.25}
+.hd a:hover{text-decoration:underline}
+.side{flex:none;font-size:12px;font-weight:600;padding:2px 8px;border-radius:99px;border:1px solid var(--line);color:var(--mute)}
+.side.servidor{color:#b4561c;border-color:currentColor}.side.cliente{color:var(--repk);border-color:currentColor}
+.meta{font-size:13px;color:var(--mute)}
+.meta .low{color:var(--remk);font-weight:600}
+.desc{margin:0;font-size:14px;color:var(--mute)}
+.note{margin:0;font-size:15px}
+.acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.acts button{flex:1 1 auto;padding:0 10px}
+.acts button[data-a=remove][aria-pressed=true]{background:var(--remk);border-color:var(--remk);color:#fff}
+.acts button[data-a=replace][aria-pressed=true],.acts button[data-a=add][aria-pressed=true]{background:var(--repk);border-color:var(--repk);color:#fff}
+.acts button[data-a=keep][aria-pressed=true],.acts button[data-a=out][aria-pressed=true]{background:var(--keepk);border-color:var(--keepk);color:#fff}
+.mod textarea{width:100%;min-height:44px;resize:vertical;font-size:15px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+summary{cursor:pointer;font-weight:600}
+.deps{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:4px 16px;margin-top:10px;font-size:14px}
+.deps span{color:var(--mute)}
+form{display:grid;gap:10px;grid-template-columns:minmax(0,1fr) minmax(0,2fr) auto;align-items:start}
+@media(max-width:700px){form{grid-template-columns:1fr}}
+#adds{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:8px}
+#adds li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;gap:10px;align-items:center}
+#adds li div{flex:1}
+#adds small{color:var(--mute)}
+footer{padding:30px 0 40px;color:var(--mute);font-size:14px}
+.toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:15px;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.on{opacity:1}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.tabs{display:flex;gap:4px;margin-top:6px}
+.tabs a{font:600 16px Inter,system-ui,sans-serif;color:#f0e2cf;text-decoration:none;padding:12px 16px;border-radius:10px 10px 0 0;min-height:44px}
+.tabs a[aria-current=page]{background:var(--bg);color:var(--ink)}
+header .wrap.tw{padding-block:0;display:block}
+.rank{flex:none;font:600 22px/1 'Pixelify Sans',sans-serif;color:var(--grass);min-width:1.4em}
+.hd .tt{display:flex;gap:8px;align-items:baseline}
+.mod[data-act=yes]{background:var(--keep)}
+.mod[data-act=maybe]{background:var(--rep)}
+.mod[data-act=no]{background:var(--rem)}
+.acts button[data-a=yes][aria-pressed=true]{background:var(--keepk);border-color:var(--keepk);color:#fff}
+.acts button[data-a=maybe][aria-pressed=true]{background:var(--repk);border-color:var(--repk);color:#fff}
+.acts button[data-a=no][aria-pressed=true]{background:var(--remk);border-color:var(--remk);color:#fff}
+.newdep{color:#b4561c}
+.view[hidden]{display:none}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div><h1>Mirai Pack: revisão da lista</h1><p class="sub" id="sub">Minecraft 1.21.1 · NeoForge</p></div>
+    <div class="stats" id="stats"></div>
+  </div>
+  <div class="wrap tw"><nav class="tabs" aria-label="Abas">
+    <a href="#lista" data-tab="lista">Lista atual</a>
+    <a href="#recomendacoes" data-tab="recomendacoes">Recomendações</a>
+  </nav></div>
+</header>
+<div class="bar">
+  <div class="wrap">
+    <input id="q" type="search" placeholder="Buscar mod, categoria ou comentário" aria-label="Buscar">
+    <button data-f="all" aria-pressed="true">Todos</button>
+    <button data-f="todo" aria-pressed="false">Sem marca</button>
+    <button data-f="marked" aria-pressed="false">Marcados</button>
+    <button id="copy" class="go">Copiar resumo</button>
+  </div>
+  <nav class="jump" id="jump" aria-label="Categorias"></nav>
+</div>
+<main class="wrap">
+  <p id="status">Conectando ao armazenamento...</p>
+  <div class="view" id="view-lista">
+    <div id="cats"></div>
+    <section id="sugestoes">
+      <h2>Sugerir mod novo</h2>
+      <p class="lead">Nome ou link (Modrinth ou CurseForge) e o porquê. Eu confiro versão, downloads e compatibilidade.</p>
+      <form id="addf">
+        <input id="an" placeholder="Nome ou link do mod" aria-label="Nome ou link do mod" required>
+        <input id="aw" placeholder="Por quê? (opcional)" aria-label="Motivo">
+        <button class="go" type="submit">Adicionar</button>
+      </form>
+      <ul id="adds"></ul>
+    </section>
+  </div>
+  <div class="view" id="view-recomendacoes" hidden>
+    <p class="lead" id="recs-lead" style="margin-top:14px"></p>
+    <div id="recs"></div>
+  </div>
+</main>
+<footer class="wrap" id="foot"></footer>
+<div class="toast" id="toast" role="status"></div>
+<script type="application/json" id="data">/*DATA*/</script>
+<script>
+{
+const D = JSON.parse(document.getElementById('data').textContent)
+const $ = (s) => document.querySelector(s)
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c])
+const num = (n) => (n >= 1e6 ? (n / 1e6).toFixed(1).replace('.', ',') + ' mi' : Math.round(n / 1e3) + ' mil')
+const fmt = (n) => (n == null ? 'downloads CF ?' : num(n) + ' downloads CF')
+const ACTS = [['keep', 'Manter'], ['remove', 'Remover'], ['replace', 'Trocar']]
+const OUT_ACTS = [['out', 'Deixar fora'], ['add', 'Adicionar']]
+const REC_ACTS = [['yes', 'Quero'], ['maybe', 'Talvez'], ['no', 'Não']]
+const all = D.cats.flatMap((c) => c.mods.map((m) => ({ ...m, cat: c.name })))
+const recs = D.recs.cats.flatMap((c) => c.items.map((m) => ({ ...m, cat: c.name })))
+const state = {}
+const rstate = {}
+const adds = {}
+let db = null
+let filter = 'all'
+let tab = 'lista'
+
+$('#sub').textContent = `Minecraft ${D.pack.minecraft} · NeoForge ${D.pack.neoforge} · ${D.pack.chosen} escolhidos + ${D.pack.deps} dependências · ${D.pack.mb} MB · versão ${D.pack.version}`
+$('#foot').textContent = `Gerado em ${D.generated}. Mínimo do pack: ${D.pack.min.toLocaleString('pt-BR')} downloads no CurseForge.`
+$('#recs-lead').textContent = D.recs.intro || `Rodada ${D.recs.round}: ${recs.length} candidatos, até 10 por categoria, do mais recomendado (1) ao menos recomendado. Todos têm versão para 1.21.1 NeoForge, nenhum é mod de bioma, nenhum está no pack e nenhum repete a função de um mod que já está nele. Categorias com menos de 10 estão perto de esgotar. Marque Quero, Talvez ou Não.`
+
+/* ---------------- render */
+const mid = (s) => 'm-' + s.replace(/[^a-z0-9_-]/gi, '_')
+const rid = (s) => 'r-' + s.replace(/[^a-z0-9_-]/gi, '_')
+const buttons = (acts) => `<div class="acts">${acts.map(([a, l]) => `<button data-a="${a}" aria-pressed="false">${l}</button>`).join('')}</div>`
+const card = (m) => {
+  const low = m.cf != null && m.cf < D.pack.min
+  const meta = m.out ? 'fora do pack' : `${esc(m.ver)} · <span class="${low ? 'low' : ''}">${fmt(m.cf)}</span>${m.req?.length ? ' · puxa ' + esc(m.req.join(', ')) : ''}`
+  return `<article class="mod" id="${mid(m.slug)}" data-slug="${esc(m.slug)}" data-act="">
+    <div class="hd"><a href="${esc(m.url)}">${esc(m.title)}</a>${m.side ? `<span class="side ${esc(m.side)}">${esc(m.side)}</span>` : ''}</div>
+    <div class="meta">${meta}</div>
+    ${m.desc ? `<p class="desc">${esc(m.desc)}</p>` : ''}
+    ${m.note ? `<p class="note">${esc(m.note)}</p>` : ''}
+    ${buttons(m.out ? OUT_ACTS : ACTS)}
+    <textarea rows="1" placeholder="${m.out ? 'Observação' : 'Observação ou mod substituto'}" aria-label="Observação sobre ${esc(m.title)}"></textarea>
+  </article>`
+}
+const rcard = (m) => {
+  const dl = m.cf != null ? fmt(m.cf) : `CF a conferir · ${num(m.mr ?? 0)} no Modrinth`
+  const deps = m.newDeps.length ? ` · <span class="newdep">puxa ${esc(m.newDeps.join(', '))}</span>` : ''
+  return `<article class="mod" id="${rid(m.slug)}" data-slug="${esc(m.slug)}" data-act="">
+    <div class="hd"><span class="tt"><span class="rank">${m.rank}</span><a href="${esc(m.url)}">${esc(m.title)}</a></span>${m.side ? `<span class="side ${esc(m.side)}">${esc(m.side)}</span>` : ''}</div>
+    <div class="meta">${esc(dl)} · ${esc(m.ver ?? '?')}${m.beta ? ' (beta)' : ''}${deps}</div>
+    ${m.desc ? `<p class="desc">${esc(m.desc)}</p>` : ''}
+    <p class="note">${esc(m.note)}</p>
+    ${buttons(REC_ACTS)}
+    <textarea rows="1" placeholder="Observação" aria-label="Observação sobre ${esc(m.title)}"></textarea>
+  </article>`
+}
+const section = (id, name, lead, n, body) => `<section id="${id}"><h2>${esc(name)} <span style="color:var(--mute);font-size:18px">${n}</span></h2>${lead ? `<p class="lead">${esc(lead)}</p>` : ''}<div class="grid">${body}</div></section>`
+
+$('#cats').innerHTML =
+  D.cats.map((c, i) => section(`cat-${i}`, c.name, c.lead, c.mods.length, c.mods.map(card).join(''))).join('') +
+  `<section id="deps"><details><summary>Dependências que entram sozinhas (${D.deps.length})</summary><p class="lead" style="margin-top:8px">Saem automaticamente quando nenhum mod escolhido precisa delas.</p><div class="deps">${D.deps.map((d) => `<div>${esc(d.title)} <span>← ${esc(d.by.join(', '))}</span></div>`).join('')}</div></details></section>`
+$('#recs').innerHTML = D.recs.cats.map((c, i) => section(`rec-${i}`, c.name, c.lead, c.items.length, c.items.map(rcard).join(''))).join('')
+
+const toast = (t) => {
+  const el = $('#toast')
+  el.textContent = t
+  el.classList.add('on')
+  clearTimeout(toast.t)
+  toast.t = setTimeout(() => el.classList.remove('on'), 1800)
+}
+const status = (t) => ($('#status').textContent = t)
+
+/* ---------------- estado */
+const bySlug = new Map(all.map((m) => [m.slug, m]))
+const actOf = (slug) => {
+  const a = state[slug]?.action ?? ''
+  if (bySlug.get(slug)?.out) return { keep: 'out', remove: 'out', replace: '' }[a] ?? a
+  return { add: 'keep', out: 'remove' }[a] ?? a
+}
+const voteOf = (slug) => rstate[slug]?.vote ?? ''
+const paintEl = (el, act, note) => {
+  if (!el) return
+  el.dataset.act = act
+  for (const b of el.querySelectorAll('.acts button')) b.setAttribute('aria-pressed', String(b.dataset.a === act))
+  const ta = el.querySelector('textarea')
+  if (document.activeElement !== ta) ta.value = note ?? ''
+}
+const paint = (slug) => paintEl(document.getElementById(mid(slug)), actOf(slug), state[slug]?.note)
+const rpaint = (slug) => paintEl(document.getElementById(rid(slug)), voteOf(slug), rstate[slug]?.note)
+
+const stat = (cls, n, label) => `<div class="stat ${cls}"><b>${n}</b><span>${label}</span></div>`
+const counts = () => {
+  if (tab === 'lista') {
+    const inPack = all.filter((m) => !m.out)
+    const n = (a) => inPack.filter((m) => actOf(m.slug) === a).length
+    $('#stats').innerHTML = stat('k', n('keep'), 'manter') + stat('r', n('remove'), 'remover') + stat('t', n('replace'), 'trocar') + stat('', inPack.filter((m) => !actOf(m.slug)).length, 'sem marca')
+  } else {
+    const n = (a) => recs.filter((m) => voteOf(m.slug) === a).length
+    $('#stats').innerHTML = stat('k', n('yes'), 'quero') + stat('t', n('maybe'), 'talvez') + stat('r', n('no'), 'não') + stat('', recs.filter((m) => !voteOf(m.slug)).length, 'sem voto')
+  }
+}
+const applyFilter = () => {
+  const q = $('#q').value.trim().toLowerCase()
+  const list = tab === 'lista' ? all : recs
+  for (const m of list) {
+    const el = document.getElementById(tab === 'lista' ? mid(m.slug) : rid(m.slug))
+    const s = (tab === 'lista' ? state : rstate)[m.slug] ?? {}
+    const act = tab === 'lista' ? actOf(m.slug) : voteOf(m.slug)
+    const text = `${m.title} ${m.slug} ${m.cat} ${m.note ?? ''} ${m.desc ?? ''} ${s.note ?? ''}`.toLowerCase()
+    const okF = filter === 'all' || (filter === 'todo' ? !act : !!act || !!s.note)
+    el.hidden = !(okF && (!q || text.includes(q)))
+  }
+  for (const sec of document.querySelectorAll(`#view-${tab} section[id^=cat-], #view-${tab} section[id^=rec-]`)) sec.hidden = !sec.querySelector('.mod:not([hidden])')
+}
+
+/* ---------------- abas */
+const showTab = () => {
+  tab = location.hash === '#recomendacoes' ? 'recomendacoes' : 'lista'
+  for (const v of document.querySelectorAll('.view')) v.hidden = v.id !== `view-${tab}`
+  for (const a of document.querySelectorAll('.tabs a')) {
+    if (a.dataset.tab === tab) a.setAttribute('aria-current', 'page')
+    else a.removeAttribute('aria-current')
+  }
+  $('#jump').innerHTML = tab === 'lista'
+    ? D.cats.map((c, i) => `<a href="#cat-${i}" data-jump>${esc(c.name)}</a>`).join('') + '<a href="#sugestoes" data-jump>Sugerir mod</a>'
+    : D.recs.cats.map((c, i) => `<a href="#rec-${i}" data-jump>${esc(c.name)}</a>`).join('')
+  $('#q').placeholder = tab === 'lista' ? 'Buscar mod, categoria ou comentário' : 'Buscar recomendação'
+  counts()
+  applyFilter()
+}
+// links de categoria rolam a página sem trocar o hash (o hash guarda a aba)
+$('#jump').addEventListener('click', (e) => {
+  const a = e.target.closest('[data-jump]')
+  if (!a) return
+  e.preventDefault()
+  document.getElementById(a.getAttribute('href').slice(1))?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
+})
+addEventListener('hashchange', showTab)
+
+/* ---------------- gravação */
+const pending = {}
+const write = (path, data) => {
+  if (!db) return status('Sem armazenamento: esta marcação não será salva. Use "Copiar resumo" antes de sair.')
+  pending[path] = (pending[path] ?? Promise.resolve())
+    .then(() => db.doc(path).set(data))
+    .then(() => status('Tudo salvo. Claude lê estas marcações direto daqui.'))
+    .catch(() => status('Não consegui salvar a última marcação. Tente de novo.'))
+}
+const save = (slug) => write('decisions/' + slug, { action: state[slug]?.action ?? '', note: state[slug]?.note ?? '', updated: Date.now() })
+const rsave = (slug) => write('recs/' + slug, { vote: rstate[slug]?.vote ?? '', note: rstate[slug]?.note ?? '', round: D.recs.round, updated: Date.now() })
+
+$('#cats').addEventListener('click', (e) => {
+  const b = e.target.closest('.acts button')
+  if (!b) return
+  const slug = b.closest('.mod').dataset.slug
+  const cur = state[slug] ?? {}
+  state[slug] = { ...cur, action: actOf(slug) === b.dataset.a ? '' : b.dataset.a }
+  paint(slug)
+  counts()
+  save(slug)
+  if (state[slug].action === 'replace' && !cur.note) b.closest('.mod').querySelector('textarea').focus()
+})
+$('#cats').addEventListener('change', (e) => {
+  if (e.target.tagName !== 'TEXTAREA') return
+  const slug = e.target.closest('.mod').dataset.slug
+  state[slug] = { ...(state[slug] ?? {}), note: e.target.value.trim() }
+  save(slug)
+})
+$('#recs').addEventListener('click', (e) => {
+  const b = e.target.closest('.acts button')
+  if (!b) return
+  const slug = b.closest('.mod').dataset.slug
+  rstate[slug] = { ...(rstate[slug] ?? {}), vote: voteOf(slug) === b.dataset.a ? '' : b.dataset.a }
+  rpaint(slug)
+  counts()
+  rsave(slug)
+})
+$('#recs').addEventListener('change', (e) => {
+  if (e.target.tagName !== 'TEXTAREA') return
+  const slug = e.target.closest('.mod').dataset.slug
+  rstate[slug] = { ...(rstate[slug] ?? {}), note: e.target.value.trim() }
+  rsave(slug)
+})
+$('#q').addEventListener('input', applyFilter)
+for (const b of document.querySelectorAll('[data-f]')) {
+  b.addEventListener('click', () => {
+    filter = b.dataset.f
+    for (const x of document.querySelectorAll('[data-f]')) x.setAttribute('aria-pressed', String(x === b))
+    applyFilter()
+  })
+}
+
+/* ---------------- sugestões */
+const renderAdds = () => {
+  const list = Object.entries(adds).sort((a, b) => (a[1].at ?? 0) - (b[1].at ?? 0))
+  $('#adds').innerHTML = list.map(([id, a]) => `<li><div><b>${esc(a.name)}</b>${a.why ? `<br><small>${esc(a.why)}</small>` : ''}</div><button data-del="${esc(id)}" aria-label="Apagar sugestão">Apagar</button></li>`).join('')
+}
+$('#addf').addEventListener('submit', (e) => {
+  e.preventDefault()
+  const name = $('#an').value.trim()
+  if (!name) return
+  const id = Date.now().toString(36) + Math.random().toString(36).slice(2, 6)
+  adds[id] = { name, why: $('#aw').value.trim(), at: Date.now() }
+  renderAdds()
+  $('#an').value = ''
+  $('#aw').value = ''
+  if (!db) return status('Sem armazenamento: a sugestão não será salva. Use "Copiar resumo".')
+  db.doc('additions/' + id).set(adds[id]).then(() => toast('Sugestão salva')).catch(() => status('Não consegui salvar a sugestão.'))
+})
+$('#adds').addEventListener('click', (e) => {
+  const id = e.target.closest('[data-del]')?.dataset.del
+  if (!id) return
+  delete adds[id]
+  renderAdds()
+  db?.doc('additions/' + id).delete().catch(() => status('Não consegui apagar a sugestão.'))
+})
+
+/* ---------------- resumo */
+$('#copy').addEventListener('click', () => {
+  const line = (m, s) => `- ${m.title}${s[m.slug]?.note ? ': ' + s[m.slug].note : ''}`
+  const block = (t, l, s) => (l.length ? `${t}:\n${l.map((m) => line(m, s)).join('\n')}` : '')
+  const by = (a) => all.filter((m) => actOf(m.slug) === a)
+  const rv = (a) => recs.filter((m) => voteOf(m.slug) === a)
+  const parts = [
+    block('Remover', by('remove'), state),
+    block('Trocar', by('replace'), state),
+    block('Adicionar (dos que estavam fora)', by('add'), state),
+    block('Observações', all.filter((m) => !['remove', 'replace', 'add'].includes(actOf(m.slug)) && state[m.slug]?.note), state),
+    block('Recomendações: quero', rv('yes'), rstate),
+    block('Recomendações: talvez', rv('maybe'), rstate),
+    block('Recomendações: não', rv('no'), rstate)
+  ].filter(Boolean)
+  const sug = Object.values(adds)
+  if (sug.length) parts.push(`Sugestões novas:\n${sug.map((a) => `- ${a.name}${a.why ? ': ' + a.why : ''}`).join('\n')}`)
+  const text = parts.join('\n\n') || 'Nenhuma marcação ainda.'
+  navigator.clipboard.writeText(text).then(() => toast('Resumo copiado'), () => toast('O navegador bloqueou a cópia'))
+})
+
+showTab()
+
+/* ---------------- armazenamento */
+const timer = setTimeout(() => status('O armazenamento não respondeu: as marcações não serão salvas. Use "Copiar resumo".'), 10000)
+;(async () => {
+  try {
+    db = window.claude?.use ? await window.claude.use('db') : null
+  } catch {
+    db = null
+  }
+  if (!db) {
+    clearTimeout(timer)
+    return status('Entre com a sua conta para salvar. Sem isso, as marcações ficam só nesta aba: use "Copiar resumo".')
+  }
+  const idOf = (d) => d.id ?? d.ref?.id
+  const ok = () => {
+    clearTimeout(timer)
+    status('Conectado. Cada marcação é salva na hora e eu leio direto daqui.')
+  }
+  db.collection('decisions').onSnapshot(
+    (snap) => {
+      ok()
+      for (const d of snap.docs) {
+        const v = d.data()
+        state[idOf(d)] = { action: v.action ?? '', note: v.note ?? '' }
+        paint(idOf(d))
+      }
+      counts()
+      applyFilter()
+    },
+    () => status('Erro ao ler as marcações salvas.')
+  )
+  db.collection('recs').onSnapshot(
+    (snap) => {
+      ok()
+      for (const d of snap.docs) {
+        const v = d.data()
+        rstate[idOf(d)] = { vote: v.vote ?? '', note: v.note ?? '' }
+        rpaint(idOf(d))
+      }
+      counts()
+      applyFilter()
+    },
+    () => status('Erro ao ler os votos salvos.')
+  )
+  db.collection('additions').onSnapshot(
+    (snap) => {
+      for (const k of Object.keys(adds)) delete adds[k]
+      for (const d of snap.docs) adds[idOf(d)] = d.data()
+      renderAdds()
+    },
+    () => {}
+  )
+})()
+}
+</script>
+</body>
+</html>

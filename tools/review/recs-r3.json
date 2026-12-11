@@ -1,0 +1,195 @@
+{
+  "round": 3,
+  "intro": "Rodada final, até 5 por categoria, escolhidos pelo seu padrão das duas rodadas. Você aceita: performance e estabilidade; facilidades pequenas que parecem vanilla (quase todas do Fuzs e do Serilum); chefes e combate; detalhes visuais no jogador e nos itens; interface com animação em vez de mais informação na tela; e a família Immersive. Você recusa: armazenamento alternativo, decoração, pacotes genéricos de estrutura, addons de comida, addons grandes do Create, ferramentas de admin e o que facilita demais. Decoração, Addons do Create e Addons do Farmer's Delight se esgotaram, por isso não aparecem. Categorias com menos de 5 também se esgotaram: não completei com nome fraco.",
+  "cats": [
+    {
+      "name": "Performance e estabilidade",
+      "lead": "Esgotada: o que sobrou repete um mod do pack (Saturn repete o AllTheLeaks; Flerovium repete o Particle Core; Gnetum repete o ImmediatelyFast) ou rende pouco, como os que você recusou na rodada 2. Estes dois são os últimos que valem.",
+      "items": [
+        {
+          "slug": "alltheleaks",
+          "cfOnly": true,
+          "title": "AllTheLeaks (Memory Leak Fix)",
+          "ver": "1.1.16",
+          "side": "ambos",
+          "desc": "Fixes memory leaks in NeoForge 1.21.1 and popular mods.",
+          "note": "Fecha vazamentos de memória do NeoForge 1.21.1 e de mods populares. É da equipe do All the Mods 10, um pack com 400+ mods. Vazamento aparece em sessões longas, que é justamente o caso do servidor. Complementa o ModernFix e o FerriteCore: eles reduzem o uso de memória, este impede que ela vá crescendo. Só existe no CurseForge (jar manual)."
+        },
+        {
+          "slug": "cerulean-advancements",
+          "note": "Toda vez que um item entra no inventário, o jogo confere todas as conquistas. Com 170 mods, cada um com as próprias conquistas, isso pesa no servidor. O Cerulean faz essa conferência de forma inteligente, só no servidor, e as conquistas continuam funcionando.",
+          "cf": "cerulean"
+        }
+      ]
+    },
+    {
+      "name": "Interface",
+      "lead": "Seguindo o que você aprovou (Immersive UI, Mindful Darkness, Immersive Armor HUD): polimento e animação, nada de mais números na tela.",
+      "items": [
+        {
+          "slug": "enhanced-boss-bars-mod",
+          "note": "Cada chefe ganha uma barra de vida própria e temática em vez da barra roxa padrão. Já tem barras prontas para o Mowzie's Mobs e o Cataclysm, e também para o Bosses of Mass Destruction desta rodada. Junta duas coisas de que você gosta: chefes e interface bonita. Só cliente.",
+          "cf": "enhanced-boss-bars"
+        },
+        {
+          "slug": "fancymenu",
+          "note": "Tela inicial personalizada: dá para montar o menu do Minecraft com a cara do Mirai (logo, fundo, botões), combinando com o launcher e a capa Mirai. Eu faço o layout. É o mod de menu mais usado (238 mi no CF)."
+        },
+        {
+          "slug": "smooth-swapping",
+          "note": "Itens deslizam de um slot para outro ao mover no inventário, em vez de teleportar. Mesmo espírito do Immersive UI, que você aprovou. Só cliente; versão beta."
+        },
+        {
+          "slug": "chatanimation",
+          "note": "Mensagens do chat entram com animação suave. Pequeno, mas no multiplayer o chat é muito usado (e o SDLink vai trazer as mensagens do Discord para ele). Só cliente."
+        },
+        {
+          "slug": "drippy-loading-screen",
+          "note": "Tela de carregamento personalizada com a identidade do Mirai. Addon do FancyMenu: só faz sentido se ele entrar. Fica por último porque a tela de carregamento passa rápido."
+        }
+      ]
+    },
+    {
+      "name": "Qualidade de vida",
+      "lead": "Pequenas facilidades no estilo das que você aprovou (Easy Anvils, Leaves Be Gone, Followers Teleport Too). XP Tome e Ore Excavation já entraram, como você pediu.",
+      "items": [
+        {
+          "slug": "stack-refill",
+          "note": "Quando a pilha na mão acaba (blocos, comida, flechas, poções) ou a ferramenta quebra, outra igual do inventário vem para a mão. Era a parte boa do Inventory Profiles Next que se perdeu quando ele saiu; o Inventory Sorter não faz isso. Roda só no servidor. Mesmo autor do Followers Teleport Too."
+        },
+        {
+          "slug": "universal-bone-meal",
+          "note": "Farinha de osso passa a funcionar onde deveria e não funciona: cana-de-açúcar, cacto, verruga do Nether, vinhas e mais. Do Fuzs, mesmo autor do Easy Anvils, Easy Magic, Leaves Be Gone e Visual Workbench, que você aprovou."
+        },
+        {
+          "slug": "death-finder",
+          "note": "A tela de morte mostra coordenadas, dimensão e distância de onde você morreu. Não é mod de túmulo: os itens continuam no chão como no vanilla, você só sabe para onde voltar. Também do Fuzs."
+        },
+        {
+          "slug": "healing-campfire",
+          "note": "Ficar perto de uma fogueira acesa dá regeneração. Vira ponto de encontro natural no multiplayer e funciona bem depois de luta com chefe. Raio e efeito configuráveis; só servidor. Do Serilum, como o Stack Refill."
+        },
+        {
+          "slug": "torchmaster",
+          "note": "Uma tocha especial (Mega Torch) impede monstros de nascer num raio grande. Protege a vila e a base do grupo sem iluminar cada bloco. Spawners continuam funcionando. Por último porque tira parte do perigo, se colocada em todo lugar."
+        }
+      ]
+    },
+    {
+      "name": "Conteúdo",
+      "lead": "Esgotada depois desta. Com chefes no centro do pack, o que faltava era o combate em si.",
+      "items": [
+        {
+          "slug": "better-combat",
+          "note": "Combate corpo a corpo estilo Minecraft Dungeons: animações de ataque, combos, armas de duas mãos e acerto pelo movimento da arma, não só pelo cursor. O pack tem muitos chefes (Mowzie's, Cataclysm, Legendary Monsters, Bosses'Rise, Mutant) e nenhum mod que melhore a luta. Muda a sensação do jogo: vale testar antes. Armas vanilla funcionam de cara; armas de outros mods dependem de compatibilidade.",
+          "cf": "better-combat-by-daedelus"
+        },
+        {
+          "slug": "combat-roll",
+          "note": "Rolamento para esquivar (tecla R), com tempo de recarga. Do mesmo autor do Better Combat. Contra os ataques em área do Cataclysm, faz muita diferença. Funciona sozinho, mas brilha junto com o Better Combat."
+        },
+        {
+          "slug": "spice-of-life-carrot-edition",
+          "cfOnly": true,
+          "title": "Spice of Life: Carrot Edition",
+          "ver": "1.16.6",
+          "side": "ambos",
+          "desc": "Rewards eating a varied diet with extra hearts.",
+          "note": "Comer comidas diferentes dá corações extras de forma permanente. É o que dá motivo para cozinhar: Farmer's Delight, Ocean's, Nether's e Ender's Delight passam de enfeite a progressão. Não muda a fome nem pune quem come sempre o mesmo. Só existe no CurseForge (jar manual)."
+        },
+        {
+          "slug": "small-ships",
+          "note": "Navios medievais montáveis (veleiros, galés) com carga e canhões. É o equivalente no mar do Immersive Aircraft que você aprovou: viagem e transporte em grupo, estilo vanilla."
+        }
+      ]
+    },
+    {
+      "name": "Chefes e criaturas",
+      "lead": "Esgotada depois desta. Os dois têm o padrão que você aprovou: chefes com estrutura própria e criaturas com cara de desafio, não de mascote.",
+      "items": [
+        {
+          "slug": "bosses-of-mass-destruction-forge",
+          "note": "Quatro chefes de fim de jogo, cada um em uma estrutura rara: Night Lich (torres em biomas frios), Obsidilith (ilhas do End), Nether Gauntlet (Nether) e Void Blossom (cavernas no fundo do mundo). Itens guiam até eles. Cobre Nether e End, onde o pack tem menos chefes. Tem barra própria no Enhanced Boss Bars."
+        },
+        {
+          "slug": "born-in-chaos",
+          "cfOnly": true,
+          "title": "Born in Chaos",
+          "ver": "1.7.6",
+          "side": "ambos",
+          "desc": "Dark creatures, mini-bosses and bosses.",
+          "note": "Criaturas sombrias, mini-chefes e chefes com visual muito caprichado. Deixa as noites e as masmorras mais perigosas, na linha do Mutant Monsters que você aprovou. Só existe no CurseForge (jar manual)."
+        }
+      ]
+    },
+    {
+      "name": "IA dos mobs",
+      "lead": "Seu pedido, no lugar do Zombie Awareness. Escolha UM entre Enhanced AI e Improved Mobs: os dois mexem no comportamento dos mesmos monstros. O RevampedWolf combina com qualquer um. O Mob AI Tweaks ficou fora porque no NeoForge exige o Sinytra Connector.",
+      "items": [
+        {
+          "slug": "enhanced-ai",
+          "note": "O mais próximo do que você pediu. Creepers abrem buraco na parede para entrar, zumbis cavam até você, esqueletos andam de lado e atiram de longe, aranhas jogam teia. O padrão é um 'tempero' no vanilla, não um modo pesadelo, e tudo é configurável. Atua nos mobs vanilla (os de mods ficam como estão). Do Insane96, autor mantido e atualizado."
+        },
+        {
+          "slug": "improved-mobs",
+          "note": "Alternativa mais dura. A dificuldade sobe com o tempo de jogo e os monstros ganham atributos, equipamentos e habilidades (como quebrar blocos e roubar itens). Bom se o grupo quiser desafio crescente; pode ficar cansativo num pack que já tem muitos chefes. Roda quase todo no servidor."
+        },
+        {
+          "slug": "revampedwolf",
+          "note": "IA nova para lobos: matilhas com um líder, caçam só quando estão com fome, comem comida do chão e curam com saturação. Também traz armaduras novas para lobo. É o tipo de melhoria realista do Naturalist e das Nyf's Spiders, que você aprovou."
+        }
+      ]
+    },
+    {
+      "name": "Mundo (estruturas)",
+      "lead": "Esgotada depois desta. Você só aceitou estrutura com tema claro (Moog's do Nether e do End, Villages & Pillages); segui esse padrão.",
+      "items": [
+        {
+          "slug": "mss-moogs-soaring-structures",
+          "note": "Fecha a trilogia do Moog que você começou: ilhas flutuantes com construções, loot, mobs e aldeões no céu do Overworld. Mesmo estilo de blocos vanilla do Moog's Nether e do Moog's End. É o motivo perfeito para a Elytra Slot e o Immersive Aircraft."
+        },
+        {
+          "slug": "hopo-better-ruined-portals",
+          "note": "Os portais em ruínas viram ruínas de uma invasão piglin, com loot melhor e cascalho para escavar com pincel. Não repete nada: nenhum mod do pack mexe nos portais em ruínas."
+        },
+        {
+          "slug": "create-structures-arise",
+          "note": "Estruturas com máquinas do Create funcionando e quebra-cabeças mecânicos, com loot útil para o Create. Liga a exploração ao Create, que hoje só aparece na base. Menor que os outros (5,3 mi no CF), por isso em último."
+        }
+      ]
+    },
+    {
+      "name": "Visual e som",
+      "lead": "Esgotada depois desta. Você aprovou detalhes visuais no jogador e nos itens (3D Skin Layers, Wavey Capes, ItemPhysic Lite) e recusou câmera e efeitos de tela. Os três abaixo são cosméticos do personagem.",
+      "items": [
+        {
+          "slug": "cosmetic-armor-reworked",
+          "cfOnly": true,
+          "title": "Cosmetic Armor Reworked",
+          "ver": "1.21.1-v1",
+          "side": "ambos",
+          "desc": "Adds cosmetic armor slots: show one armor set while wearing another.",
+          "note": "Slots de armadura cosmética: você usa a armadura que protege e mostra outra, ou nenhuma, deixando a skin à vista (combina com o 3D Skin Layers). Um dos mods mais baixados do CurseForge (209 mi). Só existe lá (jar manual)."
+        },
+        {
+          "slug": "elytra-trims",
+          "note": "Elytra com acabamento de armadura (trims), tingida de qualquer cor ou com estampa de estandarte. Com a Elytra Slot que você aprovou, a elytra fica sempre à mostra. Precisa estar no servidor também."
+        },
+        {
+          "slug": "trimmable-tools",
+          "note": "Os moldes de acabamento de armadura passam a funcionar em ferramentas e armas. Personalização no mesmo estilo vanilla. Pequeno (1,6 mi no CF), por isso em último."
+        }
+      ]
+    },
+    {
+      "name": "Servidor e multiplayer",
+      "lead": "Esgotada: você só aceitou infraestrutura invisível (Chunky, Better Compatibility Checker, Global Packs). Falta uma, e é importante.",
+      "items": [
+        {
+          "slug": "simple-backups",
+          "note": "Backup automático do mundo em ZIP, em intervalo configurável, guardando só os últimos N. Antes de abrir o servidor com 170 mods, isso deixa de ser opcional: um mod que corrompa um chunk não custa o mundo inteiro."
+        }
+      ]
+    }
+  ]
+}

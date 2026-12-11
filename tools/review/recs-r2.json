@@ -1,0 +1,416 @@
+{
+  "round": 2,
+  "cats": [
+    {
+      "name": "Performance e estabilidade",
+      "lead": "Só o que não repete o trabalho de um mod que já está no pack. Ficaram de fora por sobreposição: Gnetum (ImmediatelyFast), FPS Reducer (faz o que o Dynamic FPS fazia), AsyncParticles (Particle Core), Fast Noise e NoisiumForked (Noisium), Cull Leaves (More Culling).",
+      "items": [
+        {
+          "slug": "attributefix",
+          "note": "O vanilla corta atributos em valores fixos (armadura máx. 30, por exemplo). Com Mowzie's, Cataclysm e equipamentos de mods, valores passam disso e somem sem aviso. Correção barata e invisível, presente em quase todo pack grande."
+        },
+        {
+          "slug": "scalablelux",
+          "note": "Motor de luz mais rápido, baseado no Starlight. Acelera geração de chunks e alivia o servidor; não muda nada no visual. Nenhum mod do pack mexe na luz."
+        },
+        {
+          "slug": "create-threaded-trains",
+          "note": "Tira os cálculos da rede de trens do Create da thread principal do servidor. Só faz diferença se vocês montarem ferrovias grandes, mas aí faz muita."
+        },
+        {
+          "slug": "rrls",
+          "note": "Recarregar resource packs (trocar pack, F3+T) acontece em segundo plano, sem a tela de carregamento travar o jogo."
+        },
+        {
+          "slug": "fast-paintings",
+          "note": "Quadros passam a ser desenhados como modelo de bloco, que é mais barato. Ganho pequeno, só em bases com muitos quadros."
+        },
+        {
+          "slug": "better-block-entities",
+          "note": "Baús, placas, camas e sinos desenhados como blocos comuns em vez de entidades: mais FPS em bases com muito baú. Trabalha junto com o Entity Culling (um decide o que esconder, o outro barateia o que aparece), mas é o mais novo da lista: teria que testar."
+        },
+        {
+          "slug": "cubes-without-borders",
+          "note": "Tela cheia sem borda: Alt+Tab instantâneo e sem a tela piscar. Conforto, não FPS."
+        },
+        {
+          "slug": "ixeris",
+          "note": "Lê mouse e teclado numa thread separada. Diminui a sensação de atraso quando o FPS oscila. Ganho sutil."
+        }
+      ]
+    },
+    {
+      "name": "Interface",
+      "lead": "O Colorful Hearts é a alternativa mais bonita ao Overflowing Bars que você pediu.",
+      "items": [
+        {
+          "slug": "colorful-hearts",
+          "note": "A alternativa visual ao Overflowing Bars: em vez de várias fileiras de corações, uma fileira só que muda de cor a cada 10 corações (e absorção com cor própria). Bem mais limpo. Só cliente."
+        },
+        {
+          "slug": "more-overlays-updated",
+          "note": "F7 mostra onde mobs podem nascer (X amarelo à noite, vermelho sempre) e F9 as bordas de chunk. Ótimo para iluminar base e montar farms. Nada no pack faz isso."
+        },
+        {
+          "slug": "better-advancements",
+          "note": "Tela de conquistas maior, arrastável e com as dependências entre conquistas. Com 100+ mods, as conquistas de cada mod ficam navegáveis."
+        },
+        {
+          "slug": "item-highlighter",
+          "note": "Itens recém-pegos ganham um destaque no inventário até você passar o mouse. Simples e útil depois de explorar."
+        },
+        {
+          "slug": "yungs-menu-tweaks",
+          "note": "Menus de criar mundo, servidores e resource packs mais organizados. Do mesmo autor das estruturas YUNG's que já estão no pack."
+        },
+        {
+          "slug": "legendary-tooltips",
+          "note": "Tooltips com moldura bonita por raridade do item. Bem visual. Puxa duas bibliotecas pequenas (Iceberg e Prism)."
+        },
+        {
+          "slug": "mindful-darkness",
+          "note": "Modo escuro para as telas (inventário, baús, menus), sem precisar de resource pack. Liga e desliga dentro do jogo, com intensidade ajustável."
+        },
+        {
+          "slug": "advancement-plaques",
+          "note": "Troca o aviso de conquista do canto da tela por uma placa animada no topo. Puramente estético."
+        },
+        {
+          "slug": "better-stats",
+          "note": "Tela de estatísticas com busca e filtros. Nicho, mas leve."
+        },
+        {
+          "slug": "immersive-ui",
+          "note": "Animações suaves ao abrir inventário e menus. Bonito, mas é o de menor ganho prático da lista."
+        }
+      ]
+    },
+    {
+      "name": "Qualidade de vida",
+      "lead": "Sem repetir o que Easy Anvils, Leaves Be Gone, Right Click Harvest e cia. já fazem. Escolha só um entre VeinMiner e um mod de árvore inteira (não trouxe os dois).",
+      "items": [
+        {
+          "slug": "elytra-slot",
+          "note": "Um espaço próprio para a elytra: voa e usa peitoral ao mesmo tempo. Usa o Curios, que já vem com o Cataclysm. Muito pedido em servidor."
+        },
+        {
+          "slug": "forgiving-void",
+          "note": "Cair no void não mata: você volta caindo do céu no mesmo lugar com dano. Salva a vida no End (e o End agora terá mais estruturas com o MES)."
+        },
+        {
+          "slug": "better-than-mending",
+          "note": "Shift + botão direito com item de Mending gasta seu XP para consertar na hora. Pequeno e muito prático."
+        },
+        {
+          "slug": "cut-through",
+          "note": "Bater em mobs através de grama alta e flores sem quebrar a planta. Corrige um incômodo do vanilla."
+        },
+        {
+          "slug": "smarter-farmers-farmers-replant",
+          "note": "Fazendeiros aldeões replantam a semente certa (inclusive as do Farmer's Delight), em vez de deixar a plantação morrer."
+        },
+        {
+          "slug": "charm-of-undying",
+          "note": "Totem da imortalidade num slot próprio (Curios): não precisa ocupar a mão secundária. Mesmo autor do Elytra Slot."
+        },
+        {
+          "slug": "veinminer",
+          "note": "Quebra o veio inteiro de minério de uma vez (agachado, ou com tecla). Também serve para árvores, então não traria outro mod de derrubar árvore junto. Muda o ritmo da mineração: avalie se combina com o estilo vanilla+."
+        },
+        {
+          "slug": "bridging-mod",
+          "note": "Colocar bloco na frente do bloco em que você está (estilo Bedrock), sem agachar na beirada. Ajuda muito a construir pontes."
+        },
+        {
+          "slug": "followers-teleport-too",
+          "note": "Lobos, gatos e montarias vão junto quando você usa Waystone ou portal. Combina direto com o Waystones do pack."
+        },
+        {
+          "slug": "betterdays",
+          "note": "Deixa o dia (e a noite) mais longos, com velocidade configurável. Útil se o grupo achar o dia do Minecraft curto demais."
+        }
+      ]
+    },
+    {
+      "name": "Conteúdo",
+      "items": [
+        {
+          "slug": "man-of-many-planes",
+          "note": "Dois aviões com visual do Create para o Immersive Aircraft que você aprovou. Addon direto do que já entrou, sem mecânica nova."
+        },
+        {
+          "slug": "better-tridents",
+          "note": "Tridente fica obtenível: cada Elder Guardian dropa um fragmento, e três fragmentos viram um tridente. Também conserta com prismarinho, volta para o mesmo slot e, com Loyalty, não some no void. Pequeno e bem vanilla+."
+        },
+        {
+          "slug": "snow-real-magic",
+          "note": "Neve acumula em camadas e cobre plantas, escadas e cercas de forma natural. Visual de inverno muito melhor, sem ser mod de bioma nem de estação."
+        },
+        {
+          "slug": "bartering-station",
+          "note": "Bloco onde piglins fazem escambo automaticamente: um destino útil para o ouro. Combina com farms do Create."
+        },
+        {
+          "slug": "immersive-melodies",
+          "note": "Instrumentos tocáveis (alaúde, flauta, piano...) com músicas: bom para multiplayer. Diversão pura, nada de progressão."
+        },
+        {
+          "slug": "effortless-building",
+          "note": "Modos de construção (espelho, linha, parede, cópia). Acelera muito construção grande no survival, mas é um empurrão forte: pode tirar parte do desafio."
+        },
+        {
+          "slug": "just-mob-heads",
+          "note": "Mobs têm chance de largar a cabeça ao morrer, usando o visual vanilla. Troféus para decorar a base."
+        },
+        {
+          "slug": "the-undergarden",
+          "note": "Uma dimensão nova subterrânea, com mobs, minérios e equipamentos próprios, em estilo vanilla. É conteúdo grande: coloquei em baixo por fugir um pouco do vanilla+."
+        },
+        {
+          "slug": "security-craft",
+          "note": "Portas com senha, câmeras, minas, cofres. Pode ser divertido num servidor, mas é bem fora do vanilla e grande: último da lista."
+        }
+      ]
+    },
+    {
+      "name": "Addons do Create",
+      "lead": "Só addons com função de jogo. Ficaram fora: Steam 'n' Rails (sem versão 1.21.1 NeoForge), Create Stuff 'N Additions (repetiria o jetpack), TFMG (repetiria o Diesel Generators).",
+      "items": [
+        {
+          "slug": "create-jetpack",
+          "note": "Jetpack que usa o tanque de ar (backtank) do Create. Locomoção de meio de jogo antes da elytra e muito útil para construir fábricas altas."
+        },
+        {
+          "slug": "create-power-loader",
+          "note": "Carregadores de chunk movidos a rotação. Mantém trens e fábricas rodando longe do jogador, com custo e controle. Ótimo para servidor."
+        },
+        {
+          "slug": "create-diesel-generators",
+          "note": "Motores a combustível, bomba de petróleo, refinaria, fermentadores para biocombustível, além de asfalto e cimento. Dá uso para plantações e força compacta. É o maior addon da lista."
+        },
+        {
+          "slug": "create-big-cannons",
+          "note": "Canhões montáveis com munições e pólvora. Grande, mas integrado ao Create. Brilha em PvP ou contra chefes."
+        },
+        {
+          "slug": "create-radars",
+          "note": "Radares e controle automático de torres. Exige o Create Big Cannons: só faz sentido se ele entrar também."
+        },
+        {
+          "slug": "create-goggles",
+          "note": "Capacetes de qualquer material com os óculos do Create embutidos, e backtank com armadura. Tira o incômodo de trocar capacete."
+        },
+        {
+          "slug": "create-metalwork",
+          "note": "Metais fundidos, minérios triturados e pós para outros mods de metal: cada etapa extra de processamento aumenta o rendimento por minério. Sem outros mods de metal fundido, tem pouco uso: nicho."
+        },
+        {
+          "slug": "create-alloyed",
+          "note": "Bronze e aço fabricados numa forja do Create, para compatibilidade com outros mods e ferramentas. Útil, mas nicho."
+        },
+        {
+          "slug": "create-deep-dark",
+          "note": "Itens de fim de jogo baseados no Deep Dark, feitos com máquinas do Create. Pequeno, ainda pouco baixado."
+        }
+      ]
+    },
+    {
+      "name": "Addons do Farmer's Delight",
+      "lead": "O Farmer's Delight venceu o confronto com o Croptopia, então estes são addons dele. Ender's, Ocean's e Nether's Delight já entraram. Expanded e Rustic adicionam plantações parecidas: escolha um.",
+      "items": [
+        {
+          "slug": "brewin-and-chewin",
+          "note": "Barril de fermentação: bebidas, queijos e conservas, com efeitos próprios. Uma mecânica nova de verdade, não só receitas."
+        },
+        {
+          "slug": "expanded-delight",
+          "note": "Novas plantações, blocos e estações de trabalho para o Farmer's Delight, com coisas novas a cada versão. Ainda marcado como beta pelo autor."
+        },
+        {
+          "slug": "chefs-delight",
+          "note": "Duas profissões novas de aldeão (Chef e Cozinheiro) que vendem e compram comidas do Farmer's Delight. Liga a culinária ao comércio."
+        },
+        {
+          "slug": "rustic-delight",
+          "note": "Alternativa ao Expanded: algodão, café, pimentão, panquecas. Escolha um dos dois, não ambos."
+        },
+        {
+          "slug": "frights-delight",
+          "note": "Comidas feitas com drops de mobs hostis (carne podre, olho de aranha...), com efeitos. Dá destino a itens que hoje só ocupam baú."
+        },
+        {
+          "slug": "farmers-knives",
+          "note": "Facas do Farmer's Delight em materiais de outros mods. Só faz sentido se entrar algum mod de metal novo."
+        },
+        {
+          "slug": "cultural-delights",
+          "note": "Abacate, berinjela, pepino, milho, feijão e canela. Repete parte das plantações do Expanded e do Rustic: último da lista."
+        }
+      ]
+    },
+    {
+      "name": "Chefes e criaturas",
+      "items": [
+        {
+          "slug": "legendary-monsters",
+          "note": "Chefes de início, meio e fim de jogo, cada um com arena e drops próprios. Preenche o espaço entre os mobs vanilla e os chefes do Cataclysm."
+        },
+        {
+          "slug": "bossesrise",
+          "note": "Chefes estilo souls-like em estruturas próprias. Combate exigente, bom para grupo."
+        },
+        {
+          "slug": "critters-and-companions",
+          "note": "Bichos pequenos e simpáticos: lontra, furão, panda-vermelho, carpa koi, libélulas. Não repete os do Naturalist."
+        },
+        {
+          "slug": "nyfs-spiders",
+          "note": "Aranhas andam de verdade pelas paredes e tetos em vez de só subir. Mais assustador, mesmo mob vanilla."
+        },
+        {
+          "slug": "ribbits",
+          "note": "Vilas de sapos nos pântanos, com comércio e música. Charmoso e pequeno."
+        },
+        {
+          "slug": "hybrid-aquatic",
+          "note": "Muitas criaturas marinhas (peixes, tubarões, polvos), com pesca e equipamentos. Dá vida ao oceano."
+        },
+        {
+          "slug": "aquamirae",
+          "note": "Cemitério de navios no oceano gelado, com monstros das profundezas e um chefe. Bem feito, mas sombrio."
+        },
+        {
+          "slug": "zombie-awareness",
+          "note": "Zumbis seguem cheiro de sangue, luz e barulho. Deixa as noites mais tensas; pode pesar um pouco no servidor com muitos zumbis."
+        },
+        {
+          "slug": "species",
+          "note": "Criaturas fictícias que combinam com o vanilla, cada uma com uma função própria. Criativo, mas menos vanilla que os de cima."
+        },
+        {
+          "slug": "golem-overhaul",
+          "note": "Nove tipos novos de golem, cada um com sua mecânica. Divertido, mas o menos baixado da lista."
+        }
+      ]
+    },
+    {
+      "name": "Mundo (estruturas)",
+      "lead": "Você recusou boa parte dos pacotes de estrutura na rodada 1; estes são os que sobraram com qualidade. Nenhum muda bioma nem substitui as vilas (Towns and Towers) ou os templos (YUNG's). Formations Nether ficou fora por repetir o Moog's Nether.",
+      "items": [
+        {
+          "slug": "formations-overworld",
+          "note": "Estruturas pequenas e médias espalhadas pelo Overworld, bem vanilla. Dá o que achar no caminho sem lotar o mapa."
+        },
+        {
+          "slug": "additional-structures",
+          "note": "Mais de 200 estruturas que se encaixam no terreno. Variado, mas a quantidade é grande: dá para ajustar a frequência."
+        },
+        {
+          "slug": "explorations",
+          "note": "Estruturas vanilla-style (ruínas, acampamentos, torres). Mais modesto que o Additional Structures."
+        },
+        {
+          "slug": "adorabuild-structures",
+          "note": "100+ estruturas decorativas e caprichadas. Mais 'cenário' do que masmorra."
+        },
+        {
+          "slug": "villages-and-pillages",
+          "note": "Vilas hostis e postos de illagers diferentes. Combina com o Illager Invasion que você aprovou."
+        },
+        {
+          "slug": "idas",
+          "note": "Estruturas enormes e muito detalhadas (castelos, torres). Bonitas, mas pesadas na geração: último da lista."
+        }
+      ]
+    },
+    {
+      "name": "Visual e som",
+      "lead": "Particle Rain e Particular ficaram de fora (motivo em \"Fora do pack\", na aba Lista atual). BetterGrassify e Do a Barrel Roll também, porque dependem do Forgified Fabric API, uma camada pesada de compatibilidade com Fabric.",
+      "items": [
+        {
+          "slug": "first-person-model",
+          "note": "Você vê o próprio corpo olhando para baixo. Do mesmo autor do 3D Skin Layers e do Not Enough Animations: os três foram feitos para funcionar juntos."
+        },
+        {
+          "slug": "fallingleavesforge",
+          "note": "Folhas caindo das árvores. É o efeito mais bonito do Particular, mas sozinho e leve. O Subtle Effects não tem folhas, então não repete."
+        },
+        {
+          "slug": "itemphysic-lite",
+          "note": "Itens no chão ficam deitados em vez de girando no ar. Só visual (a versão completa muda física; esta não)."
+        },
+        {
+          "slug": "shoulder-surfing-reloaded",
+          "note": "Câmera em terceira pessoa por cima do ombro, com mira. Muda bastante a sensação de exploração e combate."
+        },
+        {
+          "slug": "sodium-shadowy-path-blocks",
+          "note": "Corrige a sombra de blocos baixos (caminho de terra, fazenda) que o Sodium deixa feia. Correção visual pequena."
+        },
+        {
+          "slug": "better-clouds",
+          "note": "Nuvens volumosas no estilo vanilla, com presets para shaders populares (Complementary, BSL e outros). Só cliente."
+        },
+        {
+          "slug": "reactive-music",
+          "note": "Música muda conforme a situação (combate, caverna, noite). Traz músicas novas."
+        },
+        {
+          "slug": "wavey-capes",
+          "note": "Capas balançam com o movimento. Pequeno detalhe, combina com a capa Mirai do launcher."
+        },
+        {
+          "slug": "enhancedvisuals",
+          "note": "Efeitos na tela ao levar dano, cair, explosão. Imersivo, mas tem quem ache poluído."
+        }
+      ]
+    },
+    {
+      "name": "Decoração",
+      "lead": "Você recusou quase todos na rodada 1, então trouxe só o que é diferente do Handcrafted. Se não quiser nenhum, a categoria se esgota aqui.",
+      "items": [
+        {
+          "slug": "dramatic-doors",
+          "note": "Portas de 3 blocos de altura para todas as madeiras. Simples e muito usado."
+        },
+        {
+          "slug": "immersive-paintings",
+          "note": "Pendurar qualquer imagem como quadro (arrastar e soltar), também no servidor. Ótimo para personalizar a base."
+        },
+        {
+          "slug": "stoneworks",
+          "note": "Escadas, lajes e muros para todos os tipos de pedra vanilla que não têm. Preenche buracos do vanilla."
+        },
+        {
+          "slug": "straw-statues",
+          "note": "Estátuas posáveis com a skin de qualquer jogador. Divertido para o servidor."
+        }
+      ]
+    },
+    {
+      "name": "Servidor e multiplayer",
+      "items": [
+        {
+          "slug": "open-parties-and-claims",
+          "note": "Proteção de terreno e grupos (parties), integrado ao Xaero's Minimap e World Map que já estão no pack: os terrenos aparecem no mapa. Essencial em servidor aberto. Versão ainda beta."
+        },
+        {
+          "slug": "emotecraft",
+          "note": "Emotes (acenar, dançar) com animação. Social e leve; quem não tem o mod só não vê."
+        },
+        {
+          "slug": "globalpacks",
+          "note": "Permite o pack trazer datapacks e resource packs ativados em todo mundo novo. Ferramenta para eu ajustar o pack sem mexer no mundo."
+        },
+        {
+          "slug": "item-obliterator",
+          "note": "Desativa itens específicos (tirar do JEI, das receitas e do loot). Ferramenta de admin para balancear o pack."
+        },
+        {
+          "slug": "difficulty-lock",
+          "note": "Trava a dificuldade do mundo para ninguém trocar sem permissão."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+# Mirai Pack
+
+Modpack vanilla+ para **Minecraft 1.21.1 + NeoForge**, distribuído pelo Mirai Launcher (aba **Modpack**). A lista atual está em [MODS.md](MODS.md).
+
+## Como o pack é montado
+
+| Arquivo | Papel | Edita à mão? |
+|---|---|---|
+| `pack.config.json` | Nome, versão, Minecraft/NeoForge e a lista de mods (slugs do Modrinth) por categoria | **Sim** |
+| `mods.lock.json` | Versão exata escolhida de cada mod e dependência | Não (gerado) |
+| `mirai-pack.json` | Manifesto dos **jogadores** (o launcher lê este) | Não (gerado) |
+| `mirai-server.json` | Manifesto do **servidor dedicado** | Não (gerado) |
+| `MODS.md` | Lista legível do pack | Não (gerado) |
+| `options.txt` | Padrões do jogador: gráficos, idioma e teclas (só na primeira instalação) | Sim |
+| `config/`, `defaultconfigs/` | Configs distribuídas, só os arquivos que o pack muda (o que e por quê: [CONFIGS.md](CONFIGS.md)) | Sim |
+| `mods/` | Só para jars que **não existem no Modrinth** (`node tools/cf-fetch.mjs` baixa do CurseForge) | Não (script) |
+
+Os mods do Modrinth **não ficam no repositório**: o manifesto aponta para o CDN do Modrinth e o launcher baixa de lá, conferindo o SHA-1.
+
+> Não use o botão **Gerar mirai-pack.json** do launcher neste repositório: ele só enxerga arquivos locais e apagaria os links do Modrinth. Use sempre o script abaixo.
+
+## Requisitos
+
+- Node.js 20 ou mais novo.
+
+## Adicionar ou remover um mod
+
+1. Ache o slug no Modrinth (o final da URL: `modrinth.com/mod/<slug>`).
+2. Coloque ou tire o slug na categoria certa de `pack.config.json`.
+3. Rode `node tools/build.mjs`.
+4. Leia os **ERROS** (impedem o jogo de abrir) e os **AVISOS**.
+5. Aumente `version` em `pack.config.json`, rode de novo e faça commit/push.
+
+As dependências obrigatórias entram sozinhas. O script baixa os jars para `.cache/` e confere, pelo `neoforge.mods.toml` de cada um, dependências faltando, versões fora da faixa e incompatibilidades declaradas.
+
+### Comandos
+
+```bash
+node tools/build.mjs             # resolve, confere e gera os arquivos (mantém as versões travadas)
+node tools/build.mjs --update    # atualiza tudo para a versão mais nova compatível
+node tools/build.mjs --no-check  # pula o download/checagem (mais rápido)
+node tools/cf-fetch.mjs          # baixa os jars só do CurseForge para mods/ (--update troca pelo mais novo)
+node tools/server-pack.mjs       # monta dist/server/ com o que o servidor precisa (ou: server-pack.mjs <pasta>)
+node tools/test-server.mjs       # sobe um servidor NeoForge local com mirai-server.json e confere se inicia
+node tools/test-server.mjs --stay=30              # deixa o servidor de teste ligado (localhost:25599, offline)
+node tools/test-client.mjs --join=localhost:25599 # abre o jogo com mirai-pack.json e entra no servidor de teste
+```
+
+## Regras do pack
+
+- **Mínimo de 1 milhão de downloads no CurseForge** para os mods escolhidos (as dependências não contam). O script avisa quem estiver abaixo.
+  - Por padrão os números vêm do CFWidget, que não conhece todos os projetos. Com uma chave gratuita da API do CurseForge (console.curseforge.com), defina `CF_API_KEY` e o script usa a API oficial.
+  - Se o slug no CurseForge for diferente do Modrinth, registre em `curseforgeSlugs`.
+  - Número conferido à mão no site: registre em `curseforgeManual` (`"slug": 12345678`).
+- Para travar um mod numa versão: `"pins": { "slug": "número-da-versão" }`.
+
+## Cliente e servidor
+
+Cada mod tem um lado, e o build gera um manifesto para cada um:
+
+| Lado | Vai em | Exemplos |
+|---|---|---|
+| **ambos** | jogadores e servidor | mods com blocos, itens ou mobs; Create; Farmer's Delight; bibliotecas usadas pelos dois lados |
+| **cliente** | só `mirai-pack.json` | Sodium, Iris, interface, animações, sons, skins de itens |
+| **servidor** | só `mirai-server.json` | geração de mundo e estruturas (YUNG's, Moog's, Tectonic), IA, otimização do servidor, Discord |
+
+- O lado vem do que o autor declara no Modrinth. Quando é "opcional" de um lado e "obrigatório" do outro, o mod fica só onde é obrigatório.
+- `sides` no `pack.config.json` corrige casos em que o Modrinth erra ou em que o mod é útil nos dois lados. O motivo de cada correção está em `tools/review/notes.json` (`sides`).
+- As dependências vão para todo lado em que algum mod que as exige estiver.
+- Jars do CurseForge levam `"side"` na entrada `manual` (padrão: ambos).
+- Arquivos de `config/`: nome com `client` (`x-client.toml`, `xaero/minimap/client.cfg`) vai só para os jogadores; o resto vai para os dois lados, inclusive `*-server.toml`, para o mundo single-player ter o mesmo ajuste. `configSides` no `pack.config.json` corrige os outros casos (configs de mods só de cliente ou só de servidor).
+- O build confere as dependências **separadamente** para o conjunto do cliente e para o do servidor, lendo o `neoforge.mods.toml` de cada jar (inclusive `side="CLIENT"` e `side="SERVER"`). Foi assim que apareceu o Lithostitched: o Modrinth o marca como só servidor, mas o Hybrid Aquatic o exige nos dois lados.
+- Mod só de servidor não pode registrar blocos ou itens nem canal de rede obrigatório; senão o jogador que não o tem é recusado ao entrar. Antes de marcar um mod novo como `servidor`, confira isso.
+- Quem já tinha o pack instalado perde os mods de servidor sozinho na próxima sincronização: o launcher apaga o que ele mesmo instalou e saiu do manifesto.
+
+### Servidor dedicado
+
+1. Instale uma vez o servidor NeoForge da versão do pack (`neoforge` no `pack.config.json`).
+2. A cada atualização do pack: `node tools/server-pack.mjs <pasta do servidor>`. Ele substitui `mods/` inteira e copia `config/` e `defaultconfigs/`, sem sobrescrever configs que já existem lá (menos as de `managedConfigs`). Não mexe no mundo. No `server.properties` só acrescenta o que faltar: `view-distance=12`, `simulation-distance=8`, `allow-flight=true` (sem isso o servidor expulsa quem voa com jet suit ou habilidade de armadura) e `motd`.
+3. Sem acesso direto à pasta do servidor: rode sem argumento e envie `dist/server/`.
+
+## Mod que só existe no CurseForge
+
+1. Ache o slug no CurseForge (`curseforge.com/minecraft/mc-mods/<slug>`) e adicione uma entrada em `manual` no `pack.config.json`: `name`, `curseforge` (o slug), `match` (pedaço do nome do arquivo), `category` e `side`.
+2. Rode `node tools/cf-fetch.mjs`. Ele pega no CFWidget o arquivo mais novo para a versão do pack e baixa do CDN público do CurseForge, conferindo o tamanho.
+3. Rode `node tools/build.mjs`. O jar entra no manifesto e o launcher o baixa do GitHub.
+
+## Testar como jogador
+
+`node tools/test-client.mjs` monta o jogo como o launcher monta (Minecraft, NeoForge, bibliotecas, assets e `mirai-pack.json`) em `.cache/client/` e abre com login offline.
+
+1. `node tools/test-server.mjs --stay=30` num terminal (`--fresh` apaga antes o `config/` do servidor de teste, para aplicar os configs do pack). Espere o "Aguardando jogadores".
+2. `node tools/test-client.mjs --join=localhost:25599` em outro. O jogo abre e entra direto no servidor.
+3. Para desligar o servidor antes do prazo, crie o arquivo `.cache/stop-server`.
+
+Opções: `--fresh` (apaga `config/` e `options.txt` da instância, como numa primeira instalação), `--name=`, `--mem=` (MB), `--size=1600x900`, `--install-only`.
+
+Depois da primeira abertura, `.cache/client/instance/options.txt` lista **todas** as teclas registradas pelos mods e `config/` tem as configs geradas. É de lá que saem os padrões abaixo.
+
+## Padrões do jogador (`options.txt`)
+
+Parcial de propósito: só o que muda. O jogo completa o resto com os próprios padrões. Mantenha a linha `version:` (sem ela o Minecraft roda a conversão de opções antigas). O launcher só aplica o arquivo na primeira instalação e nunca sobrescreve o do jogador.
+
+- Português, interface em escala 2 (em 1080p o automático daria 4, grande demais; o 2 deixa a tela livre e o texto ainda legível), distância de renderização 12, simulação 8, gráficos Fancy, VSync ligado.
+- Sem tutorial, sem a tela de acessibilidade da primeira vez, sem aviso de multijogador e sem notificações do Realms. Atalho do narrador (Ctrl+B) desligado.
+
+### Teclas
+
+Cada tecla tem um uso no jogo. Conflitos só ficam onde não colidem na prática: habilidades da mesma peça de armadura (um capacete por vez), ações só dentro de veículo, e teclas que só valem com uma tela aberta (JEI, Trash Slot).
+
+| Tecla | Ação |
+|---|---|
+| B / Shift+B | Abrir a mochila / despejar a mochila no baú olhado |
+| C | Zoom |
+| G / Ctrl+G | Menu de modos do Effortless Building / modificadores |
+| Ctrl+Z / Ctrl+Y | Desfazer / refazer construção |
+| Z | Rolamento de esquiva (Bosses'Rise) |
+| H | Habilidade do capacete (Cataclysm, Legendary Monsters) |
+| J | Habilidade do peitoral (Cataclysm, Legendary Monsters, voo do traje do Ad Astra, boost da Soul Elytra) |
+| X | Habilidade das botas (Cataclysm, Legendary Monsters) |
+| V | Habilidade do item na mão (armas do Cataclysm, transmissor do Deeper Darker) |
+| R (segurar) | Escavar o veio ou a árvore inteira (Ore Excavation) |
+| ` / Shift+` | Trocar / editar a forma de escavação |
+| I | Acessórios (Curios) |
+| Y / Shift+Y | Terminal sem fio do Tom's Storage / configurações do minimapa |
+| M / U / N | Mapa / waypoints / novo waypoint |
+| Botão lateral 5 | Marcar local (Ping Wheel) |
+| Clique do meio no inventário | Ordenar (Inventory Sorter) |
+| K / O | Ligar shaders / escolher shader (Iris) |
+| Ctrl (no avião) | Boost do Immersive Aircraft |
+
+Sem tecla: recarregar shaders, menu do Just Zoom, aumentar o minimapa, salvar ou carregar a barra do criativo e o "ordenar" da mochila (o clique do meio fica só com o Inventory Sorter).

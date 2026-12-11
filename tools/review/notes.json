@@ -1,0 +1,299 @@
+{
+  "mods": {
+    "sodium": "Base da performance de renderização. Indispensável.",
+    "sodium-extra": "Mais opções gráficas (partículas, nuvens, animações). Ajuda quem tem PC mais fraco a ajustar.",
+    "reeses-sodium-options": "Só organiza melhor a tela de vídeo do Sodium. Leve.",
+    "iris": "Shaders. Pedido seu. Sem shader ativo, não custa nada.",
+    "ferrite-core": "Reduz bastante o uso de RAM. Indispensável num pack grande.",
+    "modernfix": "Acelera o carregamento e reduz RAM. Indispensável num pack grande.",
+    "immediatelyfast": "Otimiza o desenho de HUD, texto, mapas e entidades.",
+    "entityculling": "Não desenha mobs e baús escondidos atrás de paredes. Grande ganho de FPS em bases.",
+    "moreculling": "Culling extra (folhas, blocos). Pode mudar um pouco o visual das folhas.",
+    "lithium": "Otimiza a lógica do jogo (ticks, IA, física). Ajuda principalmente o servidor.",
+    "noisium": "Acelera a geração de terreno novo.",
+    "ksyxis": "O mundo abre mais rápido (pula o pré-carregamento do spawn).",
+    "dynamic-fps": "Baixa o FPS com o jogo minimizado ou sem foco. Poupa o PC e o notebook.",
+    "badoptimizations": "Pequenas otimizações de cliente (iluminação, céu).",
+    "ai-improvements": "Otimiza a IA dos mobs. Ajuda com muitos mobs carregados.",
+    "fastsuite": "Cacheia receitas de bancada e fornalha. Útil com muitas receitas de mods.",
+    "clumps": "Junta orbes de XP. Menos lag em farms.",
+    "lmd": "Deixa mobs que pegaram itens despawnarem. Evita acúmulo de entidades.",
+    "packet-fixer": "Evita desconexões por pacotes grandes, comuns em packs grandes.",
+    "fast-ip-ping": "A lista de servidores carrega na hora.",
+    "spark": "Profiler para achar a causa de lag. Para nós; os jogadores nem percebem.",
+    "jei": "Pedido seu. Alternativa: EMI (mais bonito, mostra a árvore de receitas). Os dois juntos funcionam, mas é redundante.",
+    "jade": "Mostra informação do bloco ou mob que você está olhando.",
+    "appleskin": "Mostra a saturação da comida na barra de fome.",
+    "mouse-tweaks": "Arrastar e mover itens com o mouse no inventário.",
+    "inventory-profiles-next": "Organizar inventário e trocar ferramenta quebrada sozinho. Puxa Kotlin + libIPN. Pode ser redundante com Mouse Tweaks.",
+    "controlling": "Busca nas teclas de atalho e mostra conflitos. Essencial com muitos mods.",
+    "xaeros-minimap": "Minimapa. Alternativa: JourneyMap (mapa e minimapa num mod só, mais pesado).",
+    "xaeros-world-map": "Mapa-múndi em tela cheia, par do minimapa.",
+    "chat-heads": "Cabeça do jogador ao lado das mensagens do chat.",
+    "shulkerboxtooltip": "Ver o conteúdo de uma shulker sem abrir.",
+    "waystones": "Teleporte entre pedras. Facilita muito as viagens; tira um pouco do vanilla.",
+    "natures-compass": "Bússola que acha biomas.",
+    "explorers-compass": "Bússola que acha estruturas. Combina com os chefes e estruturas do YUNG.",
+    "polymorph": "Resolve receitas conflitantes entre mods (escolher qual resultado sai).",
+    "trade-cycling": "Trocar as ofertas do aldeão sem quebrar a mesa de trabalho.",
+    "carry-on": "Carregar baús e mobs no colo. Às vezes dá bug com blocos de outros mods.",
+    "comforts": "Saco de dormir e rede: dormir sem mudar o ponto de spawn.",
+    "netherportalfix": "Portais do Nether ligam sempre ao portal certo. Importante no multiplayer.",
+    "toms-storage": "Pedido seu. Rede de baús com um terminal central.",
+    "storagedrawers": "Gavetas compactas para muitos itens de um tipo. Complementa o Tom's (não é a mesma função).",
+    "sophisticated-backpacks": "Mochilas com upgrades. Alternativa: Traveler's Backpack (mais simples, mais vanilla).",
+    "create": "Pedido seu. Tecnologia mecânica, o melhor do gênero.",
+    "farmers-delight": "Culinária vanilla+. Muito popular; integra com quase tudo.",
+    "supplementaries": "Muitos blocos decorativos e utilitários. Grande; puxa a Moonlight Lib.",
+    "ad-astra": "Pedido seu. Foguetes e planetas.",
+    "mowzies-mobs": "Pedido seu. Chefes e criaturas com animações muito boas.",
+    "l_enders-cataclysm": "Pedido seu. Chefes grandes com estruturas próprias.",
+    "towns-and-towers": "Vilas e postos de saqueadores mais variados. Não mexe em biomas.",
+    "yungs-better-dungeons": "Refaz as masmorras vanilla. Não mexe em biomas.",
+    "yungs-better-mineshafts": "Refaz as minas abandonadas.",
+    "yungs-better-strongholds": "Refaz as fortalezas do End.",
+    "yungs-better-ocean-monuments": "Refaz os monumentos oceânicos.",
+    "yungs-better-nether-fortresses": "Refaz as fortalezas do Nether.",
+    "yungs-better-witch-huts": "Refaz as cabanas de bruxa.",
+    "yungs-better-desert-temples": "Refaz os templos do deserto.",
+    "yungs-better-jungle-temples": "Refaz os templos da selva.",
+    "yungs-better-end-island": "Refaz a ilha central do End (luta com o dragão).",
+    "yungs-extras": "Pequenas estruturas extras (poços, ruínas).",
+    "yungs-bridges": "Pontes naturais sobre rios.",
+    "sodium-dynamic-lights": "Tocha na mão ilumina ao redor. Custa pouco FPS.",
+    "entity-model-features": "Base para animações de mobs (Fresh Animations).",
+    "entitytexturefeatures": "Base para texturas variadas de mobs (Fresh Animations).",
+    "fresh-animations": "Pacote de recursos: mobs piscam, respiram e se mexem melhor. Custa um pouco de FPS.",
+    "ambientsounds": "Sons ambientes por bioma e hora do dia.",
+    "sdlink": "Pedido seu. Liga o chat do mundo ao Discord. Só no servidor.",
+    "tectonic": "De volta a seu pedido. Não cria biomas: só deixa o relevo vanilla mais dramático (montanhas, vales, rios).",
+    "visual-workbench": "Pedido seu. Os itens ficam visíveis em cima da bancada e não caem quando você fecha.",
+    "what-are-they-up-to": "Pedido seu. Mostra sobre a cabeça de cada jogador o que ele está fazendo: inventário aberto, digitando, em menu, ausente.",
+    "inventory-sorter": "Substitui o Inventory Profiles Next. Clique do meio (roda do mouse) organiza o baú ou o inventário. Só existe no CurseForge: precisa baixar o jar à mão.",
+    "colorwheel": "Faz o Iris funcionar com as máquinas do Create (Flywheel). Sem ele, shader + Create dá problema visual.",
+    "neruina": "Se uma entidade ou bloco der erro, remove só aquilo em vez de derrubar o servidor ou corromper o mundo.",
+    "structure-layout-optimizer": "Acelera a geração das estruturas (YUNG's, Moog's, Towns and Towers).",
+    "alternate-current": "Redstone muito mais leve, com o mesmo comportamento do vanilla.",
+    "notenoughrecipebook": "Livro de receitas vanilla mais rápido. Com mais de 100 mods, o livro original engasga.",
+    "lmft": "Corrige demora e travadas ao carregar tags com muitos mods.",
+    "redirected": "Otimizações pequenas de lógica do jogo. Alguns ajustes dele são pulados automaticamente quando outro mod já mexe no mesmo ponto (visto no servidor de teste, sem erro).",
+    "particle-core": "Não desenha partículas fora da visão e permite reduzir tipos específicos. Base para os mods de partícula (Subtle Effects).",
+    "enchantment-descriptions": "Mostra o que cada encantamento faz no tooltip do livro.",
+    "ping-wheel": "Roda para marcar lugares e mobs para o grupo. Versão beta.",
+    "just-zoom": "Zoom com uma tecla.",
+    "advanced-loot-info": "Mostra no JEI o loot de baús, mobs e blocos. Versão beta.",
+    "easy-anvils": "Bigorna mais justa: sem \"Too Expensive\" e com itens visíveis em cima.",
+    "easy-magic": "Mesa de encantamento guarda os itens e permite rerrolar as opções.",
+    "leaves-be-gone": "Folhas somem rápido depois de cortar a árvore.",
+    "rightclickharvest": "Botão direito colhe e replanta.",
+    "trashslot": "Lixeira no inventário.",
+    "iron-furnaces": "Fornalhas melhores (ferro, ouro, diamante...), mais rápidas.",
+    "immersive-aircraft": "Aviões e dirigíveis montáveis, estilo vanilla.",
+    "mmmmmmmmmmmm": "Boneco de treino que mostra o dano causado.",
+    "create-connected": "Blocos que faltam no Create (ponte de inventário, gerador de pulso sequenciado, silo, catalisadores de ventilador).",
+    "create-enchantment-industry": "Encantamento e XP automatizados com máquinas do Create. Alguns blocos de compatibilidade com o Apotheosis geram aviso no log porque o Apotheosis não está no pack: é inofensivo.",
+    "createaddition": "Eletricidade integrada ao Create (alternador, motor elétrico, fios). Escolhido no lugar do Create: New Age, que também adiciona eletricidade.",
+    "create-central-kitchen": "Automação de culinária com o Create: fogão de blaze para a panela do Farmer's Delight, tábua de corte com deployer, tortas em linha de montagem. Cobre o que o Slice & Dice fazia, por isso ele ficou fora.",
+    "oceans-delight": "Comidas com itens do oceano (lula, guardião, algas) para o Farmer's Delight.",
+    "enders-delight": "Comidas com itens do End (chorus, shulker, endermite). Uma receita do próprio mod (fatia de torta de chorus) vem quebrada; o resto funciona.",
+    "my-nethers-delight": "Comidas e plantações do Nether para o Farmer's Delight.",
+    "guard-villagers": "Guardas que defendem as vilas.",
+    "deeperdarker": "Expande o Deep Dark com uma dimensão (Otherside), mobs e equipamentos.",
+    "illager-invasion": "Novos illagers e uma invasão mais variada.",
+    "variants-and-ventures": "Variantes de mobs vanilla por bioma (zumbi gelado, esqueleto do pântano...).",
+    "mutant-monsters": "Versões mutantes e gigantes dos mobs vanilla, como mini-chefes.",
+    "naturalist": "Animais reais (ursos, cervos, cobras, pássaros, borboletas).",
+    "mns-moogs-nether-structures": "Estruturas vanilla-style no Nether.",
+    "mes-moogs-end-structures": "Estruturas vanilla-style nas ilhas externas do End. Pedido seu junto com o do Nether.",
+    "3dskinlayers": "A segunda camada da skin vira 3D.",
+    "not-enough-animations": "Animações em terceira pessoa (comer, mapa, escada).",
+    "sound-physics-remastered": "Eco e abafamento do som conforme o ambiente. Versão beta; usa um pouco de CPU.",
+    "subtle-effects": "Detalhes com partículas (faíscas de fogo, poeira ao correr, ronco ao dormir). Escolhido no lugar do Particular porque tem culling e distância de partícula próprios, e os dois repetiam efeitos. Todos os efeitos podem ser desligados.",
+    "particle-effects": "Partículas com ícone próprio para cada efeito de poção. Só troca a textura: custo praticamente zero.",
+    "handcrafted": "Móveis vanilla-style (cadeiras, mesas, sofás).",
+    "better-compatibility-checker": "O servidor recusa quem está com o pack desatualizado e explica o motivo.",
+    "chunky": "Pré-gera o mapa no servidor para ninguém travar explorando.",
+    "no-chat-reports": "Remove a assinatura de chat da Mojang.",
+    "krypton-fnp": "Otimiza a rede do servidor.",
+    "log-begone": "Esconde spam inútil do log.",
+    "attributefix": "Tira os limites fixos de atributos do vanilla (armadura, vida, dano). Com equipamentos de mods, evita valores cortados sem aviso.",
+    "scalablelux": "Motor de luz mais rápido: gera chunks mais rápido e alivia o servidor, sem mudar o visual.",
+    "rrls": "Recarregar resource packs acontece em segundo plano, sem travar a tela. Versão beta.",
+    "better-block-entities": "Baús, placas e camas desenhados como blocos comuns: mais FPS em bases cheias de baú. Trabalha junto com o Entity Culling.",
+    "immersive-ui": "Animações suaves ao abrir inventário e menus.",
+    "mindful-darkness": "Modo escuro para inventário, baús e menus, ligado e desligado dentro do jogo.",
+    "immersive-armor-hud": "Durabilidade da armadura ao lado da hotbar, em estilo vanilla. Pedido seu no lugar do Colorful Hearts.",
+    "elytra-slot": "Espaço próprio para a elytra: voa e usa peitoral ao mesmo tempo.",
+    "charm-of-undying": "Totem da imortalidade num slot próprio, sem ocupar a mão secundária.",
+    "cut-through": "Bater em mobs através de grama alta e flores sem quebrar a planta.",
+    "bridging-mod": "Colocar bloco à frente do bloco em que você está, estilo Bedrock. Facilita construir pontes.",
+    "followers-teleport-too": "Pets e montarias vão junto pelo Waystone e pelos portais.",
+    "smarter-farmers-farmers-replant": "Aldeões fazendeiros replantam a semente certa, inclusive as do Farmer's Delight.",
+    "xp-tome": "Livro que guarda XP para usar depois. Pedido seu no lugar do Better Than Mending.",
+    "ore-excavation": "Minera o veio inteiro e derruba a árvore inteira segurando uma tecla. Pedido seu no lugar do VeinMiner; cobre as árvores também, então não precisa de mod de árvore separado. Só existe no CurseForge: falta baixar o jar.",
+    "effortless-building": "Modos de construção (espelho, linha, parede, cópia) para construções grandes.",
+    "immersive-melodies": "Instrumentos tocáveis com músicas, para o multiplayer.",
+    "legendary-monsters": "Chefes de início, meio e fim de jogo, com arenas e drops próprios.",
+    "bossesrise": "Chefes estilo souls-like em estruturas próprias.",
+    "nyfs-spiders": "Aranhas andam de verdade pelas paredes e pelo teto.",
+    "hybrid-aquatic": "Muitas criaturas marinhas, com pesca e equipamentos. Dá vida ao oceano.",
+    "villages-and-pillages": "Vilas hostis e postos de illagers diferentes.",
+    "itemphysic-lite": "Itens no chão ficam deitados em vez de girar no ar. Só visual.",
+    "wavey-capes": "Capas balançam com o movimento.",
+    "immersive-paintings": "Pendurar qualquer imagem como quadro, também no servidor.",
+    "globalpacks": "Permite o pack trazer datapacks e resource packs ativos em todo mundo novo.",
+    "beautiful-potions-mod-edition": "Visual próprio para cada poção. Escolha pessoal sua.",
+    "beautiful-enchanted-books-mod-edition": "Cada livro encantado com um visual diferente, com suporte a 85+ mods. Do mesmo autor do Beautiful Potions. Entrou no lugar do Neko's Enchanted Books, sua escolha original, que para 1.21.1 só existe para Forge e não carrega no NeoForge.",
+    "cerulean-advancements": "Confere conquistas de forma inteligente quando itens entram no inventário. Alivia o servidor com 170 mods.",
+    "enhanced-boss-bars-mod": "Barra de vida temática para cada chefe (Mowzie's, Cataclysm e outros).",
+    "smooth-swapping": "Itens deslizam entre os slots ao mover no inventário. Versão beta.",
+    "chatanimation": "Mensagens do chat entram com animação suave.",
+    "stack-refill": "Quando a pilha na mão acaba ou a ferramenta quebra, outra igual do inventário vem para a mão. Só servidor.",
+    "universal-bone-meal": "Farinha de osso funciona em cana, cacto, verruga do Nether, vinhas e mais.",
+    "enhanced-ai": "IA mais esperta: creepers abrem parede, zumbis cavam, esqueletos atiram de longe. Escolhido no lugar do Zombie Awareness.",
+    "revampedwolf": "Lobos em matilha com líder, caçam com fome, comem do chão, armaduras novas.",
+    "alltheleaks": "Fecha vazamentos de memória do NeoForge 1.21.1 e de mods populares. Só existe no CurseForge: falta baixar o jar."
+  },
+  "out": [
+    {
+      "slug": "inventory-profiles-next",
+      "title": "Inventory Profiles Next",
+      "why": "Removido: trocado pelo Inventory Sorter (mais simples)."
+    },
+    {
+      "slug": "supplementaries",
+      "title": "Supplementaries",
+      "why": "Removido: nenhum outro mod precisava dele (a Moonlight Lib saiu junto)."
+    },
+    {
+      "slug": "appleskin",
+      "title": "AppleSkin",
+      "why": "Removido a seu pedido."
+    },
+    {
+      "slug": "comforts",
+      "title": "Comforts",
+      "why": "Removido a seu pedido."
+    },
+    {
+      "slug": "dynamic-fps",
+      "title": "Dynamic FPS",
+      "why": "Removido a seu pedido."
+    },
+    {
+      "slug": "ambientsounds",
+      "title": "AmbientSounds",
+      "why": "Removido a seu pedido (a CreativeCore saiu junto)."
+    },
+    {
+      "slug": "fresh-animations",
+      "title": "Fresh Animations",
+      "why": "Removido a seu pedido, junto com EMF e ETF, que só serviam a ele."
+    },
+    {
+      "slug": "entity-model-features",
+      "title": "[EMF] Entity Model Features",
+      "why": "Removido: base do Fresh Animations."
+    },
+    {
+      "slug": "entitytexturefeatures",
+      "title": "[ETF] Entity Texture Features",
+      "why": "Removido: base do Fresh Animations."
+    },
+    {
+      "slug": "terralith",
+      "title": "Terralith",
+      "why": "Removido: é mod de bioma."
+    },
+    {
+      "slug": "gravestone-mod",
+      "title": "GraveStone Mod",
+      "why": "Removido a seu pedido. Não tinha dependência própria."
+    },
+    {
+      "slug": "serene-seasons",
+      "title": "Serene Seasons",
+      "why": "Não recomendo. A neve ainda acumula e não derrete sem mods extras de compatibilidade, já existe um mod só para corrigir crash ao gerar chunks e as correções estão num fork (Serene Seasons Plus). A vantagem (estações nas plantações) não compensa num pack vanilla+."
+    },
+    {
+      "slug": "particle-rain",
+      "title": "Particle Rain",
+      "why": "Descartado: a página do próprio mod avisa que os efeitos piscam com o Particle Core (que entrou), e com shader ligado a chuva já é desenhada pelo shader."
+    },
+    {
+      "slug": "particular-reforged",
+      "title": "Particular ✨ Reforged",
+      "why": "Descartado: repete efeitos do Subtle Effects (faíscas, poeira de passos). Fiquei com o Subtle Effects pelo culling próprio. O efeito mais bonito do Particular (folhas caindo) está na rodada 2 como mod separado."
+    },
+    {
+      "slug": "slice-and-dice",
+      "title": "Create Slice & Dice",
+      "why": "Descartado: o Create: Central Kitchen já automatiza a tábua de corte e ainda a panela do Farmer's Delight."
+    },
+    {
+      "slug": "create-new-age",
+      "title": "Create: New Age",
+      "why": "Descartado: repete a eletricidade do Create Crafts & Additions, que entrou."
+    },
+    {
+      "slug": "copycats",
+      "title": "Create: Copycats+",
+      "why": "Descartado: só decoração."
+    },
+    {
+      "slug": "create-deco",
+      "title": "Create Deco",
+      "why": "Descartado: só decoração."
+    },
+    {
+      "slug": "interiors",
+      "title": "Create: Interiors",
+      "why": "Descartado: só decoração (assentos e móveis)."
+    },
+    {
+      "slug": "bellsandwhistles",
+      "title": "Create: Bells & Whistles",
+      "why": "Descartado: quase só decoração de trem."
+    },
+    {
+      "slug": "overflowing-bars",
+      "title": "Overflowing Bars",
+      "why": "Você pediu algo mais bonito: o Colorful Hearts está na rodada 2."
+    },
+    {
+      "slug": "mob-ai-tweaks",
+      "title": "Mob AI Tweaks",
+      "why": "Descartado: no NeoForge exige o Sinytra Connector (camada Fabric)."
+    },
+    {
+      "slug": "nekos-enchanted-books",
+      "title": "Neko's Enchanted Books",
+      "why": "Sua escolha, mas para 1.21.1 só existe a versão Forge (o jar depende do Forge), que não carrega no NeoForge. Trocado pelo Beautiful Enchanted Books, que faz o mesmo."
+    },
+    {
+      "slug": "flw-vanillin",
+      "title": "Vanillin",
+      "why": "Você pediu para comparar com o Better Block Entities: os dois otimizam baús, shulkers e sinos. O BBE cobre mais (placas, camas, estandartes, vasos), funciona com shaders (o Vanillin diz na própria página que não) e é atualizado; o Vanillin está parado desde abril de 2025."
+    },
+    {
+      "slug": "golemsarefriends",
+      "reason": "Repete o conserto de golem que o Guard Villagers já tem (ferreiros curam golens). Ficou o do Guard Villagers, reforçado na config."
+    }
+  ],
+  "sides": {
+    "create": "O Modrinth marca o cliente como opcional, mas o Create tem blocos e itens: o jogador precisa dele.",
+    "jade": "No servidor, manda ao jogador o conteúdo de fornalhas, baús e o estado dos mobs.",
+    "jei": "No servidor, libera o botão [+] para montar a receita e o modo de dar itens para admins.",
+    "shulkerboxtooltip": "No servidor, libera a prévia do baú do Ender e atualiza o conteúdo das shulkers em outros baús.",
+    "xaeros-minimap": "No servidor, identifica o mundo para os mapas não se misturarem entre dimensões e servidores.",
+    "xaeros-world-map": "Mesmo motivo do Minimap.",
+    "beautiful-potions-mod-edition": "Só troca a renderização das poções (mixins em ItemColors e ItemRenderer): o servidor não usa.",
+    "beautiful-enchanted-books-mod-edition": "Só troca a renderização dos livros: o servidor não usa.",
+    "neruina": "Evita o crash por entidade ou bloco com erro no tick, o que só acontece no servidor.",
+    "clumps": "Junta orbes de XP, o que acontece no servidor.",
+    "spark": "Medidor de desempenho para admins, no servidor.",
+    "chunky": "Pré-geração do mundo, comando de servidor.",
+    "krypton-fnp": "Otimiza a rede do lado do servidor.",
+    "lithostitched": "O Modrinth marca como só servidor, mas o Hybrid Aquatic o exige nos dois lados no neoforge.mods.toml: sem ele o jogo do jogador não abre."
+  }
+}
