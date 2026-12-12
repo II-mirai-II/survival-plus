@@ -1529,8 +1529,7 @@
       "size": 2392720,
       "requiredBy": [
         "immersive-paintings",
-        "particle-core",
-        "subtle-effects"
+        "particle-core"
       ],
       "side": "ambos"
     },
@@ -1557,29 +1556,6 @@
         "mowzies-mobs"
       ],
       "side": "ambos"
-    },
-    {
-      "slug": "gentler-weather-sounds",
-      "title": "Gentler Weather Sounds",
-      "projectId": "GB2EXKpD",
-      "type": "resourcepack",
-      "category": "texture packs",
-      "explicit": true,
-      "versionId": "VmBTRwCD",
-      "versionNumber": "2.3.0",
-      "versionType": "release",
-      "published": "2026-09-14",
-      "path": "resourcepacks/Gentler Weather Sounds 2.3.0.zip",
-      "url": "https://cdn.modrinth.com/data/GB2EXKpD/versions/VmBTRwCD/Gentler%20Weather%20Sounds%202.3.0.zip",
-      "sha1": "33245e4e5b9c81651310a34453d63f92ad479c7d",
-      "size": 2626782,
-      "requiredBy": [],
-      "side": "cliente",
-      "curseforge": {
-        "slug": "gentler-weather-sounds",
-        "title": "Gentler Weather Sounds",
-        "downloads": 952420
-      }
     },
     {
       "slug": "globalpacks",
@@ -3103,29 +3079,6 @@
       }
     },
     {
-      "slug": "particle-effects",
-      "title": "Particle Effects",
-      "projectId": "PLAGcSFJ",
-      "type": "mod",
-      "category": "visual e som",
-      "explicit": true,
-      "versionId": "Gl1GVtcP",
-      "versionNumber": "1.7.0+1.21.1+neoforge",
-      "versionType": "release",
-      "published": "2026-11-20",
-      "path": "mods/ParticleEffects-1.7.0+1.21.1+neoforge.jar",
-      "url": "https://cdn.modrinth.com/data/PLAGcSFJ/versions/Gl1GVtcP/ParticleEffects-1.7.0%2B1.21.1%2Bneoforge.jar",
-      "sha1": "cac93ff0359175a01a1ac981f19915dc9ae57434",
-      "size": 320362,
-      "requiredBy": [],
-      "side": "cliente",
-      "curseforge": {
-        "slug": "particle-effects",
-        "title": "Particle Effects",
-        "downloads": 10051243
-      }
-    },
-    {
       "slug": "ping-wheel",
       "title": "Ping Wheel",
       "projectId": "QQXAdCzh",
@@ -3805,29 +3758,6 @@
       }
     },
     {
-      "slug": "subtle-effects",
-      "title": "Subtle Effects",
-      "projectId": "4q8UOK1d",
-      "type": "mod",
-      "category": "visual e som",
-      "explicit": true,
-      "versionId": "1Cj3QYAu",
-      "versionNumber": "1.15.3",
-      "versionType": "release",
-      "published": "2026-11-17",
-      "path": "mods/SubtleEffects-neoforge-1.21.1-1.15.3.jar",
-      "url": "https://cdn.modrinth.com/data/4q8UOK1d/versions/1Cj3QYAu/SubtleEffects-neoforge-1.21.1-1.15.3.jar",
-      "sha1": "886b352836f2453ed73e6b7b3142fdf34a6cdd72",
-      "size": 3477966,
-      "requiredBy": [],
-      "side": "cliente",
-      "curseforge": {
-        "slug": "subtle-effects",
-        "title": "Subtle Effects",
-        "downloads": 25888369
-      }
-    },
-    {
       "slug": "tectonic",
       "title": "Tectonic",
       "projectId": "lWDHr9jE",
@@ -4123,6 +4053,29 @@
         "slug": "visual-workbench",
         "title": "Visual Workbench",
         "downloads": 97458143
+      }
+    },
+    {
+      "slug": "wall-jump-txf",
+      "title": "Wall-Jump TXF",
+      "projectId": "oUoetxfR",
+      "type": "mod",
+      "category": "qualidade de vida",
+      "explicit": true,
+      "versionId": "VgNrRENG",
+      "versionNumber": "1.21.1-1.3.8-neoforge",
+      "versionType": "release",
+      "published": "2026-06-07",
+      "path": "mods/walljump-1.21.1-1.3.8-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/oUoetxfR/versions/VgNrRENG/walljump-1.21.1-1.3.8-neoforge.jar",
+      "sha1": "2ccbc40f214489bb3a800a34eaeff007aed49e1b",
+      "size": 189780,
+      "requiredBy": [],
+      "side": "ambos",
+      "curseforge": {
+        "slug": "wall-jump-txf",
+        "title": "Wall-Jump TXF",
+        "downloads": 5169369
       }
     },
     {

@@ -1,6 +1,6 @@
 {
   "name": "Survival Plus",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "minCurseForgeDownloads": 1000000,
@@ -87,7 +87,8 @@
       "horseman",
       "better-climbing",
       "crops-love-rain",
-      "armor-stand-arms"
+      "armor-stand-arms",
+      "wall-jump-txf"
     ],
     "armazenamento": [
       "toms-storage",
@@ -158,8 +159,6 @@
       "3dskinlayers",
       "not-enough-animations",
       "sound-physics-remastered",
-      "subtle-effects",
-      "particle-effects",
       "itemphysic-lite",
       "wavey-capes",
       "beautiful-potions-mod-edition",
@@ -173,8 +172,7 @@
       "simple-grass-flowers",
       "fresh-waystones-texture",
       "icon-xaeros",
-      "cataclysm-reimagined",
-      "gentler-weather-sounds"
+      "cataclysm-reimagined"
     ],
     "shaders": [
       "complementary-reimagined",
@@ -205,8 +203,7 @@
       "simple-grass-flowers",
       "fresh-waystones-texture",
       "icon-xaeros",
-      "cataclysm-reimagined",
-      "gentler-weather-sounds"
+      "cataclysm-reimagined"
     ],
     "graphics": {
       "forte": {
@@ -279,9 +276,15 @@
       "config/immersive_optimization.json"
     ]
   },
-  "managedConfigsNotes": "Configs que o pack sempre regrava ao atualizar (os outros só entram na primeira instalação, para não apagar ajustes do jogador). O build mantém nome e versão do bcc-common.toml iguais aos deste arquivo.",
+  "resetOptionsInNotes": "Versão em que o options.txt do pack substitui o de todos os jogadores (teclas, vídeo e som voltam ao padrão do pack). Vale só para essa versão: nas seguintes o options.txt volta a ser só da primeira instalação.",
+  "resetOptionsIn": "1.2.0",
+  "managedConfigsNotes": "Configs que o pack sempre regrava ao atualizar (os outros só entram na primeira instalação, para não apagar ajustes do jogador). O build mantém nome e versão do bcc-common.toml iguais aos deste arquivo. Dynamic Portals e os perfis de servidor do Xaero são regras do servidor: precisam chegar também ao servidor já instalado.",
   "managedConfigs": [
-    "config/bcc-common.toml"
+    "config/bcc-common.toml",
+    "config/dynamicportals-common.toml",
+    "config/xaero/minimap/server_profiles/default.cfg",
+    "config/xaero/world-map/server_profiles/default.cfg",
+    "config/walljump.json5"
   ],
   "curseforgeManual": {},
   "manual": [
@@ -304,6 +307,24 @@
       "curseforge": "alltheleaks",
       "match": "alltheleaks",
       "category": "performance",
+      "side": "ambos"
+    },
+    {
+      "name": "Soul Debt",
+      "local": true,
+      "own": true,
+      "page": "https://github.com/II-mirai-II/Soul-Debt-v4",
+      "match": "souldebt",
+      "category": "qualidade de vida",
+      "side": "ambos"
+    },
+    {
+      "name": "Dynamic Portals",
+      "curseforge": "dynamic-portals",
+      "own": true,
+      "page": "https://www.curseforge.com/minecraft/mc-mods/dynamic-portals",
+      "match": "dynamicportals",
+      "category": "chefes e criaturas",
       "side": "ambos"
     }
   ]

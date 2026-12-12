@@ -2,7 +2,7 @@
 
 O pack só distribui os arquivos de `config/` que ele muda. Os outros o jogo gera sozinho, com o padrão de cada mod. Cada arquivo é uma cópia do que o mod gera na versão do pack, com as linhas abaixo trocadas; os comentários originais continuam lá.
 
-- **Quando entram:** na primeira instalação. Depois disso o launcher não sobrescreve um config que o jogador ajustou. A exceção são os arquivos de `managedConfigs` no `pack.config.json` (hoje só o `bcc-common.toml`), que são sempre regravados.
+- **Quando entram:** na primeira instalação. Depois disso o launcher não sobrescreve um config que o jogador ajustou. A exceção são os arquivos de `managedConfigs` no `pack.config.json` (`bcc-common.toml`, `dynamicportals-common.toml`, `walljump.json5` e os perfis de servidor do Xaero), que são sempre regravados. São regras do servidor: precisam chegar também a quem já tem o pack instalado.
 - **Para quem vão:** a coluna *Lado* diz quem recebe cada arquivo. A regra fica no README, em *Cliente e servidor*.
 - **Critério:** custo-benefício. O que pesa no FPS ou no TPS e quase não aparece sai. O que aparece e custa pouco fica. O que é jogabilidade escolhida pelo grupo fica com o padrão do mod.
 
@@ -18,7 +18,7 @@ O pack só distribui os arquivos de `config/` que ele muda. Os outros o jogo ger
 | `cataclysm-client.toml` | `showLoginNotice = false` | Tira o aviso do Cataclysm no chat a cada login. |
 | `neoforge-client.toml` | `logUntranslatedConfigurationWarnings = false` | Só polui o log. |
 
-As configs de Sodium, Sodium Extra, ImmediatelyFast, Entity Culling, Better Block Entities, BadOptimizations, Subtle Effects, 3D Skin Layers, Not Enough Animations e Sound Physics foram revisadas e ficam no padrão: ele já é o melhor equilíbrio para o pack.
+As configs de Sodium, Sodium Extra, ImmediatelyFast, Entity Culling, Better Block Entities, BadOptimizations, 3D Skin Layers, Not Enough Animations e Sound Physics foram revisadas e ficam no padrão: ele já é o melhor equilíbrio para o pack.
 
 O resto do visual fica no `options.txt` (README, *Padrões do jogador*): Fancy, distância 12, simulação 8, escala 2, mipmap 4, mistura de bioma 2 e partículas no máximo.
 
@@ -29,6 +29,8 @@ O resto do visual fica no `options.txt` (README, *Padrões do jogador*): Fancy, 
 | `xaero/minimap/default_radar_categories_client.json` | Seres vivos com `icons = 2` (cabeça sempre); jogadores com cabeça e nome; `displayNameWhenIconFails = false`; `entityNumber = 200`; itens no chão e "outras entidades" escondidos | Cabeça de mobs e jogadores no minimapa e no mapa-múndi (o World Map mostra o radar do minimapa). Nome só de jogador. Mob de mod com modelo GeckoLib não vira cabeça: aparece como losango, sem o nome escrito em cima do mapa. O teto de 200 (eram 1000) e os itens e outras entidades fora do radar cortam o que o minimapa desenha a cada quadro, a parte cara do radar. |
 | `xaero/minimap/profiles/default.cfg` | `minimap_shape = 1` (redondo); `tracked_players_in_world = false` | Minimapa redondo. Os amigos aparecem nos mapas, mas não como marcador flutuando no mundo através das paredes. Para ligar, use a opção In-World Tracked Players do minimapa. |
 | `xaero/minimap/client.cfg`, `xaero/world-map/client.cfg` | `update_notifications = false` | O launcher cuida das versões. |
+
+O modo caverna fica proibido pelo perfil do servidor (em *Os dois lados*): a troca de camada ao entrar numa caverna derrubava o FPS.
 
 No World Map, o radar do minimapa e os jogadores rastreados já vêm ligados, e o resto do minimapa já estava no modo barato. Fica como está:
 
@@ -44,6 +46,9 @@ No World Map, o radar do minimapa e os jogadores rastreados já vêm ligados, e 
 | `fml.toml` | `versionCheck = false`; janela de carregamento 1280×720, `earlyWindowMaximized = true` | Sem checagem de versão de cada mod ao abrir. O launcher não define o tamanho da janela, então o jogo abria em 854×480. Agora abre maximizado. |
 | `serilum/collective.json` | `enableUpdateChecker = false` | Mesma ideia: não procura atualização dos mods da Serilum. |
 | `bcc-common.toml` | `modpackName = "Survival Plus"`, `modpackVersion` = versão do pack | O Better Compatibility Checker mostra o pack e a versão na lista de servidores e avisa quando o jogador está com outra versão. O build mantém os dois valores iguais ao `pack.config.json`, e o arquivo é sempre regravado. |
+| `xaero/minimap/server_profiles/default.cfg`, `xaero/world-map/server_profiles/default.cfg` | `minimap_cave_mode_allowed = false`; `cave_mode_allowed = false` | O Xaero aplica o perfil `default` do servidor a todos os jogadores, por cima do que cada um escolheu. O minimapa fica sempre no modo de superfície: a troca para a camada de caverna redesenhava o mapa inteiro e derrubava o FPS. O World Map também para de gerar a camada de caverna, que o minimapa reaproveita. |
+| `dynamicportals-common.toml` | Requisitos do nível Equilibrado; `consumeBypassItems = []` | Portal do Nether: chefes médios do Overworld (Mowzie's, Skor e Sirok, os quatro templos do Legendary Monsters, minichefes do Cataclysm, Guardião Ancião e 5 saqueadores). Portal do End: Wither, Warden e o Nether (blazes, esqueletos wither, ghasts, piglin bruto), mais os chefes difíceis do Overworld e do Nether (Cataclysm, Helvar, Nerakyss, Ashlord e os do Legendary Monsters). Todos têm estrutura no mundo, conferida com `/locate` na seed do servidor (o mais longe fica a ~4,3 mil blocos do spawn). Ficaram de fora a Scylla e o Invoker (Acropolis a 16 mil e Illager Fort a 8,9 mil blocos nessa seed), os chefes que só existem no End e os mutantes (spawn raro). Sem atalho por item: creme de magma e fruta do coro só existem nas próprias dimensões. Op destrava alguém com `/dp debug complete nether <jogadores>` (ou `end`). |
+| `walljump.json5` | `enableDoubleJump = false`; `enableSpeedBoost = false` | O grupo pediu só o wall jump: agarrar, deslizar e pular de parede em parede (e de cercas). Pulo duplo e impulso de corrida mudariam a movimentação de tudo. |
 | `carryon-common.toml` | `pickupPlayers = false`; bloqueados: spawner, trial spawner, vault, ametista brotante e blocos do Cataclysm | Carregar spawner, vault e ametista brotante quebra o equilíbrio (são blocos que não se movem no vanilla). Mexer nos altares do Cataclysm quebra as lutas. Carregar outro jogador é só convite a trollagem. Waystones, Create e Farmer's Delight já vinham bloqueados. |
 | `ad_astra.jsonc` | `planetRandomTickSpeed = 10` (era 20) | É o random tick dos planetas: plantas secando, água congelando. 20 é quase 7× o vanilla em cada chunk carregado num planeta. Com 10 o efeito continua visível e custa metade. |
 | `enhancedai/server.toml` | `Max visited nodes multiplier = 2.0` (era 4.0) | É quantos blocos um mob pode testar ao procurar caminho até você. O vanilla é 1. Com 2 os mobs continuam achando caminhos longos e o pior caso de pathfinding no servidor cai pela metade. |

@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 /**
  * Baixa para mods/ os jars dos mods que só existem no CurseForge (entradas "manual" do pack.config.json).
+ * Entradas com "local": true (mods compilados por nós) são só conferidas: o jar vem do build do próprio mod.
  *
  *   node tools/cf-fetch.mjs            baixa o que falta
  *   node tools/cf-fetch.mjs --update   troca pelo arquivo mais novo da versão do pack (Minecraft + NeoForge)
@@ -22,6 +23,12 @@ mkdirSync(modsDir, { recursive: true })
 let failed = 0
 for (const entry of cfg.manual ?? []) {
   const current = readdirSync(modsDir).filter((f) => f.toLowerCase().includes(entry.match.toLowerCase()))
+  // Mod compilado por nós: não existe no CurseForge, o jar é copiado à mão para mods/.
+  if (entry.local) {
+    console.log(`${entry.name}: mod local (${current.join(', ') || 'jar FALTANDO em mods/'}); compile em ${entry.page ?? 'seu repositório'}.`)
+    if (!current.length) failed++
+    continue
+  }
   if (current.length && !UPDATE) {
     console.log(`${entry.name}: já está em mods/ (${current.join(', ')})`)
     continue

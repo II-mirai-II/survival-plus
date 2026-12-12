@@ -1,4 +1,4 @@
-# Survival Plus 1.1.0
+# Survival Plus 1.2.0
 
 Minecraft 1.21.1 · NeoForge 21.1.268 · 204 projetos (164 escolhidos + 40 dependências)
 
@@ -8,10 +8,10 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · 204 projetos (164 escolhidos + 40 depen
 
 | Manifesto | Quem usa | Mods | Download |
 |---|---|---|---|
-| `mirai-pack.json` | Jogadores (launcher) | 143 | 364 MB |
-| `mirai-server.json` | Servidor dedicado (`node tools/server-pack.mjs`) | 151 | 350 MB |
+| `mirai-pack.json` | Jogadores (launcher) | 144 | 359 MB |
+| `mirai-server.json` | Servidor dedicado (`node tools/server-pack.mjs`) | 154 | 351 MB |
 
-Lado: **ambos** (101) vai nos dois; **cliente** (53) só nos jogadores (visual, interface, som); **servidor** (50) só no servidor (geração de mundo, IA, otimização do servidor). Os mods de servidor não precisam estar no jogador: não registram blocos nem itens e seus canais de rede são opcionais.
+Lado: **ambos** (104) vai nos dois; **cliente** (50) só nos jogadores (visual, interface, som); **servidor** (50) só no servidor (geração de mundo, IA, otimização do servidor). Os mods de servidor não precisam estar no jogador: não registram blocos nem itens e seus canais de rede são opcionais.
 
 ## Performance (33)
 
@@ -75,7 +75,7 @@ Lado: **ambos** (101) vai nos dois; **cliente** (53) só nos jogadores (visual, 
 | [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap) | neoforge-1.21.1-26.6.0 | ambos | 266,1 mi |
 | [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map) | neoforge-1.21.1-1.47.0 | ambos | 233,7 mi |
 
-## Qualidade de vida (26)
+## Qualidade de vida (27)
 
 | Projeto | Versão | Lado | Downloads CF |
 |---|---|---|---|
@@ -103,6 +103,7 @@ Lado: **ambos** (101) vai nos dois; **cliente** (53) só nos jogadores (visual, 
 | [TrashSlot](https://modrinth.com/mod/trashslot) | 21.1.11+neoforge-1.21.1 | ambos | 133,6 mi |
 | [Universal Bone Meal](https://modrinth.com/mod/universal-bone-meal) | v21.1.0-1.21.1-NeoForge | ambos | 18,7 mi |
 | [Visual Workbench](https://modrinth.com/mod/visual-workbench) | 21.1.2 | ambos | 97,5 mi |
+| [Wall-Jump TXF](https://modrinth.com/mod/wall-jump-txf) | 1.21.1-1.3.8-neoforge | ambos | 5,2 mi |
 | [Waystones](https://modrinth.com/mod/waystones) | 21.1.48+neoforge-1.21.1 | ambos | 336,3 mi |
 | [XP Tome](https://modrinth.com/mod/xp-tome) | v2.4 | ambos | 89,7 mi |
 
@@ -188,7 +189,7 @@ Lado: **ambos** (101) vai nos dois; **cliente** (53) só nos jogadores (visual, 
 | [YUNG's Bridges](https://modrinth.com/mod/yungs-bridges) | 1.21.1-NeoForge-5.1.1 | servidor | ? |
 | [YUNG's Extras](https://modrinth.com/mod/yungs-extras) | 1.21.1-NeoForge-5.1.1 | servidor | 69,3 mi |
 
-## Visual e som (10)
+## Visual e som (8)
 
 | Projeto | Versão | Lado | Downloads CF |
 |---|---|---|---|
@@ -197,20 +198,17 @@ Lado: **ambos** (101) vai nos dois; **cliente** (53) só nos jogadores (visual, 
 | [Beautiful Potions [MOD EDITION]](https://modrinth.com/mod/beautiful-potions-mod-edition) | 2.0.1 | cliente | 4,9 mi |
 | [ItemPhysic Lite](https://modrinth.com/mod/itemphysic-lite) | 1.6.13 | cliente | 30,1 mi |
 | [Not Enough Animations](https://modrinth.com/mod/not-enough-animations) | 1.12.8 | cliente | ? |
-| [Particle Effects](https://modrinth.com/mod/particle-effects) | 1.7.0+1.21.1+neoforge | cliente | 10,1 mi |
 | [Sodium Dynamic Lights](https://modrinth.com/mod/sodium-dynamic-lights) | 2.0.0+1.21.1-neoforge | cliente | ? |
 | [Sound Physics Remastered](https://modrinth.com/mod/sound-physics-remastered) | neoforge-1.21.1-1.5.5 | cliente | 160,5 mi |
-| [Subtle Effects](https://modrinth.com/mod/subtle-effects) | 1.15.3 | cliente | 25,9 mi |
 | [Wavey Capes](https://modrinth.com/mod/wavey-capes) | 1.11.3 | cliente | ? |
 
-## Texture packs (9)
+## Texture packs (8)
 
 | Projeto | Versão | Lado | Downloads CF |
 |---|---|---|---|
 | [L_Ender 's Cataclysm Reimagined](https://modrinth.com/resourcepack/cataclysm-reimagined) | v1.3.5 | cliente | 2,3 mi |
 | [(Bee's) Fancy Crops](https://modrinth.com/resourcepack/fancy-crops) | 1.3 | cliente | 19,0 mi |
 | [Fresh Waystones Texture](https://modrinth.com/resourcepack/fresh-waystones-texture) | 3.4 | cliente | 30,6 mi |
-| [Gentler Weather Sounds](https://modrinth.com/resourcepack/gentler-weather-sounds) | 2.3.0 | cliente | 952 mil |
 | [Icon Xaero's](https://modrinth.com/resourcepack/icon-xaeros) | 1.23 | cliente | 24,0 mi |
 | [Low On Fire](https://modrinth.com/resourcepack/low-on-fire) | 26.3 | cliente | 20,5 mi |
 | [Low Shield](https://modrinth.com/resourcepack/low-shield-pack) | 3.0.0 | cliente | ? |
@@ -264,7 +262,7 @@ Lado: **ambos** (101) vai nos dois; **cliente** (53) só nos jogadores (visual, 
 | [CreativeCore](https://modrinth.com/mod/creativecore) | 2.13.58 | cliente | itemphysic-lite |
 | [Cristel Lib](https://modrinth.com/mod/cristel-lib) | neoforge-1.21.1-3.1.7 | servidor | towns-and-towers |
 | [Curios API](https://modrinth.com/mod/curios) | 9.6.1+1.21.1 | ambos | charm-of-undying, elytra-slot, l_enders-cataclysm |
-| [Fzzy Config](https://modrinth.com/mod/fzzy-config) | 0.7.7+fix1+1.21+neoforge | ambos | immersive-paintings, particle-core, subtle-effects |
+| [Fzzy Config](https://modrinth.com/mod/fzzy-config) | 0.7.7+fix1+1.21+neoforge | ambos | immersive-paintings, particle-core |
 | [Geckolib](https://modrinth.com/mod/geckolib) | 4.9.6 | ambos | bossesrise, hybrid-api, hybrid-aquatic, mowzies-mobs |
 | [Hybrid API [HAPI]](https://modrinth.com/mod/hybrid-api) | mc1.21.1-1.2.1-neoforge | ambos | hybrid-aquatic |
 | [InsaneLib](https://modrinth.com/mod/insanelib) | 2.5.8.0 | ambos | enhanced-ai |
@@ -289,10 +287,12 @@ Lado: **ambos** (101) vai nos dois; **cliente** (53) só nos jogadores (visual, 
 | [YetAnotherConfigLib (YACL)](https://modrinth.com/mod/yacl) | 3.8.2+1.21.1-neoforge | cliente | bridging-mod |
 | [YUNG's API](https://modrinth.com/mod/yungs-api) | 1.21.1-NeoForge-5.1.9 | servidor | yungs-better-desert-temples, yungs-better-dungeons, yungs-better-end-island, yungs-better-jungle-temples, yungs-better-mineshafts, yungs-better-nether-fortresses, yungs-better-ocean-monuments, yungs-better-strongholds, yungs-better-witch-huts, yungs-bridges, yungs-extras |
 
-## Só no CurseForge (jar em `mods/`) (3)
+## Jars em `mods/`: só no CurseForge ou do grupo (5)
 
 | Projeto | Arquivo | Categoria | Lado | Downloads CF |
 |---|---|---|---|---|
 | [Inventory Sorter](https://www.curseforge.com/minecraft/mc-mods/inventory-sorter) | inventorysorter-1.21.1-24.0.24.jar | interface | ambos | 92,4 mi |
 | [Ore Excavation](https://www.curseforge.com/minecraft/mc-mods/ore-excavation) | OreExcavation-NeoForge-1.21.1-1.16.43.jar | qualidade de vida | ambos | 109,8 mi |
 | [AllTheLeaks](https://www.curseforge.com/minecraft/mc-mods/alltheleaks) | alltheleaks-1.1.16-1.21.1-neoforge.jar | performance | ambos | 85,5 mi |
+| [Soul Debt](https://github.com/II-mirai-II/Soul-Debt-v4) | souldebt-4.0.0.jar | qualidade de vida | ambos | mod do grupo |
+| [Dynamic Portals](https://www.curseforge.com/minecraft/mc-mods/dynamic-portals) | dynamicportals-3.0.0.jar | chefes e criaturas | ambos | mod do grupo |

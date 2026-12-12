@@ -318,7 +318,10 @@ const LOCAL_ROOT_FILES = ['options.txt', 'servers.dat']
 const globRe = (g) => new RegExp('^' + g.split('**').map((p) => p.split('*').map((s) => s.replace(/[.+?^${}()|[\]\\]/g, '\\$&')).join('[^/]*')).join('.*') + '$')
 const matchesAny = (path, globs = []) => globs.some((g) => globRe(g).test(path))
 const MANAGED = (p) => matchesAny(p, cfg.managedConfigs)
-const NO_OVERWRITE = (p) => (/^(config|defaultconfigs)\//.test(p) && !MANAGED(p)) || LOCAL_ROOT_FILES.includes(p)
+/** Versão em que o options.txt do pack substitui o de todos os jogadores (uma vez: nas seguintes volta a ser preservado). */
+const RESET_OPTIONS = cfg.resetOptionsIn && cfg.resetOptionsIn === cfg.version
+const NO_OVERWRITE = (p) =>
+  (/^(config|defaultconfigs)\//.test(p) && !MANAGED(p)) || (LOCAL_ROOT_FILES.includes(p) && !(p === 'options.txt' && RESET_OPTIONS))
 
 /** Lado de um config/: regra em "configSides", senão nome com "client" vai só para os jogadores. */
 function configSide(path) {
@@ -362,8 +365,38 @@ function syncBccConfig() {
   }
 }
 
-function localFiles() {
+/**
+ * Texture packs ligados no options.txt do pack, na ordem de client.resourcePacks (o último fica por cima).
+ * O launcher liga cada pack uma vez só; um options.txt que substitui o do jogador (resetOptionsIn) precisa
+ * trazer a lista, senão quem já os tinha ganhos ficaria com todos desligados. incompatibleResourcePacks leva
+ * todos: o jogo não descarta um pack de outra versão que esteja ali, e o launcher tira os compatíveis da lista.
+ */
+function syncOptionsResourcePacks(mods) {
+  const file = join(ROOT, 'options.txt')
+  if (!existsSync(file) || !cfg.client?.resourcePacks) return
+  const ids = cfg.client.resourcePacks
+    .map((slug) => mods.find((m) => m.slug === slug && m.type === 'resourcepack'))
+    .filter(Boolean)
+    .map((m) => `file/${m.path.slice('resourcepacks/'.length)}`)
+  const lines = {
+    resourcePacks: JSON.stringify(['vanilla', 'mod_resources', ...ids]),
+    incompatibleResourcePacks: JSON.stringify(ids)
+  }
+  const old = readFileSync(file, 'utf8')
+  let text = old
+  for (const [key, value] of Object.entries(lines)) {
+    const re = new RegExp(`^${key}:.*$`, 'm')
+    text = re.test(text) ? text.replace(re, () => `${key}:${value}`) : text.replace(/^(version:\d+\r?\n)/, (v) => `${v}${key}:${value}\n`)
+  }
+  if (text !== old) {
+    writeFileSync(file, text)
+    console.log('options.txt: lista de texture packs atualizada.')
+  }
+}
+
+function localFiles(mods) {
   syncBccConfig()
+  syncOptionsResourcePacks(mods)
   const files = [...LOCAL_DIRS.flatMap((d) => walk(join(ROOT, d))), ...LOCAL_ROOT_FILES.map((f) => join(ROOT, f)).filter(existsSync)]
   return files.map((full) => {
     const buf = readFileSync(full)
@@ -534,8 +567,12 @@ function writeOutputs(mods, locals, manualList) {
     }
   }
   if (manualList.length) {
-    md += `\n## Só no CurseForge (jar em \`mods/\`) (${manualList.length})\n\n| Projeto | Arquivo | Categoria | Lado | Downloads CF |\n|---|---|---|---|---|\n`
-    for (const x of manualList) md += `| [${x.name}](https://www.curseforge.com/minecraft/mc-mods/${x.cfSlug}) | ${x.file ? x.file.slice(5) : '**faltando**'} | ${x.category} | ${x.side ?? 'ambos'} | ${fmt(x.curseforge?.downloads)} |\n`
+    md += `\n## Jars em \`mods/\`: só no CurseForge ou do grupo (${manualList.length})\n\n| Projeto | Arquivo | Categoria | Lado | Downloads CF |\n|---|---|---|---|---|\n`
+    for (const x of manualList) {
+      const page = x.page ?? `https://www.curseforge.com/minecraft/mc-mods/${x.cfSlug}`
+      const downloads = x.local || x.own ? 'mod do grupo' : fmt(x.curseforge?.downloads)
+      md += `| [${x.name}](${page}) | ${x.file ? x.file.slice(5) : '**faltando**'} | ${x.category} | ${x.side ?? 'ambos'} | ${downloads} |\n`
+    }
   }
   writeFileSync(join(ROOT, 'MODS.md'), md)
   return { manifest, serverManifest }
@@ -545,14 +582,18 @@ function writeOutputs(mods, locals, manualList) {
 
 console.log(`Resolvendo ${cfg.name} (${cfg.minecraft} / NeoForge ${cfg.neoforge})${UPDATE ? ' com --update' : ''}...`)
 const mods = await resolveAll()
-// Mods só do CurseForge: o jar é baixado à mão para mods/; aqui só conferimos presença e downloads.
-const manual = (cfg.manual ?? []).map((x) => ({ ...x, cfSlug: x.curseforge, slug: x.curseforge, title: x.name, type: 'mod', explicit: true }))
-await curseforgeDownloads([...mods, ...manual])
-const locals = localFiles()
+// Jars em mods/: os só do CurseForge (cf-fetch.mjs baixa) e os "local", compilados por nós (sem CurseForge).
+// Aqui só conferimos presença e downloads; mods do grupo ("own" ou "local") ficam fora da regra de downloads.
+const manual = (cfg.manual ?? []).map((x) => ({ ...x, cfSlug: x.curseforge, slug: x.curseforge ?? x.match, title: x.name, type: 'mod', explicit: true }))
+await curseforgeDownloads([...mods, ...manual.filter((x) => !x.local && !x.own)])
+const locals = localFiles(mods)
 for (const x of manual) {
   x.file = locals.find((f) => f.path.startsWith('mods/') && f.path.toLowerCase().includes(x.match.toLowerCase()))?.path ?? null
-  if (!x.file) warnings.push(`Falta o jar manual de ${x.name}: baixe a versão ${cfg.minecraft} NeoForge em https://www.curseforge.com/minecraft/mc-mods/${x.cfSlug} e coloque em mods/.`)
+  if (x.file) continue
+  if (x.local) warnings.push(`Falta o jar de ${x.name}: compile o projeto (${x.page ?? 'repositório do mod'}) e copie o jar para mods/.`)
+  else warnings.push(`Falta o jar manual de ${x.name}: rode node tools/cf-fetch.mjs ou baixe a versão ${cfg.minecraft} NeoForge em https://www.curseforge.com/minecraft/mc-mods/${x.cfSlug} e coloque em mods/.`)
 }
+if (RESET_OPTIONS) console.log(`options.txt sem "overwrite": false nesta versão (${cfg.version}): substitui o de todos os jogadores.`)
 writeFileSync(join(CACHE, 'manual.json'), JSON.stringify(manual, null, 2))
 if (CHECK) for (const side of SIDES) await checkDependencies(mods, locals.filter((f) => f.path.startsWith('mods/') && f.path.endsWith('.jar')), side)
 const { manifest, serverManifest } = writeOutputs(mods, locals, manual)

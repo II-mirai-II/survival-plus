@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "name": "Survival Plus",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
@@ -13,7 +13,7 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha1": "3e685a9b719b9cdc009ce2c77c831d6309013980",
+      "sha1": "8a97c76d8491404149f89f67496818dc18af7077",
       "size": 393
     },
     {
@@ -27,6 +27,11 @@
       "sha1": "0f7b6e0612830c06cf4aa3eff4e74e144776ffc3",
       "size": 540,
       "overwrite": false
+    },
+    {
+      "path": "config/dynamicportals-common.toml",
+      "sha1": "f461b3c28f54552b15c60492a78d0736444c6e2a",
+      "size": 4663
     },
     {
       "path": "config/enhancedai/server.toml",
@@ -89,6 +94,11 @@
       "overwrite": false
     },
     {
+      "path": "config/walljump.json5",
+      "sha1": "cbe40f25751a4e160b7b7287a58430d219f24803",
+      "size": 1296
+    },
+    {
       "path": "config/waveycapes.json",
       "sha1": "97c3d8d46e21d95f74b0c135092cb522115a0352",
       "size": 213,
@@ -119,10 +129,20 @@
       "overwrite": false
     },
     {
+      "path": "config/xaero/minimap/server_profiles/default.cfg",
+      "sha1": "02193c08a3c08d2e8be1d825ab96013689e9687a",
+      "size": 109
+    },
+    {
       "path": "config/xaero/world-map/client.cfg",
       "sha1": "eac1ff8fbec01bd1043be1f6a32b0566e5ad756d",
       "size": 522,
       "overwrite": false
+    },
+    {
+      "path": "config/xaero/world-map/server_profiles/default.cfg",
+      "sha1": "c150a89f1321a6511e6683860d94a41d19bb6356",
+      "size": 101
     },
     {
       "path": "mods/adastra-1.21.1-1.16.26-neoforge.jar",
@@ -350,6 +370,11 @@
       "sha1": "87fb529cbb220a33fedf45a4a6f2269b8e00fffe",
       "size": 215883,
       "url": "https://cdn.modrinth.com/data/Adega8YN/versions/DldwQTMc/dummmmmmy-1.21-2.1.2-neoforge.jar"
+    },
+    {
+      "path": "mods/dynamicportals-3.0.0.jar",
+      "sha1": "6eaff1281bf376d148473dc802caf1967d267127",
+      "size": 278431
     },
     {
       "path": "mods/EasyAnvils-v21.1.0-1.21.1-NeoForge.jar",
@@ -740,12 +765,6 @@
       "url": "https://cdn.modrinth.com/data/RSeLon5O/versions/2QF4NhZD/particle_core-0.3.3%2B1.21%2Bneoforge.jar"
     },
     {
-      "path": "mods/ParticleEffects-1.7.0+1.21.1+neoforge.jar",
-      "sha1": "cac93ff0359175a01a1ac981f19915dc9ae57434",
-      "size": 320362,
-      "url": "https://cdn.modrinth.com/data/PLAGcSFJ/versions/Gl1GVtcP/ParticleEffects-1.7.0%2B1.21.1%2Bneoforge.jar"
-    },
-    {
       "path": "mods/Ping-Wheel-1.12.2-neoforge-1.21.1.jar",
       "sha1": "bfc416a7bc2edde6ff98672a7df43a3d9930a396",
       "size": 153528,
@@ -872,6 +891,11 @@
       "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/SK3rLYCp/sophisticatedcore-1.21.1-1.5.49.2524.jar"
     },
     {
+      "path": "mods/souldebt-4.0.0.jar",
+      "sha1": "0df121483a9d5760e10196d0438fc4c2aaa3216e",
+      "size": 20291
+    },
+    {
       "path": "mods/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
       "sha1": "e6e44dad18ace04a0fe7579a54af65a983a9b7bb",
       "size": 207659,
@@ -888,12 +912,6 @@
       "sha1": "b8e11e3d1fd63fd1a0d9277ec3f966c7e5cff385",
       "size": 1131420,
       "url": "https://cdn.modrinth.com/data/guitPqEi/versions/px0CCB06/StorageDrawers-neoforge-1.21.1-13.11.4.jar"
-    },
-    {
-      "path": "mods/SubtleEffects-neoforge-1.21.1-1.15.3.jar",
-      "sha1": "886b352836f2453ed73e6b7b3142fdf34a6cdd72",
-      "size": 3477966,
-      "url": "https://cdn.modrinth.com/data/4q8UOK1d/versions/1Cj3QYAu/SubtleEffects-neoforge-1.21.1-1.15.3.jar"
     },
     {
       "path": "mods/toms_storage-1.21-2.4.2.jar",
@@ -936,6 +954,12 @@
       "sha1": "dd5b71bff42ce3f845afc9c3640d4f4f63ccdb1b",
       "size": 76670,
       "url": "https://cdn.modrinth.com/data/kfqD1JRw/versions/3646RfLS/VisualWorkbench-v21.1.2-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/walljump-1.21.1-1.3.8-neoforge.jar",
+      "sha1": "2ccbc40f214489bb3a800a34eaeff007aed49e1b",
+      "size": 189780,
+      "url": "https://cdn.modrinth.com/data/oUoetxfR/versions/VgNrRENG/walljump-1.21.1-1.3.8-neoforge.jar"
     },
     {
       "path": "mods/watut-neoforge-1.21.0-1.2.7.jar",
@@ -981,9 +1005,8 @@
     },
     {
       "path": "options.txt",
-      "sha1": "d4c7b10ec81141aed59065db3b4e5125897c1948",
-      "size": 2136,
-      "overwrite": false
+      "sha1": "0f78d9c35a64209537ae5110714f79f33052de87",
+      "size": 2822
     },
     {
       "path": "resourcepacks/Cataclysm Reimagined v1.3.5 for NeoForge.zip",
@@ -996,12 +1019,6 @@
       "sha1": "788e5169eb064b696b2e20d4c5d998cceb387a2e",
       "size": 92779,
       "url": "https://cdn.modrinth.com/data/UGEVQ6t9/versions/ZJEBZjg6/Fancy%20Crops%20v1.3.zip"
-    },
-    {
-      "path": "resourcepacks/Gentler Weather Sounds 2.3.0.zip",
-      "sha1": "33245e4e5b9c81651310a34453d63f92ad479c7d",
-      "size": 2626782,
-      "url": "https://cdn.modrinth.com/data/GB2EXKpD/versions/VmBTRwCD/Gentler%20Weather%20Sounds%202.3.0.zip"
     },
     {
       "path": "resourcepacks/Icon Xaero's 1.23.zip",
@@ -1067,8 +1084,7 @@
       "resourcepacks/Simple Grass Flowers v2.0.0.zip",
       "resourcepacks/waystones_update_7.zip",
       "resourcepacks/Icon Xaero's 1.23.zip",
-      "resourcepacks/Cataclysm Reimagined v1.3.5 for NeoForge.zip",
-      "resourcepacks/Gentler Weather Sounds 2.3.0.zip"
+      "resourcepacks/Cataclysm Reimagined v1.3.5 for NeoForge.zip"
     ],
     "graphics": {
       "forte": {

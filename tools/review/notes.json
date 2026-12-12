@@ -283,6 +283,21 @@
     {
       "slug": "golemsarefriends",
       "reason": "Repete o conserto de golem que o Guard Villagers já tem (ferreiros curam golens). Ficou o do Guard Villagers, reforçado na config."
+    },
+    {
+      "slug": "particle-effects",
+      "title": "Particle Effects",
+      "why": "Removido (1.2.0): partículas extras custam FPS em todo lugar; o grupo pediu menos partículas."
+    },
+    {
+      "slug": "subtle-effects",
+      "title": "Subtle Effects",
+      "why": "Removido (1.2.0): mesmo motivo, efeitos de partículas e sons ambientes extras pesavam no FPS."
+    },
+    {
+      "slug": "gentler-weather-sounds",
+      "title": "Gentler Weather Sounds",
+      "why": "Removido (1.2.0): o grupo não gostou do som da chuva trocado."
     }
   ],
   "sides": {

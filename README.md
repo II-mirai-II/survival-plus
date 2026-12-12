@@ -19,7 +19,7 @@ Pronto: os jogadores recebem a versão nova ao clicar em **Jogar** no launcher, 
 | `mirai-pack.json` | Manifesto dos **jogadores** (o launcher lê este) | Não (gerado) |
 | `mirai-server.json` | Manifesto do **servidor dedicado** | Não (gerado) |
 | `MODS.md` | Lista legível do pack | Não (gerado) |
-| `options.txt` | Padrões do jogador: gráficos, idioma e teclas (só na primeira instalação) | Sim |
+| `options.txt` | Padrões do jogador: gráficos, idioma e teclas (só na primeira instalação, ou para todos na versão de `resetOptionsIn`) | Sim |
 | `servers.dat` | Lista de Multijogador com o servidor do grupo (só na primeira instalação) | Raramente |
 | `servidor-linux/` | Cópia da configuração do servidor dedicado do grupo (não vai para os jogadores) | Sim, junto com o servidor |
 | `config/`, `defaultconfigs/` | Configs distribuídas, só os arquivos que o pack muda (o que e por quê: [CONFIGS.md](CONFIGS.md)) | Sim |
@@ -54,7 +54,11 @@ node tools/server-pack.mjs       # monta dist/server/ com o que o servidor preci
 node tools/test-server.mjs       # sobe um servidor NeoForge local com mirai-server.json e confere se inicia
 node tools/test-server.mjs --stay=30              # deixa o servidor de teste ligado (localhost:25599, offline)
 node tools/test-client.mjs --join=localhost:25599 # abre o jogo com mirai-pack.json e entra no servidor de teste
+node tools/test-server.mjs --seed=<seed> --cmd="locate structure cataclysm:acropolis"  # comandos no console do teste
+node tools/perf-watch.mjs        # acompanha 15 min de jogo e aponta o que rouba FPS (terminal de administrador)
 ```
+
+`perf-watch.mjs`: rode num terminal de **administrador** (o PresentMon mede o tempo de cada quadro), abra o jogo pelo launcher e jogue normalmente. `m` + Enter marca um momento ("travou aqui"), `q` + Enter encerra antes. O relatório sai em `.cache/perf/<data>/relatorio.md`: FPS, 1% low e engasgos minuto a minuto; CPU por mod na Render thread (geral e só nos engasgos); quem mais aloca memória; pausas do GC; uso da GPU; e as opções de vídeo em uso. `--min=5` muda a duração, `--sem-fps` dispensa o administrador (sem FPS) e `--analisar=<pasta>` refaz o relatório de uma captura.
 
 ## Regras do pack
 
@@ -126,10 +130,10 @@ Depois da primeira abertura, `.cache/client/instance/options.txt` lista **todas*
 
 ## Padrões do jogador (`options.txt`)
 
-Parcial de propósito: só o que muda. O jogo completa o resto com os próprios padrões. Mantenha a linha `version:` (sem ela o Minecraft roda a conversão de opções antigas). O launcher só aplica o arquivo na primeira instalação e nunca sobrescreve o do jogador.
+Parcial de propósito: só o que muda. O jogo completa o resto com os próprios padrões. Mantenha a linha `version:` (sem ela o Minecraft roda a conversão de opções antigas). O launcher só aplica o arquivo na primeira instalação e nunca sobrescreve o do jogador. A exceção é a versão em `resetOptionsIn` no `pack.config.json`: nela o build tira a proteção e o arquivo substitui o de todos (teclas, vídeo e som voltam ao padrão do pack). Na versão seguinte a proteção volta sozinha. O build grava as linhas `resourcePacks` e `incompatibleResourcePacks` com os texture packs do pack, para que ninguém fique com eles desligados depois da troca.
 
 - `servers.dat` (também só na primeira instalação): a lista de Multijogador já traz o **Survival Plus** (`100.96.77.4`, o IP do servidor no Tailscale).
-- Português, interface em escala 2 (em 1080p o automático daria 4, grande demais; o 2 deixa a tela livre e o texto ainda legível), distância de renderização 12, simulação 8, gráficos Fancy, VSync ligado.
+- Português, interface em escala 2 (em 1080p o automático daria 4, grande demais; o 2 deixa a tela livre e o texto ainda legível), distância de renderização 12, simulação 8, gráficos Fancy, VSync desligado (com ele, qualquer queda abaixo da taxa do monitor vira metade do FPS, e o atraso do mouse aumenta).
 - Sem tutorial, sem a tela de acessibilidade da primeira vez, sem aviso de multijogador e sem notificações do Realms. Atalho do narrador (Ctrl+B) desligado.
 
 ### Teclas
@@ -144,6 +148,8 @@ Cada tecla tem um uso no jogo. Conflitos só ficam onde não colidem na prática
 | Ctrl+Z / Ctrl+Y | Desfazer / refazer construção |
 | Z | Rolamento de esquiva (Bosses'Rise) |
 | H | Habilidade do capacete (Cataclysm, Legendary Monsters) |
+| P | Hub do Dynamic Portals: o que falta para liberar o Nether e o End |
+| Shift no ar, encostado na parede | Agarrar a parede e pular de novo (Wall Jump): escala paredes e cercas |
 | J | Habilidade do peitoral (Cataclysm, Legendary Monsters, voo do traje do Ad Astra, boost da Soul Elytra) |
 | X | Habilidade das botas (Cataclysm, Legendary Monsters) |
 | V | Habilidade do item na mão (armas do Cataclysm, transmissor do Deeper Darker) |
@@ -157,4 +163,4 @@ Cada tecla tem um uso no jogo. Conflitos só ficam onde não colidem na prática
 | K / O | Ligar shaders / escolher shader (Iris) |
 | Ctrl (no avião) | Boost do Immersive Aircraft |
 
-Sem tecla: recarregar shaders, menu do Just Zoom, aumentar o minimapa, salvar ou carregar a barra do criativo e o "ordenar" da mochila (o clique do meio fica só com o Inventory Sorter).
+Sem tecla: interações sociais (o `P` ficou com o Dynamic Portals, cujo padrão `H` batia com o capacete), recarregar shaders, menu do Just Zoom, aumentar o minimapa, salvar ou carregar a barra do criativo e o "ordenar" da mochila (o clique do meio fica só com o Inventory Sorter).

@@ -1,0 +1,89 @@
+#Dynamic Portals configuration.
+#All gameplay rules are data-driven from this file.
+#Players can freely edit requirements without recompiling the mod.
+#Rules that reference missing entity/item ids stay inactive instead of breaking progression.
+#This allows optional compatibility entries for other mods: install the mod and reload/restart to activate them.
+#Format references:
+#- Counter requirement: destination_dimension|target_id|count
+#- Advancement requirement: destination_dimension|advancement_id
+#- Bypass item: destination_dimension|item_id
+#General behavior and feedback settings.
+[general]
+	#Enable progress and unlock messages in player chat.
+	#Disable if you want a quieter experience.
+	enableChatProgress = true
+	#Play a success sound when a requirement is completed.
+	enableSuccessSound = true
+
+#Portal requirement rules.
+#These keys are the source of truth in runtime and can be fully edited by players.
+#Default values below are only initial seeds for first file generation.
+#After file generation, runtime always follows the content present in TOML.
+[requirements]
+	#Mob/Boss kill requirements.
+	#Format: destination_dimension|entity_id|count
+	#Example: minecraft:the_nether|minecraft:zombie|10
+	#If entity_id is not registered in the loaded mod set, that line is ignored at runtime.
+	#You can keep optional modded mobs here; they activate when the providing mod is installed.
+	#Defaults include Nether and End progression sets from the project specification.
+	#Project default count: 23 lines (14 Nether + 9 End).
+	killRequirements = [
+	    "minecraft:the_nether|mowziesmobs:ferrous_wroughtnaut|1",
+	    "minecraft:the_nether|mowziesmobs:frostmaw|1",
+	    "minecraft:the_nether|mowziesmobs:umvuthi|1",
+	    "minecraft:the_nether|block_factorys_bosses:yeti|1",
+	    "minecraft:the_nether|block_factorys_bosses:sandworm|1",
+	    "minecraft:the_nether|legendary_monsters:frostbitten_golem|1",
+	    "minecraft:the_nether|legendary_monsters:overgrown_colossus|1",
+	    "minecraft:the_nether|legendary_monsters:dune_sentinel|1",
+	    "minecraft:the_nether|legendary_monsters:ancient_guardian|1",
+	    "minecraft:the_nether|cataclysm:kobolediator|1",
+	    "minecraft:the_nether|cataclysm:aptrgangr|1",
+	    "minecraft:the_nether|minecraft:elder_guardian|1",
+	    "minecraft:the_nether|minecraft:pillager|5",
+	    "minecraft:the_end|minecraft:wither|1",
+	    "minecraft:the_end|minecraft:warden|1",
+	    "minecraft:the_end|minecraft:blaze|10",
+	    "minecraft:the_end|minecraft:wither_skeleton|10",
+	    "minecraft:the_end|minecraft:ghast|3",
+	    "minecraft:the_end|minecraft:piglin_brute|1",
+	    "minecraft:the_end|cataclysm:ignis|1",
+	    "minecraft:the_end|cataclysm:netherite_monstrosity|1",
+	    "minecraft:the_end|cataclysm:ancient_remnant|1",
+	    "minecraft:the_end|cataclysm:the_leviathan|1",
+	    "minecraft:the_end|cataclysm:maledictus|1",
+	    "minecraft:the_end|cataclysm:the_harbinger|1",
+	    "minecraft:the_end|block_factorys_bosses:underworld_knight|1",
+	    "minecraft:the_end|block_factorys_bosses:kraken|1",
+	    "minecraft:the_end|block_factorys_bosses:infernal_dragon|1",
+	    "minecraft:the_end|legendary_monsters:lava_eater|1",
+	    "minecraft:the_end|legendary_monsters:withered_abomination|1",
+	    "minecraft:the_end|legendary_monsters:cloud_golem|1",
+	    "minecraft:the_end|legendary_monsters:posessed_paladin|1"
+	]
+	#Optional item requirements.
+	#Format: destination_dimension|item_id|count
+	#Lines with namespace 'example' are illustrative and ignored on purpose.
+	#Replace or remove illustrative lines to activate your own rules.
+	#You may use items from any mod namespace.
+	#If item_id is not registered in the loaded mod set, that line is ignored at runtime.
+	itemRequirements = [
+	    "minecraft:the_nether|example:disabled_item|1",
+	    "minecraft:the_end|example:disabled_item|1"
+	]
+	#Optional advancement requirements.
+	#Format: destination_dimension|advancement_id
+	#Lines with namespace 'example' are illustrative and ignored on purpose.
+	#Replace or remove illustrative lines to activate your own rules.
+	#You may use advancements from any mod namespace.
+	advancementRequirements = [
+	    "minecraft:the_nether|example:disabled_advancement",
+	    "minecraft:the_end|example:disabled_advancement"
+	]
+	#Bypass items that unlock a destination portal for the consuming player.
+	#Format: destination_dimension|item_id
+	#Default: magma cream unlocks Nether, chorus fruit unlocks End.
+	#You can add modded items and custom destination dimensions here.
+	#If item_id is not registered in the loaded mod set, that line is ignored at runtime.
+	#Remove an entry here to disable that bypass path.
+	consumeBypassItems = []
