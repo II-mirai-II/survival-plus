@@ -3079,29 +3079,6 @@
       }
     },
     {
-      "slug": "rrls",
-      "title": "Remove Reloading Screen",
-      "projectId": "ZP7xHXtw",
-      "type": "mod",
-      "category": "performance",
-      "explicit": true,
-      "versionId": "1W53KOea",
-      "versionNumber": "5.0.11+mc1.21.1-forge",
-      "versionType": "beta",
-      "published": "2026-06-18",
-      "path": "mods/rrls-5.0.11+mc1.21.1-forge.jar",
-      "url": "https://cdn.modrinth.com/data/ZP7xHXtw/versions/1W53KOea/rrls-5.0.11%2Bmc1.21.1-forge.jar",
-      "sha1": "acc4b6deca5c9cc87c33f114daf5d8f75081ed85",
-      "size": 180458,
-      "requiredBy": [],
-      "side": "cliente",
-      "curseforge": {
-        "slug": "rrls",
-        "title": "Remove Reloading Screen",
-        "downloads": 18533931
-      }
-    },
-    {
       "slug": "scalablelux",
       "title": "ScalableLux",
       "projectId": "Ps1zyz6x",

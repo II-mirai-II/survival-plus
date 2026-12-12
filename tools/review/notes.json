@@ -156,6 +156,11 @@
   },
   "out": [
     {
+      "slug": "rrls",
+      "title": "Remove Reloading Screen",
+      "why": "Removido: o carregamento em segundo plano saiu a pedido do grupo (o jogo volta a mostrar a tela de carregamento)."
+    },
+    {
       "slug": "inventory-profiles-next",
       "title": "Inventory Profiles Next",
       "why": "Removido: trocado pelo Inventory Sorter (mais simples)."

@@ -1,6 +1,6 @@
-# Survival Plus 1.0.0
+# Survival Plus 1.0.1
 
-Minecraft 1.21.1 · NeoForge 21.1.268 · 189 projetos (149 escolhidos + 40 dependências)
+Minecraft 1.21.1 · NeoForge 21.1.268 · 188 projetos (148 escolhidos + 40 dependências)
 
 > Gerado por `node tools/build.mjs`. Não edite à mão.
 
@@ -8,12 +8,12 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · 189 projetos (149 escolhidos + 40 depen
 
 | Manifesto | Quem usa | Mods | Download |
 |---|---|---|---|
-| `mirai-pack.json` | Jogadores (launcher) | 144 | 341 MB |
+| `mirai-pack.json` | Jogadores (launcher) | 143 | 341 MB |
 | `mirai-server.json` | Servidor dedicado (`node tools/server-pack.mjs`) | 146 | 346 MB |
 
-Lado: **ambos** (101) vai nos dois; **cliente** (43) só nos jogadores (visual, interface, som); **servidor** (45) só no servidor (geração de mundo, IA, otimização do servidor). Os mods de servidor não precisam estar no jogador: não registram blocos nem itens e seus canais de rede são opcionais.
+Lado: **ambos** (101) vai nos dois; **cliente** (42) só nos jogadores (visual, interface, som); **servidor** (45) só no servidor (geração de mundo, IA, otimização do servidor). Os mods de servidor não precisam estar no jogador: não registram blocos nem itens e seus canais de rede são opcionais.
 
-## Performance (34)
+## Performance (33)
 
 | Projeto | Versão | Lado | Downloads CF |
 |---|---|---|---|
@@ -45,7 +45,6 @@ Lado: **ambos** (101) vai nos dois; **cliente** (43) só nos jogadores (visual, 
 | [Particle Core](https://modrinth.com/mod/particle-core) | 0.3.3+1.21+neoforge | cliente | 40,0 mi |
 | [Redirected](https://modrinth.com/mod/redirected) | 2.0.0+1.21.1-neoforge | ambos | 35,9 mi |
 | [Reese's Sodium Options](https://modrinth.com/mod/reeses-sodium-options) | mc1.21.1-2.2.9+neoforge | cliente | 81,8 mi |
-| [Remove Reloading Screen](https://modrinth.com/mod/rrls) | 5.0.11+mc1.21.1-forge | cliente | 18,5 mi |
 | [ScalableLux](https://modrinth.com/mod/scalablelux) | 0.1.0.1+neoforge.1cb1e91 | ambos | 13,8 mi |
 | [Sodium](https://modrinth.com/mod/sodium) | mc1.21.1-0.8.15-neoforge | cliente | 170,3 mi |
 | [Sodium Extra](https://modrinth.com/mod/sodium-extra) | mc1.21.1-0.9.7+neoforge | cliente | ? |

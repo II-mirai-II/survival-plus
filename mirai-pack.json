@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "name": "Survival Plus",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
@@ -13,7 +13,7 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha1": "6137c8f5b850d84b7cbfbaa7095fd4baaa9494d7",
+      "sha1": "39a4aab42341cd1c8e94904263abcdb997a577b4",
       "size": 393
     },
     {
@@ -804,12 +804,6 @@
       "sha1": "351af9f0df2af721dfaed0dff3a80f2e5f466bdc",
       "size": 58142,
       "url": "https://cdn.modrinth.com/data/AV4N1OZQ/versions/RLDoUqEL/revampedwolf-1.21.1-13.1.0.jar"
-    },
-    {
-      "path": "mods/rrls-5.0.11+mc1.21.1-forge.jar",
-      "sha1": "acc4b6deca5c9cc87c33f114daf5d8f75081ed85",
-      "size": 180458,
-      "url": "https://cdn.modrinth.com/data/ZP7xHXtw/versions/1W53KOea/rrls-5.0.11%2Bmc1.21.1-forge.jar"
     },
     {
       "path": "mods/ScalableLux-0.1.0.1+neoforge.1cb1e91-all.jar",
