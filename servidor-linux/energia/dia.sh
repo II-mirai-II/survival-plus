@@ -12,6 +12,13 @@ fi
 "$DIR/cpu.sh" schedutil
 # Algumas placas Realtek esquecem o Wake-on-LAN depois de suspender: arma de novo.
 /usr/sbin/ethtool -s enp8s0 wol g 2>/dev/null || true
+# Manutencao: a maquina segue o horario, mas o mundo fica fechado ate apagarem ~/survival/MANUTENCAO.
+# (O survival-minecraft.service tambem se recusa a abrir com esse arquivo: no boot, ao acordar, a mao.)
+if [ -f "$DIR/../MANUTENCAO" ]; then
+  systemctl start survival-sessao.service
+  logger -t survival-energia "manutencao: o mundo continua fechado (rm ~/survival/MANUTENCAO para reabrir)"
+  exit 0
+fi
 
 espera_internet() {
   sleep 5

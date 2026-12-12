@@ -1,22 +1,37 @@
 #!/bin/sh
 # A cada 30 s (survival-vigia.timer):
 #  - Minecraft rodando -> CPU normal; parado por 2 checagens -> CPU em economia.
+#  - Mundo novo (a pasta servidor/world foi apagada e o servidor criou outra): aplica as regras do grupo e
+#    comeca a pre-geracao em volta do spawn, uma vez so (marca world/.survival-preparado).
 #  - Pre-geracao do Chunky so com o servidor vazio: pausa quando alguem entra e continua quando todos saem
 #    (gerar terreno com gente jogando causa lag). Sem tarefa pendente do Chunky, nao manda nada.
 CONTA=/run/survival-vigia.falhas
 PREGEN=/run/survival-pregen.pausada
 DIR="$(cd "$(dirname "$0")" && pwd)"
 SERVIDOR="$DIR/../servidor"
+MUNDO="$SERVIDOR/world"
+console() { runuser -u nilvs -- screen -S survival -p 0 -X stuff "$1^M"; }
 if pgrep -u nilvs -f 'neoforge/.*/unix_args.txt' >/dev/null; then
   rm -f "$CONTA"
   "$DIR/cpu.sh" schedutil
+  # Sem resposta ao ping, o servidor ainda esta abrindo: nada a fazer agora.
+  ONLINE=$(python3 "$DIR/../scripts/status.py" --online 2>/dev/null) || exit 0
+  if [ -f "$MUNDO/level.dat" ] && [ ! -f "$MUNDO/.survival-preparado" ]; then
+    for c in 'gamerule playersSleepingPercentage 50' 'chunky world minecraft:overworld' 'chunky shape square' \
+      'chunky spawn' 'chunky radius 2000' 'chunky start'; do
+      console "$c"
+      sleep 1
+    done
+    runuser -u nilvs -- touch "$MUNDO/.survival-preparado"
+    logger -t survival-energia "mundo novo: metade dormindo pula a noite; pre-geracao de raio 2000 em volta do spawn"
+    exit 0
+  fi
   if grep -qs '^cancelled=false' "$SERVIDOR"/config/chunky/tasks/*/*.properties; then
-    ONLINE=$(python3 "$DIR/../scripts/status.py" --online 2>/dev/null) || exit 0
     if [ "$ONLINE" -gt 0 ] && [ ! -f "$PREGEN" ]; then
-      runuser -u nilvs -- screen -S survival -p 0 -X stuff 'chunky pause^M' && touch "$PREGEN"
+      console 'chunky pause' && touch "$PREGEN"
       logger -t survival-energia "pre-geracao pausada: $ONLINE jogador(es) online"
     elif [ "$ONLINE" -eq 0 ] && [ -f "$PREGEN" ]; then
-      runuser -u nilvs -- screen -S survival -p 0 -X stuff 'chunky continue^M' && rm -f "$PREGEN"
+      console 'chunky continue' && rm -f "$PREGEN"
       logger -t survival-energia "pre-geracao retomada: servidor vazio"
     fi
   fi

@@ -29,6 +29,12 @@ Ligar / desligar / reiniciar / ver
   python3 ~/survival/scripts/status.py        versao e jogadores online
   journalctl -u survival-minecraft            historico do servico
 
+Manutencao (mundo fechado ate segunda ordem)
+  touch ~/survival/MANUTENCAO      o mundo nao abre: nem no horario, nem ao acordar, nem no boot, nem com start
+  rm ~/survival/MANUTENCAO && sudo systemctl start survival-minecraft      reabre
+  Durante a manutencao a maquina segue os horarios (dorme e acorda), a sessao fica ligada e o pack
+  continua sincronizando com o GitHub; so o mundo fica fechado. Trava: survival-minecraft.service.d/manutencao.conf
+
 Modpack: atualiza SOZINHO pelo GitHub
   Fluxo: no PC, edite o pack (pasta mirai-pack), rode "node tools/build.mjs", aumente a versao, commit e push.
   - Os jogadores: o launcher baixa a versao nova ao clicar em Jogar.
@@ -89,10 +95,16 @@ Senha da sessao: DESLIGADA (o Tailscale ja barra quem nao recebeu convite)
            sudo systemctl restart survival-sessao
 
 Discord (bot Simple Discord Link, roda dentro do servidor Minecraft)
-  Chat do jogo + eventos no canal #world, via webhook, com o nome "World Bot".
+  Chat do jogo + eventos no canal 1581368827826937966, como mensagens do proprio bot.
   Config: servidor/config/simple-discord-link/simple-discord-link.toml (token e webhooks criptografados
           com a chave em servidor/sdlinkstorage/: NAO apague essa pasta nem compartilhe os dois)
-  Avatar das mensagens dos jogadores = cabeca da skin, publicada pelo Tailscale Funnel:
+          chatChannelID / eventsChannelID = canal; a config do canal antigo (#world, 1544699326410920097,
+          com webhooks) ficou em simple-discord-link.toml.canal-antigo-1544699326410920097
+  Webhooks DESLIGADOS: os antigos postavam no canal antigo. Para cada mensagem de jogador voltar a sair
+  com o nome e a cabeca da skin: no Discord, canal novo > Editar canal > Integracoes > Webhooks > Novo
+  webhook > Copiar URL; cole a URL em chatWebhook e eventsWebhook, mude enabled = true na secao
+  [channelsAndWebhooks.webhooks] e reinicie o servidor (o mod criptografa as URLs na primeira abertura).
+  Cabeca da skin (so com webhooks), publicada pelo Tailscale Funnel:
     https://survival-plus.tailccd7e2.ts.net/cabecas/<uuid ou nick>    (sudo tailscale funnel status)
   Enquanto o servidor dorme, o bot fica offline (volta junto com o mundo).
   Aviso no log "Bot appears to be in multiple discord servers": o bot esta em mais de um servidor do
@@ -107,6 +119,9 @@ Regras do mundo
   Dormir: basta metade dos jogadores na cama (gamerule playersSleepingPercentage 50, gravado no mundo)
   Terreno pre-gerado com o Chunky (raio de 2000 blocos em volta do spawn): menos lag ao explorar.
     Mais terreno: no console  chunky radius 4000  e  chunky start  (chunky pause / chunky continue)
+  Mundo novo: com o servidor parado, apague servidor/world e servidor/config/chunky/tasks e abra de novo.
+    Assim que o mundo novo responde, o survival-vigia aplica a regra de dormir e comeca a pre-geracao
+    sozinho, uma vez (marca world/.survival-preparado). Seed nova a cada vez (level-seed vazio).
 
 Sistema
   Ubuntu Server 24.04 LTS. Atualizar: sudo apt update && sudo apt full-upgrade (reinicie se pedir)
