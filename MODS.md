@@ -1,4 +1,4 @@
-# Mirai Pack 1.0.0
+# Survival Plus 1.0.0
 
 Minecraft 1.21.1 · NeoForge 21.1.268 · 189 projetos (149 escolhidos + 40 dependências)
 

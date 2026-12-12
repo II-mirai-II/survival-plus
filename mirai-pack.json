@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "name": "Mirai Pack",
+  "name": "Survival Plus",
   "version": "1.0.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
@@ -13,8 +13,8 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha1": "bb4ff334fad49ff0569c0d991565345ff567dcec",
-      "size": 390
+      "sha1": "6137c8f5b850d84b7cbfbaa7095fd4baaa9494d7",
+      "size": 393
     },
     {
       "path": "config/carryon-common.toml",

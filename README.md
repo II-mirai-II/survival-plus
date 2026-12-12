@@ -1,4 +1,4 @@
-# Mirai Pack
+# Survival Plus
 
 Modpack vanilla+ para **Minecraft 1.21.1 + NeoForge**, distribuído pelo Mirai Launcher (aba **Modpack**). A lista atual está em [MODS.md](MODS.md).
 

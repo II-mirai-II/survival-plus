@@ -57,7 +57,7 @@ export function readManifest(root, name) {
  * server.properties que o pack recomenda. allow-flight evita que o servidor expulse quem voa com
  * itens e armaduras de mods (jet suit, habilidades de armadura); as distâncias seguem o options.txt dos jogadores.
  */
-export const SERVER_PROPERTIES = { 'view-distance': '12', 'simulation-distance': '8', 'allow-flight': 'true', motd: 'Mirai Pack' }
+export const SERVER_PROPERTIES = { 'view-distance': '12', 'simulation-distance': '8', 'allow-flight': 'true', motd: 'Survival Plus' }
 
 /**
  * Cria ou completa server.properties. Chaves de "defaults" só entram se faltarem (não troca o que o dono do

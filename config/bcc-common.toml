@@ -5,7 +5,7 @@
 	# Range: > 0
 	modpackProjectID = 0
 	#The name of the modpack
-	modpackName = "Mirai Pack"
+	modpackName = "Survival Plus"
 	#The version of the modpack
 	modpackVersion = "1.0.0"
 	#Use the metadata.json to determine the modpack version

@@ -1,4 +1,4 @@
-# Configs do Mirai Pack
+# Configs do Survival Plus
 
 O pack só distribui os arquivos de `config/` que ele muda. Os outros o jogo gera sozinho, com o padrão de cada mod. Cada arquivo é uma cópia do que o mod gera na versão do pack, com as linhas abaixo trocadas; os comentários originais continuam lá.
 
@@ -43,7 +43,7 @@ No World Map, o radar do minimapa e os jogadores rastreados já vêm ligados, e 
 | `xaero/lib/common.cfg` | `allow_internet_access = false`; `everyone_tracks_everyone = true` | A biblioteca do Xaero não consulta a internet (checagem de versão e Patreon). Como o pack não tem mod de grupos, "todos rastreiam todos" é o que põe a cabeça de cada jogador no minimapa e no mapa-múndi a qualquer distância, e não só quando está perto. Quem decide é o servidor. |
 | `fml.toml` | `versionCheck = false`; janela de carregamento 1280×720, `earlyWindowMaximized = true` | Sem checagem de versão de cada mod ao abrir. O launcher não define o tamanho da janela, então o jogo abria em 854×480. Agora abre maximizado. |
 | `serilum/collective.json` | `enableUpdateChecker = false` | Mesma ideia: não procura atualização dos mods da Serilum. |
-| `bcc-common.toml` | `modpackName = "Mirai Pack"`, `modpackVersion` = versão do pack | O Better Compatibility Checker mostra o pack e a versão na lista de servidores e avisa quando o jogador está com outra versão. O build mantém os dois valores iguais ao `pack.config.json`, e o arquivo é sempre regravado. |
+| `bcc-common.toml` | `modpackName = "Survival Plus"`, `modpackVersion` = versão do pack | O Better Compatibility Checker mostra o pack e a versão na lista de servidores e avisa quando o jogador está com outra versão. O build mantém os dois valores iguais ao `pack.config.json`, e o arquivo é sempre regravado. |
 | `carryon-common.toml` | `pickupPlayers = false`; bloqueados: spawner, trial spawner, vault, ametista brotante e blocos do Cataclysm | Carregar spawner, vault e ametista brotante quebra o equilíbrio (são blocos que não se movem no vanilla). Mexer nos altares do Cataclysm quebra as lutas. Carregar outro jogador é só convite a trollagem. Waystones, Create e Farmer's Delight já vinham bloqueados. |
 | `ad_astra.jsonc` | `planetRandomTickSpeed = 10` (era 20) | É o random tick dos planetas: plantas secando, água congelando. 20 é quase 7× o vanilla em cada chunk carregado num planeta. Com 10 o efeito continua visível e custa metade. |
 | `enhancedai/server.toml` | `Max visited nodes multiplier = 2.0` (era 4.0) | É quantos blocos um mob pode testar ao procurar caminho até você. O vanilla é 1. Com 2 os mobs continuam achando caminhos longos e o pior caso de pathfinding no servidor cai pela metade. |
@@ -91,7 +91,7 @@ O Guard Villagers tinha um conserto parecido, só abaixo de 60 de vida e 3 vezes
 | `structure_layout_optimizer.jsonc` | `deduplicateShuffledTemplatePoolElementList = true` | Gera as estruturas um pouco mais rápido, o que pesa com YUNG's, Towns and Towers e Moog's juntos. O layout continua correto; só deixa de bater com a mesma seed do vanilla puro. |
 | `neoforge-server.toml` | `advertiseDedicatedServerToLan = false` | Não anuncia o servidor dedicado na rede local. |
 
-O `server-pack.mjs` também completa o `server.properties` com `view-distance=12`, `simulation-distance=8`, `allow-flight=true` e `motd=Mirai Pack`, sem trocar o que já estiver definido.
+O `server-pack.mjs` também completa o `server.properties` com `view-distance=12`, `simulation-distance=8`, `allow-flight=true` e `motd=Survival Plus`, sem trocar o que já estiver definido.
 
 ## Revisados e mantidos no padrão
 

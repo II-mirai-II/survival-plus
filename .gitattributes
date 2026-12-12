@@ -1,0 +1,4 @@
+# O mirai-pack.json guarda o SHA-1 de cada arquivo como ele está nesta pasta, e o launcher confere
+# o arquivo baixado do GitHub contra esse hash. Sem conversão de fim de linha, o que vai para o
+# GitHub é byte a byte o que o build leu (um clone no Windows com core.autocrlf não troca LF por CRLF).
+* -text
