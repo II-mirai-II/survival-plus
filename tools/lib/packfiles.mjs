@@ -16,6 +16,30 @@ function inside(base, rel) {
   return full
 }
 
+/** Baixa para .cache/jars (conferindo o SHA-1) os jars com url do manifesto que ainda faltam. */
+export async function prefetch(root, manifest) {
+  const jars = join(root, '.cache', 'jars')
+  mkdirSync(jars, { recursive: true })
+  for (const f of manifest.files) {
+    const cached = join(jars, `${f.sha1}.jar`)
+    if (!f.url || existsSync(cached)) continue
+    let buf
+    for (let i = 1; ; i++) {
+      try {
+        const res = await fetch(f.url, { headers: UA, signal: AbortSignal.timeout(120_000) })
+        if (!res.ok) throw new Error(`HTTP ${res.status}`)
+        buf = Buffer.from(await res.arrayBuffer())
+        break
+      } catch (e) {
+        if (i >= 3) throw new Error(`${f.path}: ${e.message}`)
+        await new Promise((r) => setTimeout(r, 2000 * i))
+      }
+    }
+    if (sha1(buf) !== f.sha1) throw new Error(`${f.path}: SHA-1 não confere`)
+    writeFileSync(cached, buf)
+  }
+}
+
 /**
  * @param root   raiz do pack (onde estão mods/, config/...)
  * @param manifest manifesto já lido
@@ -23,26 +47,15 @@ function inside(base, rel) {
  * @param wipe   pastas de dest apagadas antes de copiar (ex.: ['mods'])
  */
 export async function materialize(root, manifest, dest, wipe = ['mods']) {
+  // Baixa e confere tudo antes de apagar qualquer coisa: se um download falhar, o destino fica como estava
+  // (num servidor em uso, apagar mods/ e parar no meio deixaria o mundo sem metade dos mods).
+  await prefetch(root, manifest)
   for (const d of wipe) rmSync(join(dest, d), { recursive: true, force: true })
-  const jars = join(root, '.cache', 'jars')
-  mkdirSync(jars, { recursive: true })
   for (const f of manifest.files) {
     const out = inside(dest, f.path)
     mkdirSync(dirname(out), { recursive: true })
     if (f.overwrite === false && existsSync(out)) continue // config já ajustada no servidor: não sobrescreve
-    if (!f.url) {
-      copyFileSync(join(root, f.path), out)
-      continue
-    }
-    const cached = join(jars, `${f.sha1}.jar`)
-    if (!existsSync(cached)) {
-      const res = await fetch(f.url, { headers: UA })
-      if (!res.ok) throw new Error(`${f.path}: HTTP ${res.status}`)
-      const buf = Buffer.from(await res.arrayBuffer())
-      if (sha1(buf) !== f.sha1) throw new Error(`${f.path}: SHA-1 não confere`)
-      writeFileSync(cached, buf)
-    }
-    copyFileSync(cached, out)
+    copyFileSync(f.url ? join(root, '.cache', 'jars', `${f.sha1}.jar`) : join(root, f.path), out)
   }
   return manifest.files.filter((f) => f.path.startsWith('mods/')).length
 }
