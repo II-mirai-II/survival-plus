@@ -65,6 +65,9 @@ sincronizar() {
     rm -rf "$TMP" "$SERVIDOR/installer.jar.log" "$SERVIDOR/run.sh" "$SERVIDOR/run.bat"
   fi
   "$NODE" "$PACK/tools/server-pack.mjs" "$SERVIDOR" || return 1
+  # config/ so e instalado na primeira vez; a versao que o BCC compara com a dos jogadores acompanha o pack.
+  [ -n "$NOVA" ] && [ -f "$SERVIDOR/config/bcc-common.toml" ] && \
+    sed -i "s/^\([[:space:]]*modpackVersion[[:space:]]*=[[:space:]]*\)\".*\"/\1\"$NOVA\"/" "$SERVIDOR/config/bcc-common.toml"
   echo "$NEO" > "$SERVIDOR/.neoforge-instalado"
   echo "$ALVO" > "$SERVIDOR/.pack-sincronizado"
   rm -f "$SERVIDOR/.pack-falhou"
