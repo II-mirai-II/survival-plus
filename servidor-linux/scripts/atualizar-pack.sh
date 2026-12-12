@@ -40,6 +40,13 @@ else
 fi
 FEITO=$(cat "$SERVIDOR/.pack-sincronizado" 2>/dev/null || echo nenhum)
 [ "$ALVO" = "$FEITO" ] && exit 0
+# Commit que nao muda nada do servidor (so o lado dos jogadores, docs etc.): o mirai-server.json traz o hash de
+# cada arquivo do servidor, entao se ele e igual, so registra o commit e segue sem reiniciar ninguem.
+if [ "$FEITO" != nenhum ] && git cat-file -e "$FEITO^{commit}" 2>/dev/null && git diff --quiet "$FEITO" "$ALVO" -- mirai-server.json; then
+  git reset -q --hard "$ALVO" && echo "$ALVO" > "$SERVIDOR/.pack-sincronizado"
+  log "commit $(curto "$ALVO") nao muda o servidor; nada a reiniciar"
+  exit 0
+fi
 NOVA=$(git show "$ALVO:mirai-server.json" | campo version)
 
 sincronizar() {

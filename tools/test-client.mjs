@@ -11,9 +11,14 @@
  *   opções: --name=MiraiTeste  --mem=6144  --size=1600x900  --install-only
  *
  * Login offline: só entra em servidor com online-mode=false (o de teste é assim).
+ * Servidor de verdade (online-mode=true + authlib-injector), como o launcher faz:
+ *   node tools/test-client.mjs --session=192.168.18.189:25585 --join=192.168.18.189 --name=TesteSurvival
+ *   registra o nick no servidor de sessão do Mirai Launcher (--password= se ele exigir) e abre o jogo com o
+ *   authlib-injector apontando para ele.
+ *   --quit-after=30   fecha o jogo 30 s depois de entrar no mundo (teste automático: sai com 0 só se entrou).
  */
 import { spawn } from 'node:child_process'
-import { createHash } from 'node:crypto'
+import { createHash, randomUUID } from 'node:crypto'
 import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -30,6 +35,8 @@ const NAME = arg('name', 'MiraiTeste')
 const MEM = Number(arg('mem', '6144'))
 const [WIDTH, HEIGHT] = arg('size', '1600x900').split('x')
 const JOIN = arg('join', null)
+const SESSION = arg('session', null)
+const QUIT_AFTER = Number(arg('quit-after', '0'))
 
 const sha1 = (buf) => createHash('sha1').update(buf).digest('hex')
 const readJson = (p) => JSON.parse(readFileSync(p, 'utf8'))
@@ -205,6 +212,31 @@ const count = await materialize(ROOT, manifest, INST)
 console.log(`${manifest.name} ${manifest.version}: ${count} mods em ${INST}`)
 if (has('install-only')) process.exit(0)
 
+/** Login pelo servidor de sessão do Mirai Launcher: mesmo registro e mesmo authlib-injector que o launcher usa. */
+async function sessionLogin(address) {
+  const root = `http://${address}`
+  const idFile = join(CACHE, 'client', 'client-id')
+  if (!existsSync(idFile)) writeFileSync(idFile, randomUUID())
+  const res = await fetch(`${root}/mirai/register`, {
+    method: 'POST',
+    headers: { ...UA, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ nickname: NAME, clientId: readFileSync(idFile, 'utf8').trim(), model: 'classic', password: arg('password', '') }),
+    signal: AbortSignal.timeout(10_000)
+  })
+  if (!res.ok) throw new Error(`O servidor de sessão ${root} recusou o registro: HTTP ${res.status} ${await res.text()}`)
+  const { uuid, accessToken } = await res.json()
+  const jar = join(CACHE, 'authlib-injector.jar')
+  const meta = await getJson('https://authlib-injector.yushi.moe/artifact/latest.json')
+  const ok = existsSync(jar) && createHash('sha256').update(readFileSync(jar)).digest('hex') === meta.checksums.sha256
+  if (!ok) {
+    await download(meta.download_url, jar)
+    if (createHash('sha256').update(readFileSync(jar)).digest('hex') !== meta.checksums.sha256) throw new Error('authlib-injector: SHA-256 não confere')
+  }
+  console.log(`Sessão ${root}: ${NAME} registrado (${uuid}).`)
+  return { uuid: uuid.replace(/-/g, ''), token: accessToken, agent: `-javaagent:${jar}=${root}` }
+}
+const login = SESSION ? await sessionLogin(SESSION) : null
+
 const natives = join(MC, 'natives', id)
 mkdirSync(natives, { recursive: true })
 const vars = {
@@ -213,11 +245,11 @@ const vars = {
   game_directory: INST,
   assets_root: join(MC, 'assets'),
   assets_index_name: assetIndex,
-  auth_uuid: offlineUuid(NAME),
-  auth_access_token: '0',
+  auth_uuid: login?.uuid ?? offlineUuid(NAME),
+  auth_access_token: login?.token ?? '0',
   clientid: '0',
   auth_xuid: '0',
-  user_type: 'legacy',
+  user_type: login ? 'mojang' : 'legacy',
   user_properties: '{}',
   version_type: 'release',
   natives_directory: natives,
@@ -227,7 +259,7 @@ const vars = {
   classpath_separator: WIN ? ';' : ':',
   library_directory: join(MC, 'libraries')
 }
-const jvm = [`-Xmx${MEM}M`, `-Xms${Math.min(1024, MEM)}M`, ...expand(parent.arguments.jvm, vars), ...expand(child.arguments.jvm, vars)]
+const jvm = [`-Xmx${MEM}M`, `-Xms${Math.min(1024, MEM)}M`, ...(login ? [login.agent] : []), ...expand(parent.arguments.jvm, vars), ...expand(child.arguments.jvm, vars)]
 const game = [...expand(parent.arguments.game, vars), ...expand(child.arguments.game, vars), '--width', WIDTH, '--height', HEIGHT]
 if (JOIN) game.push('--quickPlayMultiplayer', JOIN)
 const leftover = [...jvm, ...game].filter((a) => /\$\{\w+\}/.test(a))
@@ -242,7 +274,16 @@ const started = Date.now()
 const proc = spawn(java, [`@${argfile}`], { cwd: INST })
 const secs = () => ((Date.now() - started) / 1000).toFixed(0)
 let buf = ''
+let connecting = false
+let joined = false
 const onLine = (line) => {
+  if (/ConnectScreen\]: Connecting to /.test(line)) connecting = true
+  // Mensagem de chat depois de conectar (ex.: "fulano joined the game") = já está dentro do mundo do servidor.
+  if (!joined && JOIN && connecting && /\[CHAT\]/.test(line)) {
+    joined = true
+    console.log(`  [${secs()} s] Dentro do servidor: ${line.slice(line.indexOf('[CHAT]'), 220)}`)
+    if (QUIT_AFTER > 0) setTimeout(() => proc.kill(), QUIT_AFTER * 1000)
+  }
   if (/\b(FATAL)\b|Mod Loading has failed|Crash report saved|Exception in thread "main"|Failed to (load|start)/.test(line)) console.log('  ' + line)
   else if (/Connecting to |Joining|Disconnected|disconnect|Loaded \d+ mods|Stopping!|Started the game|Sound engine started|Reloading ResourceManager/.test(line)) console.log(`  [${secs()} s] ${line.slice(0, 220)}`)
 }
@@ -256,5 +297,6 @@ for (const s of [proc.stdout, proc.stderr]) {
 }
 proc.on('exit', (code) => {
   console.log(`\nMinecraft fechou (código ${code}) depois de ${secs()} s. Log: ${join(INST, 'logs', 'latest.log')}`)
-  if (code) process.exitCode = 1
+  if (QUIT_AFTER > 0) process.exitCode = joined ? 0 : 1
+  else if (code) process.exitCode = 1
 })
