@@ -1,6 +1,14 @@
 # Survival Plus
 
-Modpack vanilla+ para **Minecraft 1.21.1 + NeoForge**, distribuído pelo Mirai Launcher (aba **Modpack**). A lista atual está em [MODS.md](MODS.md).
+Modpack vanilla+ para **Minecraft 1.21.1 + NeoForge**, distribuído pelo Mirai Launcher, que já vem com ele embutido (repositório `II-mirai-II/survival-plus`, branch `main`). A lista atual está em [MODS.md](MODS.md).
+
+## Publicar uma versão nova
+
+1. Mude o que quiser (mods em `pack.config.json`, configs em `config/`, `options.txt`).
+2. Aumente `version` em `pack.config.json` e rode `node tools/build.mjs`. Leia os ERROS e AVISOS.
+3. `git add -A && git commit -m "Survival Plus x.y.z" && git push`.
+
+Pronto: os jogadores recebem a versão nova ao clicar em **Jogar** no launcher, e o servidor dedicado a instala sozinho em até 10 minutos (avisa no chat e reinicia; com gente online, espera 5 minutos). Veja [Servidor do grupo](#servidor-do-grupo-survival-plus).
 
 ## Como o pack é montado
 
@@ -12,6 +20,8 @@ Modpack vanilla+ para **Minecraft 1.21.1 + NeoForge**, distribuído pelo Mirai L
 | `mirai-server.json` | Manifesto do **servidor dedicado** | Não (gerado) |
 | `MODS.md` | Lista legível do pack | Não (gerado) |
 | `options.txt` | Padrões do jogador: gráficos, idioma e teclas (só na primeira instalação) | Sim |
+| `servers.dat` | Lista de Multijogador com o servidor do grupo (só na primeira instalação) | Raramente |
+| `servidor-linux/` | Cópia da configuração do servidor dedicado do grupo (não vai para os jogadores) | Sim, junto com o servidor |
 | `config/`, `defaultconfigs/` | Configs distribuídas, só os arquivos que o pack muda (o que e por quê: [CONFIGS.md](CONFIGS.md)) | Sim |
 | `mods/` | Só para jars que **não existem no Modrinth** (`node tools/cf-fetch.mjs` baixa do CurseForge) | Não (script) |
 
@@ -79,6 +89,23 @@ Cada mod tem um lado, e o build gera um manifesto para cada um:
 2. A cada atualização do pack: `node tools/server-pack.mjs <pasta do servidor>`. Ele substitui `mods/` inteira e copia `config/` e `defaultconfigs/`, sem sobrescrever configs que já existem lá (menos as de `managedConfigs`). Não mexe no mundo. No `server.properties` só acrescenta o que faltar: `view-distance=12`, `simulation-distance=8`, `allow-flight=true` (sem isso o servidor expulsa quem voa com jet suit ou habilidade de armadura) e `motd`.
 3. Sem acesso direto à pasta do servidor: rode sem argumento e envie `dist/server/`.
 
+`node tools/server-pack.mjs --baixar` só baixa e confere os jars em `.cache/jars`. O script baixa tudo antes de apagar `mods/`: se um download falhar, a pasta do servidor fica como estava.
+
+### Servidor do grupo (Survival Plus)
+
+O Ubuntu do grupo (`192.168.18.189` na rede de casa, `100.96.77.4` no Tailscale) faz os passos acima sozinho. Tudo fica em `~/survival` (guia completo em `~/survival/LEIA-ME.txt`):
+
+| Pasta | O que é |
+|---|---|
+| `servidor/` | Minecraft + NeoForge. `servidor/.pack/` é um clone deste repositório. |
+| `sessao/` | Servidor de sessão do Mirai Launcher (skins, capas, login), porta 25585. |
+| `energia/` | Horários de funcionamento, suspensão com despertar pelo RTC e Wake-on-LAN. |
+| `scripts/` | `iniciar.sh`, `parar.sh`, `console.sh`, `atualizar-pack.sh`, `status.py`. |
+
+- `survival-pack.timer` roda `scripts/atualizar-pack.sh` a cada 10 minutos: com commit novo no GitHub, baixa os jars (`--baixar`), avisa no chat e reinicia. Antes de abrir o mundo, `scripts/iniciar.sh` sincroniza (`git` + `server-pack.mjs`) e instala o NeoForge se a versão mudou. O mundo e o `server.properties` nunca são tocados.
+- Uma versão que falhou não reinicia o servidor de novo (histórico em `journalctl -t survival-pack`).
+- Serviços: `survival-minecraft`, `survival-sessao`, `survival-pack`, `survival-dia`/`survival-noite` (horários), `survival-acordar`, `survival-vigia`, `survival-wol`.
+
 ## Mod que só existe no CurseForge
 
 1. Ache o slug no CurseForge (`curseforge.com/minecraft/mc-mods/<slug>`) e adicione uma entrada em `manual` no `pack.config.json`: `name`, `curseforge` (o slug), `match` (pedaço do nome do arquivo), `category` e `side`.
@@ -101,6 +128,7 @@ Depois da primeira abertura, `.cache/client/instance/options.txt` lista **todas*
 
 Parcial de propósito: só o que muda. O jogo completa o resto com os próprios padrões. Mantenha a linha `version:` (sem ela o Minecraft roda a conversão de opções antigas). O launcher só aplica o arquivo na primeira instalação e nunca sobrescreve o do jogador.
 
+- `servers.dat` (também só na primeira instalação): a lista de Multijogador já traz o **Survival Plus** (`100.96.77.4`, o IP do servidor no Tailscale).
 - Português, interface em escala 2 (em 1080p o automático daria 4, grande demais; o 2 deixa a tela livre e o texto ainda legível), distância de renderização 12, simulação 8, gráficos Fancy, VSync ligado.
 - Sem tutorial, sem a tela de acessibilidade da primeira vez, sem aviso de multijogador e sem notificações do Realms. Atalho do narrador (Ctrl+B) desligado.
 

@@ -1,0 +1,7 @@
+[Unit]
+Description=Survival Plus - avisa, fecha o mundo e economiza energia (horarios.conf)
+
+[Service]
+Type=oneshot
+TimeoutStartSec=15min
+ExecStart=/home/nilvs/survival/energia/noite.sh --agendado

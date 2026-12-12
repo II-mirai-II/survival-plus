@@ -1,0 +1,38 @@
+#!/bin/sh
+# 5 min antes de cada fechamento (horarios.conf): avisa os jogadores, fecha o mundo e entra em economia de energia.
+# Se existir o arquivo SUSPENDER nesta pasta, suspende a maquina em RAM e agenda o despertar
+# para 3 minutos antes da proxima abertura (o Wake-on-LAN tambem acorda a maquina antes disso).
+DIR="$(cd "$(dirname "$0")" && pwd)"
+# Disparo do timer (--agendado) so fecha se houver fechamento nos proximos 15 min: recriar os timers
+# pode disparar um evento que ja passou, e sem esta checagem o mundo fecharia com gente jogando.
+if [ "${1:-}" = "--agendado" ] && ! python3 "$DIR/horario.py" fecha-em-breve 15; then
+  logger -t survival-energia "fechamento agendado ignorado: nenhum fechamento nos proximos 15 min"
+  exit 0
+fi
+say() { runuser -u nilvs -- screen -S survival -p 0 -X stuff "say $1^M" 2>/dev/null || true; }
+
+VOLTA="$(python3 "$DIR/horario.py" proxima-abertura)"
+VOLTA_TS="${VOLTA%% *}"
+VOLTA_TXT="${VOLTA#* }"
+
+if runuser -u nilvs -- screen -list | grep -q '\.survival[[:space:]]'; then
+  say "O servidor fecha em 5 minutos e volta ${VOLTA_TXT}."
+  sleep 240
+  say "O servidor fecha em 1 minuto. Salvando o mundo..."
+  sleep 60
+  systemctl stop survival-minecraft.service
+fi
+
+"$DIR/cpu.sh" powersave
+logger -t survival-energia "mundo fechado, CPU em powersave; volta ${VOLTA_TXT}"
+
+if [ -f "$DIR/SUSPENDER" ] && [ -n "$VOLTA_TS" ]; then
+  WAKE=$((VOLTA_TS - 180))
+  # So suspende se a proxima abertura estiver a mais de 10 minutos.
+  if [ "$WAKE" -gt "$(($(date +%s) + 600))" ]; then
+    /usr/sbin/ethtool -s enp8s0 wol g 2>/dev/null || true
+    rtcwake -m no -t "$WAKE"
+    logger -t survival-energia "suspendendo; despertar agendado para $(date -d @"$WAKE")"
+    systemctl suspend
+  fi
+fi

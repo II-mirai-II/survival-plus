@@ -990,6 +990,12 @@
       "sha1": "d4c7b10ec81141aed59065db3b4e5125897c1948",
       "size": 2136,
       "overwrite": false
+    },
+    {
+      "path": "servers.dat",
+      "sha1": "79941c5781fd21fb02376cb640167f9d321db667",
+      "size": 78,
+      "overwrite": false
     }
   ]
 }

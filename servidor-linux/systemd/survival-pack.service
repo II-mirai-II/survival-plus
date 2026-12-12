@@ -1,0 +1,11 @@
+[Unit]
+Description=Survival Plus - confere o pack no GitHub e atualiza o servidor
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=nilvs
+Group=nilvs
+ExecStart=/home/nilvs/survival/scripts/atualizar-pack.sh
+TimeoutStartSec=30min

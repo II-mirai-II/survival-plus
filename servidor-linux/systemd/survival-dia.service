@@ -1,0 +1,6 @@
+[Unit]
+Description=Survival Plus - energia normal e mundo aberto (horarios.conf)
+
+[Service]
+Type=oneshot
+ExecStart=/home/nilvs/survival/energia/dia.sh --agendado

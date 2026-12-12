@@ -1,0 +1,6 @@
+[Unit]
+Description=Survival Plus - economia de energia quando o Minecraft esta fora do ar
+
+[Service]
+Type=oneshot
+ExecStart=/home/nilvs/survival/energia/vigia.sh

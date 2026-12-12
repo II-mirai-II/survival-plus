@@ -1,0 +1,10 @@
+[Unit]
+Description=Survival Plus - verifica o Minecraft a cada 30 s
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=30s
+AccuracySec=5s
+
+[Install]
+WantedBy=timers.target

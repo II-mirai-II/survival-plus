@@ -1,0 +1,113 @@
+SURVIVAL PLUS - SERVIDOR (pasta ~/survival)
+===========================================
+
+Pastas
+  servidor/   Minecraft 1.21.1 + NeoForge (mods, config, world, server.properties)
+              servidor/.pack/ = copia do repositorio do pack (GitHub II-mirai-II/survival-plus)
+  sessao/     Servidor de sessao do Mirai Launcher (skins, capas e login). Dados em sessao/dados (FACA BACKUP:
+              a chave de la identifica o servidor para os launchers)
+  energia/    Horarios, suspensao e economia de CPU
+  scripts/    iniciar.sh, parar.sh, console.sh, atualizar-pack.sh, status.py
+  node/       Node.js usado pela sessao e pela sincronizacao do pack
+
+Enderecos para os amigos (o launcher ja vem com tudo isso embutido)
+  Launcher (Sessao):  100.96.77.4:25585   (sem senha: so entra quem tem o convite do Tailscale)
+  Jogo:               100.96.77.4
+  Na rede de casa tambem funciona: 192.168.18.189
+
+Console do Minecraft (pelo PowerShell do Windows, na rede de casa)
+  ssh nilvs@192.168.18.189
+  ~/survival/scripts/console.sh      entra no console (screen "survival")
+  Ctrl+A e depois D                  sai do console SEM desligar o servidor
+  (nao use Ctrl+C dentro do console: isso derruba o servidor)
+
+Ligar / desligar / reiniciar / ver
+  sudo systemctl start survival-minecraft     liga (tambem liga sozinho no boot)
+  sudo systemctl stop survival-minecraft      desliga salvando o mundo
+  sudo systemctl restart survival-minecraft   reinicia
+  "stop" digitado no console                  reinicia sozinho em 10 s
+  python3 ~/survival/scripts/status.py        versao e jogadores online
+  journalctl -u survival-minecraft            historico do servico
+
+Modpack: atualiza SOZINHO pelo GitHub
+  Fluxo: no PC, edite o pack (pasta mirai-pack), rode "node tools/build.mjs", aumente a versao, commit e push.
+  - Os jogadores: o launcher baixa a versao nova ao clicar em Jogar.
+  - O servidor: o survival-pack.timer confere o GitHub a cada 10 min. Versao nova -> baixa os mods,
+    avisa no chat, espera 5 min (se tiver gente online) e reinicia. Antes de cada abertura o
+    scripts/iniciar.sh tambem sincroniza. Se o NeoForge mudar de versao, ele instala sozinho.
+  - Forcar agora:            ~/survival/scripts/atualizar-pack.sh --agora
+  - Historico:               journalctl -t survival-pack
+  - Uma versao que falhou nao reinicia o servidor de novo; depois de corrigir:
+                             rm ~/survival/servidor/.pack-falhou
+  - So mods/ e os configs novos sao trocados. O mundo e o server.properties nunca sao mexidos.
+  O Better Compatibility Checker (lista de servidores) acompanha a versao sozinho.
+
+Memoria: 10 GB em servidor/user_jvm_args.txt (-Xms10G / -Xmx10G). A maquina tem 15,5 GB; nao passe de 10-11 GB.
+
+Energia e horarios (automatico, arquivo energia/horarios.conf)
+  Online:  seg-qui 16:00-00:00 | sex 16:00-02:30 | sab 14:00-02:30 | dom 14:00-00:00
+  5 min antes de fechar: avisa no chat; fecha o mundo salvando e SUSPENDE a maquina (~2-5 W)
+  3 min antes de abrir: a placa-mae acorda sozinha (RTC); o mundo reabre e a CPU volta ao normal
+  Mudar horarios: edite ~/survival/energia/horarios.conf e rode
+                  sudo ~/survival/energia/aplicar-horarios.sh   (mostra a agenda)
+  Ver a agenda:   python3 ~/survival/energia/horario.py agenda
+  Minecraft parado a qualquer hora -> CPU em economia (powersave) em ~1 min; voltou -> CPU normal.
+  Desligar a suspensao: rm ~/survival/energia/SUSPENDER (fica so fechar o mundo + economia)
+  Ligar de novo:        touch ~/survival/energia/SUSPENDER
+  Historico: journalctl -t survival-energia
+
+Acordar o servidor fora do horario (Wake-on-LAN, de um PC na rede de casa)
+  MAC da placa: 9C:6B:00:B9:C5:81   (enp8s0, Wake-on: g, armado no boot e antes de cada suspensao)
+  PowerShell:
+    $mac = [byte[]](0x9C,0x6B,0x00,0xB9,0xC5,0x81)
+    $pkt = [byte[]](,0xFF * 6) + ($mac * 16)
+    $udp = New-Object System.Net.Sockets.UdpClient
+    $udp.EnableBroadcast = $true
+    $udp.Send($pkt, $pkt.Length, '192.168.18.255', 9) | Out-Null
+  Ao acordar, o mundo reabre sozinho. Para voltar a dormir ate a proxima abertura:
+    sudo systemctl start survival-noite   (avisa os jogadores e espera 5 min)
+  Na BIOS (se um dia o WoL parar ou a maquina ficar desligada apos falta de luz):
+    ErP/EuP = Disabled, Wake on LAN / Power On by PCI-E = Enabled,
+    Restore on AC Power Loss = Power On (liga sozinha quando a energia volta).
+
+Internet: Tailscale (rede privada; atravessa o CGNAT)
+  Maquina no Tailscale: survival-plus, IP 100.96.77.4 (fixo; conta nilvsspam@; chave sem expiracao;
+  o Tailscale se atualiza sozinho)
+  Cada amigo instala o Tailscale (tailscale.com/download), cria conta propria e aceita o convite de
+  compartilhamento (painel login.tailscale.com > Machines > survival-plus > Share).
+  O Tailscale precisa estar ligado no PC do amigo enquanto ele joga.
+  tailscale status          quem esta conectado
+  tailscale ping <ip>       conexao direta ou por relay (DERP)
+  tailscale netcheck        diagnostico da rede
+  Portas 25565 (jogo) e 25585 (sessao): so pelo Tailscale e pela rede de casa. SSH: so pela rede de casa.
+  sudo ufw status           regras do firewall
+
+Senha da sessao: DESLIGADA (o Tailscale ja barra quem nao recebeu convite)
+  A senha antiga continua em sessao/sessao.env (SESSION_PASSWORD).
+  Religar: sudo systemctl edit --full survival-sessao
+           acrescente  --password ${SESSION_PASSWORD}  no fim da linha ExecStart
+           sudo systemctl restart survival-sessao
+
+Discord (bot Simple Discord Link, roda dentro do servidor Minecraft)
+  Chat do jogo + eventos no canal #world, via webhook, com o nome "World Bot".
+  Config: servidor/config/simple-discord-link/simple-discord-link.toml (token e webhooks criptografados
+          com a chave em servidor/sdlinkstorage/: NAO apague essa pasta nem compartilhe os dois)
+  Avatar das mensagens dos jogadores = cabeca da skin, publicada pelo Tailscale Funnel:
+    https://survival-plus.tailccd7e2.ts.net/cabecas/<uuid ou nick>    (sudo tailscale funnel status)
+  Enquanto o servidor dorme, o bot fica offline (volta junto com o mundo).
+  Aviso no log "Bot appears to be in multiple discord servers": o bot esta em mais de um servidor do
+  Discord. Funciona assim mesmo; para sumir o aviso, remova o bot do servidor que nao usa.
+
+Lista de servidores (nome, icone, MOTD)
+  Icone: servidor/server-icon.png (PNG 64x64)
+  MOTD:  linha motd= em servidor/server.properties (cores com §, 2 linhas separadas por \n)
+
+Regras do mundo
+  Dificuldade: hard (server.properties: difficulty=)
+  Dormir: basta metade dos jogadores na cama (gamerule playersSleepingPercentage 50, gravado no mundo)
+  Terreno pre-gerado com o Chunky (raio de 2000 blocos em volta do spawn): menos lag ao explorar.
+    Mais terreno: no console  chunky radius 4000  e  chunky start  (chunky pause / chunky continue)
+
+Sistema
+  Ubuntu Server 24.04 LTS. Atualizar: sudo apt update && sudo apt full-upgrade (reinicie se pedir)
+  Rede: BBR + fila fq e vm.swappiness=10 em /etc/sysctl.d/90-survival.conf

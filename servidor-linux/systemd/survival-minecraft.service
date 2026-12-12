@@ -1,0 +1,18 @@
+[Unit]
+Description=Survival Plus - servidor Minecraft NeoForge (console: ~/survival/scripts/console.sh)
+After=network-online.target survival-sessao.service
+Wants=network-online.target survival-sessao.service
+
+[Service]
+Type=forking
+User=nilvs
+Group=nilvs
+WorkingDirectory=/home/nilvs/survival/servidor
+ExecStartPre=+/home/nilvs/survival/energia/cpu.sh schedutil
+ExecStart=/usr/bin/screen -dmS survival /home/nilvs/survival/scripts/iniciar.sh
+ExecStop=/home/nilvs/survival/scripts/parar.sh
+ExecStopPost=+/home/nilvs/survival/energia/cpu.sh powersave
+TimeoutStopSec=180
+
+[Install]
+WantedBy=multi-user.target

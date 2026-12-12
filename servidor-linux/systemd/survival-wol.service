@@ -1,0 +1,11 @@
+[Unit]
+Description=Survival Plus - habilita Wake-on-LAN na placa de rede
+After=network.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/sbin/ethtool -s enp8s0 wol g
+
+[Install]
+WantedBy=multi-user.target

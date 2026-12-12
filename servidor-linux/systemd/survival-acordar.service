@@ -1,0 +1,10 @@
+[Unit]
+Description=Survival Plus - reabre o mundo ao acordar da suspensao (horario ou Wake-on-LAN)
+After=suspend.target
+
+[Service]
+Type=oneshot
+ExecStart=/home/nilvs/survival/energia/dia.sh
+
+[Install]
+WantedBy=suspend.target
