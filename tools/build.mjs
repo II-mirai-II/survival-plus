@@ -455,6 +455,40 @@ async function checkDependencies(mods, manualJars, side) {
 
 /* ------------------------------------------------------------------ Saídas */
 
+const GRAPHICS_TIERS = ['forte', 'medio', 'fraco', 'muito-fraco']
+
+/**
+ * Bloco "client" do mirai-pack.json (lido pelo launcher): troca os slugs de pack.config.json pelo caminho
+ * do arquivo no pack. Assim, quando um shader ou texture pack muda de versão (e de nome de arquivo),
+ * o manifesto acompanha sozinho.
+ */
+function clientDefaults(mods) {
+  const fileOf = (slug, type) => {
+    const m = mods.find((x) => x.slug === slug)
+    if (!m) errors.push(`client: "${slug}" não está na lista do pack.`)
+    else if (m.type !== type) errors.push(`client: "${slug}" é ${m.type}, esperado ${type}.`)
+    return m?.path
+  }
+  const client = { resourcePacks: (cfg.client.resourcePacks ?? []).map((s) => fileOf(s, 'resourcepack')).filter(Boolean) }
+  if (cfg.client.graphics) {
+    client.graphics = {}
+    for (const tier of GRAPHICS_TIERS) {
+      const t = cfg.client.graphics[tier]
+      if (!t) {
+        errors.push(`client.graphics: falta a faixa "${tier}".`)
+        continue
+      }
+      client.graphics[tier] = {
+        shader: fileOf(t.shader, 'shader'),
+        profile: t.profile,
+        ...(t.enabled === false ? { enabled: false } : {}),
+        ...(t.renderDistance ? { renderDistance: t.renderDistance } : {})
+      }
+    }
+  }
+  return client
+}
+
 function writeOutputs(mods, locals, manualList) {
   writeFileSync(lockPath, JSON.stringify({ minecraft: cfg.minecraft, neoforge: cfg.neoforge, mods }, null, 2) + '\n')
 
@@ -467,7 +501,9 @@ function writeOutputs(mods, locals, manualList) {
       ...mods.filter((m) => onSide(m.side, side)).map((m) => ({ path: m.path, sha1: m.sha1, size: m.size, url: m.url })),
       ...locals.filter((f) => onSide(f.side, side)).map((f) => ({ path: f.path, sha1: f.sha1, size: f.size, ...(NO_OVERWRITE(f.path) ? { overwrite: false } : {}) }))
     ].sort((a, b) => a.path.localeCompare(b.path))
-    return { formatVersion: 1, name: cfg.name, version: cfg.version, minecraft: cfg.minecraft, neoforge: cfg.neoforge, files }
+    const out = { formatVersion: 1, name: cfg.name, version: cfg.version, minecraft: cfg.minecraft, neoforge: cfg.neoforge, files }
+    if (side === 'cliente' && cfg.client) out.client = clientDefaults(mods)
+    return out
   }
   const manifest = manifestFor('cliente')
   const serverManifest = manifestFor('servidor')

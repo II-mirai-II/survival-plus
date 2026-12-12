@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "name": "Survival Plus",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
@@ -13,7 +13,7 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha1": "39a4aab42341cd1c8e94904263abcdb997a577b4",
+      "sha1": "3e685a9b719b9cdc009ce2c77c831d6309013980",
       "size": 393
     },
     {
@@ -986,10 +986,110 @@
       "overwrite": false
     },
     {
+      "path": "resourcepacks/Cataclysm Reimagined v1.3.5 for NeoForge.zip",
+      "sha1": "c7a6be4839445c1a494a9aa961bb3c512ab35c4b",
+      "size": 161820,
+      "url": "https://cdn.modrinth.com/data/jLzGG7fO/versions/8HKNWDJd/Cataclysm%20Reimagined%20v1.3.5%20for%20NeoForge.zip"
+    },
+    {
+      "path": "resourcepacks/Fancy Crops v1.3.zip",
+      "sha1": "788e5169eb064b696b2e20d4c5d998cceb387a2e",
+      "size": 92779,
+      "url": "https://cdn.modrinth.com/data/UGEVQ6t9/versions/ZJEBZjg6/Fancy%20Crops%20v1.3.zip"
+    },
+    {
+      "path": "resourcepacks/Gentler Weather Sounds 2.3.0.zip",
+      "sha1": "33245e4e5b9c81651310a34453d63f92ad479c7d",
+      "size": 2626782,
+      "url": "https://cdn.modrinth.com/data/GB2EXKpD/versions/VmBTRwCD/Gentler%20Weather%20Sounds%202.3.0.zip"
+    },
+    {
+      "path": "resourcepacks/Icon Xaero's 1.23.zip",
+      "sha1": "c56bc6790dc4dd560213afe62d735ca5869090c5",
+      "size": 20280426,
+      "url": "https://cdn.modrinth.com/data/LWGq2eg6/versions/y70XcN85/Icon%20Xaero%27s%201.23.zip"
+    },
+    {
+      "path": "resourcepacks/Low Shield.zip",
+      "sha1": "33361c7a9e514b4dafade25b06051035b39b0196",
+      "size": 3922,
+      "url": "https://cdn.modrinth.com/data/CZrLuVQo/versions/AV6Mwfm5/Low%20Shield.zip"
+    },
+    {
+      "path": "resourcepacks/LowOnFire v26.2§8.zip",
+      "sha1": "96932a034fff4cd0cad08ba12db730450c4772da",
+      "size": 42760,
+      "url": "https://cdn.modrinth.com/data/RRxvWKNC/versions/yQdcUfnr/LowOnFire%20v26.2%C2%A78.zip"
+    },
+    {
+      "path": "resourcepacks/Simple Grass Flowers v2.0.0.zip",
+      "sha1": "afb56cfc90e663526352f7bd75a3c733178fca45",
+      "size": 208597,
+      "url": "https://cdn.modrinth.com/data/ti9KkMHm/versions/Cd4Xa7Sr/Simple%20Grass%20Flowers%20v2.0.0.zip"
+    },
+    {
+      "path": "resourcepacks/SodiumTranslations.zip",
+      "sha1": "9c59913687216c2235cf6cd58e102cbb5a357d38",
+      "size": 291953,
+      "url": "https://cdn.modrinth.com/data/yfDziwn1/versions/12lpQkRG/SodiumTranslations.zip"
+    },
+    {
+      "path": "resourcepacks/waystones_update_7.zip",
+      "sha1": "fd21263fae8605aa3ec1364f08f2a91d826ba64c",
+      "size": 351206,
+      "url": "https://cdn.modrinth.com/data/BcyGAwlg/versions/p9SyNNXU/waystones_update_7.zip"
+    },
+    {
       "path": "servers.dat",
       "sha1": "79941c5781fd21fb02376cb640167f9d321db667",
       "size": 78,
       "overwrite": false
+    },
+    {
+      "path": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
+      "sha1": "7fc947d1e7032616e39d6adf8a7c5e6fc171b807",
+      "size": 567666,
+      "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip"
+    },
+    {
+      "path": "shaderpacks/MakeUp-UltraFast-9.6b.zip",
+      "sha1": "a9c8a6e6282baa102002a59a848430346ea81996",
+      "size": 406863,
+      "url": "https://cdn.modrinth.com/data/izsIPI7a/versions/lmC9ppNR/MakeUp-UltraFast-9.6b.zip"
     }
-  ]
+  ],
+  "client": {
+    "resourcePacks": [
+      "resourcepacks/SodiumTranslations.zip",
+      "resourcepacks/LowOnFire v26.2§8.zip",
+      "resourcepacks/Low Shield.zip",
+      "resourcepacks/Fancy Crops v1.3.zip",
+      "resourcepacks/Simple Grass Flowers v2.0.0.zip",
+      "resourcepacks/waystones_update_7.zip",
+      "resourcepacks/Icon Xaero's 1.23.zip",
+      "resourcepacks/Cataclysm Reimagined v1.3.5 for NeoForge.zip",
+      "resourcepacks/Gentler Weather Sounds 2.3.0.zip"
+    ],
+    "graphics": {
+      "forte": {
+        "shader": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
+        "profile": "MEDIUM"
+      },
+      "medio": {
+        "shader": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
+        "profile": "LOW"
+      },
+      "fraco": {
+        "shader": "shaderpacks/MakeUp-UltraFast-9.6b.zip",
+        "profile": "shadowless_low",
+        "renderDistance": 10
+      },
+      "muito-fraco": {
+        "shader": "shaderpacks/MakeUp-UltraFast-9.6b.zip",
+        "profile": "shadowless_low",
+        "enabled": false,
+        "renderDistance": 8
+      }
+    }
+  }
 }

@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "name": "Survival Plus",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
@@ -13,7 +13,7 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha1": "39a4aab42341cd1c8e94904263abcdb997a577b4",
+      "sha1": "3e685a9b719b9cdc009ce2c77c831d6309013980",
       "size": 393
     },
     {
@@ -122,6 +122,12 @@
       "sha1": "646dace27624ac08ad8d229fe15f6601a8b7fbb2",
       "size": 584731,
       "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar"
+    },
+    {
+      "path": "mods/armor-stand-arms-v2.7.1+1.21-1.21.8.jar",
+      "sha1": "77a2a963b89178ba10e08843d3e26c1db631ce5e",
+      "size": 97048,
+      "url": "https://cdn.modrinth.com/data/GWFnD2zx/versions/UanLrler/armor-stand-arms-v2.7.1%2B1.21-1.21.8.jar"
     },
     {
       "path": "mods/attributefix-neoforge-1.21.1-21.1.3.jar",
@@ -394,6 +400,18 @@
       "url": "https://cdn.modrinth.com/data/yv9f5EAG/versions/OtU8hJkr/hapi-neoforge-1.21.1-1.2.1.jar"
     },
     {
+      "path": "mods/HopoBetterRuinedPortals-[1.21.1-1.21.3]-1.4.4b.jar",
+      "sha1": "52875dc5fd560c99721565bfced9c47dbff9acfa",
+      "size": 460577,
+      "url": "https://cdn.modrinth.com/data/hIpLSyga/versions/JosVVZQn/HopoBetterRuinedPortals-%5B1.21.1-1.21.3%5D-1.4.4b.jar"
+    },
+    {
+      "path": "mods/HopoBetterUnderwaterRuins-[1.21.1-1.21.3]-1.2.1b.jar",
+      "sha1": "1e033af9a73d11f68af304d1a46821c0118a70ca",
+      "size": 686447,
+      "url": "https://cdn.modrinth.com/data/BuWCQzqf/versions/cCUmdH6y/HopoBetterUnderwaterRuins-%5B1.21.1-1.21.3%5D-1.2.1b.jar"
+    },
+    {
       "path": "mods/horseman-neoforge-1.21.1-1.5.15.jar",
       "sha1": "0555c81a7c648a6352c54a7628db58e1f712b536",
       "size": 455534,
@@ -541,6 +559,12 @@
       "sha1": "ee401552a031798993fffb7c9761742bdf6789e8",
       "size": 73237,
       "url": "https://cdn.modrinth.com/data/9ON3zv6e/versions/1OrkaiPD/logbegone-neoforge-1.21.1-1.0.3.jar"
+    },
+    {
+      "path": "mods/lukis-crazy-chambers-1.0.3.jar",
+      "sha1": "146a4cda28a46ad4ed09083e4e37da9473a1f7af",
+      "size": 2185425,
+      "url": "https://cdn.modrinth.com/data/JeZoobNU/versions/CPFsfPNM/lukis-crazy-chambers-1.0.3.jar"
     },
     {
       "path": "mods/mezz_config-1.21.1-neoforge-0.7.3-standalone.jar",
@@ -798,6 +822,12 @@
       "sha1": "db15156eec4320c2997c4dd4948119472de01224",
       "size": 451757,
       "url": "https://cdn.modrinth.com/data/lWDHr9jE/versions/n4iyW7aB/tectonic-3.0.28-neoforge-21.1.jar"
+    },
+    {
+      "path": "mods/tidal-towns-2.0.jar",
+      "sha1": "f48816fb1b0759350b60e96cd595512fe2b24baf",
+      "size": 586133,
+      "url": "https://cdn.modrinth.com/data/EEIwvQVo/versions/ahvrY85Y/tidal-towns-2.0.jar"
     },
     {
       "path": "mods/toms_storage-1.21-2.4.2.jar",

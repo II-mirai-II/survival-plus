@@ -1,6 +1,6 @@
-# Survival Plus 1.0.1
+# Survival Plus 1.1.0
 
-Minecraft 1.21.1 · NeoForge 21.1.268 · 188 projetos (148 escolhidos + 40 dependências)
+Minecraft 1.21.1 · NeoForge 21.1.268 · 204 projetos (164 escolhidos + 40 dependências)
 
 > Gerado por `node tools/build.mjs`. Não edite à mão.
 
@@ -8,10 +8,10 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · 188 projetos (148 escolhidos + 40 depen
 
 | Manifesto | Quem usa | Mods | Download |
 |---|---|---|---|
-| `mirai-pack.json` | Jogadores (launcher) | 143 | 341 MB |
-| `mirai-server.json` | Servidor dedicado (`node tools/server-pack.mjs`) | 146 | 346 MB |
+| `mirai-pack.json` | Jogadores (launcher) | 143 | 364 MB |
+| `mirai-server.json` | Servidor dedicado (`node tools/server-pack.mjs`) | 151 | 350 MB |
 
-Lado: **ambos** (101) vai nos dois; **cliente** (42) só nos jogadores (visual, interface, som); **servidor** (45) só no servidor (geração de mundo, IA, otimização do servidor). Os mods de servidor não precisam estar no jogador: não registram blocos nem itens e seus canais de rede são opcionais.
+Lado: **ambos** (101) vai nos dois; **cliente** (53) só nos jogadores (visual, interface, som); **servidor** (50) só no servidor (geração de mundo, IA, otimização do servidor). Os mods de servidor não precisam estar no jogador: não registram blocos nem itens e seus canais de rede são opcionais.
 
 ## Performance (33)
 
@@ -75,10 +75,11 @@ Lado: **ambos** (101) vai nos dois; **cliente** (42) só nos jogadores (visual, 
 | [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap) | neoforge-1.21.1-26.6.0 | ambos | 266,1 mi |
 | [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map) | neoforge-1.21.1-1.47.0 | ambos | 233,7 mi |
 
-## Qualidade de vida (25)
+## Qualidade de vida (26)
 
 | Projeto | Versão | Lado | Downloads CF |
 |---|---|---|---|
+| [Armor Stand Arms](https://modrinth.com/mod/armor-stand-arms) | v2.7.1+1.21-1.21.8+mod | servidor | 3,3 mi |
 | [Better Climbing](https://modrinth.com/mod/better-climbing) | 4-neoforge | cliente | 12,7 mi |
 | [Bridging Mod](https://modrinth.com/mod/bridging-mod) | 2.6.2+1.21.1.neoforge | cliente | 33,4 mi |
 | [Carry On](https://modrinth.com/mod/carry-on) | 2.2.6 | ambos | 229,6 mi |
@@ -162,13 +163,17 @@ Lado: **ambos** (101) vai nos dois; **cliente** (42) só nos jogadores (visual, 
 | [RevampedWolf](https://modrinth.com/mod/revampedwolf) | 1.21.1-13.1.0 | ambos | 27,2 mi |
 | [Variants&Ventures](https://modrinth.com/mod/variants-and-ventures) | neoforge-1.0.30+mc1.21.1 | ambos | 20,2 mi |
 
-## Mundo (16)
+## Mundo (20)
 
 | Projeto | Versão | Lado | Downloads CF |
 |---|---|---|---|
+| [Hopo Better Ruined Portals](https://modrinth.com/mod/hopo-better-ruined-portals) | 1.4.4b | servidor | 16,2 mi |
+| [Hopo Better Underwater Ruins](https://modrinth.com/mod/hopo-better-underwater-ruins) | 1.2.1b | servidor | 12,1 mi |
+| [Luki's Crazy Chambers](https://modrinth.com/mod/lukis-crazy-chambers) | 1.0.3+mod | servidor | 4,7 mi |
 | [MES - Moog's End Structures](https://modrinth.com/mod/mes-moogs-end-structures) | 2.2.1 | servidor | 63,5 mi |
 | [MNS - Moog's Nether Structures](https://modrinth.com/mod/mns-moogs-nether-structures) | 3.2.1 | servidor | 39,7 mi |
 | [Tectonic](https://modrinth.com/mod/tectonic) | 3.0.28-neoforge-21.1 | servidor | 36,6 mi |
+| [Tidal Towns](https://modrinth.com/mod/tidal-towns) | 2.0+mod | servidor | 16,5 mi |
 | [Towns and Towers](https://modrinth.com/mod/towns-and-towers) | 1.13.11 | servidor | 109,2 mi |
 | [Villages&Pillages](https://modrinth.com/mod/villages-and-pillages) | neoforge-2.0.0+mc1.21.1 | servidor | 35,2 mi |
 | [YUNG's Better Desert Temples](https://modrinth.com/mod/yungs-better-desert-temples) | 1.21.1-NeoForge-4.1.5 | servidor | 71,4 mi |
@@ -197,6 +202,27 @@ Lado: **ambos** (101) vai nos dois; **cliente** (42) só nos jogadores (visual, 
 | [Sound Physics Remastered](https://modrinth.com/mod/sound-physics-remastered) | neoforge-1.21.1-1.5.5 | cliente | 160,5 mi |
 | [Subtle Effects](https://modrinth.com/mod/subtle-effects) | 1.15.3 | cliente | 25,9 mi |
 | [Wavey Capes](https://modrinth.com/mod/wavey-capes) | 1.11.3 | cliente | ? |
+
+## Texture packs (9)
+
+| Projeto | Versão | Lado | Downloads CF |
+|---|---|---|---|
+| [L_Ender 's Cataclysm Reimagined](https://modrinth.com/resourcepack/cataclysm-reimagined) | v1.3.5 | cliente | 2,3 mi |
+| [(Bee's) Fancy Crops](https://modrinth.com/resourcepack/fancy-crops) | 1.3 | cliente | 19,0 mi |
+| [Fresh Waystones Texture](https://modrinth.com/resourcepack/fresh-waystones-texture) | 3.4 | cliente | 30,6 mi |
+| [Gentler Weather Sounds](https://modrinth.com/resourcepack/gentler-weather-sounds) | 2.3.0 | cliente | 952 mil |
+| [Icon Xaero's](https://modrinth.com/resourcepack/icon-xaeros) | 1.23 | cliente | 24,0 mi |
+| [Low On Fire](https://modrinth.com/resourcepack/low-on-fire) | 26.3 | cliente | 20,5 mi |
+| [Low Shield](https://modrinth.com/resourcepack/low-shield-pack) | 3.0.0 | cliente | ? |
+| [Simple Grass Flowers](https://modrinth.com/resourcepack/simple-grass-flowers) | 2.0.0 | cliente | 5,9 mi |
+| [Translations for Sodium](https://modrinth.com/resourcepack/translations-for-sodium) | v9.4.0 | cliente | 9,0 mi |
+
+## Shaders (2)
+
+| Projeto | Versão | Lado | Downloads CF |
+|---|---|---|---|
+| [Complementary Shaders - Reimagined](https://modrinth.com/shader/complementary-reimagined) | r5.10.1 | cliente | 189,3 mi |
+| [MakeUp - Ultra Fast](https://modrinth.com/shader/makeup-ultra-fast-shaders) | 9.6b | cliente | ? |
 
 ## Decoração (2)
 

@@ -1,6 +1,6 @@
 {
   "name": "Survival Plus",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "minCurseForgeDownloads": 1000000,
@@ -86,7 +86,8 @@
       "universal-bone-meal",
       "horseman",
       "better-climbing",
-      "crops-love-rain"
+      "crops-love-rain",
+      "armor-stand-arms"
     ],
     "armazenamento": [
       "toms-storage",
@@ -146,7 +147,11 @@
       "yungs-bridges",
       "mns-moogs-nether-structures",
       "mes-moogs-end-structures",
-      "villages-and-pillages"
+      "villages-and-pillages",
+      "lukis-crazy-chambers",
+      "hopo-better-underwater-ruins",
+      "hopo-better-ruined-portals",
+      "tidal-towns"
     ],
     "visual e som": [
       "sodium-dynamic-lights",
@@ -159,6 +164,21 @@
       "wavey-capes",
       "beautiful-potions-mod-edition",
       "beautiful-enchanted-books-mod-edition"
+    ],
+    "texture packs": [
+      "translations-for-sodium",
+      "low-on-fire",
+      "low-shield-pack",
+      "fancy-crops",
+      "simple-grass-flowers",
+      "fresh-waystones-texture",
+      "icon-xaeros",
+      "cataclysm-reimagined",
+      "gentler-weather-sounds"
+    ],
+    "shaders": [
+      "complementary-reimagined",
+      "makeup-ultra-fast-shaders"
     ],
     "decoração": [
       "handcrafted",
@@ -174,6 +194,41 @@
       "globalpacks",
       "too-fast"
     ]
+  },
+  "clientNotes": "Só para o launcher (vai no mirai-pack.json). resourcePacks: texture packs ligados por padrão, na ordem (o último fica por cima); o launcher liga cada um uma vez só e respeita quem desligar. graphics: o que cada faixa de PC usa (o launcher detecta a placa de vídeo, a RAM e o processador). shader = slug do shader no pack, profile = perfil do próprio shader (shaders.properties), enabled:false = shader escolhido mas desligado, renderDistance = só na primeira instalação.",
+  "client": {
+    "resourcePacks": [
+      "translations-for-sodium",
+      "low-on-fire",
+      "low-shield-pack",
+      "fancy-crops",
+      "simple-grass-flowers",
+      "fresh-waystones-texture",
+      "icon-xaeros",
+      "cataclysm-reimagined",
+      "gentler-weather-sounds"
+    ],
+    "graphics": {
+      "forte": {
+        "shader": "complementary-reimagined",
+        "profile": "MEDIUM"
+      },
+      "medio": {
+        "shader": "complementary-reimagined",
+        "profile": "LOW"
+      },
+      "fraco": {
+        "shader": "makeup-ultra-fast-shaders",
+        "profile": "shadowless_low",
+        "renderDistance": 10
+      },
+      "muito-fraco": {
+        "shader": "makeup-ultra-fast-shaders",
+        "profile": "shadowless_low",
+        "enabled": false,
+        "renderDistance": 8
+      }
+    }
   },
   "curseforgeSlugs": {
     "l_enders-cataclysm": "lendercataclysm",

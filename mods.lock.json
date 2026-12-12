@@ -180,6 +180,29 @@
       "side": "ambos"
     },
     {
+      "slug": "armor-stand-arms",
+      "title": "Armor Stand Arms",
+      "projectId": "GWFnD2zx",
+      "type": "mod",
+      "category": "qualidade de vida",
+      "explicit": true,
+      "versionId": "UanLrler",
+      "versionNumber": "v2.7.1+1.21-1.21.8+mod",
+      "versionType": "release",
+      "published": "2026-10-14",
+      "path": "mods/armor-stand-arms-v2.7.1+1.21-1.21.8.jar",
+      "url": "https://cdn.modrinth.com/data/GWFnD2zx/versions/UanLrler/armor-stand-arms-v2.7.1%2B1.21-1.21.8.jar",
+      "sha1": "77a2a963b89178ba10e08843d3e26c1db631ce5e",
+      "size": 97048,
+      "requiredBy": [],
+      "side": "servidor",
+      "curseforge": {
+        "slug": "armor-stand-arms",
+        "title": "Armor Stand Arms (RPG Theme)",
+        "downloads": 3324455
+      }
+    },
+    {
       "slug": "attributefix",
       "title": "AttributeFix",
       "projectId": "lOOpEntO",
@@ -473,6 +496,29 @@
       }
     },
     {
+      "slug": "cataclysm-reimagined",
+      "title": "L_Ender 's Cataclysm Reimagined",
+      "projectId": "jLzGG7fO",
+      "type": "resourcepack",
+      "category": "texture packs",
+      "explicit": true,
+      "versionId": "8HKNWDJd",
+      "versionNumber": "v1.3.5",
+      "versionType": "release",
+      "published": "2026-02-10",
+      "path": "resourcepacks/Cataclysm Reimagined v1.3.5 for NeoForge.zip",
+      "url": "https://cdn.modrinth.com/data/jLzGG7fO/versions/8HKNWDJd/Cataclysm%20Reimagined%20v1.3.5%20for%20NeoForge.zip",
+      "sha1": "c7a6be4839445c1a494a9aa961bb3c512ab35c4b",
+      "size": 161820,
+      "requiredBy": [],
+      "side": "cliente",
+      "curseforge": {
+        "slug": "cataclysm-reimagined",
+        "title": "L_Ender 's Cataclysm Reimagined",
+        "downloads": 2336053
+      }
+    },
+    {
       "slug": "cerulean-advancements",
       "title": "Cerulean",
       "projectId": "dv57xmf9",
@@ -695,6 +741,29 @@
         "ad-astra"
       ],
       "side": "ambos"
+    },
+    {
+      "slug": "complementary-reimagined",
+      "title": "Complementary Shaders - Reimagined",
+      "projectId": "HVnmMxH1",
+      "type": "shader",
+      "category": "shaders",
+      "explicit": true,
+      "versionId": "fokAwHpM",
+      "versionNumber": "r5.10.1",
+      "versionType": "release",
+      "published": "2026-12-03",
+      "path": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
+      "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
+      "sha1": "7fc947d1e7032616e39d6adf8a7c5e6fc171b807",
+      "size": 567666,
+      "requiredBy": [],
+      "side": "cliente",
+      "curseforge": {
+        "slug": "complementary-reimagined",
+        "title": "Complementary Shaders - Reimagined",
+        "downloads": 189321551
+      }
     },
     {
       "slug": "configurable",
@@ -1282,6 +1351,29 @@
       }
     },
     {
+      "slug": "fancy-crops",
+      "title": "(Bee's) Fancy Crops",
+      "projectId": "UGEVQ6t9",
+      "type": "resourcepack",
+      "category": "texture packs",
+      "explicit": true,
+      "versionId": "ZJEBZjg6",
+      "versionNumber": "1.3",
+      "versionType": "release",
+      "published": "2025-10-11",
+      "path": "resourcepacks/Fancy Crops v1.3.zip",
+      "url": "https://cdn.modrinth.com/data/UGEVQ6t9/versions/ZJEBZjg6/Fancy%20Crops%20v1.3.zip",
+      "sha1": "788e5169eb064b696b2e20d4c5d998cceb387a2e",
+      "size": 92779,
+      "requiredBy": [],
+      "side": "cliente",
+      "curseforge": {
+        "slug": "fancy-crops",
+        "title": "(Bee's) Fancy Crops",
+        "downloads": 19016828
+      }
+    },
+    {
       "slug": "farmers-delight",
       "title": "Farmer's Delight",
       "projectId": "R2OftAxM",
@@ -1398,6 +1490,29 @@
       }
     },
     {
+      "slug": "fresh-waystones-texture",
+      "title": "Fresh Waystones Texture",
+      "projectId": "BcyGAwlg",
+      "type": "resourcepack",
+      "category": "texture packs",
+      "explicit": true,
+      "versionId": "p9SyNNXU",
+      "versionNumber": "3.4",
+      "versionType": "release",
+      "published": "2026-11-17",
+      "path": "resourcepacks/waystones_update_7.zip",
+      "url": "https://cdn.modrinth.com/data/BcyGAwlg/versions/p9SyNNXU/waystones_update_7.zip",
+      "sha1": "fd21263fae8605aa3ec1364f08f2a91d826ba64c",
+      "size": 351206,
+      "requiredBy": [],
+      "side": "cliente",
+      "curseforge": {
+        "slug": "fresh-waystones-texture",
+        "title": "Fresh Waystones Texture",
+        "downloads": 30556780
+      }
+    },
+    {
       "slug": "fzzy-config",
       "title": "Fzzy Config",
       "projectId": "hYykXjDp",
@@ -1442,6 +1557,29 @@
         "mowzies-mobs"
       ],
       "side": "ambos"
+    },
+    {
+      "slug": "gentler-weather-sounds",
+      "title": "Gentler Weather Sounds",
+      "projectId": "GB2EXKpD",
+      "type": "resourcepack",
+      "category": "texture packs",
+      "explicit": true,
+      "versionId": "VmBTRwCD",
+      "versionNumber": "2.3.0",
+      "versionType": "release",
+      "published": "2026-09-14",
+      "path": "resourcepacks/Gentler Weather Sounds 2.3.0.zip",
+      "url": "https://cdn.modrinth.com/data/GB2EXKpD/versions/VmBTRwCD/Gentler%20Weather%20Sounds%202.3.0.zip",
+      "sha1": "33245e4e5b9c81651310a34453d63f92ad479c7d",
+      "size": 2626782,
+      "requiredBy": [],
+      "side": "cliente",
+      "curseforge": {
+        "slug": "gentler-weather-sounds",
+        "title": "Gentler Weather Sounds",
+        "downloads": 952420
+      }
     },
     {
       "slug": "globalpacks",
@@ -1513,6 +1651,52 @@
       }
     },
     {
+      "slug": "hopo-better-ruined-portals",
+      "title": "Hopo Better Ruined Portals",
+      "projectId": "hIpLSyga",
+      "type": "mod",
+      "category": "mundo",
+      "explicit": true,
+      "versionId": "JosVVZQn",
+      "versionNumber": "1.4.4b",
+      "versionType": "release",
+      "published": "2025-04-13",
+      "path": "mods/HopoBetterRuinedPortals-[1.21.1-1.21.3]-1.4.4b.jar",
+      "url": "https://cdn.modrinth.com/data/hIpLSyga/versions/JosVVZQn/HopoBetterRuinedPortals-%5B1.21.1-1.21.3%5D-1.4.4b.jar",
+      "sha1": "52875dc5fd560c99721565bfced9c47dbff9acfa",
+      "size": 460577,
+      "requiredBy": [],
+      "side": "servidor",
+      "curseforge": {
+        "slug": "hopo-better-ruined-portals",
+        "title": "Hopo Better Ruined Portals",
+        "downloads": 16224555
+      }
+    },
+    {
+      "slug": "hopo-better-underwater-ruins",
+      "title": "Hopo Better Underwater Ruins",
+      "projectId": "BuWCQzqf",
+      "type": "mod",
+      "category": "mundo",
+      "explicit": true,
+      "versionId": "cCUmdH6y",
+      "versionNumber": "1.2.1b",
+      "versionType": "release",
+      "published": "2025-04-13",
+      "path": "mods/HopoBetterUnderwaterRuins-[1.21.1-1.21.3]-1.2.1b.jar",
+      "url": "https://cdn.modrinth.com/data/BuWCQzqf/versions/cCUmdH6y/HopoBetterUnderwaterRuins-%5B1.21.1-1.21.3%5D-1.2.1b.jar",
+      "sha1": "1e033af9a73d11f68af304d1a46821c0118a70ca",
+      "size": 686447,
+      "requiredBy": [],
+      "side": "servidor",
+      "curseforge": {
+        "slug": "hopo-better-underwater-ruins",
+        "title": "Hopo Better Underwater Ruins",
+        "downloads": 12099464
+      }
+    },
+    {
       "slug": "horseman",
       "title": "Horseman",
       "projectId": "qIv5FhAA",
@@ -1576,6 +1760,29 @@
         "slug": "hybrid-aquatic",
         "title": "Hybrid Aquatic",
         "downloads": 5921020
+      }
+    },
+    {
+      "slug": "icon-xaeros",
+      "title": "Icon Xaero's",
+      "projectId": "LWGq2eg6",
+      "type": "resourcepack",
+      "category": "texture packs",
+      "explicit": true,
+      "versionId": "y70XcN85",
+      "versionNumber": "1.23",
+      "versionType": "release",
+      "published": "2026-12-03",
+      "path": "resourcepacks/Icon Xaero's 1.23.zip",
+      "url": "https://cdn.modrinth.com/data/LWGq2eg6/versions/y70XcN85/Icon%20Xaero%27s%201.23.zip",
+      "sha1": "c56bc6790dc4dd560213afe62d735ca5869090c5",
+      "size": 20280426,
+      "requiredBy": [],
+      "side": "cliente",
+      "curseforge": {
+        "slug": "icon-xaeros",
+        "title": "Icon Xaero's",
+        "downloads": 24039197
       }
     },
     {
@@ -2235,6 +2442,96 @@
         "slug": "log-begone",
         "title": "Log Begone",
         "downloads": 68754449
+      }
+    },
+    {
+      "slug": "low-on-fire",
+      "title": "Low On Fire",
+      "projectId": "RRxvWKNC",
+      "type": "resourcepack",
+      "category": "texture packs",
+      "explicit": true,
+      "versionId": "yQdcUfnr",
+      "versionNumber": "26.3",
+      "versionType": "release",
+      "published": "2026-06-19",
+      "path": "resourcepacks/LowOnFire v26.2§8.zip",
+      "url": "https://cdn.modrinth.com/data/RRxvWKNC/versions/yQdcUfnr/LowOnFire%20v26.2%C2%A78.zip",
+      "sha1": "96932a034fff4cd0cad08ba12db730450c4772da",
+      "size": 42760,
+      "requiredBy": [],
+      "side": "cliente",
+      "curseforge": {
+        "slug": "low-on-fire",
+        "title": "Low On Fire",
+        "downloads": 20488083
+      }
+    },
+    {
+      "slug": "low-shield-pack",
+      "title": "Low Shield",
+      "projectId": "CZrLuVQo",
+      "type": "resourcepack",
+      "category": "texture packs",
+      "explicit": true,
+      "versionId": "AV6Mwfm5",
+      "versionNumber": "3.0.0",
+      "versionType": "release",
+      "published": "2026-01-04",
+      "path": "resourcepacks/Low Shield.zip",
+      "url": "https://cdn.modrinth.com/data/CZrLuVQo/versions/AV6Mwfm5/Low%20Shield.zip",
+      "sha1": "33361c7a9e514b4dafade25b06051035b39b0196",
+      "size": 3922,
+      "requiredBy": [],
+      "side": "cliente",
+      "curseforge": {
+        "slug": "low-shield-pack",
+        "downloads": null
+      }
+    },
+    {
+      "slug": "lukis-crazy-chambers",
+      "title": "Luki's Crazy Chambers",
+      "projectId": "JeZoobNU",
+      "type": "mod",
+      "category": "mundo",
+      "explicit": true,
+      "versionId": "CPFsfPNM",
+      "versionNumber": "1.0.3+mod",
+      "versionType": "release",
+      "published": "2026-01-13",
+      "path": "mods/lukis-crazy-chambers-1.0.3.jar",
+      "url": "https://cdn.modrinth.com/data/JeZoobNU/versions/CPFsfPNM/lukis-crazy-chambers-1.0.3.jar",
+      "sha1": "146a4cda28a46ad4ed09083e4e37da9473a1f7af",
+      "size": 2185425,
+      "requiredBy": [],
+      "side": "servidor",
+      "curseforge": {
+        "slug": "lukis-crazy-chambers",
+        "title": "Luki's Crazy Chambers",
+        "downloads": 4694737
+      }
+    },
+    {
+      "slug": "makeup-ultra-fast-shaders",
+      "title": "MakeUp - Ultra Fast",
+      "projectId": "izsIPI7a",
+      "type": "shader",
+      "category": "shaders",
+      "explicit": true,
+      "versionId": "lmC9ppNR",
+      "versionNumber": "9.6b",
+      "versionType": "release",
+      "published": "2026-11-28",
+      "path": "shaderpacks/MakeUp-UltraFast-9.6b.zip",
+      "url": "https://cdn.modrinth.com/data/izsIPI7a/versions/lmC9ppNR/MakeUp-UltraFast-9.6b.zip",
+      "sha1": "a9c8a6e6282baa102002a59a848430346ea81996",
+      "size": 406863,
+      "requiredBy": [],
+      "side": "cliente",
+      "curseforge": {
+        "slug": "makeup-ultra-fast-shaders",
+        "downloads": null
       }
     },
     {
@@ -3189,6 +3486,29 @@
       }
     },
     {
+      "slug": "simple-grass-flowers",
+      "title": "Simple Grass Flowers",
+      "projectId": "ti9KkMHm",
+      "type": "resourcepack",
+      "category": "texture packs",
+      "explicit": true,
+      "versionId": "Cd4Xa7Sr",
+      "versionNumber": "2.0.0",
+      "versionType": "release",
+      "published": "2026-07-26",
+      "path": "resourcepacks/Simple Grass Flowers v2.0.0.zip",
+      "url": "https://cdn.modrinth.com/data/ti9KkMHm/versions/Cd4Xa7Sr/Simple%20Grass%20Flowers%20v2.0.0.zip",
+      "sha1": "afb56cfc90e663526352f7bd75a3c733178fca45",
+      "size": 208597,
+      "requiredBy": [],
+      "side": "cliente",
+      "curseforge": {
+        "slug": "simple-grass-flowers",
+        "title": "Simple Grass Flowers",
+        "downloads": 5888351
+      }
+    },
+    {
       "slug": "smarter-farmers-farmers-replant",
       "title": "Smarter Farmers (farmers replant)",
       "projectId": "Bh6ZOMvp",
@@ -3253,7 +3573,8 @@
         "better-block-entities",
         "iris",
         "reeses-sodium-options",
-        "sodium-extra"
+        "sodium-extra",
+        "translations-for-sodium"
       ],
       "side": "cliente",
       "curseforge": {
@@ -3530,6 +3851,29 @@
       }
     },
     {
+      "slug": "tidal-towns",
+      "title": "Tidal Towns",
+      "projectId": "EEIwvQVo",
+      "type": "mod",
+      "category": "mundo",
+      "explicit": true,
+      "versionId": "ahvrY85Y",
+      "versionNumber": "2.0+mod",
+      "versionType": "release",
+      "published": "2026-09-20",
+      "path": "mods/tidal-towns-2.0.jar",
+      "url": "https://cdn.modrinth.com/data/EEIwvQVo/versions/ahvrY85Y/tidal-towns-2.0.jar",
+      "sha1": "f48816fb1b0759350b60e96cd595512fe2b24baf",
+      "size": 586133,
+      "requiredBy": [],
+      "side": "servidor",
+      "curseforge": {
+        "slug": "tidal-towns",
+        "title": "Tidal Towns",
+        "downloads": 16459643
+      }
+    },
+    {
       "slug": "toms-storage",
       "title": "Tom's Simple Storage Mod",
       "projectId": "XZNI4Cpy",
@@ -3619,6 +3963,29 @@
         "slug": "trade-cycling",
         "title": "Trade Cycling",
         "downloads": 35295426
+      }
+    },
+    {
+      "slug": "translations-for-sodium",
+      "title": "Translations for Sodium",
+      "projectId": "yfDziwn1",
+      "type": "resourcepack",
+      "category": "texture packs",
+      "explicit": true,
+      "versionId": "12lpQkRG",
+      "versionNumber": "v9.4.0",
+      "versionType": "release",
+      "published": "2026-12-12",
+      "path": "resourcepacks/SodiumTranslations.zip",
+      "url": "https://cdn.modrinth.com/data/yfDziwn1/versions/12lpQkRG/SodiumTranslations.zip",
+      "sha1": "9c59913687216c2235cf6cd58e102cbb5a357d38",
+      "size": 291953,
+      "requiredBy": [],
+      "side": "cliente",
+      "curseforge": {
+        "slug": "translations-for-sodium",
+        "title": "Translations for Sodium",
+        "downloads": 8993104
       }
     },
     {
