@@ -1,0 +1,53 @@
+{
+  "round": 4,
+  "intro": "Lista final: 10 candidatos em ordem de prioridade, escolhidos pelo que você votou nas três rodadas. Você aprova performance e estabilidade, facilidades pequenas com cara de vanilla (Fuzs, Serilum), IA de mobs, interface com animação e a família Immersive. Você recusa conteúdo novo pesado, decoração, estruturas, cosméticos e informação extra na tela. Por isso a lista é toda de ajustes finos: nada aqui muda o estilo do pack, só tira atrito. Todos têm 1.21.1 NeoForge, mais de 1 milhão de downloads no CurseForge e não repetem nenhum mod do pack. Vanillin x Better Block Entities: fica o BBE. Ele cobre mais blocos (inclusive placas, camas e potes), funciona com shaders e foi atualizado este mês; o Vanillin está parado desde abril de 2025 e a própria página diz que não funciona com shaders.",
+  "cats": [
+    {
+      "name": "Lista final",
+      "lead": "Ordem de prioridade: os primeiros são os que mais combinam com o seu padrão de votos.",
+      "items": [
+        {
+          "slug": "immersive-optimization",
+          "note": "Entidades longe do jogador passam a ser atualizadas com menos frequência, com o ritmo ajustado conforme a distância e a carga do servidor. É o que mais pesa em servidor com muitos mobs (e você aprovou o Enhanced AI e vários chefes). É da família Immersive, só servidor, e a página diz que funciona bem junto com o Entity Culling, que já está no pack."
+        },
+        {
+          "slug": "satisfying-buttons",
+          "note": "Botões dos menus ganham um tique sonoro e um brilho suave ao passar o mouse. Mesmo espírito do Immersive UI e do Smooth Swapping, que você aprovou: polimento, nada de informação nova. Só cliente."
+        },
+        {
+          "slug": "horseman",
+          "note": "Cavalos mais práticos: amarrar na cerca sem descer, chamar o cavalo com uma Copper Horn e montaria mais suave. Pequeno e com cara de vanilla, como os do Fuzs que você aprova."
+        },
+        {
+          "slug": "max-health-fix",
+          "note": "Corrige um bug do vanilla: quem tem vida máxima aumentada (por atributo, encantamento ou item) perde o bônus ao sair e entrar de novo. Com o Charm of Undying, os chefes e o AttributeFix no pack, isso acontece. Invisível, só correção."
+        },
+        {
+          "slug": "too-fast",
+          "note": "Remove o 'moved too quickly' do servidor, que puxa o jogador de volta quando ele anda rápido demais. Acontece muito com elytra, cavalo rápido e o Immersive Aircraft. Só servidor."
+        },
+        {
+          "slug": "leave-my-bars-alone",
+          "note": "Do Fuzs: as barras de fome e de XP continuam visíveis enquanto você está montado (o vanilla esconde e mostra só a vida do cavalo). Pequeno e vanilla, o seu tipo de mod. Só cliente."
+        },
+        {
+          "slug": "better-climbing",
+          "note": "Escadas e trepadeiras ficam mais rápidas e dá para subir olhando para cima. Ajuste de movimento pequeno, sem tela nova. Só cliente."
+        },
+        {
+          "slug": "seamless",
+          "note": "O contorno de seleção de camas, portas e outros blocos de duas partes vira um só, em vez de dois quadrados separados. Detalhe visual que parece que sempre foi assim. Só cliente."
+        },
+        {
+          "slug": "crops-love-rain",
+          "note": "Do Serilum: plantações crescem mais rápido quando chove. Dá função à chuva sem estações (você recusou o Serene Seasons). Só servidor."
+        },
+        {
+          "slug": "modelfix",
+          "cf": "model-gap-fix",
+          "note": "Corrige as frestas e linhas que aparecem nas bordas dos itens segurados e no inventário. Correção visual pura, invisível quando funciona. Só cliente."
+        }
+      ]
+    }
+  ]
+}

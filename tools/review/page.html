@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Survival Plus: revisão</title>
-<meta name="claude:search" content="Painel de revisão de um modpack de Minecraft 1.21.1 NeoForge, com duas abas. Na lista atual, cada mod mostra versão, lado e downloads, e dá para marcar manter, remover ou trocar e sugerir mods novos; na aba de recomendações, candidatos ranqueados por categoria recebem voto quero, talvez ou não. Visual de grama e terra, como um quadro de triagem.">
+<meta name="claude:search" content="Painel de revisão de um modpack de Minecraft 1.21.1 NeoForge, com duas abas. Na lista atual, cada mod mostra versão, lado e downloads, e dá para marcar manter, remover ou trocar e sugerir mods novos; na aba de votação, texture packs, datapacks e shaderpacks ranqueados recebem voto quero, talvez ou não. Visual de grama e terra, como um quadro de triagem.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -98,7 +98,7 @@ header .wrap.tw{padding-block:0;display:block}
   </div>
   <div class="wrap tw"><nav class="tabs" aria-label="Abas">
     <a href="#lista" data-tab="lista">Lista atual</a>
-    <a href="#recomendacoes" data-tab="recomendacoes">Recomendações</a>
+    <a href="#recomendacoes" data-tab="recomendacoes">Votação</a>
   </nav></div>
 </header>
 <div class="bar">
@@ -174,11 +174,14 @@ const card = (m) => {
   </article>`
 }
 const rcard = (m) => {
-  const dl = m.cf != null ? fmt(m.cf) : `CF a conferir · ${num(m.mr ?? 0)} no Modrinth`
+  const pack = m.kind && m.kind !== 'mod'
+  const dl = pack ? `${num(m.mr ?? 0)} downloads no Modrinth` : m.cf != null ? fmt(m.cf) : `CF a conferir · ${num(m.mr ?? 0)} no Modrinth`
   const deps = m.newDeps.length ? ` · <span class="newdep">puxa ${esc(m.newDeps.join(', '))}</span>` : ''
+  const when = pack && m.date ? ` de ${m.date.slice(5)}/${m.date.slice(0, 4)}` : ''
+  const fm = m.formats?.length ? ` · ${esc(m.formats.join(' ou '))}` : ''
   return `<article class="mod" id="${rid(m.slug)}" data-slug="${esc(m.slug)}" data-act="">
     <div class="hd"><span class="tt"><span class="rank">${m.rank}</span><a href="${esc(m.url)}">${esc(m.title)}</a></span>${m.side ? `<span class="side ${esc(m.side)}">${esc(m.side)}</span>` : ''}</div>
-    <div class="meta">${esc(dl)} · ${esc(m.ver ?? '?')}${m.beta ? ' (beta)' : ''}${deps}</div>
+    <div class="meta">${esc(dl)} · ${esc(m.ver ?? '?')}${when}${m.beta ? ' (beta)' : ''}${fm}${deps}</div>
     ${m.desc ? `<p class="desc">${esc(m.desc)}</p>` : ''}
     <p class="note">${esc(m.note)}</p>
     ${buttons(REC_ACTS)}
@@ -348,7 +351,7 @@ $('#adds').addEventListener('click', (e) => {
 
 /* ---------------- resumo */
 $('#copy').addEventListener('click', () => {
-  const line = (m, s) => `- ${m.title}${s[m.slug]?.note ? ': ' + s[m.slug].note : ''}`
+  const line = (m, s) => `- ${m.title}${s === rstate ? ` (${m.cat})` : ''}${s[m.slug]?.note ? ': ' + s[m.slug].note : ''}`
   const block = (t, l, s) => (l.length ? `${t}:\n${l.map((m) => line(m, s)).join('\n')}` : '')
   const by = (a) => all.filter((m) => actOf(m.slug) === a)
   const rv = (a) => recs.filter((m) => voteOf(m.slug) === a)
@@ -404,6 +407,7 @@ const timer = setTimeout(() => status('O armazenamento não respondeu: as marca�
       ok()
       for (const d of snap.docs) {
         const v = d.data()
+        if (v.round !== D.recs.round) continue // voto de rodada anterior: fica guardado, mas não marca o cartão
         rstate[idOf(d)] = { vote: v.vote ?? '', note: v.note ?? '' }
         rpaint(idOf(d))
       }

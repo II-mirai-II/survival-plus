@@ -1,51 +1,205 @@
 {
-  "round": 4,
-  "intro": "Lista final: 10 candidatos em ordem de prioridade, escolhidos pelo que você votou nas três rodadas. Você aprova performance e estabilidade, facilidades pequenas com cara de vanilla (Fuzs, Serilum), IA de mobs, interface com animação e a família Immersive. Você recusa conteúdo novo pesado, decoração, estruturas, cosméticos e informação extra na tela. Por isso a lista é toda de ajustes finos: nada aqui muda o estilo do pack, só tira atrito. Todos têm 1.21.1 NeoForge, mais de 1 milhão de downloads no CurseForge e não repetem nenhum mod do pack. Vanillin x Better Block Entities: fica o BBE. Ele cobre mais blocos (inclusive placas, camas e potes), funciona com shaders e foi atualizado este mês; o Vanillin está parado desde abril de 2025 e a própria página diz que não funciona com shaders.",
+  "round": 5,
+  "intro": "Rodada 5: texture packs, datapacks e shaders. São 45 candidatos em três listas, cada uma do mais recomendado (1) ao menos recomendado. Marque Quero, Talvez ou Não. Todos têm versão para 1.21.1 e nenhum precisa de OptiFine. Texture packs e shaders são escolha de cada jogador: entram no pack, mas cada um liga ou desliga no próprio jogo. Os shaders usam o Iris, que já está no pack, e vêm desligados. Datapacks valem para o servidor inteiro, e os de geração de mundo só aparecem em terreno novo; por isso a hora de decidir é agora, antes de gerar o mundo novo. Quando um item precisa de mod novo ou esbarra em algo do pack, o cartão avisa. Ficaram de fora: Fresh Food (exige três mods), Even Better Enchants e Enhanced Boss Bars (o pack já tem os mods equivalentes), Visual Armor Trims (só funciona da 1.21.5 em diante), Dramatic Skys e os vidros conectados (exigem OptiFine), Incendium (só existe em alpha para 1.21.1), as reformas do Dungeons and Taverns para fortaleza, cabana da bruxa, templo da selva e monumento (o YUNG's já reforma essas) e Continents e Lithosphere (brigam com o Tectonic).",
   "cats": [
     {
-      "name": "Lista final",
-      "lead": "Ordem de prioridade: os primeiros são os que mais combinam com o seu padrão de votos.",
+      "name": "Texture packs",
+      "kind": "resourcepack",
+      "lead": "Cada jogador liga e desliga em Opções > Pacotes de recursos. Os que vencerem entram no pack; dá para decidir quais já vêm ligados.",
       "items": [
         {
-          "slug": "immersive-optimization",
-          "note": "Entidades longe do jogador passam a ser atualizadas com menos frequência, com o ritmo ajustado conforme a distância e a carga do servidor. É o que mais pesa em servidor com muitos mobs (e você aprovou o Enhanced AI e vários chefes). É da família Immersive, só servidor, e a página diz que funciona bem junto com o Entity Culling, que já está no pack."
+          "slug": "translations-for-sodium",
+          "note": "Traduz para português (do Brasil) o menu de vídeo do Sodium, que hoje aparece em inglês para todo mundo. Não pesa nada. É o melhor candidato para já vir ligado."
         },
         {
-          "slug": "satisfying-buttons",
-          "note": "Botões dos menus ganham um tique sonoro e um brilho suave ao passar o mouse. Mesmo espírito do Immersive UI e do Smooth Swapping, que você aprovou: polimento, nada de informação nova. Só cliente."
+          "slug": "low-on-fire",
+          "note": "Abaixa o fogo que cobre a tela quando o jogador está pegando fogo. É só conforto: não muda a aparência do mundo. Bom candidato para vir ligado, ainda mais com os chefes de fogo do pack."
         },
         {
-          "slug": "horseman",
-          "note": "Cavalos mais práticos: amarrar na cerca sem descer, chamar o cavalo com uma Copper Horn e montaria mais suave. Pequeno e com cara de vanilla, como os do Fuzs que você aprova."
+          "slug": "low-shield-pack",
+          "note": "Abaixa o escudo na tela para ele tapar menos a visão ao defender. Faz diferença nas lutas contra os chefes do pack."
         },
         {
-          "slug": "max-health-fix",
-          "note": "Corrige um bug do vanilla: quem tem vida máxima aumentada (por atributo, encantamento ou item) perde o bônus ao sair e entrar de novo. Com o Charm of Undying, os chefes e o AttributeFix no pack, isso acontece. Invisível, só correção."
+          "slug": "fresh-animations",
+          "note": "O texture pack mais baixado do Modrinth: os mobs ganham animações novas (piscam, respiram, andam com mais naturalidade), no estilo dos trailers. Precisa de dois mods novos, só do lado do jogador: Entity Model Features e Entity Texture Features. O servidor não muda. Pesa um pouco com muitos mobs na tela."
         },
         {
-          "slug": "too-fast",
-          "note": "Remove o 'moved too quickly' do servidor, que puxa o jogador de volta quando ele anda rápido demais. Acontece muito com elytra, cavalo rápido e o Immersive Aircraft. Só servidor."
+          "slug": "better-leaves",
+          "note": "Folhas mais cheias e arredondadas, sem OptiFine, e funciona com as árvores dos mods. Pesa um pouco em floresta densa; quem tiver PC fraco deixa desligado."
         },
         {
-          "slug": "leave-my-bars-alone",
-          "note": "Do Fuzs: as barras de fome e de XP continuam visíveis enquanto você está montado (o vanilla esconde e mostra só a vida do cavalo). Pequeno e vanilla, o seu tipo de mod. Só cliente."
+          "slug": "fancy-crops",
+          "note": "Plantações com modelos mais bonitos (trigo, cenoura, batata, beterraba e outras), compatível com mods. Não precisa de mod nenhum."
         },
         {
-          "slug": "better-climbing",
-          "note": "Escadas e trepadeiras ficam mais rápidas e dá para subir olhando para cima. Ajuste de movimento pequeno, sem tela nova. Só cliente."
+          "slug": "simple-grass-flowers",
+          "note": "Flores, trevos e pedrinhas sobre a grama, o podzol, o micélio e as nílias do Nether. Deixa o chão menos repetitivo sem fugir do estilo vanilla. Custo quase nulo."
         },
         {
-          "slug": "seamless",
-          "note": "O contorno de seleção de camas, portas e outros blocos de duas partes vira um só, em vez de dois quadrados separados. Detalhe visual que parece que sempre foi assim. Só cliente."
+          "slug": "default-dark-mode",
+          "note": "Menus, inventários e livros em tema escuro. O pack principal cobre o vanilla; para os mods existe o complemento Default Dark Mode: Expansion, que eu adiciono junto se este ganhar. Mais confortável para jogar à noite."
         },
         {
-          "slug": "crops-love-rain",
-          "note": "Do Serilum: plantações crescem mais rápido quando chove. Dá função à chuva sem estações (você recusou o Serene Seasons). Só servidor."
+          "slug": "enchant-icons-countxd",
+          "note": "Ícone e cor para cada encantamento no tooltip de itens e livros. Ajuda a ler rápido o que um livro faz. Encantamentos que vêm de mods podem ficar sem ícone."
         },
         {
-          "slug": "modelfix",
-          "cf": "model-gap-fix",
-          "note": "Corrige as frestas e linhas que aparecem nas bordas dos itens segurados e no inventário. Correção visual pura, invisível quando funciona. Só cliente."
+          "slug": "create-sophisticated-backpacks",
+          "note": "Mochilas do Sophisticated Backpacks (já no pack) com cara de Create: latão, madeira e engrenagens. Junta visualmente dois dos mods mais usados do pack."
+        },
+        {
+          "slug": "fresh-waystones-texture",
+          "note": "Texturas novas e mais caprichadas para as Waystones (já no pack), no estilo vanilla."
+        },
+        {
+          "slug": "icon-xaeros",
+          "note": "Ícones de verdade para os mobs no radar do Xaero's Minimap (já no pack), em vez de bolinhas. Cobre muitos mobs de mods também."
+        },
+        {
+          "slug": "cataclysm-reimagined",
+          "note": "Troca os modelos 3D volumosos dos itens do L_Ender's Cataclysm (já no pack) por ícones 2D no inventário, no estilo dos outros itens."
+        },
+        {
+          "slug": "rays-3d-ladders",
+          "note": "Escadas de mão em 3D, com degraus de verdade, incluindo as escadas do Create. Detalhe pequeno que aparece muito em minas e bases."
+        },
+        {
+          "slug": "better-lanterns",
+          "note": "Lanternas e correntes com modelo 3D mais detalhado. Pequeno e combina com qualquer outro pack."
+        },
+        {
+          "slug": "cubic-sun-moon",
+          "note": "Sol e lua em 3D, em forma de cubo, no estilo dos blocos. Compatível com mods que mexem no céu."
+        },
+        {
+          "slug": "animated-items",
+          "note": "Anima a textura de vários itens no inventário e na mão. Só visual e leve. O brilho extra de alguns itens precisa do mod Continuity, que não está no pack; sem ele, o resto funciona."
+        },
+        {
+          "slug": "gentler-weather-sounds",
+          "note": "Troca os sons de chuva e trovão por versões mais suaves. Bom para quem joga de fone por horas. Funciona junto com o Sound Physics Remastered do pack."
+        },
+        {
+          "slug": "faithful-32x",
+          "note": "Retextura completa, fiel ao vanilla, com o dobro da resolução. Atenção: só cobre o vanilla, e os blocos dos 140 mods continuam com a textura original, então a mistura pode destoar. Escolham no máximo um entre este e o Bare Bones."
+        },
+        {
+          "slug": "bare-bones",
+          "note": "Retextura completa mais simples e limpa, no estilo dos trailers oficiais. Combina com o Fresh Animations. Mesma ressalva do Faithful: só cobre o vanilla. Escolham no máximo um dos dois."
+        }
+      ]
+    },
+    {
+      "name": "Datapacks",
+      "kind": "datapack",
+      "lead": "Valem para o servidor inteiro. Os de estrutura e de bioma só aparecem em terreno novo, então entram no mundo novo. Quem tem versão mod NeoForge entra em mods/ como os outros; os só datapack vão pelo Global Packs, que já está no pack.",
+      "items": [
+        {
+          "slug": "dungeons-and-taverns",
+          "note": "O pacote de estruturas mais baixado do Modrinth: tavernas, masmorras, torres de vigia e acampamentos no estilo vanilla, com loot próprio e alguns encantamentos novos que só saem nesses baús. Só adiciona estruturas (as reformas de estruturas vanilla do mesmo autor são packs separados), então não briga com o YUNG's nem com o Towns and Towers. A versão para 1.21.1 é de 2024, estável."
+        },
+        {
+          "slug": "explorify",
+          "note": "Estruturas pequenas e discretas pelo mapa (ruínas, cabanas, poços, acampamentos), feitas para parecer vanilla. Leve e atualizado em novembro. Combina com o Dungeons and Taverns: um traz os lugares grandes, o outro os detalhes no caminho."
+        },
+        {
+          "slug": "create-let-the-adventure-begin",
+          "note": "Estruturas com tema do Create: oficinas, moinhos e máquinas abandonadas com peças e loot do Create (que já está no pack). Dá um empurrão no começo da progressão do mod principal do pack."
+        },
+        {
+          "slug": "structory",
+          "note": "Ruínas e construções abandonadas com clima e um pouco de história, ajustadas a cada bioma. É da Stardust Labs (a mesma do Terralith) e foi feito para conviver com outros packs de estrutura."
+        },
+        {
+          "slug": "dungeons-and-taverns-ancient-city-overhaul",
+          "note": "Reforma as Cidades Ancestrais, onde vive o Warden: mais salas, mais variedade e loot reorganizado. O YUNG's não reforma essa estrutura, então não há conflito."
+        },
+        {
+          "slug": "lukis-crazy-chambers",
+          "note": "Novas versões das Câmaras do Desafio (as trial chambers da 1.21), com salas e desafios diferentes. Nenhum mod do pack mexe nelas."
+        },
+        {
+          "slug": "hopo-better-underwater-ruins",
+          "note": "Ruínas submersas novas e mais variadas no oceano. O YUNG's não mexe nelas."
+        },
+        {
+          "slug": "hopo-better-ruined-portals",
+          "note": "Portais em ruínas mais bonitos e variados. Nenhum mod do pack mexe neles."
+        },
+        {
+          "slug": "tidal-towns",
+          "note": "Vilas flutuantes de madeira no oceano, com aldeões. Dá motivo para navegar e um ponto de troca longe da terra."
+        },
+        {
+          "slug": "veinminer",
+          "note": "Quebra o veio inteiro de minério de uma vez. É o datapack mais baixado do Modrinth. Dá para exigir que o jogador esteja agachado, e existe o complemento VeinMiner Enchantment, em que só ferramentas com o encantamento quebram em veio (mais equilibrado). Para 1.21.1 a versão atual é mod NeoForge e puxa o Kotlin for Forge; a versão só datapack é de 2024."
+        },
+        {
+          "slug": "armor-stand-arms",
+          "note": "Suportes de armadura já nascem com braços, sem comando. Pequeno e sem efeito colateral: bom para expor armas e ferramentas."
+        },
+        {
+          "slug": "mastercutter",
+          "note": "Mais de 500 receitas novas no cortador de pedras: madeira (tábuas, escadas e lajes sem perda), reciclagem e desfazer receitas. A versão para 1.21.1 é de 2024 e só existe como datapack. Atenção: a reciclagem mexe na economia de recursos."
+        },
+        {
+          "slug": "terralith",
+          "note": "Quase 100 biomas novos, feitos só com blocos vanilla. É o maior nome em geração de mundo e funciona junto com o Tectonic, usando a Lithostitched que o pack já tem. Atenção: até agora a regra do pack era nenhum mod mudar biomas, e este muda. Se entrar, tem que ser agora, no mundo novo."
+        },
+        {
+          "slug": "nullscape",
+          "note": "Troca o terreno do End por ilhas e formações surreais, com alguns biomas novos. Muda biomas, com a mesma ressalva do Terralith. A página avisa que não combina com a maioria dos outros mods de terreno do End. No pack só há o YUNG's Better End Island e o Moog's End Structures, que são de estrutura, mas eu testo a ilha central antes de abrir o mundo."
+        },
+        {
+          "slug": "edf-remastered",
+          "note": "Luta contra o Ender Dragon mais difícil, com ataques novos, mantendo a cara vanilla. A página do projeto cita o YUNG's Better End Island (já no pack); mesmo assim, eu testo a luta antes de liberar. Não pode ser usado junto com o True Ending."
+        }
+      ]
+    },
+    {
+      "name": "Shaderpacks",
+      "kind": "shader",
+      "lead": "Precisam do Iris, que já está no pack. Vêm desligados; cada um liga em Opções > Vídeo > Pacotes de shaders, se o PC aguentar. Shader pesa bem mais que texture pack: em PC fraco, fiquem com os leves.",
+      "items": [
+        {
+          "slug": "complementary-reimagined",
+          "note": "O shader mais baixado: mantém a cara do Minecraft, com água, sombras e céu caprichados. Tem perfis do Baixo ao Ultra, então serve de PC médio a forte. É a escolha segura."
+        },
+        {
+          "slug": "makeup-ultra-fast-shaders",
+          "note": "Feito para PC fraco: todo efeito é opcional, então dá para ter sombra e água bonita gastando pouco. Bom para notebook."
+        },
+        {
+          "slug": "bsl-shaders",
+          "note": "Clássico, colorido e brilhante. Muito estável e testado com mods. Peso médio."
+        },
+        {
+          "slug": "photon-shader",
+          "note": "Visual semi-realista focado em jogar, não em print. No perfil Ultra tem iluminação colorida (só no Iris, que é o que temos). Médio a pesado."
+        },
+        {
+          "slug": "complementary-unbound",
+          "note": "Do mesmo autor do Reimagined, com visual mais dramático e realista: nuvens volumétricas e luz mais forte. Um pouco mais pesado que o Reimagined."
+        },
+        {
+          "slug": "mellow",
+          "note": "Visual de pintura, suave para os olhos, feito para quem quer jogar. Leve."
+        },
+        {
+          "slug": "miniature-shader",
+          "note": "O mais leve da lista: sombras e reflexos com custo mínimo. Para PC bem fraco ou para quem quer só um toque."
+        },
+        {
+          "slug": "solas-shader",
+          "note": "Estilo fantasia, com iluminação colorida e céu marcante. Suporta texture packs PBR. Médio a pesado."
+        },
+        {
+          "slug": "super-duper-vanilla",
+          "note": "Recria o visual do Super Duper Graphics Pack, que a Mojang cancelou: reflexos, nuvens em volume e luz volumétrica, com foco em desempenho. Médio."
+        },
+        {
+          "slug": "bliss-shader",
+          "note": "Fantasia com muita variação de cena (neblina, clima, luz) e muitas opções de ajuste. Pesado, e a última atualização é de novembro de 2025."
         }
       ]
     }

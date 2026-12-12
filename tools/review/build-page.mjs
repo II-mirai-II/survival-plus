@@ -81,6 +81,14 @@ const UA = { 'User-Agent': 'mirai-pack-builder/0.1' }
 const getJson = async (url) => (await fetch(url, { headers: UA })).json()
 const recsCfg = JSON.parse(readFileSync(join(HERE, 'recs.json'), 'utf8'))
 const recSlugs = recsCfg.cats.flatMap((c) => c.items.map((i) => i.slug))
+// Categoria com "kind": texture pack, shader ou datapack em vez de mod (versão por outro loader, sem CurseForge)
+const KINDS = {
+  mod: { loaders: ['neoforge'], side: null },
+  resourcepack: { loaders: ['minecraft'], side: 'cliente' },
+  shader: { loaders: ['iris'], side: 'cliente' },
+  datapack: { loaders: null, side: 'servidor' } // mod NeoForge ou datapack puro (global_packs): mostra os dois
+}
+const kindOf = new Map(recsCfg.cats.flatMap((c) => c.items.map((i) => [i.slug, c.kind ?? 'mod'])))
 const recProjects = []
 for (let i = 0; i < recSlugs.length; i += 50) recProjects.push(...(await getJson(`https://api.modrinth.com/v2/projects?ids=${encodeURIComponent(JSON.stringify(recSlugs.slice(i, i + 50)))}`)))
 const recBySlug = new Map(recProjects.map((p) => [p.slug, p]))
@@ -93,11 +101,24 @@ await Promise.all(
   recSlugs.map(async (slug) => {
     const p = recBySlug.get(slug)
     if (!p) return
-    const q = `loaders=${encodeURIComponent('["neoforge"]')}&game_versions=${encodeURIComponent('["1.21.1"]')}`
+    const { loaders } = KINDS[kindOf.get(slug)]
+    const q = `${loaders ? `loaders=${encodeURIComponent(JSON.stringify(loaders))}&` : ''}game_versions=${encodeURIComponent('["1.21.1"]')}`
     const versions = await getJson(`https://api.modrinth.com/v2/project/${p.id}/version?${q}`)
-    const v = versions.find((x) => x.version_type === 'release') ?? versions[0]
+    const pick = (l) => {
+      const vs = l ? versions.filter((x) => x.loaders.includes(l)) : versions
+      return vs.find((x) => x.version_type === 'release') ?? vs[0]
+    }
+    let v = pick(null)
+    let formats = []
+    if (!loaders) {
+      // datapack: prefere o mod NeoForge (entra em mods/ como os outros); senão o datapack puro
+      const nf = pick('neoforge')
+      const dp = pick('datapack')
+      v = nf ?? dp
+      formats = [nf && 'mod NeoForge', dp && 'datapack'].filter(Boolean)
+    }
     const deps = (v?.dependencies ?? []).filter((d) => d.dependency_type === 'required' && d.project_id).map((d) => d.project_id)
-    recInfo.set(slug, { ver: v?.version_number ?? null, vtype: v?.version_type, deps })
+    recInfo.set(slug, { ver: v?.version_number ?? null, vtype: v?.version_type, date: v?.date_published?.slice(0, 7) ?? null, deps, formats })
   })
 )
 const allDeps = [...new Set([...recInfo.values()].flatMap((r) => r.deps))]
@@ -105,7 +126,7 @@ for (let i = 0; i < allDeps.length; i += 50) {
   for (const p of await getJson(`https://api.modrinth.com/v2/projects?ids=${encodeURIComponent(JSON.stringify(allDeps.slice(i, i + 50)))}`)) depTitles.set(p.id, p.title)
 }
 // downloads do CurseForge que ainda não estão em cache (CFWidget)
-const cfMissing = recsCfg.cats.flatMap((c) => c.items).filter((it) => !cfCache[`mc-mods/${it.cf ?? it.slug}`])
+const cfMissing = recsCfg.cats.flatMap((c) => c.items).filter((it) => kindOf.get(it.slug) === 'mod' && !cfCache[`mc-mods/${it.cf ?? it.slug}`])
 await Promise.all(
   cfMissing.map(async (it) => {
     try {
@@ -142,25 +163,29 @@ const recs = {
           newDeps: it.deps ?? [],
           url: `https://www.curseforge.com/minecraft/mc-mods/${it.cf ?? it.slug}`
         }
+      const kind = c.kind ?? 'mod'
       return {
         slug: it.slug,
+        kind,
         rank: idx + 1,
         title: p?.title ?? it.slug,
         desc: p?.description ?? '',
         note: it.note,
-        side: p ? (p.client_side === 'unsupported' ? 'servidor' : p.server_side === 'unsupported' ? 'cliente' : 'ambos') : '',
-        cf,
+        side: KINDS[kind].side ?? (p ? (p.client_side === 'unsupported' ? 'servidor' : p.server_side === 'unsupported' ? 'cliente' : 'ambos') : ''),
+        cf: kind === 'mod' ? cf : null,
         mr: p?.downloads ?? null,
         ver: info.ver,
+        date: info.date ?? null,
+        formats: info.formats ?? [],
         beta: info.vtype && info.vtype !== 'release',
         newDeps: info.deps.filter((d) => !inPackIds.has(d)).map((d) => depTitles.get(d) ?? d),
-        url: `https://modrinth.com/mod/${it.slug}`
+        url: `https://modrinth.com/${kind === 'mod' ? 'mod' : (p?.project_type ?? kind)}/${it.slug}`
       }
     })
   }))
 }
-const missing = recs.cats.flatMap((c) => c.items).filter((i) => !i.ver).map((i) => i.slug)
-if (missing.length) console.warn('Sem versão 1.21.1 NeoForge:', missing.join(', '))
+const missing = recs.cats.flatMap((c) => c.items).filter((i) => !i.ver).map((i) => `${i.slug} (${i.kind ?? 'mod'})`)
+if (missing.length) console.warn('Sem versão para 1.21.1:', missing.join(', '))
 
 const now = new Date()
 const data = {
