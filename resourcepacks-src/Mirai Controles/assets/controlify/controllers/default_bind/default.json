@@ -1,0 +1,10 @@
+{
+  "defaults": {
+    "fabric-key-binding-api-v1:key.sophisticatedbackpacks.open_backpack": {
+      "button": "controlify:button/east"
+    },
+    "fabric-key-binding-api-v1:key.walljump.walljump": {
+      "button": "controlify:button/right_stick"
+    }
+  }
+}

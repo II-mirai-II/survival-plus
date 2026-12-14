@@ -1,6 +1,6 @@
 version:3955
-incompatibleResourcePacks:["file/SodiumTranslations.zip","file/LowOnFire v26.2§8.zip","file/Low Shield.zip","file/Fancy Crops v1.3.zip","file/Simple Grass Flowers v2.0.0.zip","file/waystones_update_7.zip","file/Icon Xaero's 1.23.zip","file/Cataclysm Reimagined v1.3.5 for NeoForge.zip"]
-resourcePacks:["vanilla","mod_resources","file/SodiumTranslations.zip","file/LowOnFire v26.2§8.zip","file/Low Shield.zip","file/Fancy Crops v1.3.zip","file/Simple Grass Flowers v2.0.0.zip","file/waystones_update_7.zip","file/Icon Xaero's 1.23.zip","file/Cataclysm Reimagined v1.3.5 for NeoForge.zip"]
+incompatibleResourcePacks:["file/SodiumTranslations.zip","file/LowOnFire v26.2§8.zip","file/Low Shield.zip","file/Fancy Crops v1.3.zip","file/Simple Grass Flowers v2.0.0.zip","file/waystones_update_7.zip","file/Icon Xaero's 1.23.zip","file/Cataclysm Reimagined v1.3.5 for NeoForge.zip","file/Mirai Controles.zip"]
+resourcePacks:["vanilla","mod_resources","file/SodiumTranslations.zip","file/LowOnFire v26.2§8.zip","file/Low Shield.zip","file/Fancy Crops v1.3.zip","file/Simple Grass Flowers v2.0.0.zip","file/waystones_update_7.zip","file/Icon Xaero's 1.23.zip","file/Cataclysm Reimagined v1.3.5 for NeoForge.zip","file/Mirai Controles.zip"]
 lang:pt_br
 guiScale:2
 renderDistance:12

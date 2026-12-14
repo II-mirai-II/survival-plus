@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "name": "Survival Plus",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
@@ -13,7 +13,7 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha1": "8a97c76d8491404149f89f67496818dc18af7077",
+      "sha1": "27f857360d292f4b51be8486591d64b386c83801",
       "size": 393
     },
     {
@@ -292,6 +292,12 @@
       "sha1": "e0ba85038480d50a3816d5920014bfcccdbe7329",
       "size": 309860,
       "url": "https://cdn.modrinth.com/data/RgLrNK7l/versions/SCkdlli6/common-storage-lib-neoforge-1.21.1-0.0.10.jar"
+    },
+    {
+      "path": "mods/controlify-3.0.1+lts+1.21.1-neoforge.jar",
+      "sha1": "6d904472e1c95bd9d8b5e7c5421b8db628915e20",
+      "size": 7981721,
+      "url": "https://cdn.modrinth.com/data/DOUdJVEm/versions/RqsNKKLK/controlify-3.0.1%2Blts%2B1.21.1-neoforge.jar"
     },
     {
       "path": "mods/Controlling-neoforge-1.21.1-19.0.7.jar",
@@ -1005,8 +1011,9 @@
     },
     {
       "path": "options.txt",
-      "sha1": "0f78d9c35a64209537ae5110714f79f33052de87",
-      "size": 2822
+      "sha1": "bb8e5b7f19cb0c18ef7727567319a19fa2ffe639",
+      "size": 2876,
+      "overwrite": false
     },
     {
       "path": "resourcepacks/Cataclysm Reimagined v1.3.5 for NeoForge.zip",
@@ -1037,6 +1044,11 @@
       "sha1": "96932a034fff4cd0cad08ba12db730450c4772da",
       "size": 42760,
       "url": "https://cdn.modrinth.com/data/RRxvWKNC/versions/yQdcUfnr/LowOnFire%20v26.2%C2%A78.zip"
+    },
+    {
+      "path": "resourcepacks/Mirai Controles.zip",
+      "sha1": "518103c28b7ad003cb40108e275c6b4c7992c787",
+      "size": 957
     },
     {
       "path": "resourcepacks/Simple Grass Flowers v2.0.0.zip",
@@ -1084,7 +1096,8 @@
       "resourcepacks/Simple Grass Flowers v2.0.0.zip",
       "resourcepacks/waystones_update_7.zip",
       "resourcepacks/Icon Xaero's 1.23.zip",
-      "resourcepacks/Cataclysm Reimagined v1.3.5 for NeoForge.zip"
+      "resourcepacks/Cataclysm Reimagined v1.3.5 for NeoForge.zip",
+      "resourcepacks/Mirai Controles.zip"
     ],
     "graphics": {
       "forte": {

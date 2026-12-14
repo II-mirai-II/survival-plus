@@ -38,6 +38,23 @@ No World Map, o radar do minimapa e os jogadores rastreados já vêm ligados, e 
 - grade de chunks, slime chunks e camada de luz estão desligadas;
 - o desenho do mapa acontece em outra thread.
 
+## Controle (só jogadores)
+
+O Controlify dá suporte a controle (Xbox, PlayStation, Switch, Steam Deck e genéricos): mira com analógico, teclado na tela, menu radial, vibração e os ícones dos botões do controle conectado. Os padrões do grupo não ficam em `config/`, porque o `controlify.json` guarda as teclas por controle (pelo ID de cada aparelho) e não dá para prever quais o grupo tem. Por isso vão no resource pack **Mirai Controles**, ligado por padrão. A fonte fica em `resourcepacks-src/Mirai Controles/`, e o build gera o zip. O Controlify empilha os padrões de cada resource pack sobre os dele, então o pack só traz o que muda. Quem remapear no jogo fica com a própria escolha.
+
+| Arquivo (dentro do pack) | Mudança | Por quê |
+|---|---|---|
+| `assets/controlify/controllers/default_bind/default.json` | **B** abre a mochila; **analógico direito pressionado** também segura o Wall Jump | O B era o único botão de rosto livre no jogo, e a mochila é o atalho mais usado (é o B no teclado também). O Wall Jump usa a mesma tecla de agachar (Shift), então no controle vai junto do agachar. |
+| `assets/controlify/controllers/default_config/default.json` | Menu radial (**D-pad →**): Mapa, Portais, Marcar local (ping), Novo waypoint, Construção (Effortless), Sair da aeronave, Jogadores e Screenshot | O radial padrão repetia ações que já têm botão (câmera, chat, trocar de mão, escolher bloco). Os atalhos de mods vão para ele. |
+
+O resto é o padrão do Controlify, parecido com o do Bedrock:
+- **Movimento:** analógico esquerdo anda, e pressionado corre; o direito mira, e pressionado agacha (os dois alternam, sem precisar segurar).
+- **Ações:** A pula, RT ataca, LT usa ou coloca, LB/RB trocam o item da mão, Y abre o inventário e X troca de mão.
+- **D-pad:** ↑ chat, ↓ solta o item e ← escolhe o bloco.
+- **Botões do meio:** View troca a câmera, Menu pausa.
+
+Sem botão, mas dá para ligar em *Opções → Controlify → (controle) → Controles*, na seção das teclas de mods: zoom, habilidades das armaduras (H/J/X/V), rolamento de esquiva, acessórios e terminal sem fio.
+
 ## Os dois lados
 
 | Arquivo | Mudança | Por quê |

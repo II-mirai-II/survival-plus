@@ -210,6 +210,16 @@ if (has('fresh')) {
   console.log('Instância limpa (config/ e options.txt).')
 }
 const count = await materialize(ROOT, manifest, INST)
+// Como o launcher: tira da incompatibleResourcePacks os packs compatíveis. O Minecraft, ao achar um pack
+// compatível nessa lista, só o remove dela e deixa de ligá-lo naquela abertura.
+{
+  const opts = join(INST, 'options.txt')
+  if (existsSync(opts)) {
+    const text = readFileSync(opts, 'utf8')
+    const fixed = text.replace(/^incompatibleResourcePacks:.*$/m, 'incompatibleResourcePacks:[]')
+    if (fixed !== text) writeFileSync(opts, fixed)
+  }
+}
 console.log(`${manifest.name} ${manifest.version}: ${count} mods em ${INST}`)
 if (has('install-only')) process.exit(0)
 

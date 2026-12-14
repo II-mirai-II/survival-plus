@@ -24,6 +24,8 @@ Pronto: os jogadores recebem a versão nova ao clicar em **Jogar** no launcher, 
 | `servidor-linux/` | Cópia da configuração do servidor dedicado do grupo (não vai para os jogadores) | Sim, junto com o servidor |
 | `config/`, `defaultconfigs/` | Configs distribuídas, só os arquivos que o pack muda (o que e por quê: [CONFIGS.md](CONFIGS.md)) | Sim |
 | `mods/` | Só para jars que **não existem no Modrinth** (`node tools/cf-fetch.mjs` baixa do CurseForge) | Não (script) |
+| `resourcepacks-src/` | Resource packs do próprio grupo, em texto (hoje: **Mirai Controles**, os botões do controle). O build gera `resourcepacks/<Nome>.zip`, que entra em `client.resourcePacks` pelo caminho | **Sim** |
+| `resourcepacks/` | Os zips gerados a partir de `resourcepacks-src/` | Não (gerado) |
 
 Os mods do Modrinth **não ficam no repositório**: o manifesto aponta para o CDN do Modrinth e o launcher baixa de lá, conferindo o SHA-1.
 

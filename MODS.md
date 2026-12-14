@@ -1,6 +1,6 @@
-# Survival Plus 1.2.0
+# Survival Plus 1.3.0
 
-Minecraft 1.21.1 · NeoForge 21.1.268 · 204 projetos (164 escolhidos + 40 dependências)
+Minecraft 1.21.1 · NeoForge 21.1.268 · 205 projetos (165 escolhidos + 40 dependências)
 
 > Gerado por `node tools/build.mjs`. Não edite à mão.
 
@@ -8,10 +8,10 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · 204 projetos (164 escolhidos + 40 depen
 
 | Manifesto | Quem usa | Mods | Download |
 |---|---|---|---|
-| `mirai-pack.json` | Jogadores (launcher) | 144 | 359 MB |
+| `mirai-pack.json` | Jogadores (launcher) | 145 | 366 MB |
 | `mirai-server.json` | Servidor dedicado (`node tools/server-pack.mjs`) | 154 | 351 MB |
 
-Lado: **ambos** (104) vai nos dois; **cliente** (50) só nos jogadores (visual, interface, som); **servidor** (50) só no servidor (geração de mundo, IA, otimização do servidor). Os mods de servidor não precisam estar no jogador: não registram blocos nem itens e seus canais de rede são opcionais.
+Lado: **ambos** (104) vai nos dois; **cliente** (51) só nos jogadores (visual, interface, som); **servidor** (50) só no servidor (geração de mundo, IA, otimização do servidor). Os mods de servidor não precisam estar no jogador: não registram blocos nem itens e seus canais de rede são opcionais.
 
 ## Performance (33)
 
@@ -51,13 +51,14 @@ Lado: **ambos** (104) vai nos dois; **cliente** (50) só nos jogadores (visual, 
 | [spark](https://modrinth.com/mod/spark) | 1.10.124-neoforge | servidor | 225,2 mi |
 | [Structure Layout Optimizer](https://modrinth.com/mod/structure-layout-optimizer) | 1.0.13+1.21.1-neoforge | servidor | 33,3 mi |
 
-## Interface (19)
+## Interface (20)
 
 | Projeto | Versão | Lado | Downloads CF |
 |---|---|---|---|
 | [Advanced Loot Info (ALI)](https://modrinth.com/mod/advanced-loot-info) | 1.21.1-2.6.0 | ambos | 17,4 mi |
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | 0.15.7 | cliente | 124,2 mi |
 | [Chat Animation [Smooth Chat]](https://modrinth.com/mod/chatanimation) | 1.3.5+neoforge-1.21 | cliente | 13,8 mi |
+| [Controlify (Controller support)](https://modrinth.com/mod/controlify) | 3.0.1+lts | cliente | 8,8 mi |
 | [Controlling](https://modrinth.com/mod/controlling) | 19.0.7 | cliente | 405,3 mi |
 | [Enchantment Descriptions](https://modrinth.com/mod/enchantment-descriptions) | 21.1.11 | cliente | 305,7 mi |
 | [Enhanced Boss Bars (Fabric/Forge/Neoforge)](https://modrinth.com/mod/enhanced-boss-bars-mod) | 1.1.3-1.21.1-neoforge | cliente | 11,2 mi |
@@ -284,7 +285,7 @@ Lado: **ambos** (104) vai nos dois; **cliente** (50) só nos jogadores (visual, 
 | [Sodium Options API](https://modrinth.com/mod/sodium-options-api) | 2.0.0+1.21.1-neoforge | cliente | sodium-dynamic-lights |
 | [Sophisticated Core](https://modrinth.com/mod/sophisticated-core) | 1.21.1-1.5.49.2524 | ambos | sophisticated-backpacks |
 | [TxniLib](https://modrinth.com/mod/txnilib) | 2.0.0+1.21.1-neoforge | cliente | immersive-armor-hud, sodium-dynamic-lights |
-| [YetAnotherConfigLib (YACL)](https://modrinth.com/mod/yacl) | 3.8.2+1.21.1-neoforge | cliente | bridging-mod |
+| [YetAnotherConfigLib (YACL)](https://modrinth.com/mod/yacl) | 3.8.2+1.21.1-neoforge | cliente | bridging-mod, controlify |
 | [YUNG's API](https://modrinth.com/mod/yungs-api) | 1.21.1-NeoForge-5.1.9 | servidor | yungs-better-desert-temples, yungs-better-dungeons, yungs-better-end-island, yungs-better-jungle-temples, yungs-better-mineshafts, yungs-better-nether-fortresses, yungs-better-ocean-monuments, yungs-better-strongholds, yungs-better-witch-huts, yungs-bridges, yungs-extras |
 
 ## Jars em `mods/`: só no CurseForge ou do grupo (5)

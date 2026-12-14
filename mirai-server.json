@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "name": "Survival Plus",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
@@ -13,7 +13,7 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha1": "8a97c76d8491404149f89f67496818dc18af7077",
+      "sha1": "27f857360d292f4b51be8486591d64b386c83801",
       "size": 393
     },
     {

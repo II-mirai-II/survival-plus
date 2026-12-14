@@ -13,6 +13,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSy
 import { dirname, join, relative, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { compareVersions, inRange, readJarInfo } from './lib/modinfo.mjs'
+import { buildLocalResourcePacks } from './lib/packzip.mjs'
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const ARGS = new Set(process.argv.slice(2))
@@ -365,6 +366,9 @@ function syncBccConfig() {
   }
 }
 
+/** Entrada de client.resourcePacks que é um zip do próprio repositório (resourcepacks-src/ gera), não um slug. */
+const isLocalPack = (entry) => /^resourcepacks\/[^/]+\.zip$/.test(entry)
+
 /**
  * Texture packs ligados no options.txt do pack, na ordem de client.resourcePacks (o último fica por cima).
  * O launcher liga cada pack uma vez só; um options.txt que substitui o do jogador (resetOptionsIn) precisa
@@ -375,9 +379,9 @@ function syncOptionsResourcePacks(mods) {
   const file = join(ROOT, 'options.txt')
   if (!existsSync(file) || !cfg.client?.resourcePacks) return
   const ids = cfg.client.resourcePacks
-    .map((slug) => mods.find((m) => m.slug === slug && m.type === 'resourcepack'))
+    .map((entry) => (isLocalPack(entry) ? (existsSync(join(ROOT, entry)) ? entry : null) : mods.find((m) => m.slug === entry && m.type === 'resourcepack')?.path))
     .filter(Boolean)
-    .map((m) => `file/${m.path.slice('resourcepacks/'.length)}`)
+    .map((path) => `file/${path.slice('resourcepacks/'.length)}`)
   const lines = {
     resourcePacks: JSON.stringify(['vanilla', 'mod_resources', ...ids]),
     incompatibleResourcePacks: JSON.stringify(ids)
@@ -396,6 +400,7 @@ function syncOptionsResourcePacks(mods) {
 
 function localFiles(mods) {
   syncBccConfig()
+  for (const path of buildLocalResourcePacks(ROOT)) console.log(`${path} gerado a partir de resourcepacks-src/.`)
   syncOptionsResourcePacks(mods)
   const files = [...LOCAL_DIRS.flatMap((d) => walk(join(ROOT, d))), ...LOCAL_ROOT_FILES.map((f) => join(ROOT, f)).filter(existsSync)]
   return files.map((full) => {
@@ -497,6 +502,10 @@ const GRAPHICS_TIERS = ['forte', 'medio', 'fraco', 'muito-fraco']
  */
 function clientDefaults(mods) {
   const fileOf = (slug, type) => {
+    if (type === 'resourcepack' && isLocalPack(slug)) {
+      if (!existsSync(join(ROOT, slug))) errors.push(`client: ${slug} não existe (a fonte fica em resourcepacks-src/).`)
+      return slug
+    }
     const m = mods.find((x) => x.slug === slug)
     if (!m) errors.push(`client: "${slug}" não está na lista do pack.`)
     else if (m.type !== type) errors.push(`client: "${slug}" é ${m.type}, esperado ${type}.`)

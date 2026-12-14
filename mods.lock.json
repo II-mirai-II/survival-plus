@@ -602,6 +602,7 @@
       "url": "https://cdn.modrinth.com/data/DnNYdJsx/versions/ObpFSVJe/chatanimation-neoforge-1.3.5%2Bmc1.21.jar",
       "sha1": "e647613d3818d4ff74eb7187ea1fe7a95db3b415",
       "size": 1068711,
+      "latest": "1.3.6+neoforge-1.21",
       "requiredBy": [],
       "side": "cliente",
       "curseforge": {
@@ -647,6 +648,7 @@
       "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/izKINKFg/cloth-config-15.0.140-neoforge.jar",
       "sha1": "c3e5733ba4503b102589a026000fd5ce0212f6f2",
       "size": 1163890,
+      "latest": "15.0.166+neoforge",
       "requiredBy": [
         "cristel-lib",
         "enhanced-boss-bars-mod",
@@ -692,7 +694,7 @@
       "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/dJmFvXIg/collective-1.21.1-8.92.jar",
       "sha1": "8090b525607fe31cbb5b8f850f0025f7223c0691",
       "size": 1704972,
-      "latest": "1.21.1-8.96-fabric+forge+neo",
+      "latest": "1.21.1-8.98-fabric+forge+neo",
       "requiredBy": [
         "followers-teleport-too",
         "stack-refill"
@@ -785,6 +787,29 @@
         "neruina"
       ],
       "side": "servidor"
+    },
+    {
+      "slug": "controlify",
+      "title": "Controlify (Controller support)",
+      "projectId": "DOUdJVEm",
+      "type": "mod",
+      "category": "interface",
+      "explicit": true,
+      "versionId": "RqsNKKLK",
+      "versionNumber": "3.0.1+lts",
+      "versionType": "release",
+      "published": "2026-07-10",
+      "path": "mods/controlify-3.0.1+lts+1.21.1-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/DOUdJVEm/versions/RqsNKKLK/controlify-3.0.1%2Blts%2B1.21.1-neoforge.jar",
+      "sha1": "6d904472e1c95bd9d8b5e7c5421b8db628915e20",
+      "size": 7981721,
+      "requiredBy": [],
+      "side": "cliente",
+      "curseforge": {
+        "slug": "controlify",
+        "title": "Controlify (Controller support)",
+        "downloads": 8790789
+      }
     },
     {
       "slug": "controlling",
@@ -2548,6 +2573,7 @@
       "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/20M07wi0/mezz_config-1.21.1-neoforge-0.7.3-standalone.jar",
       "sha1": "8ea0f578e4554ac5283ad33accfe0eb145a4e910",
       "size": 347845,
+      "latest": "0.7.4",
       "requiredBy": [
         "jei"
       ],
@@ -2681,7 +2707,7 @@
       "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/8J2Epu7B/moonlight-1.21.1-3.9.4-neoforge.jar",
       "sha1": "8766052578f0159305a8e99b88c2d2c888d2333d",
       "size": 2394277,
-      "latest": "1.21.1-3.9.5",
+      "latest": "1.21.1-3.9.6",
       "requiredBy": [
         "mmmmmmmmmmmm",
         "smarter-farmers-farmers-replant"
@@ -3209,6 +3235,7 @@
       "url": "https://cdn.modrinth.com/data/hhnR8xqU/versions/KIbZmC3Q/redirected-2.0.0%2B1.21.1-neoforge.jar",
       "sha1": "0608eb02019e810636c99b133a3b7f55b59f992b",
       "size": 153880,
+      "latest": "2.0.1+1.21.1-neoforge",
       "requiredBy": [],
       "side": "ambos",
       "curseforge": {
@@ -3551,6 +3578,7 @@
       "url": "https://cdn.modrinth.com/data/PxQSWIcD/versions/k3rOTzbL/sodium_dynamic_lights-2.0.0%2B1.21.1-neoforge.jar",
       "sha1": "d793984cdb897fca50fe8e63457ab95d32bacb44",
       "size": 510293,
+      "latest": "2.0.1+1.21.1-neoforge",
       "requiredBy": [],
       "side": "cliente",
       "curseforge": {
@@ -3957,6 +3985,7 @@
       "url": "https://cdn.modrinth.com/data/vBbPDuOs/versions/tbo2cy4H/txnilib-2.0.0%2B1.21.1-neoforge.jar",
       "sha1": "a9400e712357413effefb0a2437256424dfdb056",
       "size": 718143,
+      "latest": "2.1.0+1.21.1-neoforge",
       "requiredBy": [
         "immersive-armor-hud",
         "sodium-dynamic-lights"
@@ -4232,7 +4261,8 @@
       "sha1": "fe270c9f6e0a8142cf316944087f5109cef08bbb",
       "size": 1118651,
       "requiredBy": [
-        "bridging-mod"
+        "bridging-mod",
+        "controlify"
       ],
       "side": "cliente"
     },

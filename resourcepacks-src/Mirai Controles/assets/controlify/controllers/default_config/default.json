@@ -1,0 +1,16 @@
+{
+  "input": {
+    "radial_menu": {
+      "actions": [
+        "fabric-key-binding-api-v1:gui.xaero_open_map",
+        "fabric-key-binding-api-v1:key.dynamicportals.open_hub",
+        "fabric-key-binding-api-v1:key.pingwheel.ping_location",
+        "fabric-key-binding-api-v1:gui.xaero_new_waypoint",
+        "fabric-key-binding-api-v1:key.effortlessbuilding.open_radial_menu",
+        "fabric-key-binding-api-v1:key.immersive_aircraft.dismount",
+        "controlify:show_player_list",
+        "controlify:take_screenshot"
+      ]
+    }
+  }
+}
