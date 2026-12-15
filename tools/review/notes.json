@@ -314,6 +314,7 @@
     "spark": "Medidor de desempenho para admins, no servidor.",
     "chunky": "Pré-geração do mundo, comando de servidor.",
     "krypton-fnp": "Otimiza a rede do lado do servidor.",
-    "lithostitched": "O Modrinth marca como só servidor, mas o Hybrid Aquatic o exige nos dois lados no neoforge.mods.toml: sem ele o jogo do jogador não abre."
+    "lithostitched": "O Modrinth marca como só servidor, mas o Hybrid Aquatic o exige nos dois lados no neoforge.mods.toml: sem ele o jogo do jogador não abre.",
+    "responsiveshields": "O Modrinth marca só servidor, mas o mixin em LivingEntity.isBlocking roda nos dois lados: no jogador, deixa o mundo single-player sem o atraso do escudo e mantém a previsão do bloqueio igual à do servidor (a config é de servidor e chega ao jogador ao entrar)."
   }
 }

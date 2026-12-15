@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "name": "Survival Plus",
-  "version": "1.4.2",
+  "version": "1.5.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
@@ -13,7 +13,7 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha1": "0ec7e49eb8955176f42805e64372d2a7ef986004",
+      "sha1": "ccc98090d28404c4fe4563dc3ab854cdef2e374f",
       "size": 393
     },
     {
@@ -763,6 +763,12 @@
       "sha1": "24389c8e48ff0e8594e4686b750c494c66a5f8df",
       "size": 484332,
       "url": "https://cdn.modrinth.com/data/G1hIVOrD/versions/x99nCLTm/resourcefullib-neoforge-1.21-3.0.12.jar"
+    },
+    {
+      "path": "mods/responsiveshields-2.4-neoforge-mc1.21.x.jar",
+      "sha1": "88802fef082efe28a0dc3cc98be03adda27647e1",
+      "size": 64831,
+      "url": "https://cdn.modrinth.com/data/MBmh0f9A/versions/mNqXF51P/responsiveshields-2.4-neoforge-mc1.21.x.jar"
     },
     {
       "path": "mods/revampedwolf-1.21.1-13.1.0.jar",

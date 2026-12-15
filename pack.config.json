@@ -1,6 +1,6 @@
 {
   "name": "Survival Plus",
-  "version": "1.4.2",
+  "version": "1.5.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "minCurseForgeDownloads": 1000000,
@@ -90,7 +90,8 @@
       "better-climbing",
       "crops-love-rain",
       "armor-stand-arms",
-      "wall-jump-txf"
+      "wall-jump-txf",
+      "responsiveshields"
     ],
     "armazenamento": [
       "toms-storage",
@@ -244,7 +245,8 @@
     "beautiful-potions-mod-edition": "beautiful-potions",
     "beautiful-enchanted-books-mod-edition": "beautiful-enchanted-books",
     "cerulean-advancements": "cerulean",
-    "enhanced-boss-bars-mod": "enhanced-boss-bars"
+    "enhanced-boss-bars-mod": "enhanced-boss-bars",
+    "responsiveshields": "responsive-shields"
   },
   "pins": {},
   "sidesNotes": "Corrige o lado que o autor declara no Modrinth. ambos = jogadores e servidor; cliente = só jogadores; servidor = só servidor dedicado. Motivos em tools/review/notes.json (sides).",
@@ -262,7 +264,8 @@
     "spark": "servidor",
     "chunky": "servidor",
     "krypton-fnp": "servidor",
-    "lithostitched": "ambos"
+    "lithostitched": "ambos",
+    "responsiveshields": "ambos"
   },
   "configSidesNotes": "Lado dos arquivos de config/. Sem regra aqui: nome com client (ex.: x-client.toml, xaero/minimap/client.cfg) vai só para os jogadores; o resto vai para os dois lados, inclusive os *-server.toml, para o mundo single-player usar o mesmo ajuste. Use * para um trecho do nome e ** para pastas.",
   "configSides": {

@@ -3312,6 +3312,29 @@
       "side": "ambos"
     },
     {
+      "slug": "responsiveshields",
+      "title": "Responsive Shields",
+      "projectId": "MBmh0f9A",
+      "type": "mod",
+      "category": "qualidade de vida",
+      "explicit": true,
+      "versionId": "mNqXF51P",
+      "versionNumber": "2.4",
+      "versionType": "release",
+      "published": "2024-08-03",
+      "path": "mods/responsiveshields-2.4-neoforge-mc1.21.x.jar",
+      "url": "https://cdn.modrinth.com/data/MBmh0f9A/versions/mNqXF51P/responsiveshields-2.4-neoforge-mc1.21.x.jar",
+      "sha1": "88802fef082efe28a0dc3cc98be03adda27647e1",
+      "size": 64831,
+      "requiredBy": [],
+      "side": "ambos",
+      "curseforge": {
+        "slug": "responsive-shields",
+        "title": "Responsive Shields",
+        "downloads": 16612587
+      }
+    },
+    {
       "slug": "revampedwolf",
       "title": "RevampedWolf",
       "projectId": "AV4N1OZQ",

@@ -1,6 +1,6 @@
-# Survival Plus 1.4.2
+# Survival Plus 1.5.0
 
-Minecraft 1.21.1 · NeoForge 21.1.268 · 206 projetos (166 escolhidos + 40 dependências)
+Minecraft 1.21.1 · NeoForge 21.1.268 · 207 projetos (167 escolhidos + 40 dependências)
 
 > Gerado por `node tools/build.mjs`. Não edite à mão.
 
@@ -8,10 +8,10 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · 206 projetos (166 escolhidos + 40 depen
 
 | Manifesto | Quem usa | Mods | Download |
 |---|---|---|---|
-| `mirai-pack.json` | Jogadores (launcher) | 146 | 371 MB |
-| `mirai-server.json` | Servidor dedicado (`node tools/server-pack.mjs`) | 155 | 355 MB |
+| `mirai-pack.json` | Jogadores (launcher) | 147 | 371 MB |
+| `mirai-server.json` | Servidor dedicado (`node tools/server-pack.mjs`) | 156 | 355 MB |
 
-Lado: **ambos** (105) vai nos dois; **cliente** (51) só nos jogadores (visual, interface, som); **servidor** (50) só no servidor (geração de mundo, IA, otimização do servidor). Os mods de servidor não precisam estar no jogador: não registram blocos nem itens e seus canais de rede são opcionais.
+Lado: **ambos** (106) vai nos dois; **cliente** (51) só nos jogadores (visual, interface, som); **servidor** (50) só no servidor (geração de mundo, IA, otimização do servidor). Os mods de servidor não precisam estar no jogador: não registram blocos nem itens e seus canais de rede são opcionais.
 
 ## Performance (33)
 
@@ -77,7 +77,7 @@ Lado: **ambos** (105) vai nos dois; **cliente** (51) só nos jogadores (visual, 
 | [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap) | neoforge-1.21.1-26.6.0 | ambos | 266,1 mi |
 | [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map) | neoforge-1.21.1-1.47.0 | ambos | 233,7 mi |
 
-## Qualidade de vida (27)
+## Qualidade de vida (28)
 
 | Projeto | Versão | Lado | Downloads CF |
 |---|---|---|---|
@@ -98,6 +98,7 @@ Lado: **ambos** (105) vai nos dois; **cliente** (51) só nos jogadores (visual, 
 | [Nature's Compass](https://modrinth.com/mod/natures-compass) | 1.21.1-3.4.0-neoforge | ambos | 313,1 mi |
 | [NetherPortalFix](https://modrinth.com/mod/netherportalfix) | 21.1.1+neoforge-1.21.1 | servidor | 170,7 mi |
 | [Polymorph](https://modrinth.com/mod/polymorph) | 1.1.0+1.21.1 | ambos | 237,2 mi |
+| [Responsive Shields](https://modrinth.com/mod/responsiveshields) | 2.4 | ambos | 16,6 mi |
 | [RightClickHarvest](https://modrinth.com/mod/rightclickharvest) | 4.7.2+1.21.1 | servidor | ? |
 | [Smarter Farmers (farmers replant)](https://modrinth.com/mod/smarter-farmers-farmers-replant) | 1.21-2.2.4 | servidor | 51,3 mi |
 | [Stack Refill](https://modrinth.com/mod/stack-refill) | 1.21.1-6.2-fabric+forge+neo | ambos | ? |
