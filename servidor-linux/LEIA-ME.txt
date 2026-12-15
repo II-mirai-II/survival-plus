@@ -94,6 +94,8 @@ Internet: Tailscale (rede privada; atravessa o CGNAT)
         { "src": ["autogroup:shared"], "dst": ["survival-plus"], "ip": ["tcp:25565", "tcp:25585"] } ] }
   (member = maquinas da propria conta, acesso total; shared = convidados, so jogo e sessao)
   O ufw continua valendo para a rede de casa e a internet: 22, 25565 e 25585 so de 192.168.18.0/24.
+  SSH (/etc/ssh/sshd_config.d/10-survival.conf): senha so da rede de casa; pelo Tailscale so chave
+  (~/.ssh/authorized_keys); root nunca entra.
   sudo ufw status           regras do firewall (rede de casa)
   sudo iptables -S ts-input regra do Tailscale
   Banir alguem de verdade: remover o compartilhamento da maquina para a conta dele (Machines >
