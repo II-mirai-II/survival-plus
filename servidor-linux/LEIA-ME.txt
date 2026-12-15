@@ -35,6 +35,27 @@ Manutencao (mundo fechado ate segunda ordem)
   Durante a manutencao a maquina segue os horarios (dorme e acorda), a sessao fica ligada e o pack
   continua sincronizando com o GitHub; so o mundo fica fechado. Trava: survival-minecraft.service.d/manutencao.conf
 
+Backup do mundo (automatico, pasta ~/survival/backups)
+  Leva: world/, server.properties, ops/whitelist/bans, config/, chave do Discord (sdlinkstorage) e os dados da
+  sessao (perfis, skins e a chave que identifica o servidor para os launchers).
+  Quando: de hora em hora enquanto ha alguem online (survival-backup.timer; o mundo para de salvar por ~5 s,
+  grava tudo e volta) e todo fechamento da noite com o mundo ja fechado (energia/noite.sh).
+  Cada backup e uma pasta completa, mas o que nao mudou e hardlink do anterior: so as regioes alteradas
+  ocupam espaco (o primeiro custou 931 MB; o seguinte, menos de 1 MB).
+  Guarda: hora em hora das ultimas 48 h | todos os fechamentos de 14 dias | 1 por semana ate 8 semanas |
+  1 por mes ate 6 meses | manuais 30 dias. Com menos de 15 GB livres, os mais antigos saem primeiro.
+  ~/survival/scripts/backup.sh              backup agora
+  ~/survival/scripts/backup.sh --listar     lista (com quanto cada um acrescentou) e espaco livre
+  ~/survival/scripts/restaurar-backup.sh    lista; com "<backup> --sim" fecha, troca o MUNDO e reabre
+                                            (o mundo atual vira servidor/world.antes-<data>, nada se perde)
+  Griefing num lugar so: em vez de voltar o mundo todo, com o servidor fechado copie do backup apenas os
+  arquivos servidor/world/region/r.X.Z.mca da area (X = floor(x/512), Z = floor(z/512); Nether em DIM-1/region,
+  End em DIM1/region).
+  Historico: journalctl -t survival-backup
+  ATENCAO: fica no MESMO disco do servidor. Protege de griefing, mundo corrompido e erro humano; nao protege
+  se o SSD morrer. Para isso, copie de vez em quando um backup para outro lugar.
+  Nao edite arquivos dentro de backups/: sao hardlinks compartilhados entre os backups (copie para fora antes).
+
 Modpack: atualiza SOZINHO pelo GitHub
   Fluxo: no PC, edite o pack (pasta mirai-pack), rode "node tools/build.mjs", aumente a versao, commit e push.
   - Os jogadores: o launcher baixa a versao nova ao clicar em Jogar.

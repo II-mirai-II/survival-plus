@@ -1,0 +1,9 @@
+[Unit]
+Description=Survival Plus - backup do mundo de hora em hora enquanto ha gente jogando
+
+[Timer]
+OnCalendar=*-*-* *:00:00
+AccuracySec=1min
+
+[Install]
+WantedBy=timers.target

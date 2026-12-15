@@ -21,6 +21,8 @@ if runuser -u nilvs -- screen -list | grep -q '\.survival[[:space:]]'; then
   say "O servidor fecha em 1 minuto. Salvando o mundo..."
   sleep 60
   systemctl stop survival-minecraft.service
+  # Backup do dia com o mundo ja fechado (nada mudando): o mais confiavel de todos.
+  runuser -u nilvs -- "$DIR/../scripts/backup.sh" --fechamento || true
 fi
 
 "$DIR/cpu.sh" powersave

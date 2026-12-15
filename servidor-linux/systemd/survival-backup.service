@@ -1,0 +1,9 @@
+[Unit]
+Description=Survival Plus - backup do mundo (so com gente jogando; ~/survival/scripts/backup.sh)
+
+[Service]
+Type=oneshot
+User=nilvs
+Group=nilvs
+TimeoutStartSec=20min
+ExecStart=/home/nilvs/survival/scripts/backup.sh --se-jogando
