@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "name": "Survival Plus",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
@@ -13,7 +13,7 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha1": "c364e8cf0d9a37f76912925c1299463ece1c376c",
+      "sha1": "7dd3eae30c757e4738862eaeca4c8705f0dfd356",
       "size": 393
     },
     {
@@ -897,9 +897,9 @@
       "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/SK3rLYCp/sophisticatedcore-1.21.1-1.5.49.2524.jar"
     },
     {
-      "path": "mods/souldebt-4.0.0.jar",
-      "sha1": "0df121483a9d5760e10196d0438fc4c2aaa3216e",
-      "size": 20291
+      "path": "mods/souldebt-4.1.0.jar",
+      "sha1": "abfe29d03b9b38a34112952bd98eb53754a2c67a",
+      "size": 25487
     },
     {
       "path": "mods/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",

@@ -1,4 +1,4 @@
-# Survival Plus 1.4.0
+# Survival Plus 1.4.1
 
 Minecraft 1.21.1 · NeoForge 21.1.268 · 206 projetos (166 escolhidos + 40 dependências)
 
@@ -296,5 +296,5 @@ Lado: **ambos** (105) vai nos dois; **cliente** (51) só nos jogadores (visual, 
 | [Inventory Sorter](https://www.curseforge.com/minecraft/mc-mods/inventory-sorter) | inventorysorter-1.21.1-24.0.24.jar | interface | ambos | 92,4 mi |
 | [Ore Excavation](https://www.curseforge.com/minecraft/mc-mods/ore-excavation) | OreExcavation-NeoForge-1.21.1-1.16.43.jar | qualidade de vida | ambos | 109,8 mi |
 | [AllTheLeaks](https://www.curseforge.com/minecraft/mc-mods/alltheleaks) | alltheleaks-1.1.16-1.21.1-neoforge.jar | performance | ambos | 85,5 mi |
-| [Soul Debt](https://github.com/II-mirai-II/Soul-Debt-v4) | souldebt-4.0.0.jar | qualidade de vida | ambos | mod do grupo |
+| [Soul Debt](https://github.com/II-mirai-II/Soul-Debt-v4) | souldebt-4.1.0.jar | qualidade de vida | ambos | mod do grupo |
 | [Dynamic Portals](https://www.curseforge.com/minecraft/mc-mods/dynamic-portals) | dynamicportals-3.0.0.jar | chefes e criaturas | ambos | mod do grupo |
