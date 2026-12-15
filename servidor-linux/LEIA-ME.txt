@@ -11,7 +11,7 @@ Pastas
   node/       Node.js usado pela sessao e pela sincronizacao do pack
 
 Enderecos para os amigos (o launcher ja vem com tudo isso embutido)
-  Launcher (Sessao):  100.96.77.4:25585   (sem senha: so entra quem tem o convite do Tailscale)
+  Launcher (Sessao):  100.96.77.4:25585   (sem senha da sessao: so alcanca quem tem o convite do Tailscale)
   Jogo:               100.96.77.4
   Na rede de casa tambem funciona: 192.168.18.189
 
@@ -85,8 +85,26 @@ Internet: Tailscale (rede privada; atravessa o CGNAT)
   tailscale status          quem esta conectado
   tailscale ping <ip>       conexao direta ou por relay (DERP)
   tailscale netcheck        diagnostico da rede
-  Portas 25565 (jogo) e 25585 (sessao): so pelo Tailscale e pela rede de casa. SSH: so pela rede de casa.
-  sudo ufw status           regras do firewall
+  FIREWALL: o Tailscale aceita TUDO que chega pela tailscale0 numa regra propria (ts-input) que roda ANTES
+  do ufw. As regras "on tailscale0" do ufw nao filtram nada: cada convidado alcanca todas as portas daqui,
+  SSH incluido. Quem filtra o Tailscale e a politica de acesso (login.tailscale.com > Access controls):
+    { "hosts": { "survival-plus": "100.96.77.4" },
+      "grants": [
+        { "src": ["autogroup:member"], "dst": ["*"], "ip": ["*"] },
+        { "src": ["autogroup:shared"], "dst": ["survival-plus"], "ip": ["tcp:25565", "tcp:25585"] } ] }
+  (member = maquinas da propria conta, acesso total; shared = convidados, so jogo e sessao)
+  O ufw continua valendo para a rede de casa e a internet: 22, 25565 e 25585 so de 192.168.18.0/24.
+  sudo ufw status           regras do firewall (rede de casa)
+  sudo iptables -S ts-input regra do Tailscale
+  Banir alguem de verdade: remover o compartilhamento da maquina para a conta dele (Machines >
+  survival-plus > Share). Ban pelo nick nao segura: com outro nick a pessoa tem outro UUID.
+
+Nicks (servidor de sessao): cada nick pertence ao primeiro launcher que entrou com ele, para sempre
+  (sem diferenca entre maiusculas e minusculas). Nao existe login so pelo nick.
+  Passar um nick para outro launcher (amigo trocou de PC ou reinstalou o launcher):
+    echo NickDoAmigo >> ~/survival/sessao/dados/liberar-nicks.txt
+  O proximo Jogar com esse nick o assume; o launcher antigo perde o nick e a linha sai do arquivo.
+  Versao anterior do servidor de sessao: sessao/mirai-session-server.cjs.antes-2026-12-15
 
 Senha da sessao: DESLIGADA (o Tailscale ja barra quem nao recebeu convite)
   A senha antiga continua em sessao/sessao.env (SESSION_PASSWORD).
