@@ -694,7 +694,7 @@
       "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/dJmFvXIg/collective-1.21.1-8.92.jar",
       "sha1": "8090b525607fe31cbb5b8f850f0025f7223c0691",
       "size": 1704972,
-      "latest": "1.21.1-8.98-fabric+forge+neo",
+      "latest": "1.21.1-8.99-fabric+forge+neo",
       "requiredBy": [
         "followers-teleport-too",
         "stack-refill"
@@ -3489,6 +3489,29 @@
       }
     },
     {
+      "slug": "simple-voice-chat",
+      "title": "Simple Voice Chat",
+      "projectId": "9eGKb6K1",
+      "type": "mod",
+      "category": "interface",
+      "explicit": true,
+      "versionId": "2s7zUspF",
+      "versionNumber": "neoforge-1.21.1-2.6.22",
+      "versionType": "release",
+      "published": "2026-08-08",
+      "path": "mods/voicechat-neoforge-1.21.1-2.6.22.jar",
+      "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/2s7zUspF/voicechat-neoforge-1.21.1-2.6.22.jar",
+      "sha1": "3b2001d8df61fe6dc03dcd5f5cd4a8f49821feb0",
+      "size": 4918442,
+      "latest": "neoforge-1.21.1-2.6.28",
+      "requiredBy": [],
+      "side": "ambos",
+      "curseforge": {
+        "slug": "simple-voice-chat",
+        "downloads": null
+      }
+    },
+    {
       "slug": "smarter-farmers-farmers-replant",
       "title": "Smarter Farmers (farmers replant)",
       "projectId": "Bh6ZOMvp",
@@ -4030,6 +4053,7 @@
       "url": "https://cdn.modrinth.com/data/lNDRiXkY/versions/Efvt97uC/variantsandventures-neoforge-1.0.30%2Bmc1.21.1.jar",
       "sha1": "5cccc4eeee90a01ec090aec0c54c12b253b5a3cd",
       "size": 1101030,
+      "latest": "neoforge-1.0.31+mc1.21.1",
       "requiredBy": [],
       "side": "ambos",
       "curseforge": {

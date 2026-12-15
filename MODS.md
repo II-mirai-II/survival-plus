@@ -1,6 +1,6 @@
-# Survival Plus 1.3.0
+# Survival Plus 1.4.0
 
-Minecraft 1.21.1 · NeoForge 21.1.268 · 205 projetos (165 escolhidos + 40 dependências)
+Minecraft 1.21.1 · NeoForge 21.1.268 · 206 projetos (166 escolhidos + 40 dependências)
 
 > Gerado por `node tools/build.mjs`. Não edite à mão.
 
@@ -8,10 +8,10 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · 205 projetos (165 escolhidos + 40 depen
 
 | Manifesto | Quem usa | Mods | Download |
 |---|---|---|---|
-| `mirai-pack.json` | Jogadores (launcher) | 145 | 366 MB |
-| `mirai-server.json` | Servidor dedicado (`node tools/server-pack.mjs`) | 154 | 351 MB |
+| `mirai-pack.json` | Jogadores (launcher) | 146 | 371 MB |
+| `mirai-server.json` | Servidor dedicado (`node tools/server-pack.mjs`) | 155 | 355 MB |
 
-Lado: **ambos** (104) vai nos dois; **cliente** (51) só nos jogadores (visual, interface, som); **servidor** (50) só no servidor (geração de mundo, IA, otimização do servidor). Os mods de servidor não precisam estar no jogador: não registram blocos nem itens e seus canais de rede são opcionais.
+Lado: **ambos** (105) vai nos dois; **cliente** (51) só nos jogadores (visual, interface, som); **servidor** (50) só no servidor (geração de mundo, IA, otimização do servidor). Os mods de servidor não precisam estar no jogador: não registram blocos nem itens e seus canais de rede são opcionais.
 
 ## Performance (33)
 
@@ -51,7 +51,7 @@ Lado: **ambos** (104) vai nos dois; **cliente** (51) só nos jogadores (visual, 
 | [spark](https://modrinth.com/mod/spark) | 1.10.124-neoforge | servidor | 225,2 mi |
 | [Structure Layout Optimizer](https://modrinth.com/mod/structure-layout-optimizer) | 1.0.13+1.21.1-neoforge | servidor | 33,3 mi |
 
-## Interface (20)
+## Interface (21)
 
 | Projeto | Versão | Lado | Downloads CF |
 |---|---|---|---|
@@ -71,6 +71,7 @@ Lado: **ambos** (104) vai nos dois; **cliente** (51) só nos jogadores (visual, 
 | [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | 1.21-2.26.1-neoforge | cliente | 492,1 mi |
 | [Ping Wheel](https://modrinth.com/mod/ping-wheel) | 1.12.2 | ambos | 52,1 mi |
 | [Shulker Box Tooltip](https://modrinth.com/mod/shulkerboxtooltip) | 5.1.9+1.21.1-neoforge | ambos | 21,5 mi |
+| [Simple Voice Chat](https://modrinth.com/mod/simple-voice-chat) | neoforge-1.21.1-2.6.22 | ambos | ? |
 | [Smooth Swapping](https://modrinth.com/mod/smooth-swapping) | 0.9.3.2-1.21.1 | cliente | 7,9 mi |
 | [What Are They Up To (Watut)](https://modrinth.com/mod/what-are-they-up-to) | 1.21.0-1.2.7 | ambos | 91,8 mi |
 | [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap) | neoforge-1.21.1-26.6.0 | ambos | 266,1 mi |

@@ -13,6 +13,7 @@ Pastas
 Enderecos para os amigos (o launcher ja vem com tudo isso embutido)
   Launcher (Sessao):  100.96.77.4:25585   (sem senha da sessao: so alcanca quem tem o convite do Tailscale)
   Jogo:               100.96.77.4
+  Voz (Simple Voice Chat): UDP 24454 no mesmo endereco do jogo (o mod descobre sozinho; nada a digitar)
   Na rede de casa tambem funciona: 192.168.18.189
 
 Console do Minecraft (pelo PowerShell do Windows, na rede de casa)
@@ -112,9 +113,10 @@ Internet: Tailscale (rede privada; atravessa o CGNAT)
     { "hosts": { "survival-plus": "100.96.77.4" },
       "grants": [
         { "src": ["autogroup:member"], "dst": ["*"], "ip": ["*"] },
-        { "src": ["autogroup:shared"], "dst": ["survival-plus"], "ip": ["tcp:25565", "tcp:25585"] } ] }
-  (member = maquinas da propria conta, acesso total; shared = convidados, so jogo e sessao)
-  O ufw continua valendo para a rede de casa e a internet: 22, 25565 e 25585 so de 192.168.18.0/24.
+        { "src": ["autogroup:shared"], "dst": ["survival-plus"], "ip": ["tcp:25565", "tcp:25585", "udp:24454"] } ] }
+  (member = maquinas da propria conta, acesso total; shared = convidados, so jogo, sessao e voz)
+  O ufw continua valendo para a rede de casa e a internet: 22, 25565, 25585 e 24454/udp (voz) so de
+  192.168.18.0/24.
   SSH (/etc/ssh/sshd_config.d/10-survival.conf): senha so da rede de casa; pelo Tailscale so chave
   (~/.ssh/authorized_keys); root nunca entra.
   sudo ufw status           regras do firewall (rede de casa)
