@@ -122,6 +122,15 @@ Internet: Tailscale (rede privada; atravessa o CGNAT)
   Banir alguem de verdade: remover o compartilhamento da maquina para a conta dele (Machines >
   survival-plus > Share). Ban pelo nick nao segura: com outro nick a pessoa tem outro UUID.
 
+Whitelist: LIGADA (so entra no mundo quem estiver na lista; enforce-whitelist expulsa na hora quem sair dela)
+  Jogador novo: 1) ele clica em Jogar no launcher uma vez (registra o nick; o jogo recusa a entrada)
+                2) ~/survival/scripts/whitelist.sh add Nick      3) ele clica em Jogar de novo
+  ~/survival/scripts/whitelist.sh                  lista
+  ~/survival/scripts/whitelist.sh remove Nick      tira
+  Do PC (PowerShell): ssh nilvs@192.168.18.189 "~/survival/scripts/whitelist.sh add Nick"
+  Funciona com o mundo aberto (pelo console) ou fechado (edita o whitelist.json). Desligar: "whitelist off"
+  no console.
+
 Nicks (servidor de sessao): cada nick pertence ao primeiro launcher que entrou com ele, para sempre
   (sem diferenca entre maiusculas e minusculas). Nao existe login so pelo nick.
   Passar um nick para outro launcher (amigo trocou de PC ou reinstalou o launcher):
