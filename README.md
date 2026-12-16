@@ -1,14 +1,41 @@
 # Survival Plus
 
-Modpack vanilla+ para **Minecraft 1.21.1 + NeoForge**, distribuído pelo Mirai Launcher, que já vem com ele embutido (repositório `II-mirai-II/survival-plus`, branch `main`). A lista atual está em [MODS.md](MODS.md).
+Modpack de **Minecraft Java 1.21.1 com NeoForge**, feito para o servidor do grupo de mesmo nome: survival no modo difícil, com engenharia, exploração, chefes e viagem espacial. São 171 mods escolhidos (mais 43 dependências): 151 vão para os jogadores e 163 para o servidor. A lista completa, com versões, está em [MODS.md](MODS.md); o que o pack muda nas configs, e por quê, está em [CONFIGS.md](CONFIGS.md).
+
+Este repositório também guarda a configuração do servidor dedicado (`servidor-linux/`), que se atualiza sozinho a partir daqui.
+
+## Como jogar
+
+O pack é instalado e atualizado pelo **[Mirai Launcher](https://github.com/II-mirai-II/mirai-launcher)**, que já vem configurado para ele: o jogador escolhe nick, skin e capa e clica em **Jogar**. O launcher também ajusta os gráficos ao PC de cada um e aplica as teclas do pack sem apagar as do jogador. O passo a passo, com o convite para a rede do servidor (Tailscale), está no [TUTORIAL-AMIGOS.md](https://github.com/II-mirai-II/mirai-launcher/blob/main/TUTORIAL-AMIGOS.md).
+
+O launcher e o pack são projetos separados. O pack decide o conteúdo, as configs, as teclas e os níveis de gráficos; o launcher lê o `mirai-pack.json` publicado aqui e aplica tudo no PC do jogador. Ele instala qualquer modpack que publique esse manifesto.
+
+## O que tem no pack
+
+| Área | Destaques |
+|---|---|
+| **Engenharia** | Create 6 com Central Kitchen, Connected, Enchantment Industry e Crafts & Additions (eletricidade); Iron Furnaces |
+| **Espaço e veículos** | Ad Astra (Lua, Marte, Vênus, Mercúrio e Glacio) e Immersive Aircraft |
+| **Chefes e criaturas** | L_Ender's Cataclysm, Mowzie's Mobs, Bosses'Rise, Legendary Monsters, Mutant Monsters, Illager Invasion, Deeper and Darker; Enhanced AI, Guard Villagers, Naturalist, Hybrid Aquatic |
+| **Progressão** | Dynamic Portals: o Nether e o End começam trancados e abrem conforme os chefes caem (tecla P). Soul Debt, mod do grupo: morrer não derruba os itens, mas o jogador perde 1 de 2 pilhas sorteadas, à escolha dele |
+| **Mundo** | Tectonic, 12 mods YUNG's, Towns and Towers, Villages&Pillages, Tidal Towns, Luki's Crazy Chambers, estruturas do Moog no Nether e no End |
+| **Culinária** | Farmer's Delight com Ocean's, My Nether's e Ender's Delight |
+| **Armazenamento** | Sophisticated Backpacks, Storage Drawers, Tom's Simple Storage (rede e terminal sem fio) |
+| **Qualidade de vida** | Waystones, Carry On, Effortless Building, Ore Excavation, RightClickHarvest, Easy Anvils, Easy Magic, Elytra Slot, Wall-Jump e outros |
+| **Interface** | JEI, Jade, Xaero's Minimap e World Map, Ping Wheel, Chat Heads, Inventory Sorter; jogo completo no controle (Controlify, com os botões do resource pack **Mirai Controles**) |
+| **Visual e som** | Iris com Complementary Reimagined, Sodium Dynamic Lights, 3D Skin Layers, Not Enough Animations, Sound Physics Remastered e texture packs |
+| **Decoração** | Handcrafted, Immersive Paintings, WaterFrames (imagens e vídeos em telas) |
+| **Voz** | Simple Voice Chat, por proximidade |
+| **Desempenho** | 34 mods, entre eles Sodium, Lithium, ModernFix, FerriteCore, ScalableLux, Entity Culling e ImmediatelyFast; só no servidor, C2ME, Noisium, Smooth Chunk Save e Get It Together, Drops! |
+| **Servidor** | Simple Discord Link (chat, mortes e liga/desliga no Discord, com nick e cabeça da skin), Chunky (pré-geração do mapa) |
 
 ## Publicar uma versão nova
 
-1. Mude o que quiser (mods em `pack.config.json`, configs em `config/`, `options.txt`).
+1. Mude o que quiser (mods em `pack.config.json`, configs em `config/`, `options.txt`, teclas em `keybinds.json`).
 2. Aumente `version` em `pack.config.json` e rode `node tools/build.mjs`. Leia os ERROS e AVISOS.
 3. `git add -A && git commit -m "Survival Plus x.y.z" && git push`.
 
-Pronto: os jogadores recebem a versão nova ao clicar em **Jogar** no launcher, e o servidor dedicado a instala sozinho em até 10 minutos (avisa no chat e reinicia; com gente online, espera 5 minutos). Veja [Servidor do grupo](#servidor-do-grupo-survival-plus).
+Pronto: os jogadores recebem a versão nova na próxima vez que abrirem o launcher, e o servidor dedicado a instala sozinho em até 10 minutos (avisa no chat e reinicia; com gente online, espera 5 minutos). Um commit que não muda o `mirai-server.json` (só docs, scripts ou arquivos dos jogadores) não reinicia o servidor. Veja [Servidor do grupo](#servidor-do-grupo-survival-plus).
 
 ## Como o pack é montado
 
@@ -20,12 +47,14 @@ Pronto: os jogadores recebem a versão nova ao clicar em **Jogar** no launcher, 
 | `mirai-server.json` | Manifesto do **servidor dedicado** | Não (gerado) |
 | `MODS.md` | Lista legível do pack | Não (gerado) |
 | `options.txt` | Padrões do jogador: gráficos, idioma e teclas (só na primeira instalação, ou para todos na versão de `resetOptionsIn`) | Sim |
+| `keybinds.json` | Mapa de teclas do pack. O build grava as linhas `key_` do `options.txt` e copia o mapa para o `mirai-pack.json`; o launcher aplica em quem já joga sem apagar as teclas do jogador | **Sim** (suba `revision`) |
 | `servers.dat` | Lista de Multijogador com o servidor do grupo (só na primeira instalação) | Raramente |
 | `servidor-linux/` | Cópia da configuração do servidor dedicado do grupo (não vai para os jogadores) | Sim, junto com o servidor |
 | `config/`, `defaultconfigs/` | Configs distribuídas, só os arquivos que o pack muda (o que e por quê: [CONFIGS.md](CONFIGS.md)) | Sim |
 | `mods/` | Só para jars que **não existem no Modrinth** (`node tools/cf-fetch.mjs` baixa do CurseForge) | Não (script) |
 | `resourcepacks-src/` | Resource packs do próprio grupo, em texto (hoje: **Mirai Controles**, os botões do controle). O build gera `resourcepacks/<Nome>.zip`, que entra em `client.resourcePacks` pelo caminho | **Sim** |
 | `resourcepacks/` | Os zips gerados a partir de `resourcepacks-src/` | Não (gerado) |
+| `divulgacao/` | Banners (gerados de `banners.html` por `render.sh`), ícone e textos de divulgação do servidor. Não vai para jogadores nem para o servidor | Sim |
 
 Os mods do Modrinth **não ficam no repositório**: o manifesto aponta para o CDN do Modrinth e o launcher baixa de lá, conferindo o SHA-1.
 
@@ -106,11 +135,15 @@ O Ubuntu do grupo (`192.168.18.189` na rede de casa, `100.96.77.4` no Tailscale)
 | `servidor/` | Minecraft + NeoForge. `servidor/.pack/` é um clone deste repositório. |
 | `sessao/` | Servidor de sessão do Mirai Launcher (skins, capas, login), porta 25585. |
 | `energia/` | Horários de funcionamento, suspensão com despertar pelo RTC e Wake-on-LAN. |
-| `scripts/` | `iniciar.sh`, `parar.sh`, `console.sh`, `atualizar-pack.sh`, `status.py`. |
+| `scripts/` | `iniciar.sh`, `parar.sh`, `console.sh`, `atualizar-pack.sh`, `status.py`, `whitelist.sh`, `backup.sh`, `restaurar-backup.sh`, `discord-status.py`. |
+| `backups/` | Cópias do mundo por hardlink: de hora em hora com gente online e toda noite antes de dormir. |
 
-- `survival-pack.timer` roda `scripts/atualizar-pack.sh` a cada 10 minutos: com commit novo no GitHub, baixa os jars (`--baixar`), avisa no chat e reinicia. Antes de abrir o mundo, `scripts/iniciar.sh` sincroniza (`git` + `server-pack.mjs`) e instala o NeoForge se a versão mudou. O mundo e o `server.properties` nunca são tocados.
+- `survival-pack.timer` roda `scripts/atualizar-pack.sh` a cada 10 minutos: com commit novo no GitHub que muda o `mirai-server.json`, baixa os jars (`--baixar`), avisa no chat e reinicia; os outros commits só são registrados. Antes de abrir o mundo, `scripts/iniciar.sh` sincroniza (`git` + `server-pack.mjs`) e instala o NeoForge se a versão mudou. O mundo e o `server.properties` nunca são tocados.
 - Uma versão que falhou não reinicia o servidor de novo (histórico em `journalctl -t survival-pack`).
-- Serviços: `survival-minecraft`, `survival-sessao`, `survival-pack`, `survival-dia`/`survival-noite` (horários), `survival-acordar`, `survival-vigia`, `survival-wol`.
+- Serviços: `survival-minecraft`, `survival-sessao`, `survival-pack`, `survival-dia`/`survival-noite` (horários), `survival-acordar`, `survival-vigia`, `survival-wol`, `survival-backup`.
+- Horários (`energia/horarios.conf`): segunda a sexta das 16h às 3h, sábado e domingo das 14h às 3h. Fora disso a máquina dorme e acorda sozinha pelo RTC; o Wake-on-LAN acorda antes, se preciso.
+- Entrada só por whitelist, pela rede do Tailscale. Liberar, tirar e banir jogadores: [servidor-linux/COMO-LIBERAR-JOGADOR.md](servidor-linux/COMO-LIBERAR-JOGADOR.md).
+- Discord: o Simple Discord Link manda chat, mortes e liga/desliga por webhook, com a cabeça da skin de cada jogador. O `discord-status.py` renomeia o canal de status (online, offline, manutenção) com o bot do próprio Simple Discord Link. Os segredos (URL do webhook e token) ficam só no servidor, nunca neste repositório.
 
 ## Mod que só existe no CurseForge
 
