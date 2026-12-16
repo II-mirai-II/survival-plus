@@ -62,6 +62,7 @@
       "url": "https://cdn.modrinth.com/data/BaR4ijFC/versions/568y4Xkr/AdvancedCoreInfo-neoforge-1.21.1-1.6.0.jar",
       "sha1": "cef33f3d62e5c8a7b0522b3f5ed0b93164c3f905",
       "size": 276565,
+      "latest": "1.21.1-1.7.0",
       "requiredBy": [
         "advanced-loot-info"
       ],
@@ -82,6 +83,7 @@
       "url": "https://cdn.modrinth.com/data/PEPVViac/versions/Lg9nr5Un/AdvancedLootInfo-neoforge-1.21.1-2.6.0.jar",
       "sha1": "d378bfb3264970841ae1691fea81724773a38954",
       "size": 767058,
+      "latest": "1.21.1-3.0.0",
       "requiredBy": [],
       "side": "ambos",
       "curseforge": {
@@ -453,6 +455,28 @@
       }
     },
     {
+      "slug": "c2me-neoforge",
+      "title": "Concurrent Chunk Management Engine (NeoForge)",
+      "projectId": "COlSi5iR",
+      "type": "mod",
+      "category": "performance",
+      "explicit": true,
+      "versionId": "VACgDPOc",
+      "versionNumber": "0.4.0-alpha.0.124+1.21.1",
+      "versionType": "alpha",
+      "published": "2026-10-27",
+      "path": "mods/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar",
+      "url": "https://cdn.modrinth.com/data/COlSi5iR/versions/VACgDPOc/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar",
+      "sha1": "469497c209e77742a85020845a361851f14d99e2",
+      "size": 3717706,
+      "requiredBy": [],
+      "side": "servidor",
+      "curseforge": {
+        "slug": "c2me-neoforge",
+        "downloads": null
+      }
+    },
+    {
       "slug": "caelus",
       "title": "Caelus API",
       "projectId": "40FYwb4z",
@@ -694,7 +718,7 @@
       "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/dJmFvXIg/collective-1.21.1-8.92.jar",
       "sha1": "8090b525607fe31cbb5b8f850f0025f7223c0691",
       "size": 1704972,
-      "latest": "1.21.1-8.99-fabric+forge+neo",
+      "latest": "1.21.1-9.1-fabric+forge+neo",
       "requiredBy": [
         "followers-teleport-too",
         "stack-refill"
@@ -1023,6 +1047,7 @@
       "type": "mod",
       "category": "dependências",
       "explicit": false,
+      "ownSide": "cliente",
       "versionId": "7vkRUaIC",
       "versionNumber": "2.13.58",
       "versionType": "release",
@@ -1032,9 +1057,10 @@
       "sha1": "2ca5500e5dfb66a074dd80a7569fdfe866c18b24",
       "size": 1245564,
       "requiredBy": [
-        "itemphysic-lite"
+        "itemphysic-lite",
+        "waterframes"
       ],
-      "side": "cliente"
+      "side": "ambos"
     },
     {
       "slug": "cristel-lib",
@@ -1584,6 +1610,29 @@
       "side": "ambos"
     },
     {
+      "slug": "get-it-together-drops",
+      "title": "Get It Together, Drops!",
+      "projectId": "T0OUgf8P",
+      "type": "mod",
+      "category": "servidor",
+      "explicit": true,
+      "versionId": "K4TUzlwa",
+      "versionNumber": "v1.4",
+      "versionType": "release",
+      "published": "2025-07-16",
+      "path": "mods/getittogetherdrops-neoforge-1.21.5-1.4.jar",
+      "url": "https://cdn.modrinth.com/data/T0OUgf8P/versions/K4TUzlwa/getittogetherdrops-neoforge-1.21.5-1.4.jar",
+      "sha1": "ead940a50f69313802960c497e252acd3956334f",
+      "size": 8825,
+      "requiredBy": [],
+      "side": "servidor",
+      "curseforge": {
+        "slug": "get-it-together-drops",
+        "title": "Get It Together, Drops!",
+        "downloads": 63434766
+      }
+    },
+    {
       "slug": "globalpacks",
       "title": "Global Packs",
       "projectId": "NRLPy2mk",
@@ -1621,6 +1670,7 @@
       "url": "https://cdn.modrinth.com/data/H1sntfo8/versions/zRqiO7Nj/guardvillagers-2.4.13-1.21.1.jar",
       "sha1": "62ed676c45f5a00eb872b0109229f66c16f4d9af",
       "size": 283466,
+      "latest": "2.4.14",
       "requiredBy": [],
       "side": "ambos",
       "curseforge": {
@@ -2512,28 +2562,6 @@
         "slug": "lukis-crazy-chambers",
         "title": "Luki's Crazy Chambers",
         "downloads": 4694737
-      }
-    },
-    {
-      "slug": "makeup-ultra-fast-shaders",
-      "title": "MakeUp - Ultra Fast",
-      "projectId": "izsIPI7a",
-      "type": "shader",
-      "category": "shaders",
-      "explicit": true,
-      "versionId": "lmC9ppNR",
-      "versionNumber": "9.6b",
-      "versionType": "release",
-      "published": "2026-11-28",
-      "path": "shaderpacks/MakeUp-UltraFast-9.6b.zip",
-      "url": "https://cdn.modrinth.com/data/izsIPI7a/versions/lmC9ppNR/MakeUp-UltraFast-9.6b.zip",
-      "sha1": "a9c8a6e6282baa102002a59a848430346ea81996",
-      "size": 406863,
-      "requiredBy": [],
-      "side": "cliente",
-      "curseforge": {
-        "slug": "makeup-ultra-fast-shaders",
-        "downloads": null
       }
     },
     {
@@ -4154,6 +4182,94 @@
         "title": "Wall-Jump TXF",
         "downloads": 5169369
       }
+    },
+    {
+      "slug": "waterframes",
+      "title": "WATERFrAMES: Multimedia Displays",
+      "projectId": "eBzFuVTM",
+      "type": "mod",
+      "category": "decoração",
+      "explicit": true,
+      "versionId": "ygogZrIE",
+      "versionNumber": "NEOFORGE-mc1.21.1-v2.1.23",
+      "versionType": "release",
+      "published": "2026-05-08",
+      "path": "mods/waterframes-NEOFORGE-mc1.21.1-v2.1.23.jar",
+      "url": "https://cdn.modrinth.com/data/eBzFuVTM/versions/ygogZrIE/waterframes-NEOFORGE-mc1.21.1-v2.1.23.jar",
+      "sha1": "855fad475a0a0be7a8ac20d70f2adc2d91ce0d0b",
+      "size": 256825,
+      "latest": "NEOFORGE-mc1.21.1-v3.0.0-alpha.2",
+      "requiredBy": [],
+      "side": "ambos",
+      "curseforge": {
+        "slug": "waterframes",
+        "title": "WATERFrAMES: Multimedia Displays",
+        "downloads": 7471265
+      }
+    },
+    {
+      "slug": "watermedia",
+      "title": "WATERMeDIA: Multimedia API",
+      "projectId": "G922NeHS",
+      "type": "mod",
+      "category": "dependências",
+      "explicit": false,
+      "versionId": "fB0LmHnR",
+      "versionNumber": "2.1.37",
+      "versionType": "release",
+      "published": "2025-12-01",
+      "path": "mods/watermedia-2.1.37.jar",
+      "url": "https://cdn.modrinth.com/data/G922NeHS/versions/fB0LmHnR/watermedia-2.1.37.jar",
+      "sha1": "4a91d20d9a3aa8d66e01f7962d77c974ad538f4f",
+      "size": 37046674,
+      "latest": "3.0.4",
+      "requiredBy": [
+        "waterframes",
+        "watermedia-platform-extension",
+        "watervision"
+      ],
+      "side": "cliente"
+    },
+    {
+      "slug": "watermedia-platform-extension",
+      "title": "WATERMeDIA: Platform Extension",
+      "projectId": "P0w3IrnX",
+      "type": "mod",
+      "category": "dependências",
+      "explicit": false,
+      "versionId": "rDtJujm2",
+      "versionNumber": "2.1.2",
+      "versionType": "release",
+      "published": "2026-01-29",
+      "path": "mods/watermedia_youtube_plugin-2.1.2.jar",
+      "url": "https://cdn.modrinth.com/data/P0w3IrnX/versions/rDtJujm2/watermedia_youtube_plugin-2.1.2.jar",
+      "sha1": "1f4d208ed9292189dd99147a9dae7c1d4bc95ad5",
+      "size": 3830072,
+      "latest": "3.0.0-beta.7",
+      "requiredBy": [
+        "watermedia"
+      ],
+      "side": "cliente"
+    },
+    {
+      "slug": "watervision",
+      "title": "WATERViSION: VideoPlayer",
+      "projectId": "dGGbEGoV",
+      "type": "mod",
+      "category": "dependências",
+      "explicit": false,
+      "versionId": "fYHfGRbK",
+      "versionNumber": "NF-mc1.21.1-v0.1.0-alpha",
+      "versionType": "release",
+      "published": "2025-09-28",
+      "path": "mods/watervision-NF-mc1.21.1-v0.1.0-alpha.jar",
+      "url": "https://cdn.modrinth.com/data/dGGbEGoV/versions/fYHfGRbK/watervision-NF-mc1.21.1-v0.1.0-alpha.jar",
+      "sha1": "3fc5620a518583b8a7ea293a6d79584861e75335",
+      "size": 78233,
+      "requiredBy": [
+        "waterframes"
+      ],
+      "side": "ambos"
     },
     {
       "slug": "wavey-capes",

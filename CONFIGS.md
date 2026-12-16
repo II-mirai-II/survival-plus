@@ -20,7 +20,7 @@ O pack só distribui os arquivos de `config/` que ele muda. Os outros o jogo ger
 
 As configs de Sodium, Sodium Extra, ImmediatelyFast, Entity Culling, Better Block Entities, BadOptimizations, 3D Skin Layers, Not Enough Animations e Sound Physics foram revisadas e ficam no padrão: ele já é o melhor equilíbrio para o pack.
 
-O resto do visual fica no `options.txt` (README, *Padrões do jogador*): Fancy, distância 12, simulação 8, escala 2, mipmap 4, mistura de bioma 2 e partículas no máximo.
+O resto do visual fica no `options.txt` (README, *Padrões do jogador*): Fancy, distância 12, simulação 8, escala 2, mipmap 4, mistura de bioma 2 e partículas no máximo. Esses são os valores de quem instala; o launcher ajusta o shader e o vídeo ao nível do PC (*Gráficos por PC*, abaixo).
 
 ## Xaero's Minimap e World Map (só jogadores)
 
@@ -44,16 +44,55 @@ O Controlify dá suporte a controle (Xbox, PlayStation, Switch, Steam Deck e gen
 
 | Arquivo (dentro do pack) | Mudança | Por quê |
 |---|---|---|
-| `assets/controlify/controllers/default_bind/default.json` | **B** abre a mochila; **analógico direito pressionado** também segura o Wall Jump | O B era o único botão de rosto livre no jogo, e a mochila é o atalho mais usado (é o B no teclado também). O Wall Jump usa a mesma tecla de agachar (Shift), então no controle vai junto do agachar. |
-| `assets/controlify/controllers/default_config/default.json` | Menu radial (**D-pad →**): Mapa, Portais, Marcar local (ping), Novo waypoint, Construção (Effortless), Sair da aeronave, Jogadores e Screenshot | O radial padrão repetia ações que já têm botão (câmera, chat, trocar de mão, escolher bloco). Os atalhos de mods vão para ele. |
+| `assets/controlify/controllers/default_bind/default.json` | **B** abre a mochila; **analógico direito pressionado** também segura o Wall Jump; **View** (segurar) escava em veio com o Ore Excavation; **D-pad ←** (segurar) fala no Simple Voice Chat | O B era o único botão de rosto livre no jogo, e a mochila é o atalho mais usado (é o B no teclado também). O Wall Jump usa a mesma tecla de agachar (Shift), então no controle vai junto do agachar. Escavar e falar precisam ser segurados, então não cabem no radial: vão para os botões que o controle quase não usava (trocar a câmera, que foi para o radial, e escolher bloco). |
+| `assets/controlify/controllers/default_config/default.json` | Menu radial (**D-pad →**): Mapa, Portais, Marcar local (ping), Novo waypoint, Construção (Effortless), Habilidade da arma, Sair da aeronave e Câmera | O radial padrão repetia ações que já têm botão (chat, trocar de mão, escolher bloco). Os atalhos de mods vão para ele. |
 
 O resto é o padrão do Controlify, parecido com o do Bedrock:
 - **Movimento:** analógico esquerdo anda, e pressionado corre; o direito mira, e pressionado agacha (os dois alternam, sem precisar segurar).
 - **Ações:** A pula, RT ataca, LT usa ou coloca, LB/RB trocam o item da mão, Y abre o inventário e X troca de mão.
-- **D-pad:** ↑ chat, ↓ solta o item e ← escolhe o bloco.
-- **Botões do meio:** View troca a câmera, Menu pausa.
+- **D-pad:** ↑ chat e ↓ solta o item.
+- **Botões do meio:** Menu pausa. No DualSense, o botão do microfone muda o microfone do voice (padrão do Controlify).
 
-Sem botão, mas dá para ligar em *Opções → Controlify → (controle) → Controles*, na seção das teclas de mods: zoom, habilidades das armaduras (H/J/X/V), rolamento de esquiva, acessórios e terminal sem fio.
+Sem botão, mas dá para ligar em *Opções → Controlify → (controle) → Controles*, na seção das teclas de mods: zoom, habilidades das armaduras (H/J/X), rolamento de esquiva, acessórios e terminal sem fio.
+
+## Gráficos por PC (só jogadores)
+
+O Mirai Launcher (2.4+) mede o PC e escolhe um nível de `client.presets` (em `pack.config.json`). O único shader é o **Complementary Reimagined**: o MakeUp saiu, e quem estava com ele passa para o Complementary do nível.
+
+| Nível | Complementary | Distância | Entidades | Outros |
+|---|---|---|---|---|
+| Ultra | HIGH | 12 | 100% | Fancy, mipmap 4 |
+| Alto | MEDIUM | 12 | 100% | Fancy, mipmap 4 |
+| Médio | LOW | 10 | 90% | Fancy, mipmap 4 |
+| Baixo | VERYLOW | 10 | 75% | Partículas reduzidas, folhas Fast |
+| Muito baixo | POTATO | 8 | 60% | Mipmap 2, mistura de bioma 1, nuvens Fast, folhas e chuva Fast |
+| Mínimo | POTATO, **desligado** (K liga) | 7 | 50% | Gráficos Fast, sem nuvens e sem sombra de entidade |
+
+- **Como o launcher escolhe:** cada placa de vídeo tem uma nota (GTX 1060 = 100) numa tabela de NVIDIA, AMD, Intel e Apple, com desconto para notebook e para o OpenGL das AMD antigas e das Intel Arc. A nota é dividida pelo peso do monitor (1440p pesa ~1,5×, 4K ~2,8×) e cai 10% com monitor de 120 Hz ou mais e 10% em notebook com bateria. Faixas: 320 ultra, 175 alto, 105 médio, 70 baixo, 45 muito baixo.
+- **Tetos:** pouca VRAM (menos de 7,5 GB tira o ultra, menos de 5,5 GB o alto...) e pouca RAM (menos de 11 GB: médio; com vídeo integrado, muito baixo). O processador limita a distância e as entidades, e o shader fica no máximo um nível acima do que ele segura.
+- **Placa fora da tabela:** estima pela VRAM e o launcher mede a placa uma vez (WebGL, alguns segundos, só em PC sem vídeo híbrido). O botão "Medir de novo" fica em Configurações › Gráficos.
+- **Ajustes do jogador:** cada opção do shader, do vídeo e do Sodium que o jogador mudar no jogo continua dele, mesmo quando o nível muda. "Restaurar recomendado" volta tudo ao nível.
+- A distância não passa de 12: o servidor usa `view-distance=12`, e acima disso não aparece nada.
+- `client.graphics` (4 faixas, só Complementary) continua para o launcher antigo durante a atualização.
+
+## Teclado (só jogadores)
+
+A `baseline` é o padrão de cada ação: o `options.txt` original do pack, o padrão do Minecraft e, para o resto, o padrão de cada mod lido no próprio jar. O `keys` só difere dela no que colide e no que não precisa de tecla (tabela abaixo). O mapa de teclas fica em `keybinds.json`, ligado em `pack.config.json` por `client.keybinds`. O build copia o mapa para o `mirai-pack.json` e para as linhas `key_` do `options.txt` do pack (instalação nova já nasce com ele). Quem já joga recebe uma mescla do Mirai Launcher (2.4+) na primeira abertura depois de cada `revision` nova:
+- tecla que o jogador não mudou (igual à `baseline`, o padrão de antes do mapa) recebe a do mapa;
+- tecla que o jogador mudou e que o mapa também mudou recebe a do mapa (o mapa novo tem prioridade);
+- tecla que o jogador mudou e que o mapa não mexeu continua a do jogador, a menos que bata com outra ação no mesmo contexto: aí volta para a do mapa, ou fica sem tecla se a do mapa já for outra tecla do jogador. O log do launcher lista o que mudou.
+
+`guiOnly` (JEI, TrashSlot, ordenação, Trade Cycling, Ponder) só vale com uma tela aberta e `vehicleOnly` (Immersive Aircraft, rádio do Ad Astra) só dentro de um veículo: não colidem com as teclas do mundo. `shared` são as que dividem a tecla de propósito (wall jump e detalhes do Jade no Shift, modificadores do Create, Carry On).
+
+| Tecla | Ação | Por quê |
+|---|---|---|
+| **H / J / X** | Habilidade do capacete / do peitoral / das botas (Cataclysm, Legendary Monsters; no J também o impulso do élitro de alma do Deeper Darker e o voo do traje do Ad Astra) | Uma peça de armadura por vez em cada parte do corpo: as ações da mesma tecla nunca disparam juntas, mesmo aparecendo em vermelho na tela de Controles. O `options.txt` do pack já punha o voo do Ad Astra no J, mas com o id antigo (`Toggle Suit Flight`), e ele ficava no padrão V. |
+| **V** | Habilidade da arma do Cataclysm e transmissor do Deeper Darker | Sem mudança (é o que o `options.txt` do pack já fazia). |
+| **O** | Menu do Simple Voice Chat | O padrão do mod é o V, que no pack é da habilidade do item. O O fica junto dos outros menus (U, I, P). Na primeira entrada no servidor o mod avisa no chat "aperte O para configurar" e pergunta push-to-talk ou ativação por voz e a tecla de falar, por isso o pack não escolhe tecla de falar (o mod também vem sem). |
+| **R**, **`** | Escavar em veio (segurar), forma da escavação | Sem mudança. O rádio do Ad Astra também é R, mas só abre dentro do rover. |
+| **G**, **Ctrl+G** | Menu radial e modificadores do Effortless Building | Sem mudança. |
+| **Z / C / B / Y / I / P / N / U / M** | Rolamento, zoom, mochila, terminal sem fio, acessórios, portais, novo waypoint, waypoints, mapa | Sem mudança. |
+| Sem tecla | Mutar, desligar o voice, grupos e esconder ícones (padrões M, N, G e H, que batiam com mapa, waypoint, Effortless e capacete); rastros e asas do Placebo (8 e 9 do teclado numérico); alternar upgrades da mochila (Alt+Z/X); escolher shader (O); teclas do Jade no teclado numérico; configurações do Xaero (]) e waypoint instantâneo (+ do teclado numérico) | Não é jogabilidade: tem botão no menu do próprio mod ou em *Vídeo*, ou é cosmético. Dá para ligar em *Opções → Controles*. |
 
 ## Os dois lados
 
@@ -67,6 +106,7 @@ Sem botão, mas dá para ligar em *Opções → Controlify → (controle) → Co
 | `dynamicportals-common.toml` | Requisitos do nível Equilibrado; `consumeBypassItems = []` | Portal do Nether: chefes médios do Overworld (Mowzie's, Skor e Sirok, os quatro templos do Legendary Monsters, minichefes do Cataclysm, Guardião Ancião e 5 saqueadores). Portal do End: Wither, Warden e o Nether (blazes, esqueletos wither, ghasts, piglin bruto), mais os chefes difíceis do Overworld e do Nether (Cataclysm, Helvar, Nerakyss, Ashlord e os do Legendary Monsters). Todos têm estrutura no mundo, conferida com `/locate` na seed do servidor (o mais longe fica a ~4,3 mil blocos do spawn). Ficaram de fora a Scylla e o Invoker (Acropolis a 16 mil e Illager Fort a 8,9 mil blocos nessa seed), os chefes que só existem no End e os mutantes (spawn raro). Sem atalho por item: creme de magma e fruta do coro só existem nas próprias dimensões. Op destrava alguém com `/dp debug complete nether <jogadores>` (ou `end`). |
 | `walljump.json5` | `enableDoubleJump = false`; `enableSpeedBoost = false` | O grupo pediu só o wall jump: agarrar, deslizar e pular de parede em parede (e de cercas). Pulo duplo e impulso de corrida mudariam a movimentação de tudo. |
 | `carryon-common.toml` | `pickupPlayers = false`; bloqueados: spawner, trial spawner, vault, ametista brotante e blocos do Cataclysm | Carregar spawner, vault e ametista brotante quebra o equilíbrio (são blocos que não se movem no vanilla). Mexer nos altares do Cataclysm quebra as lutas. Carregar outro jogador é só convite a trollagem. Waystones, Create e Farmer's Delight já vinham bloqueados. |
+| `waterframes-server.toml` | Lista de sites permitidos nas telas: Imgur, Gyazo, Lightshot, Pinterest, Flickr, Tenor, Giphy, Wikimedia, YouTube, Twitch, SoundCloud e Streamable | O WaterFrames já vem com lista, mas ela incluía Google Drive, GitHub, X/Twitter, Tumblr, Reddit e Kick, onde qualquer um hospeda qualquer coisa. Com o servidor aberto a estranhos, ficam só sites com moderação. É regra do servidor (`managedConfigs`). |
 | `ad_astra.jsonc` | `planetRandomTickSpeed = 10` (era 20) | É o random tick dos planetas: plantas secando, água congelando. 20 é quase 7× o vanilla em cada chunk carregado num planeta. Com 10 o efeito continua visível e custa metade. |
 | `enhancedai/server.toml` | `Max visited nodes multiplier = 2.0` (era 4.0) | É quantos blocos um mob pode testar ao procurar caminho até você. O vanilla é 1. Com 2 os mobs continuam achando caminhos longos e o pior caso de pathfinding no servidor cai pela metade. |
 
@@ -119,7 +159,7 @@ O `server-pack.mjs` também completa o `server.properties` com `view-distance=12
 
 Os demais mods foram revisados e ficam no padrão. Em todos eles o padrão já é o equilíbrio certo ou é a jogabilidade escolhida.
 
-- **Desempenho:** ModernFix, FerriteCore, Lithium, ScalableLux, Packet Fixer, AllTheLeaks, FastSuite, Krypton, Neruina, Let Me Despawn, Tectonic, Chunky.
+- **Desempenho:** ModernFix, FerriteCore, Lithium, ScalableLux, Packet Fixer, AllTheLeaks, FastSuite, Krypton, Neruina, Let Me Despawn, Tectonic, Chunky, C2ME (alpha; gera chunks 2,3× mais rápido na seed do servidor), Smooth Chunk Save (espalha o autosave), Get It Together, Drops! (junta itens num raio de 2 blocos, também acima e abaixo).
 - **Interface:** Jade, JEI, chat, Mindful Darkness, Immersive UI.
 - **Conteúdo:**
   - Create e addons;

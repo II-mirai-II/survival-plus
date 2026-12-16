@@ -1,6 +1,6 @@
 {
   "name": "Survival Plus",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "minCurseForgeDownloads": 1000000,
@@ -38,7 +38,8 @@
       "scalablelux",
       "better-block-entities",
       "cerulean-advancements",
-      "immersive-optimization"
+      "immersive-optimization",
+      "c2me-neoforge"
     ],
     "interface": [
       "jei",
@@ -178,12 +179,12 @@
       "cataclysm-reimagined"
     ],
     "shaders": [
-      "complementary-reimagined",
-      "makeup-ultra-fast-shaders"
+      "complementary-reimagined"
     ],
     "decoração": [
       "handcrafted",
-      "immersive-paintings"
+      "immersive-paintings",
+      "waterframes"
     ],
     "servidor": [
       "sdlink",
@@ -193,7 +194,8 @@
       "krypton-fnp",
       "log-begone",
       "globalpacks",
-      "too-fast"
+      "too-fast",
+      "get-it-together-drops"
     ]
   },
   "clientNotes": "Só para o launcher (vai no mirai-pack.json). resourcePacks: texture packs ligados por padrão, na ordem (o último fica por cima); o launcher liga cada um uma vez só e respeita quem desligar. graphics: o que cada faixa de PC usa (o launcher detecta a placa de vídeo, a RAM e o processador). shader = slug do shader no pack, profile = perfil do próprio shader (shaders.properties), enabled:false = shader escolhido mas desligado, renderDistance = só na primeira instalação.",
@@ -219,17 +221,141 @@
         "profile": "LOW"
       },
       "fraco": {
-        "shader": "makeup-ultra-fast-shaders",
-        "profile": "shadowless_low",
+        "shader": "complementary-reimagined",
+        "profile": "POTATO",
         "renderDistance": 10
       },
       "muito-fraco": {
-        "shader": "makeup-ultra-fast-shaders",
-        "profile": "shadowless_low",
+        "shader": "complementary-reimagined",
+        "profile": "POTATO",
         "enabled": false,
         "renderDistance": 8
       }
-    }
+    },
+    "presets": {
+      "ultra": {
+        "shader": "complementary-reimagined",
+        "profile": "HIGH",
+        "options": {
+          "renderDistance": "12",
+          "entityDistanceScaling": "1.0",
+          "graphicsMode": "1",
+          "mipmapLevels": "4",
+          "biomeBlendRadius": "2",
+          "particles": "0",
+          "renderClouds": "\"true\"",
+          "entityShadows": "true"
+        },
+        "sodium": {
+          "quality.leaves_quality": "DEFAULT",
+          "quality.weather_quality": "DEFAULT"
+        }
+      },
+      "alto": {
+        "shader": "complementary-reimagined",
+        "profile": "MEDIUM",
+        "options": {
+          "renderDistance": "12",
+          "entityDistanceScaling": "1.0",
+          "graphicsMode": "1",
+          "mipmapLevels": "4",
+          "biomeBlendRadius": "2",
+          "particles": "0",
+          "renderClouds": "\"true\"",
+          "entityShadows": "true"
+        },
+        "sodium": {
+          "quality.leaves_quality": "DEFAULT",
+          "quality.weather_quality": "DEFAULT"
+        }
+      },
+      "medio": {
+        "shader": "complementary-reimagined",
+        "profile": "LOW",
+        "options": {
+          "renderDistance": "10",
+          "entityDistanceScaling": "0.9",
+          "graphicsMode": "1",
+          "mipmapLevels": "4",
+          "biomeBlendRadius": "2",
+          "particles": "0",
+          "renderClouds": "\"true\"",
+          "entityShadows": "true"
+        },
+        "sodium": {
+          "quality.leaves_quality": "DEFAULT",
+          "quality.weather_quality": "DEFAULT"
+        }
+      },
+      "baixo": {
+        "shader": "complementary-reimagined",
+        "profile": "VERYLOW",
+        "options": {
+          "renderDistance": "10",
+          "entityDistanceScaling": "0.75",
+          "graphicsMode": "1",
+          "mipmapLevels": "4",
+          "biomeBlendRadius": "2",
+          "particles": "1",
+          "renderClouds": "\"true\"",
+          "entityShadows": "true"
+        },
+        "sodium": {
+          "quality.leaves_quality": "FAST",
+          "quality.weather_quality": "DEFAULT"
+        }
+      },
+      "muito-baixo": {
+        "shader": "complementary-reimagined",
+        "profile": "POTATO",
+        "options": {
+          "renderDistance": "8",
+          "entityDistanceScaling": "0.6",
+          "graphicsMode": "1",
+          "mipmapLevels": "2",
+          "biomeBlendRadius": "1",
+          "particles": "1",
+          "renderClouds": "\"fast\"",
+          "entityShadows": "true"
+        },
+        "sodium": {
+          "quality.leaves_quality": "FAST",
+          "quality.weather_quality": "FAST"
+        }
+      },
+      "minimo": {
+        "shader": "complementary-reimagined",
+        "profile": "POTATO",
+        "enabled": false,
+        "options": {
+          "renderDistance": "7",
+          "entityDistanceScaling": "0.5",
+          "graphicsMode": "0",
+          "mipmapLevels": "2",
+          "biomeBlendRadius": "1",
+          "particles": "1",
+          "renderClouds": "\"false\"",
+          "entityShadows": "false"
+        },
+        "sodium": {
+          "quality.leaves_quality": "FAST",
+          "quality.weather_quality": "FAST"
+        }
+      }
+    },
+    "videoBaseline": {
+      "options:renderDistance": "12",
+      "options:entityDistanceScaling": "1.0",
+      "options:graphicsMode": "1",
+      "options:mipmapLevels": "4",
+      "options:biomeBlendRadius": "2",
+      "options:particles": "0",
+      "options:renderClouds": "\"true\"",
+      "options:entityShadows": "true",
+      "sodium:quality.leaves_quality": "DEFAULT",
+      "sodium:quality.weather_quality": "DEFAULT"
+    },
+    "keybinds": "keybinds.json"
   },
   "curseforgeSlugs": {
     "l_enders-cataclysm": "lendercataclysm",
@@ -248,7 +374,9 @@
     "enhanced-boss-bars-mod": "enhanced-boss-bars",
     "responsiveshields": "responsive-shields"
   },
-  "pins": {},
+  "pins": {
+    "watermedia": "2.1.37"
+  },
   "sidesNotes": "Corrige o lado que o autor declara no Modrinth. ambos = jogadores e servidor; cliente = só jogadores; servidor = só servidor dedicado. Motivos em tools/review/notes.json (sides).",
   "sides": {
     "create": "ambos",
@@ -265,7 +393,8 @@
     "chunky": "servidor",
     "krypton-fnp": "servidor",
     "lithostitched": "ambos",
-    "responsiveshields": "ambos"
+    "responsiveshields": "ambos",
+    "c2me-neoforge": "servidor"
   },
   "configSidesNotes": "Lado dos arquivos de config/. Sem regra aqui: nome com client (ex.: x-client.toml, xaero/minimap/client.cfg) vai só para os jogadores; o resto vai para os dois lados, inclusive os *-server.toml, para o mundo single-player usar o mesmo ajuste. Use * para um trecho do nome e ** para pastas.",
   "configSides": {
@@ -284,13 +413,14 @@
   },
   "resetOptionsInNotes": "Versão em que o options.txt do pack substitui o de todos os jogadores (teclas, vídeo e som voltam ao padrão do pack). Vale só para essa versão: nas seguintes o options.txt volta a ser só da primeira instalação.",
   "resetOptionsIn": "1.2.0",
-  "managedConfigsNotes": "Configs que o pack sempre regrava ao atualizar (os outros só entram na primeira instalação, para não apagar ajustes do jogador). O build mantém nome e versão do bcc-common.toml iguais aos deste arquivo. Dynamic Portals e os perfis de servidor do Xaero são regras do servidor: precisam chegar também ao servidor já instalado.",
+  "managedConfigsNotes": "Configs que o pack sempre regrava ao atualizar (os outros só entram na primeira instalação, para não apagar ajustes do jogador). O build mantém nome e versão do bcc-common.toml iguais aos deste arquivo. Dynamic Portals e os perfis de servidor do Xaero são regras do servidor: precisam chegar também ao servidor já instalado. O WaterFrames (lista de sites permitidos nas telas) também é regra do servidor.",
   "managedConfigs": [
     "config/bcc-common.toml",
     "config/dynamicportals-common.toml",
     "config/xaero/minimap/server_profiles/default.cfg",
     "config/xaero/world-map/server_profiles/default.cfg",
-    "config/walljump.json5"
+    "config/walljump.json5",
+    "config/waterframes-server.toml"
   ],
   "curseforgeManual": {},
   "manual": [
@@ -332,6 +462,20 @@
       "match": "dynamicportals",
       "category": "chefes e criaturas",
       "side": "ambos"
+    },
+    {
+      "name": "Smooth Chunk Save",
+      "curseforge": "smooth-chunk-save",
+      "match": "smoothchunk",
+      "category": "performance",
+      "side": "servidor"
+    },
+    {
+      "name": "Cupboard",
+      "curseforge": "cupboard",
+      "match": "cupboard",
+      "category": "performance",
+      "side": "servidor"
     }
   ]
 }

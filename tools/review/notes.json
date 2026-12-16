@@ -152,7 +152,13 @@
     "universal-bone-meal": "Farinha de osso funciona em cana, cacto, verruga do Nether, vinhas e mais.",
     "enhanced-ai": "IA mais esperta: creepers abrem parede, zumbis cavam, esqueletos atiram de longe. Escolhido no lugar do Zombie Awareness.",
     "revampedwolf": "Lobos em matilha com líder, caçam com fome, comem do chão, armaduras novas.",
-    "alltheleaks": "Fecha vazamentos de memória do NeoForge 1.21.1 e de mods populares. Só existe no CurseForge: falta baixar o jar."
+    "alltheleaks": "Fecha vazamentos de memória do NeoForge 1.21.1 e de mods populares. Só existe no CurseForge: falta baixar o jar.",
+    "c2me-neoforge": "Geração e carregamento de chunks em várias threads (só no servidor). Alpha: testado no pack com o Chunky na seed do servidor, gerou 2,3× mais rápido (de ~30 para ~68 chunks/s) sem erro novo no log.",
+    "get-it-together-drops": "Junta itens no chão num raio de 2 blocos, em vez de 0,5 (só no servidor). Menos entidades em farms e mineração. Não repete o Clumps, que é só de XP.",
+    "waterframes": "Telas, molduras e projetores com imagem, vídeo e música por URL (traz Watermedia, CreativeCore e WaterVision). Só sites da lista em config/waterframes-server.toml (servidor aberto).",
+    "watermedia": "Dependência do WaterFrames (reprodução de vídeo e música). Fixado na 2.1.37: o WaterFrames 2.1 não aceita o Watermedia 3.",
+    "smooth-chunk-save": "Espalha o salvamento de chunks no tempo, em vez de gravar tudo de uma vez (só no servidor). Tira os picos de lag do autosave. Precisa do Cupboard.",
+    "cupboard": "Biblioteca do Smooth Chunk Save (só no servidor)."
   },
   "out": [
     {
@@ -298,6 +304,21 @@
       "slug": "gentler-weather-sounds",
       "title": "Gentler Weather Sounds",
       "why": "Removido (1.2.0): o grupo não gostou do som da chuva trocado."
+    },
+    {
+      "slug": "makeup-ultra-fast-shaders",
+      "title": "MakeUp - Ultra Fast",
+      "why": "Removido: os gráficos agora usam só o Complementary Reimagined, do perfil POTATO (ou desligado, em PC muito fraco) ao HIGH. O launcher troca quem estava com o MakeUp."
+    },
+    {
+      "slug": "accelerated-rendering",
+      "title": "Accelerated Rendering",
+      "why": "Avaliado e deixado de fora: versão alpha, com várias issues abertas de compatibilidade com Sodium/Iris."
+    },
+    {
+      "slug": "servercore",
+      "title": "ServerCore",
+      "why": "Avaliado e deixado de fora por escolha do grupo: Lithium, ModernFix, FerriteCore, Noisium e C2ME já cobrem o servidor, e o ServerCore mexe em regras do jogo (distâncias e spawn dinâmicos)."
     }
   ],
   "sides": {

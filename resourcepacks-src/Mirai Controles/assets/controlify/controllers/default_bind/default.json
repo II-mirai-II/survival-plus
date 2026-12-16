@@ -5,6 +5,18 @@
     },
     "fabric-key-binding-api-v1:key.walljump.walljump": {
       "button": "controlify:button/right_stick"
+    },
+    "fabric-key-binding-api-v1:oreexcavation.key.excavate": {
+      "button": "controlify:button/back"
+    },
+    "controlify:change_perspective": {
+      "type": "empty"
+    },
+    "voicechat:ptt_hold": {
+      "button": "controlify:button/dpad_left"
+    },
+    "controlify:pick_block": {
+      "type": "empty"
     }
   }
 }

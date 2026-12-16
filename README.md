@@ -128,19 +128,20 @@ O Ubuntu do grupo (`192.168.18.189` na rede de casa, `100.96.77.4` no Tailscale)
 
 Opções: `--fresh` (apaga `config/` e `options.txt` da instância, como numa primeira instalação), `--name=`, `--mem=` (MB), `--size=1600x900`, `--install-only`.
 
-Depois da primeira abertura, `.cache/client/instance/options.txt` lista **todas** as teclas registradas pelos mods e `config/` tem as configs geradas. É de lá que saem os padrões abaixo.
+Depois da primeira abertura, `config/` tem as configs geradas. O `options.txt` só passa a listar **todas** as teclas registradas pelos mods quando o jogo salva as opções (abra e feche *Opções* no menu). É de lá que saem os padrões abaixo.
 
 ## Padrões do jogador (`options.txt`)
 
-Parcial de propósito: só o que muda. O jogo completa o resto com os próprios padrões. Mantenha a linha `version:` (sem ela o Minecraft roda a conversão de opções antigas). O launcher só aplica o arquivo na primeira instalação e nunca sobrescreve o do jogador. A exceção é a versão em `resetOptionsIn` no `pack.config.json`: nela o build tira a proteção e o arquivo substitui o de todos (teclas, vídeo e som voltam ao padrão do pack). Na versão seguinte a proteção volta sozinha. O build grava as linhas `resourcePacks` e `incompatibleResourcePacks` com os texture packs do pack, para que ninguém fique com eles desligados depois da troca.
+Parcial de propósito: só o que muda. O jogo completa o resto com os próprios padrões. Mantenha a linha `version:` (sem ela o Minecraft roda a conversão de opções antigas). O launcher só aplica o arquivo na primeira instalação e nunca sobrescreve o do jogador. A exceção é a versão em `resetOptionsIn` no `pack.config.json`: nela o build tira a proteção e o arquivo substitui o de todos (teclas, vídeo e som voltam ao padrão do pack). Na versão seguinte a proteção volta sozinha. O build grava as linhas `resourcePacks` e `incompatibleResourcePacks` com os texture packs do pack, para que ninguém fique com eles desligados depois da troca, e as linhas `key_` com o mapa de `keybinds.json` (ver abaixo).
 
 - `servers.dat` (também só na primeira instalação): a lista de Multijogador já traz o **Survival Plus** (`100.96.77.4`, o IP do servidor no Tailscale).
 - Português, interface em escala 2 (em 1080p o automático daria 4, grande demais; o 2 deixa a tela livre e o texto ainda legível), distância de renderização 12, simulação 8, gráficos Fancy, VSync desligado (com ele, qualquer queda abaixo da taxa do monitor vira metade do FPS, e o atraso do mouse aumenta).
+- Vídeo por PC: o Mirai Launcher (2.4+) escolhe um dos seis níveis de `client.presets` pela placa de vídeo, processador, RAM e monitor, e ajusta o Complementary Reimagined, a distância, entidades, partículas, nuvens, folhas e chuva. O que o jogador mudar no jogo continua dele. `client.videoBaseline` são os valores deste `options.txt`: é a referência para saber, na primeira vez, o que o jogador já tinha mudado.
 - Sem tutorial, sem a tela de acessibilidade da primeira vez, sem aviso de multijogador e sem notificações do Realms. Atalho do narrador (Ctrl+B) desligado.
 
 ### Teclas
 
-Cada tecla tem um uso no jogo. Conflitos só ficam onde não colidem na prática: habilidades da mesma peça de armadura (um capacete por vez), ações só dentro de veículo, e teclas que só valem com uma tela aberta (JEI, Trash Slot).
+A base é o padrão do jogo e de cada mod. O pack só muda o que colide e tira a tecla do que não é jogabilidade (configurações, cosméticos, atalhos de tela que já têm botão). Conflitos só ficam onde não colidem na prática: habilidades da mesma peça de armadura (um capacete por vez), ações só dentro de veículo, e teclas que só valem com uma tela aberta (JEI, Trash Slot). O mapa completo fica em `keybinds.json`; quem já joga recebe as mudanças pelo launcher sem perder as próprias teclas (regras em [CONFIGS.md](CONFIGS.md#teclado-só-jogadores)). Mudou o mapa? Suba `revision`.
 
 | Tecla | Ação |
 |---|---|
@@ -155,14 +156,15 @@ Cada tecla tem um uso no jogo. Conflitos só ficam onde não colidem na prática
 | J | Habilidade do peitoral (Cataclysm, Legendary Monsters, voo do traje do Ad Astra, boost da Soul Elytra) |
 | X | Habilidade das botas (Cataclysm, Legendary Monsters) |
 | V | Habilidade do item na mão (armas do Cataclysm, transmissor do Deeper Darker) |
-| R (segurar) | Escavar o veio ou a árvore inteira (Ore Excavation) |
+| O | Menu do Simple Voice Chat. Na primeira vez ele mesmo pergunta push-to-talk ou ativação por voz, e a tecla de falar (o mod vem sem tecla de falar) |
+| R (segurar) | Escavar o veio ou a árvore inteira (Ore Excavation); dentro do rover do Ad Astra, abre o rádio |
 | ` / Shift+` | Trocar / editar a forma de escavação |
 | I | Acessórios (Curios) |
 | Y / Shift+Y | Terminal sem fio do Tom's Storage / configurações do minimapa |
 | M / U / N | Mapa / waypoints / novo waypoint |
 | Botão lateral 5 | Marcar local (Ping Wheel) |
 | Clique do meio no inventário | Ordenar (Inventory Sorter) |
-| K / O | Ligar shaders / escolher shader (Iris) |
+| K | Ligar e desligar os shaders (Iris) |
 | Ctrl (no avião) | Boost do Immersive Aircraft |
 
-Sem tecla: interações sociais (o `P` ficou com o Dynamic Portals, cujo padrão `H` batia com o capacete), recarregar shaders, menu do Just Zoom, aumentar o minimapa, salvar ou carregar a barra do criativo e o "ordenar" da mochila (o clique do meio fica só com o Inventory Sorter).
+Sem tecla: interações sociais (o `P` ficou com o Dynamic Portals, cujo padrão `H` batia com o capacete), recarregar shaders e escolher shader (fica em *Vídeo › Shaders*), menu do Just Zoom, aumentar o minimapa, configurações do Xaero e waypoint instantâneo, salvar ou carregar a barra do criativo, o "ordenar" da mochila (o clique do meio fica só com o Inventory Sorter), alternar upgrades da mochila, rastros e asas do Placebo, as teclas do Jade no teclado numérico (o Shift para detalhes continua), e no voice: falar, mutar, desligar, grupos e esconder ícones (o padrão de mutar era o M do mapa, de desligar o N do waypoint, de grupos o G do Effortless e de esconder ícones o H do capacete; tudo isso está no menu do voice).

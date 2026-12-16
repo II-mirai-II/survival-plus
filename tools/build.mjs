@@ -398,10 +398,30 @@ function syncOptionsResourcePacks(mods) {
   }
 }
 
+/**
+ * Linhas key_ do options.txt do pack = o mapa de teclas (instalação nova já nasce com ele; quem já joga recebe a
+ * mescla do launcher, que preserva as teclas do jogador).
+ */
+function syncOptionsKeybinds() {
+  const file = join(ROOT, 'options.txt')
+  const map = cfg.client?.keybinds ? loadKeybinds() : null
+  if (!existsSync(file) || !map?.keys) return
+  const old = readFileSync(file, 'utf8')
+  const eol = old.includes('\r\n') ? '\r\n' : '\n'
+  const lines = old.split(/\r?\n/).filter((l) => !l.startsWith('key_'))
+  while (lines.length && lines[lines.length - 1] === '') lines.pop()
+  const text = [...lines, ...Object.entries(map.keys).map(([a, k]) => `key_${a}:${k}`)].join(eol) + eol
+  if (text !== old) {
+    writeFileSync(file, text)
+    console.log('options.txt: teclas atualizadas pelo mapa do pack.')
+  }
+}
+
 function localFiles(mods) {
   syncBccConfig()
   for (const path of buildLocalResourcePacks(ROOT)) console.log(`${path} gerado a partir de resourcepacks-src/.`)
   syncOptionsResourcePacks(mods)
+  syncOptionsKeybinds()
   const files = [...LOCAL_DIRS.flatMap((d) => walk(join(ROOT, d))), ...LOCAL_ROOT_FILES.map((f) => join(ROOT, f)).filter(existsSync)]
   return files.map((full) => {
     const buf = readFileSync(full)
@@ -494,6 +514,25 @@ async function checkDependencies(mods, manualJars, side) {
 /* ------------------------------------------------------------------ Saídas */
 
 const GRAPHICS_TIERS = ['forte', 'medio', 'fraco', 'muito-fraco']
+/** Presets do Mirai Launcher 2.4+ (do mais pesado ao mais leve). client.graphics fica para launchers antigos. */
+const GRAPHICS_PRESETS = ['ultra', 'alto', 'medio', 'baixo', 'muito-baixo', 'minimo']
+const KEY_VALUE = /^key\.(keyboard|mouse)\.[a-z0-9._]+(:(SHIFT|CONTROL|ALT))?$/
+
+/** Mapa de teclas (client.keybinds aponta para um JSON na raiz do repositório). */
+function loadKeybinds() {
+  const ref = cfg.client?.keybinds
+  if (!ref) return null
+  const map = typeof ref === 'string' ? JSON.parse(readFileSync(join(ROOT, ref), 'utf8')) : ref
+  if (!Number.isInteger(map.revision) || map.revision < 1) errors.push('client.keybinds: "revision" precisa ser um inteiro >= 1.')
+  for (const field of ['keys', 'baseline']) {
+    for (const [action, key] of Object.entries(map[field] ?? {})) {
+      if (!KEY_VALUE.test(key)) errors.push(`client.keybinds.${field}: "${action}" tem tecla inválida (${key}).`)
+      if (/[\r\n:]/.test(action)) errors.push(`client.keybinds.${field}: nome de ação inválido "${action}".`)
+    }
+  }
+  if (!Object.keys(map.keys ?? {}).length) errors.push('client.keybinds: "keys" vazio.')
+  return map
+}
 
 /**
  * Bloco "client" do mirai-pack.json (lido pelo launcher): troca os slugs de pack.config.json pelo caminho
@@ -526,6 +565,46 @@ function clientDefaults(mods) {
         ...(t.enabled === false ? { enabled: false } : {}),
         ...(t.renderDistance ? { renderDistance: t.renderDistance } : {})
       }
+    }
+  }
+  if (cfg.client.presets) {
+    client.presets = {}
+    // Toda opção de vídeo citada em algum preset precisa estar em todos: senão, ao trocar de nível, a do nível
+    // anterior ficaria para trás.
+    const optionKeys = new Set(GRAPHICS_PRESETS.flatMap((p) => Object.keys(cfg.client.presets[p]?.options ?? {})))
+    const sodiumKeys = new Set(GRAPHICS_PRESETS.flatMap((p) => Object.keys(cfg.client.presets[p]?.sodium ?? {})))
+    for (const name of GRAPHICS_PRESETS) {
+      const p = cfg.client.presets[name]
+      if (!p) {
+        errors.push(`client.presets: falta o nível "${name}".`)
+        continue
+      }
+      for (const k of optionKeys) if (!(k in (p.options ?? {}))) errors.push(`client.presets.${name}: falta a opção "${k}" (os outros níveis definem).`)
+      for (const k of sodiumKeys) if (!(k in (p.sodium ?? {}))) errors.push(`client.presets.${name}: falta "sodium.${k}" (os outros níveis definem).`)
+      for (const k of Object.keys(p.options ?? {})) if (k.startsWith('key_')) errors.push(`client.presets.${name}: teclas vão em client.keybinds, não em options.`)
+      client.presets[name] = {
+        shader: fileOf(p.shader, 'shader'),
+        profile: p.profile,
+        ...(p.enabled === false ? { enabled: false } : {}),
+        ...(p.shaderOptions && Object.keys(p.shaderOptions).length ? { shaderOptions: p.shaderOptions } : {}),
+        ...(p.options ? { options: p.options } : {}),
+        ...(p.sodium ? { sodium: p.sodium } : {})
+      }
+    }
+    for (const k of [...[...optionKeys].map((k) => `options:${k}`), ...[...sodiumKeys].map((k) => `sodium:${k}`)]) {
+      if (!(k in (cfg.client.videoBaseline ?? {}))) warnings.push(`client.videoBaseline: falta "${k}" (sem ela, o launcher não sabe se o jogador mudou essa opção na primeira vez).`)
+    }
+  }
+  if (cfg.client.videoBaseline) client.videoBaseline = cfg.client.videoBaseline
+  const keybinds = loadKeybinds()
+  if (keybinds) {
+    client.keybinds = {
+      revision: keybinds.revision,
+      keys: keybinds.keys,
+      ...(keybinds.baseline ? { baseline: keybinds.baseline } : {}),
+      ...(keybinds.guiOnly ? { guiOnly: keybinds.guiOnly } : {}),
+      ...(keybinds.vehicleOnly ? { vehicleOnly: keybinds.vehicleOnly } : {}),
+      ...(keybinds.shared ? { shared: keybinds.shared } : {})
     }
   }
   return client
