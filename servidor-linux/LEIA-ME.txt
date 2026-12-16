@@ -164,6 +164,16 @@ Discord (bot Simple Discord Link, roda dentro do servidor Minecraft)
   "messageFormatting.chat" nao vale com webhook: o nick vai como autor da mensagem.
   Cabeca da skin ([chat] playerAvatarType = "CUSTOM"), publicada pelo Tailscale Funnel:
     https://survival-plus.tailccd7e2.ts.net/cabecas/<uuid ou nick>    (sudo tailscale funnel status)
+  Canal de status (o mesmo bot renomeia): 💚・online com o mundo respondendo, 🔴・offline fechado ou
+  dormindo, 🛠️・manutenção com o arquivo MANUTENCAO. Quem troca: energia/vigia.sh (a cada 30 s, so quando o
+  estado muda) e energia/noite.sh (antes de suspender). O Discord deixa 2 renomeacoes por canal a cada
+  10 min: no limite, o vigia tenta de novo sozinho.
+    python3 ~/survival/scripts/discord-status.py ver      nome atual do canal e o ultimo aplicado
+    python3 ~/survival/scripts/discord-status.py canais   ids dos canais (para trocar o CANAL)
+    Config: ~/survival/discord-status.env (TOKEN do bot, CANAL e os 3 nomes; so no servidor, chmod 600).
+    Trocou o token do bot? Atualize botToken no toml do mod E o TOKEN desse arquivo. Historico:
+    journalctl -t survival-discord
+    O bot precisa de "Gerenciar canal" nesse canal (sem isso o log mostra HTTP 403).
   Enquanto o servidor dorme, o bot fica offline (volta junto com o mundo).
   Aviso no log "Bot appears to be in multiple discord servers": o bot esta em mais de um servidor do
   Discord. Funciona assim mesmo; para sumir o aviso, remova o bot do servidor que nao usa.

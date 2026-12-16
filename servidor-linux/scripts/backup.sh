@@ -73,12 +73,12 @@ ULTIMO=$(ls -1d "$DESTINO"/2*/ 2>/dev/null | tail -1)
 TMP="$DESTINO/.em-andamento"
 rm -rf "$TMP" && mkdir -p "$TMP"
 
-# Mundo, regras e listas do servidor, configs dos mods, chave do Discord e dados da sessao (chave que identifica o
+# Mundo, regras e listas do servidor, configs dos mods, chave e token do Discord e dados da sessao (chave que identifica o
 # servidor para os launchers, perfis e skins).
 ITENS=""
 for item in servidor/world servidor/config servidor/sdlinkstorage servidor/server.properties servidor/ops.json \
   servidor/whitelist.json servidor/banned-players.json servidor/banned-ips.json servidor/usercache.json \
-  servidor/usernamecache.json sessao/dados sessao/sessao.env; do
+  servidor/usernamecache.json sessao/dados sessao/sessao.env discord-status.env; do
   [ -e "$RAIZ/$item" ] && ITENS="$ITENS $item"
 done
 

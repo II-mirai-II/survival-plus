@@ -27,6 +27,10 @@ fi
 
 "$DIR/cpu.sh" powersave
 logger -t survival-energia "mundo fechado, CPU em powersave; volta ${VOLTA_TXT}"
+# Canal de status do Discord antes de dormir (o vigia nao roda com a maquina suspensa). No limite de
+# renomeacoes do Discord, espera ate 2 min.
+if [ -f "$DIR/../MANUTENCAO" ]; then ESTADO=manutencao; else ESTADO=offline; fi
+timeout 150 python3 "$DIR/../scripts/discord-status.py" "$ESTADO" --esperar 120 >/dev/null 2>&1 || true
 
 if [ -f "$DIR/SUSPENDER" ] && [ -n "$VOLTA_TS" ]; then
   WAKE=$((VOLTA_TS - 180))
