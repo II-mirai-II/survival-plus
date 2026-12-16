@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Survival Plus — banners</title>
+<!--
+  Banners de divulgação do Survival Plus, 1920x800. A arte é pixel art original desenhada por código
+  a 480x200 e ampliada 4x; os textos ficam por cima, em HTML.
+    ?v=1  Entardecer (paisagem em blocos, torre e foguete)
+    ?v=2  Engrenagens (latão e cobre, clima do Create)
+    ?v=3  Espaço (ilha flutuante, planeta e foguete)
+  Idioma: &lang=pt (padrão) ou &lang=en. Os textos ficam em TEXT, logo abaixo.
+  Gerar os PNGs com o Edge sem janela (veja render.sh).
+-->
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Rubik:wght@500;600&display=block" rel="stylesheet">
+<style>
+  html, body { margin: 0; width: 1920px; height: 800px; overflow: hidden; background: #000; }
+  #stage { position: relative; width: 1920px; height: 800px; overflow: hidden; }
+  #stage > canvas { position: absolute; left: 0; top: 0; }
+  .ov { position: absolute; inset: 0; }
+  canvas.icon { image-rendering: pixelated; display: block; }
+  .kicker { display: inline-flex; align-items: center; gap: 12px; font: 700 27px 'Rubik', sans-serif; letter-spacing: 4px; padding: 9px 20px; }
+  .title { font: 700 128px/0.92 'Pixelify Sans', monospace; letter-spacing: 6px; white-space: nowrap; }
+  .tag { font: 500 40px 'Rubik', sans-serif; }
+  .meta { font: 600 28px 'Rubik', sans-serif; letter-spacing: 1px; }
+  .chips-top { display: flex; gap: 16px; }
+
+  /* 1. Entardecer */
+  .v1 .shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(14, 8, 34, .78) 0%, rgba(14, 8, 34, .5) 40%, rgba(14, 8, 34, 0) 64%); }
+  .v1 .box { position: absolute; left: 96px; top: 70px; }
+  .v1 .kicker { color: #ffcf6b; border: 3px solid #ffcf6b; background: rgba(20, 10, 40, .55); }
+  .v1 .kicker.alt { color: #ffe9d6; border-color: rgba(255, 233, 214, .55); }
+  .v1 .head { display: flex; align-items: center; gap: 36px; margin-top: 34px; }
+  .v1 .sicon { width: 160px; height: 160px; image-rendering: pixelated; filter: drop-shadow(0 8px 0 rgba(0, 0, 0, .45)); }
+  .v1 .title .a { color: #f4fff0; text-shadow: 0 7px 0 #3f9b35, 0 14px 0 #23561d, 0 24px 26px rgba(0, 0, 0, .55); }
+  .v1 .title .b { color: #ffd257; text-shadow: 0 7px 0 #c47f17, 0 14px 0 #7a4a0c, 0 24px 26px rgba(0, 0, 0, .55); }
+  .v1 .tag { color: #ffe9d6; margin-top: 40px; text-shadow: 0 3px 0 rgba(0, 0, 0, .55); }
+  .v1 .feats { display: flex; gap: 20px; margin-top: 40px; }
+  .v1 .feat { width: 130px; display: flex; flex-direction: column; align-items: center; gap: 10px; font: 600 25px 'Rubik', sans-serif; color: #fff; text-shadow: 0 3px 0 rgba(0, 0, 0, .7); }
+  .v1 .feat .ib { width: 96px; height: 96px; display: grid; place-items: center; background: rgba(15, 8, 35, .62); border: 3px solid rgba(255, 207, 107, .6); box-shadow: 0 5px 0 rgba(0, 0, 0, .4); }
+
+  /* 2. Engrenagens */
+  .v2 .shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(8, 6, 4, .7) 0%, rgba(8, 6, 4, .35) 45%, rgba(8, 6, 4, 0) 62%); }
+  .v2 .box { position: absolute; left: 96px; top: 66px; }
+  .v2 .kicker { color: #1d1309; background: linear-gradient(#f6d77a, #c8902e); box-shadow: 0 5px 0 #6b4513; }
+  .v2 .kicker.alt { color: #f6d77a; background: rgba(40, 28, 14, .8); border: 3px solid #8a5c1c; box-shadow: none; padding: 5px 17px; }
+  .v2 .title { margin-top: 34px; background: linear-gradient(180deg, #fff3c4 0%, #f6d77a 38%, #dca73c 62%, #a8681c 100%); -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 7px 0 #4a2e0e) drop-shadow(0 18px 16px rgba(0, 0, 0, .65)); }
+  .v2 .tag { color: #ecdcc0; margin-top: 34px; text-shadow: 0 3px 0 rgba(0, 0, 0, .6); }
+  .v2 .grid { display: grid; grid-template-columns: repeat(3, 318px); gap: 18px 20px; margin-top: 42px; }
+  .v2 .card { display: flex; align-items: center; gap: 16px; padding: 12px 14px; background: rgba(36, 25, 12, .86); border: 3px solid #7a5420; box-shadow: inset 0 0 0 3px rgba(0, 0, 0, .35), 0 6px 0 rgba(0, 0, 0, .5); }
+  .v2 .card .lb { font: 700 28px 'Rubik', sans-serif; color: #ffe7a8; }
+  .v2 .card .sb { font: 500 19px 'Rubik', sans-serif; color: #cdb48d; margin-top: 3px; }
+
+  /* 3. Espaço */
+  .v3 .shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(3, 4, 14, .7) 0%, rgba(3, 4, 14, .4) 42%, rgba(3, 4, 14, 0) 62%); }
+  .v3 .box { position: absolute; left: 100px; top: 0; bottom: 0; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+  .v3 .kicker { color: #aaf6ff; border: 3px solid #5fd8ff; background: rgba(8, 18, 48, .6); text-shadow: 0 0 12px rgba(95, 216, 255, .8); }
+  .v3 .kicker.alt { color: #e6e0ff; border-color: rgba(190, 170, 255, .6); text-shadow: none; }
+  .v3 .title { margin-top: 34px; }
+  .v3 .title .a { color: #f2fff4; text-shadow: 0 0 6px #7dff9a, 0 0 28px rgba(80, 255, 140, .6), 0 8px 0 #1d5a33, 0 20px 24px rgba(0, 0, 0, .6); }
+  .v3 .title .b { color: #ffe28a; text-shadow: 0 0 6px #ffcf4a, 0 0 28px rgba(255, 190, 60, .55), 0 8px 0 #7a4a0c, 0 20px 24px rgba(0, 0, 0, .6); }
+  .v3 .tag { margin-top: 38px; color: #ebe6ff; text-shadow: 0 3px 0 rgba(0, 0, 0, .6); }
+  .v3 .chips { display: grid; grid-template-columns: repeat(3, auto); gap: 14px 16px; margin-top: 44px; }
+  .v3 .chip { display: flex; align-items: center; gap: 12px; padding: 7px 20px 7px 9px; background: rgba(10, 12, 38, .78); border: 3px solid rgba(160, 140, 255, .55); font: 600 26px 'Rubik', sans-serif; color: #fff; }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<script>
+const params = new URLSearchParams(location.search)
+const V = Number(params.get('v') || 1)
+const LANG = params.get('lang') === 'en' ? 'en' : 'pt'
+document.documentElement.lang = LANG === 'en' ? 'en' : 'pt-BR'
+
+// Textos dos banners. "140+" em vez do número exato: o pack ganha mods a cada versão.
+const TEXT = {
+  pt: {
+    kicker: 'NOVO SERVIDOR',
+    meta: '1.21.1 · NEOFORGE · 140+ MODS',
+    tag: ['Create, chefes, estruturas e o espaço', 'Engenharia, exploração, chefes e viagem espacial', 'Do primeiro bloco de terra até Marte'],
+    feats: {
+      cog: ['Engenharia', 'Create 6 e addons'],
+      rocket: ['Espaço', 'Foguetes e planetas'],
+      skull: ['Chefes', "Cataclysm, Mowzie's…"],
+      tower: ['Estruturas', "YUNG's, vilas e torres"],
+      plane: ['Aviões', 'Immersive Aircraft'],
+      pot: ['Culinária', "Farmer's Delight"]
+    }
+  },
+  en: {
+    kicker: 'NEW SERVER',
+    meta: '1.21.1 · NEOFORGE · 140+ MODS',
+    tag: ['Create, bosses, structures and space', 'Engineering, exploration, bosses and space travel', 'From your first dirt block to Mars'],
+    feats: {
+      cog: ['Engineering', 'Create 6 and addons'],
+      rocket: ['Space', 'Rockets and planets'],
+      skull: ['Bosses', "Cataclysm, Mowzie's…"],
+      tower: ['Structures', "YUNG's and villages"],
+      plane: ['Aircraft', 'Immersive Aircraft'],
+      pot: ['Cooking', "Farmer's Delight"]
+    }
+  }
+}[LANG]
+const W = 480, H = 200, SCALE = 4
+
+// ---------- aleatório e ruído determinísticos ----------
+function hash(x, y, s) {
+  let h = Math.imul(x | 0, 374761393) ^ Math.imul(y | 0, 668265263) ^ Math.imul(s | 0, 1274126177)
+  h = Math.imul(h ^ (h >>> 13), 1103515245)
+  h ^= h >>> 16
+  return (h >>> 0) / 4294967296
+}
+function noise(x, y, s) {
+  const xi = Math.floor(x), yi = Math.floor(y), xf = x - xi, yf = y - yi
+  const u = xf * xf * (3 - 2 * xf), v = yf * yf * (3 - 2 * yf)
+  const a = hash(xi, yi, s), b = hash(xi + 1, yi, s), c = hash(xi, yi + 1, s), d = hash(xi + 1, yi + 1, s)
+  return a + (b - a) * u + (c - a) * v + (a - b - c + d) * u * v
+}
+function fbm(x, y, s, oct = 4) {
+  let t = 0, amp = 0.5, f = 1, norm = 0
+  for (let i = 0; i < oct; i++) { t += amp * noise(x * f, y * f, s + i * 17); norm += amp; f *= 2; amp *= 0.5 }
+  return t / norm
+}
+function rng(seed) {
+  return () => {
+    seed = (seed + 0x6D2B79F5) | 0
+    let t = Math.imul(seed ^ (seed >>> 15), 1 | seed)
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296
+  }
+}
+const BAYER = [[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]]
+const bayer = (x, y) => (BAYER[((y % 4) + 4) % 4][((x % 4) + 4) % 4] + 0.5) / 16
+const rgb = (h) => { const n = parseInt(h.slice(1, 7), 16); return [(n >> 16) & 255, (n >> 8) & 255, n & 255] }
+const alphaOf = (h) => (h.length > 7 ? parseInt(h.slice(7, 9), 16) / 255 : 1)
+const shade = (c, f) => c.map((v) => Math.max(0, Math.min(255, Math.round(v * f))))
+const mix = (a, b, t) => a.map((v, i) => Math.round(v + (b[i] - v) * t))
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v))
+
+// ---------- tela de pixels ----------
+class Pix {
+  constructor(w, h) { this.w = w; this.h = h; this.d = new Uint8ClampedArray(w * h * 4) }
+  set(x, y, c, a = 1) {
+    x = Math.floor(x); y = Math.floor(y)
+    if (x < 0 || y < 0 || x >= this.w || y >= this.h || a <= 0) return
+    const i = (y * this.w + x) * 4, d = this.d
+    if (a >= 1) { d[i] = c[0]; d[i + 1] = c[1]; d[i + 2] = c[2]; d[i + 3] = 255; return }
+    d[i] = d[i] + (c[0] - d[i]) * a; d[i + 1] = d[i + 1] + (c[1] - d[i + 1]) * a; d[i + 2] = d[i + 2] + (c[2] - d[i + 2]) * a
+    d[i + 3] = Math.max(d[i + 3], Math.round(a * 255))
+  }
+  rect(x, y, w, h, c, a = 1) { for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) this.set(x + i, y + j, c, a) }
+  canvas(scale) {
+    const src = document.createElement('canvas'); src.width = this.w; src.height = this.h
+    src.getContext('2d').putImageData(new ImageData(this.d, this.w, this.h), 0, 0)
+    const out = document.createElement('canvas'); out.width = this.w * scale; out.height = this.h * scale
+    const ctx = out.getContext('2d'); ctx.imageSmoothingEnabled = false
+    ctx.drawImage(src, 0, 0, out.width, out.height)
+    return out
+  }
+}
+
+// Faixas de cor com pontilhado (o "degradê" da pixel art).
+function bands(p, pal, f) {
+  const P = pal.map(rgb), n = P.length - 1
+  for (let y = 0; y < p.h; y++) for (let x = 0; x < p.w; x++) {
+    const v = clamp(f(x, y) * n, 0, n - 1e-6), i = Math.floor(v)
+    p.set(x, y, v - i > bayer(x, y) ? P[i + 1] : P[i])
+  }
+}
+
+// ---------- sprites 16x16 ----------
+const SPRITES = {
+  rocket: {
+    pal: { k: '#1d1b2b', r: '#e04848', R: '#9c2a2a', w: '#eef0f6', g: '#a6abc0', c: '#6fd8ff', o: '#ff9a2e', y: '#ffe36b' },
+    rows: [
+      '.......kk.......',
+      '......krrk......',
+      '.....krrrrk.....',
+      '.....kwwwgk.....',
+      '....kwwwwggk....',
+      '....kwwkkwgk....',
+      '....kwkcckgk....',
+      '....kwkcckgk....',
+      '....kwwkkwgk....',
+      '....kwwwwwgk....',
+      '..krkwwwwwgkrk..',
+      '.krrkwwwwwgkrrk.',
+      '.krRkrrrrrRkRRk.',
+      '.kkkkkkkkkkkkkk.',
+      '......oyyo......',
+      '.......oo.......'
+    ]
+  },
+  skull: {
+    pal: { k: '#1a1216', w: '#efe6d2', s: '#bfb39a', r: '#ff3b3b' },
+    rows: [
+      '................',
+      '....kkkkkkkk....',
+      '...kwwwwwwwwk...',
+      '..kwwwwwwwwwsk..',
+      '..kwwwwwwwwwsk..',
+      '..kwwwwwwwwwsk..',
+      '..kwkkkwwkkksk..',
+      '..kwkrkwwkrksk..',
+      '..kwkkkwwkkksk..',
+      '..kwwwwkkwwwsk..',
+      '...kwwwwwwwsk...',
+      '....kwkwwkwk....',
+      '....kwkwwkwk....',
+      '.....kkkkkk.....',
+      '................',
+      '................'
+    ]
+  },
+  tower: {
+    pal: { k: '#1f2228', S: '#a3a9b3', s: '#7b818b', w: '#ffd25e', d: '#5a3b22', f: '#e04848' },
+    rows: [
+      '.......kfff.....',
+      '.......kff......',
+      '.......k........',
+      '..kkk.kkkk.kkk..',
+      '..kSk.kSSk.kSk..',
+      '..kSSSSSSSSSSk..',
+      '..kkkkkkkkkkkk..',
+      '...kSSsSSSSsk...',
+      '...kSSSwwSSSk...',
+      '...kSsSwwSsSk...',
+      '...kSSSSSSSSk...',
+      '...ksSSSSSsSk...',
+      '...kSSkddkSSk...',
+      '...kSkddddkSk...',
+      '...kSkddddkSk...',
+      '..kkkkkkkkkkkk..'
+    ]
+  },
+  plane: {
+    pal: { k: '#1c1a20', b: '#e04a3f', B: '#a52f27', w: '#f1f2f7', W: '#b9bccb', g: '#8fe0ff' },
+    rows: [
+      '.......kk.......',
+      '......kbBk......',
+      '......kbBk......',
+      '......kggk......',
+      '......kbBk......',
+      '.kkkkkkbBkkkkkk.',
+      'kwwwwwwbBwwwwwwk',
+      'kWWWWWWbBWWWWWWk',
+      '.kkkkkkbBkkkkkk.',
+      '......kbBk......',
+      '......kbBk......',
+      '......kbBk......',
+      '....kkkbBkkk....',
+      '....kwwbBwwk....',
+      '....kkkkkkkk....',
+      '................'
+    ]
+  },
+  cog: {
+    pal: { k: '#3b250b', l: '#f6d77a', b: '#dca73c', d: '#9a6a22' },
+    rows: [
+      '......kkkk......',
+      '......kllk......',
+      '..kk..kbbk..kk..',
+      '.kllkkbbbbkkldk.',
+      '.klbbbbbbbbbbdk.',
+      '..kbbbbddbbbbk..',
+      'kkkbbbdkkdbbbkkk',
+      'klbbbbk..kbbbbdk',
+      'klbbbbk..kbbbbdk',
+      'kkkbbbdkkdbbbkkk',
+      '..kbbbbddbbbbk..',
+      '.klbbbbbbbbbbdk.',
+      '.kldkkbbbbkkddk.',
+      '..kk..kddk..kk..',
+      '......kddk......',
+      '......kkkk......'
+    ]
+  },
+  pot: {
+    pal: { k: '#16181c', m: '#8a929e', M: '#5a616c', l: '#c3cad4', s: '#e88a34', S: '#c0621c', v: '#ffffffb0' },
+    rows: [
+      '.....v...v......',
+      '......v...v.....',
+      '.....v...v......',
+      '................',
+      '..kkkkkkkkkkkk..',
+      '..ksSssssSsssk..',
+      'kkkmlllllmmmMkkk',
+      'k.kmmmmmmmmmMk.k',
+      '..kmlmmmmmmmMk..',
+      '..kmlmmmmmmmMk..',
+      '..kmmmmmmmmmMk..',
+      '..kMmmmmmmmMMk..',
+      '...kMMMMMMMMk...',
+      '....kkkkkkkk....',
+      '................',
+      '................'
+    ]
+  }
+}
+const cell = (s, i, j) => (s.rows[j] || '').padEnd(16, '.')[i]
+function sprite(p, name, x, y, scale = 1) {
+  const s = SPRITES[name]
+  for (let j = 0; j < 16; j++) for (let i = 0; i < 16; i++) {
+    const ch = cell(s, i, j)
+    if (!ch || ch === '.') continue
+    p.rect(x + i * scale, y + j * scale, scale, scale, rgb(s.pal[ch]), alphaOf(s.pal[ch]))
+  }
+}
+// Sprite girado (amostragem do pixel mais próximo): ang > 0 gira no sentido horário.
+function spriteRot(p, name, cx, cy, ang, scale) {
+  const s = SPRITES[name], N = 16 * scale, half = N / 2, ext = Math.ceil(N * 0.75)
+  const cos = Math.cos(-ang), sin = Math.sin(-ang)
+  for (let ty = -ext; ty <= ext; ty++) for (let tx = -ext; tx <= ext; tx++) {
+    const sx = (tx + 0.5) * cos - (ty + 0.5) * sin + half, sy = (tx + 0.5) * sin + (ty + 0.5) * cos + half
+    const i = Math.floor(sx / scale), j = Math.floor(sy / scale)
+    if (i < 0 || j < 0 || i > 15 || j > 15) continue
+    const ch = cell(s, i, j)
+    if (!ch || ch === '.') continue
+    p.set(cx + tx, cy + ty, rgb(s.pal[ch]), alphaOf(s.pal[ch]))
+  }
+}
+
+// ---------- engrenagem pixel a pixel ----------
+const METAL = {
+  brass: ['#4a2e0e', '#8a5c1c', '#b98228', '#dca73c', '#f6d77a'],
+  copper: ['#3e1b0c', '#7d3a1d', '#a9552a', '#cf7a45', '#f0ab7a'],
+  iron: ['#24262b', '#545960', '#7b8088', '#a4a9b0', '#dadee3']
+}
+const LIGHT = [-0.62, -0.78]
+function gear(p, cx, cy, R, teeth, rot, metal, o = {}) {
+  const T = METAL[metal].map(rgb)
+  const th = o.toothH ?? Math.max(2, R * 0.15)
+  const root = R - th
+  const rimIn = o.rimIn ?? root - Math.max(2, R * 0.14)
+  const hub = o.hub ?? Math.max(2.5, R * 0.24)
+  const hole = o.hole ?? Math.max(1, R * 0.1)
+  const spokes = o.spokes ?? (R >= 20 ? (teeth >= 14 ? 6 : 4) : 0)
+  const spokeW = Math.max(1.6, R * 0.075)
+  const x0 = Math.floor(cx - R - 2), y0 = Math.floor(cy - R - 2), n = Math.ceil(2 * R + 5)
+  const m = new Int8Array(n * n).fill(-9)
+  for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) {
+    const dx = x0 + i + 0.5 - cx, dy = y0 + j + 0.5 - cy, r = Math.hypot(dx, dy)
+    if (r > R + 0.5) continue
+    const a = Math.atan2(dy, dx)
+    const ph = ((((a - rot) / (Math.PI * 2)) * teeth) % 1 + 1) % 1
+    const k = clamp((0.3 - Math.abs(ph - 0.5)) / 0.09, 0, 1)
+    if (r > root + th * k) continue
+    let tone
+    if (r <= hole) tone = -1
+    else if (r <= hub) tone = r > hub - 1.2 ? 1 : 3
+    else if (r >= rimIn) {
+      const lam = -((dx / r) * LIGHT[0] + (dy / r) * LIGHT[1])
+      tone = r > root - 0.5 ? (lam > 0.35 ? 4 : lam > -0.2 ? 3 : 2) : lam > 0.2 ? 3 : 2
+      if (r < rimIn + 1.1) tone = 1
+    } else if (spokes) {
+      const sp = ((((a - rot) / (Math.PI * 2)) * spokes) % 1 + 1) % 1
+      const d = Math.min(sp, 1 - sp) * ((Math.PI * 2) / spokes) * r
+      if (d > spokeW) continue
+      tone = d > spokeW - 1 ? 1 : 2
+    } else tone = hash(x0 + i, y0 + j, 7) > 0.86 ? 3 : 2
+    m[j * n + i] = tone
+  }
+  const empty = (i, j) => i < 0 || j < 0 || i >= n || j >= n || m[j * n + i] === -9
+  for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) {
+    const t = m[j * n + i]
+    if (t === -9) continue
+    const edge = empty(i + 1, j) || empty(i - 1, j) || empty(i, j + 1) || empty(i, j - 1)
+    p.set(x0 + i, y0 + j, edge ? T[0] : t < 0 ? shade(T[0], 0.55) : T[t])
+  }
+}
+// Engrenagem filha engrenada na mãe (mesmo passo de dente), na direção phi.
+function mesh(parent, phi, R, teeth, metal, th) {
+  const d = parent.R + R - th
+  const php = ((((phi - parent.rot) / (Math.PI * 2)) * parent.teeth) % 1 + 1) % 1
+  const phc = (((0.5 - php) % 1) + 1) % 1
+  return { x: parent.x + d * Math.cos(phi), y: parent.y + d * Math.sin(phi), R, teeth, metal, rot: phi + Math.PI - (phc * Math.PI * 2) / teeth }
+}
+
+// ---------- blocos 6x6 ----------
+const BLOCK = {
+  grass: ['#6cbf45', '#5aa83a', '#4c9a2f', '#7dd052'],
+  dirt: ['#946240', '#83552f', '#a36f4a', '#6f4527'],
+  stone: ['#8e9299', '#7d8188', '#a0a4ab', '#6d7178'],
+  log: ['#6e4c2c', '#5b3e23', '#80593a'],
+  leaves: ['#3c8f33', '#2f7a2a', '#4aa33f', '#245f20'],
+  iron: ['#c9ccd2', '#b3b7be', '#dfe2e6', '#9da1a8']
+}
+function block(p, type, bx, by, B, seed, light = 1) {
+  for (let j = 0; j < B; j++) for (let i = 0; i < B; i++) {
+    const r = hash(bx + i, by + j, seed)
+    let pal = BLOCK[type] || BLOCK.dirt, c
+    if (type === 'grassSide') pal = j < 2 || (j === 2 && hash(bx + i, 3, seed + 5) > 0.45) ? BLOCK.grass : BLOCK.dirt
+    if (type === 'log') c = rgb(pal[i === 0 || i === B - 1 ? 1 : i % 2 ? 0 : 2])
+    else if (type === 'leaves' && r > 0.88) c = rgb('#1b4a18')
+    else if (type === 'stone' && r > 0.985) c = rgb(hash(bx, by, 3) > 0.5 ? '#f5d76e' : '#5ee6e0')
+    else c = rgb(pal[Math.floor(r * pal.length)])
+    const edge = i === B - 1 || j === B - 1 ? 0.86 : 1
+    p.set(bx + i, by + j, shade(c, light * edge))
+  }
+}
+
+// ---------- fumaça, esferas ----------
+function puff(p, cx, cy, r, cols, a = 1) {
+  const C = cols.map(rgb), n = C.length - 1
+  for (let y = Math.floor(cy - r); y <= cy + r; y++) for (let x = Math.floor(cx - r); x <= cx + r; x++) {
+    const dx = x + 0.5 - cx, dy = y + 0.5 - cy
+    if (dx * dx + dy * dy > r * r) continue
+    const v = clamp(0.5 + ((-dx - dy) / (r * 1.4)) * 0.6, 0, 0.999) * n, i = Math.floor(v)
+    p.set(x, y, v - i > bayer(x, y) ? C[i + 1] : C[i], a)
+  }
+}
+function sphere(p, cx, cy, r, pal, tex, o = {}) {
+  const P = pal.map(rgb), n = P.length - 1
+  const L = [-0.6, -0.5, 0.62], ll = Math.hypot(...L), Ln = L.map((v) => v / ll)
+  const aw = o.atmoW || 0
+  for (let y = Math.floor(cy - r - aw); y <= cy + r + aw; y++) for (let x = Math.floor(cx - r - aw); x <= cx + r + aw; x++) {
+    const dx = (x + 0.5 - cx) / r, dy = (y + 0.5 - cy) / r, d2 = dx * dx + dy * dy
+    if (d2 > 1) {
+      const d = Math.sqrt(d2)
+      if (o.atmo && d < 1 + aw / r) {
+        const lit = clamp(-((dx / d) * -Ln[0] + (dy / d) * -Ln[1]), 0, 1)
+        p.set(x, y, rgb(o.atmo), 0.55 * (0.25 + lit) * (1 - (d - 1) / (aw / r)))
+      }
+      continue
+    }
+    const dz = Math.sqrt(1 - d2)
+    let v = Math.max(0, dx * Ln[0] + dy * Ln[1] + dz * Ln[2]) * 0.9 + (tex(x, y) - 0.5) * 0.32
+    for (const [ccx, ccy, cr] of o.craters || []) {
+      const ex = x + 0.5 - (cx + ccx), ey = y + 0.5 - (cy + ccy), e = Math.hypot(ex, ey)
+      if (e < cr) v -= 0.12
+      else if (e < cr + 1.2 && ex + ey < 0) v += 0.08
+    }
+    v = clamp(v, 0, 0.999) * n
+    const i = Math.floor(v)
+    p.set(x, y, v - i > bayer(x, y) ? P[i + 1] : P[i])
+  }
+}
+
+// ---------- ícones das funcionalidades ----------
+function iconCanvas(name, scale) {
+  const p = new Pix(16, 16)
+  sprite(p, name, 0, 0, 1)
+  const c = p.canvas(scale)
+  c.className = 'icon'
+  return c
+}
+const FEATS = ['cog', 'rocket', 'skull', 'tower', 'plane', 'pot'].map((i) => [i, ...TEXT.feats[i]])
+
+// ---------- 1. Entardecer ----------
+function scene1() {
+  const p = new Pix(W, H)
+  const SUN = [336, 92]
+  bands(p, ['#120d2b', '#1f1442', '#36195a', '#5a2468', '#8a3470', '#c24f66', '#e9775a', '#ffa95e', '#ffd07a'],
+    (x, y) => (y / 168) * (1 + 0.1 * Math.exp(-((x - SUN[0]) ** 2) / (2 * 90 ** 2))))
+  const R = rng(7)
+  for (let k = 0; k < 80; k++) {
+    const x = R() * W, y = R() * 72, b = 1 - y / 72
+    if (R() < b) p.set(x, y, rgb('#fff6e0'), 0.3 + 0.6 * b * R())
+  }
+  const sun = (s, c, a) => p.rect(SUN[0] - s / 2, SUN[1] - s / 2, s, s, rgb(c), a)
+  sun(56, '#ffd27a', 0.1); sun(44, '#ffd27a', 0.16); sun(30, '#ffe7a6'); sun(22, '#fff4cf')
+  const cloud = (x, y, rows) => rows.forEach(([dx, dw], j) => {
+    const last = j === rows.length - 1
+    p.rect(x + dx, y + j * 3, dw, 3, rgb(last ? '#b8607a' : '#ffbf98'), last ? 0.5 : 0.62)
+  })
+  cloud(292, 18, [[8, 22], [0, 46], [4, 36]])
+  cloud(436, 58, [[6, 18], [0, 36], [3, 26]])
+  const ridge = (step, base, amp, freq, seed, col, rim, snowBelow) => {
+    for (let x = 0; x < W; x += step) {
+      let top = base + amp * (fbm(x * freq, 0.5, seed) - 0.5) * 2
+      if (x < 230) top += (230 - x) * 0.12
+      top = Math.round(top / 2) * 2
+      for (let y = top; y < H; y++) for (let i = 0; i < step; i++) {
+        let c = rgb(col)
+        if (snowBelow && top < snowBelow && y < top + 4) c = rgb('#eaa9c2')
+        else if (rim && y < top + 2) c = rgb(rim)
+        p.set(x + i, y, c)
+      }
+    }
+  }
+  ridge(4, 92, 36, 0.011, 31, '#5b3a78', '#8b5a9a', 84)
+  ridge(6, 121, 22, 0.02, 47, '#3d2856', '#5b3c74')
+  ridge(6, 143, 12, 0.035, 59, '#271b3d', '#37264f')
+
+  const B = 6, cols = W / B
+  const hs = []
+  for (let c = 0; c < cols; c++) hs.push(Math.round(5.6 + 3.4 * (fbm(c * 0.07, 3.3, 71) - 0.5) * 2))
+  const PAD = 68
+  for (let c = PAD - 2; c <= PAD + 2; c++) hs[c] = hs[PAD]
+  const TW = 50
+  hs[TW + 1] = hs[TW]
+  for (let c = 0; c < cols; c++) {
+    const top = H - hs[c] * B
+    for (let k = 0; k < hs[c]; k++) block(p, k === 0 ? 'grassSide' : k < 3 ? 'dirt' : 'stone', c * B, top + k * B, B, 3, 0.8 - k * 0.04)
+    for (let i = 0; i < B; i++) p.set(c * B + i, top, mix(rgb('#7dd052'), rgb('#ffb07a'), 0.45), 0.8)
+  }
+  // torre de pedra
+  const tg = H - hs[TW] * B
+  for (let k = 1; k <= 6; k++) for (let d = 0; d < 2; d++) block(p, 'stone', (TW + d) * B, tg - k * B, B, 21, 0.62)
+  for (const d of [0, 4, 8]) p.rect(TW * B + d, tg - 6 * B - 3, 3, 3, shade(rgb('#8e9299'), 0.62))
+  p.rect(TW * B + 5, tg - 4 * B, 2, 4, rgb('#ffd25e'))
+  p.rect(TW * B + 5, tg - 2 * B, 2, 3, rgb('#ffd25e'))
+  p.rect(TW * B + 5, tg - 6 * B - 13, 1, 10, rgb('#3a2a1a'))
+  p.rect(TW * B + 6, tg - 6 * B - 13, 6, 4, rgb('#e04848'))
+  p.rect(TW * B + 6, tg - 6 * B - 10, 4, 1, rgb('#9c2a2a'))
+  // árvores
+  for (let c = 2; c < cols - 2; c++) {
+    if ((c > PAD - 6 && c < PAD + 6) || (c > TW - 3 && c < TW + 4)) continue
+    if (hash(c, 1, 5) > 0.17) continue
+    const gy = H - hs[c] * B, trunk = 3 + (hash(c, 2, 5) > 0.5 ? 1 : 0), top = gy - trunk * B
+    for (let k = 1; k <= trunk; k++) block(p, 'log', c * B, gy - k * B, B, 11, 0.72)
+    for (const [dx, dy] of [[-1, 0], [1, 0], [-1, -1], [0, -1], [1, -1], [0, -2]]) block(p, 'leaves', (c + dx) * B, top + dy * B, B, 13 + c, 0.74)
+    c += 2
+  }
+  // plataforma, fumaça e foguete
+  const padY = H - hs[PAD] * B
+  for (let c = PAD - 1; c <= PAD + 1; c++) block(p, 'iron', c * B, padY - B, B, 17, 0.8)
+  const smoke = ['#8d6c8c', '#c99aa8', '#f3cfc0', '#fff0e2']
+  const RX = PAD * B + 3, RY = 22
+  // Rastro fino que o vento leva para a direita, alargando e se desfazendo perto do chão.
+  const RS = rng(5)
+  for (let t = 0; t <= 1.0001; t += 0.035) {
+    const y = RY + 38 + t * (padY - B - RY - 46)
+    const x = RX + t * t * 26 + (RS() - 0.5) * 3 * t
+    puff(p, x, y, 1.5 + t * 5.5 + RS() * 1.5 * t, smoke, 0.95 - t * 0.35)
+  }
+  // nuvem de lançamento irregular, espalhada pelo chão
+  ;[[-30, -2, 5], [-21, -5, 7], [-10, -3, 6], [2, -6, 8], [14, -3, 6], [25, -7, 9], [38, -3, 6], [49, -2, 4]]
+    .forEach(([dx, dy, r]) => puff(p, RX + dx + 10, padY - B + dy, r, smoke, 0.7))
+  sprite(p, 'rocket', RX - 16, RY, 2)
+  return p
+}
+
+// ---------- 2. Engrenagens ----------
+function scene2() {
+  const p = new Pix(W, H)
+  bands(p, ['#0b0907', '#110d09', '#17120c', '#1e170e', '#271d11'],
+    (x, y) => 0.12 + 0.55 * (x / W) + 0.22 * (fbm(x * 0.02, y * 0.03, 5) - 0.5) - 0.18 * Math.abs(y / H - 0.5))
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+    const fade = 0.25 + 0.75 * (x / W)
+    if (x % 40 === 0 || y % 40 === 0) p.set(x, y, rgb('#5a4426'), 0.42 * fade)
+    else if (x % 10 === 0 || y % 10 === 0) p.set(x, y, rgb('#3e2f1b'), 0.25 * fade)
+  }
+  const th = 7
+  const big = { x: 410, y: 96, R: 80, teeth: 18, metal: 'brass', rot: 0.12 }
+  const med = mesh(big, Math.PI * 0.78, 44, 10, 'copper', th)
+  const sml = mesh(big, -Math.PI * 0.66, 31, 7, 'iron', th)
+  const low = mesh(med, Math.PI * 0.18, 31, 7, 'brass', th)
+  for (let k = 0; k < 360; k += 4) {
+    const a = (k * Math.PI) / 180
+    p.set(big.x + Math.cos(a) * (big.R + 9), big.y + Math.sin(a) * (big.R + 9), rgb('#7a5a2c'), 0.55)
+  }
+  for (let k = 0; k < 360; k += 6) {
+    const a = (k * Math.PI) / 180
+    p.set(med.x + Math.cos(a) * (med.R + 7), med.y + Math.sin(a) * (med.R + 7), rgb('#7a5a2c'), 0.45)
+  }
+  for (const g of [low, sml, med, big]) gear(p, g.x, g.y, g.R, g.teeth, g.rot, g.metal, { toothH: th })
+  // eixos quadrados (como os do Create)
+  for (const g of [big, med, sml, low]) p.rect(Math.round(g.x) - 2, Math.round(g.y) - 2, 4, 4, rgb('#9da1a8'))
+  return p
+}
+
+// ---------- 3. Espaço ----------
+function scene3() {
+  const p = new Pix(W, H)
+  bands(p, ['#03040b', '#060918', '#0b0f2a', '#14164a', '#26195a', '#40206a', '#682a78', '#9a3c86'], (x, y) => {
+    const n = fbm(x * 0.014, y * 0.03, 3, 5)
+    const blob = Math.exp(-(((x - 320) / 150) ** 2 + ((y - 64) / 70) ** 2)) + 0.55 * Math.exp(-(((x - 160) / 120) ** 2 + ((y - 196) / 44) ** 2))
+    return 0.06 + 0.8 * blob * (0.3 + n) ** 2 * 1.6
+  })
+  const R = rng(42)
+  for (let k = 0; k < 280; k++) {
+    const x = Math.floor(R() * W), y = Math.floor(R() * H), b = R()
+    const c = rgb(['#ffffff', '#cfe3ff', '#ffe9c4', '#ffd0f0'][Math.floor(R() * 4)])
+    if (b > 0.965) { p.set(x, y, c); for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) p.set(x + dx, y + dy, c, 0.55) }
+    else p.set(x, y, c, 0.2 + 0.6 * b)
+  }
+  // planeta vermelho e lua
+  sphere(p, 440, 236, 132, ['#160604', '#300f0a', '#541a10', '#7f2a17', '#ad4422', '#d36b36', '#ef9b5e', '#ffc58e'],
+    (x, y) => fbm(x * 0.028, y * 0.085, 9), { atmo: '#ff9a6a', atmoW: 4, craters: [[-80, -96, 6], [-40, -112, 4], [-104, -60, 5], [-60, -70, 3]] })
+  sphere(p, 404, 40, 17, ['#1c1e2a', '#3a3d4e', '#5f6378', '#8d92a8', '#c3c8dc', '#eef1ff'],
+    (x, y) => fbm(x * 0.2, y * 0.2, 4), { atmo: '#cfd8ff', atmoW: 2, craters: [[-5, -4, 3], [5, 3, 2.5], [-1, 8, 2]] })
+  // ilha flutuante
+  const B = 6, IX = 252, IY = 128, cols = 13
+  const depth = []
+  for (let c = 0; c < cols; c++) {
+    const mid = (cols - 1) / 2, t = 1 - Math.abs(c - mid) / (mid + 1)
+    depth.push(Math.max(1, Math.round(t * 5.2 + (hash(c, 0, 8) - 0.5) * 1.6)))
+  }
+  for (let c = 0; c < cols; c++) for (let k = 0; k < depth[c]; k++)
+    block(p, k === 0 ? 'grassSide' : k < 2 ? 'dirt' : 'stone', IX + c * B, IY + k * B, B, 8, k === 0 ? 0.95 : 0.85 - k * 0.09)
+  // cachoeira caindo da ilha
+  for (let y = IY + 2; y < H; y++) {
+    const a = clamp(1 - (y - IY) / 80, 0, 1)
+    for (let i = 0; i < 3; i++) p.set(IX + 10 * B + 1 + i, y, rgb(hash(i, y, 2) > 0.7 ? '#e6fbff' : '#5fc8ff'), a * 0.9)
+  }
+  // árvore
+  const TC = 2, top = IY - 3 * B
+  for (let k = 1; k <= 3; k++) block(p, 'log', IX + TC * B, IY - k * B, B, 11)
+  for (const [dx, dy] of [[-1, 0], [1, 0], [-1, -1], [0, -1], [1, -1], [0, -2]]) block(p, 'leaves', IX + (TC + dx) * B, top + dy * B, B, 14)
+  // plataforma e foguete subindo na diagonal
+  for (let c = 6; c <= 8; c++) block(p, 'iron', IX + c * B, IY - B, B, 17)
+  const ang = (38 * Math.PI) / 180, RC = [360, 66]
+  const tail = [RC[0] - Math.sin(ang) * 17, RC[1] + Math.cos(ang) * 17]
+  const pad = [IX + 7 * B + 3, IY - B - 2]
+  const smoke = ['#6f66a0', '#a59cd2', '#d9d2f6', '#fbf8ff']
+  for (let t = 0; t <= 1.0001; t += 0.05) {
+    const x = tail[0] + (pad[0] - tail[0]) * t, y = tail[1] + (pad[1] - tail[1]) * t + Math.sin(t * Math.PI) * 10
+    puff(p, x, y, 2 + t * 6.5, smoke, 0.9 - t * 0.25)
+  }
+  spriteRot(p, 'rocket', RC[0], RC[1], ang, 2)
+  return p
+}
+
+// ---------- montagem ----------
+const stage = document.getElementById('stage')
+const scene = [scene1, scene2, scene3][V - 1]()
+stage.appendChild(scene.canvas(SCALE))
+
+const ov = document.createElement('div')
+ov.className = `ov v${V}`
+const titleHtml = '<div class="title"><span class="a">SURVIVAL</span> <span class="b">PLUS</span></div>'
+if (V === 1) {
+  ov.innerHTML = `<div class="shade"></div><div class="box">
+    <div class="chips-top"><div class="kicker">✦ ${TEXT.kicker} ✦</div><div class="kicker alt">${TEXT.meta}</div></div>
+    <div class="head"><img class="sicon" src="server-icon.png" alt="">${titleHtml}</div>
+    <div class="tag">${TEXT.tag[0]}</div>
+    <div class="feats">${FEATS.map(([i, l]) => `<div class="feat"><div class="ib" data-icon="${i}" data-s="4"></div>${l}</div>`).join('')}</div>
+  </div>`
+} else if (V === 2) {
+  ov.innerHTML = `<div class="shade"></div><div class="box">
+    <div class="chips-top"><div class="kicker">⚙ ${TEXT.kicker}</div><div class="kicker alt">${TEXT.meta}</div></div>
+    ${titleHtml}
+    <div class="tag">${TEXT.tag[1]}</div>
+    <div class="grid">${FEATS.map(([i, l, s]) => `<div class="card"><div data-icon="${i}" data-s="4"></div><div><div class="lb">${l}</div><div class="sb">${s}</div></div></div>`).join('')}</div>
+  </div>`
+} else {
+  ov.innerHTML = `<div class="shade"></div><div class="box">
+    <div class="chips-top"><div class="kicker">✦ ${TEXT.kicker} ✦</div><div class="kicker alt">${TEXT.meta}</div></div>
+    ${titleHtml}
+    <div class="tag">${TEXT.tag[2]}</div>
+    <div class="chips">${FEATS.map(([i, l]) => `<div class="chip"><div data-icon="${i}" data-s="3"></div>${l}</div>`).join('')}</div>
+  </div>`
+}
+ov.querySelectorAll('[data-icon]').forEach((el) => el.appendChild(iconCanvas(el.dataset.icon, Number(el.dataset.s))))
+stage.appendChild(ov)
+</script>
+</body>
+</html>
