@@ -44,9 +44,10 @@ export async function prefetch(root, manifest) {
  * @param root   raiz do pack (onde estão mods/, config/...)
  * @param manifest manifesto já lido
  * @param dest   pasta de destino
- * @param wipe   pastas de dest apagadas antes de copiar (ex.: ['mods'])
+ * @param wipe   pastas de dest apagadas antes de copiar. Padrão: mods/ e o livro de quests, que o build gera
+ *               inteiro (um capítulo renomeado ou removido não pode ficar sobrando no servidor)
  */
-export async function materialize(root, manifest, dest, wipe = ['mods']) {
+export async function materialize(root, manifest, dest, wipe = ['mods', 'config/ftbquests/quests']) {
   // Baixa e confere tudo antes de apagar qualquer coisa: se um download falhar, o destino fica como estava
   // (num servidor em uso, apagar mods/ e parar no meio deixaria o mundo sem metade dos mods).
   await prefetch(root, manifest)

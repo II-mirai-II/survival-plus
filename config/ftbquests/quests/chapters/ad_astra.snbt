@@ -1,0 +1,1053 @@
+{
+	autofocus_id: "4917EC328352D062"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ad_astra"
+	group: "72B71F1E746CCE4D"
+	icon: {
+		id: "ad_astra:tier_1_rocket"
+	}
+	id: "66790FB73B074206"
+	images: [
+		{
+			alpha: 12
+			height: 3.5d
+			id: "0CBDCCE9AA0FF252"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -4.12d
+			y: 0.38d
+		}
+		{
+			alpha: 34
+			height: 3.5d
+			id: "5F5154216271EB53"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -1.12d
+			y: 0.38d
+		}
+		{
+			alpha: 13
+			height: 3.5d
+			id: "1EBF373B5D8DE67B"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 1.88d
+			y: -2.62d
+		}
+		{
+			alpha: 53
+			height: 3.5d
+			id: "0058EB3E6CDBB309"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 1.88d
+			y: 0.38d
+		}
+		{
+			alpha: 13
+			height: 3.5d
+			id: "7A47524DB82BEC5B"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 1.88d
+			y: 3.38d
+		}
+		{
+			alpha: 28
+			height: 3.5d
+			id: "02483625A6F657DF"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 4.88d
+			y: -2.62d
+		}
+		{
+			alpha: 68
+			height: 3.5d
+			id: "36CD329B0D242EC5"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 4.88d
+			y: 0.38d
+		}
+		{
+			alpha: 28
+			height: 3.5d
+			id: "50B1D354234E7B28"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 4.88d
+			y: 3.38d
+		}
+		{
+			alpha: 39
+			height: 3.5d
+			id: "7DCE1136E219759D"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 7.88d
+			y: -2.62d
+		}
+		{
+			alpha: 79
+			height: 3.5d
+			id: "634DDBD26EC2E2F6"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 7.88d
+			y: 0.38d
+		}
+		{
+			alpha: 39
+			height: 3.5d
+			id: "671CFAC5CA445F5D"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 7.88d
+			y: 3.38d
+		}
+		{
+			alpha: 46
+			height: 3.5d
+			id: "1D1172BE36E5D5D1"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 10.88d
+			y: -2.62d
+		}
+		{
+			alpha: 86
+			height: 3.5d
+			id: "18EE63DC2837F5AE"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 10.88d
+			y: 0.38d
+		}
+		{
+			alpha: 46
+			height: 3.5d
+			id: "5F95EC865C2BC1CF"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 10.88d
+			y: 3.38d
+		}
+		{
+			alpha: 50
+			height: 3.5d
+			id: "56ED0760AF326027"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 13.88d
+			y: -2.62d
+		}
+		{
+			alpha: 90
+			height: 3.5d
+			id: "3DC9737F92759AA9"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 13.88d
+			y: 0.38d
+		}
+		{
+			alpha: 50
+			height: 3.5d
+			id: "47391A1550851FC3"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 13.88d
+			y: 3.38d
+		}
+		{
+			alpha: 50
+			height: 3.5d
+			id: "2393BF0B89249BDC"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 16.88d
+			y: -2.62d
+		}
+		{
+			alpha: 90
+			height: 3.5d
+			id: "11F4FEF909E1B55F"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 16.88d
+			y: 0.38d
+		}
+		{
+			alpha: 50
+			height: 3.5d
+			id: "31527F9839ED6D5B"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 16.88d
+			y: 3.38d
+		}
+		{
+			alpha: 46
+			height: 3.5d
+			id: "2C11D67C3E4534C9"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 19.88d
+			y: -2.62d
+		}
+		{
+			alpha: 86
+			height: 3.5d
+			id: "15C4013458106566"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 19.88d
+			y: 0.38d
+		}
+		{
+			alpha: 46
+			height: 3.5d
+			id: "4C9AD1F71EA11DDF"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 19.88d
+			y: 3.38d
+		}
+		{
+			alpha: 39
+			height: 3.5d
+			id: "199A4AA99DD26B99"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 22.88d
+			y: -2.62d
+		}
+		{
+			alpha: 79
+			height: 3.5d
+			id: "4D5ACDC7DC0F3E26"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 22.88d
+			y: 0.38d
+		}
+		{
+			alpha: 39
+			height: 3.5d
+			id: "7B0AC109B7B3D40E"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 22.88d
+			y: 3.38d
+		}
+		{
+			alpha: 28
+			height: 3.5d
+			id: "7DAE7065C29B8175"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 25.88d
+			y: -2.62d
+		}
+		{
+			alpha: 68
+			height: 3.5d
+			id: "5C7274932FFFEECF"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 25.88d
+			y: 0.38d
+		}
+		{
+			alpha: 28
+			height: 3.5d
+			id: "6E59AC4562683D00"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 25.88d
+			y: 3.38d
+		}
+		{
+			alpha: 13
+			height: 3.5d
+			id: "58A974885F9613FC"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 28.88d
+			y: -2.62d
+		}
+		{
+			alpha: 53
+			height: 3.5d
+			id: "005A5FA9827A2372"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 28.88d
+			y: 0.38d
+		}
+		{
+			alpha: 13
+			height: 3.5d
+			id: "69374D6F5BEA8BEC"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 28.88d
+			y: 3.38d
+		}
+		{
+			alpha: 34
+			height: 3.5d
+			id: "18B9A5ABB1867E11"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 31.88d
+			y: 0.38d
+		}
+		{
+			alpha: 12
+			height: 3.5d
+			id: "0BF1804ED1786A51"
+			image: "minecraft:textures/entity/end_portal.png"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 34.88d
+			y: 0.38d
+		}
+		{
+			alpha: 150
+			height: 1.75d
+			id: "5A248AFD69FCC42F"
+			image: "ad_astra:textures/environment/moon.png"
+			rotation: 0.0d
+			width: 1.75d
+			x: 13.5d
+			y: -0.75d
+		}
+		{
+			alpha: 150
+			height: 1.75d
+			id: "533C42FDDD01A8EE"
+			image: "ad_astra:textures/environment/mars.png"
+			rotation: 0.0d
+			width: 1.75d
+			x: 20.25d
+			y: -0.75d
+		}
+		{
+			alpha: 150
+			height: 1.75d
+			id: "582AD49903C9189B"
+			image: "ad_astra:textures/environment/venus.png"
+			rotation: 0.0d
+			width: 1.75d
+			x: 27.0d
+			y: 0.0d
+		}
+		{
+			alpha: 150
+			height: 1.75d
+			id: "60566357F7C1035A"
+			image: "ad_astra:textures/environment/mercury.png"
+			rotation: 0.0d
+			width: 1.75d
+			x: 27.0d
+			y: 2.25d
+		}
+		{
+			alpha: 150
+			height: 1.75d
+			id: "77A08771CF917F0D"
+			image: "ad_astra:textures/environment/glacio.png"
+			rotation: 0.0d
+			width: 1.75d
+			x: 33.75d
+			y: 0.0d
+		}
+	]
+	order_index: 4
+	quest_links: [
+		{
+			id: "5AA41F499406C5A9"
+			linked_quest: "0B5BEF5079B44EAD"
+			x: 0.0d
+			y: -0.75d
+		}
+		{
+			id: "2B483CA6574D8988"
+			linked_quest: "6B4B513B9A644864"
+			size: 1.5d
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			id: "01D79602CC0AE255"
+			linked_quest: "16390C4C97D169EE"
+			size: 1.5d
+			x: 22.5d
+			y: 1.5d
+		}
+	]
+	quests: [
+		{
+			icon: {
+				id: "ad_astra:space_helmet"
+			}
+			id: "4917EC328352D062"
+			rewards: [{
+				id: "17E12D881BA63B5F"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tags: ["intro"]
+			tasks: [{
+				id: "1F46A5A3FB22BFDE"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["0B5BEF5079B44EAD"]
+			icon: {
+				id: "ad_astra:coal_generator"
+			}
+			id: "067AA3DA7DBAF557"
+			rewards: [
+				{
+					id: "6459C4A4592B8483"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 16
+					id: "3E161038D0A188CF"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				advancement: "ad_astra:carbon_footprint"
+				criterion: ""
+				id: "04024E8A567C24E4"
+				type: "advancement"
+			}]
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["067AA3DA7DBAF557"]
+			icon: {
+				id: "ad_astra:compressor"
+			}
+			id: "3E6C12D51A301E01"
+			rewards: [{
+				id: "4D33B8BBD9B8663D"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "ad_astra:under_pressure"
+				criterion: ""
+				id: "78B8BA9867F336AB"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -0.75d
+		}
+		{
+			dependencies: ["3E6C12D51A301E01"]
+			icon: {
+				id: "ad_astra:steel_ingot"
+			}
+			id: "1F3C951CE0469941"
+			rewards: [{
+				id: "20F9F06149B9B19A"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				advancement: "ad_astra:smart_blasting"
+				criterion: ""
+				id: "0DC89207BE8684FB"
+				type: "advancement"
+			}]
+			x: 6.75d
+			y: -0.75d
+		}
+		{
+			dependencies: ["1F3C951CE0469941"]
+			icon: {
+				id: "ad_astra:nasa_workbench"
+			}
+			id: "06D6876325DA34EE"
+			rewards: [{
+				id: "551A05E27C1B4D25"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "gear"
+			size: 1.5d
+			tags: ["marco"]
+			tasks: [{
+				advancement: "ad_astra:rocket_science"
+				criterion: ""
+				id: "3C908E6274A6C902"
+				type: "advancement"
+			}]
+			x: 9.0d
+			y: -2.25d
+		}
+		{
+			dependencies: ["067AA3DA7DBAF557"]
+			icon: {
+				id: "ad_astra:oil_bucket"
+			}
+			id: "6542743F2D7AAB83"
+			rewards: [{
+				id: "30228271BB1D0D2D"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				advancement: "ad_astra:ocean_cleanup"
+				criterion: ""
+				id: "6955075958F5CAD2"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"6542743F2D7AAB83"
+				"1F3C951CE0469941"
+			]
+			icon: {
+				id: "ad_astra:fuel_bucket"
+			}
+			id: "59597BE6F8DFAE54"
+			rewards: [{
+				id: "40C97610582BCE3E"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "1833AE28021CDD92"
+				item: { count: 1, id: "ad_astra:fuel_bucket" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["1F3C951CE0469941"]
+			icon: {
+				id: "ad_astra:space_suit"
+			}
+			id: "0008DF03C281A85E"
+			rewards: [{
+				id: "74ECE74A9344357D"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				advancement: "ad_astra:astronaut"
+				criterion: ""
+				id: "662CB67091386E2A"
+				type: "advancement"
+			}]
+			x: 9.0d
+			y: -0.75d
+		}
+		{
+			dependencies: ["06D6876325DA34EE"]
+			icon: {
+				id: "ad_astra:tier_1_rocket"
+			}
+			id: "7AA8A43C872EB66F"
+			rewards: [{
+				id: "571C40ED6074BB5B"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "gear"
+			size: 1.5d
+			tags: ["marco"]
+			tasks: [{
+				advancement: "ad_astra:tier_1_rocket"
+				criterion: ""
+				id: "51E86553A097E1C2"
+				type: "advancement"
+			}]
+			x: 11.25d
+			y: -2.25d
+		}
+		{
+			dependencies: [
+				"7AA8A43C872EB66F"
+				"0008DF03C281A85E"
+				"59597BE6F8DFAE54"
+			]
+			icon: {
+				id: "ad_astra:moon_sand"
+			}
+			id: "16A5A9430F624F5E"
+			rewards: [{
+				id: "48162C38CF440EE0"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "gear"
+			size: 1.5d
+			tags: ["marco"]
+			tasks: [{
+				advancement: "ad_astra:moon"
+				criterion: ""
+				id: "5380E60B9A457145"
+				type: "advancement"
+			}]
+			x: 13.5d
+			y: -0.75d
+		}
+		{
+			dependencies: ["16A5A9430F624F5E"]
+			icon: {
+				id: "ad_astra:desh_ingot"
+			}
+			id: "7C0BF5435A5F1BAE"
+			rewards: [{
+				id: "21048943D4140BAC"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4ADF23B4EA47CA72"
+				item: { count: 1, id: "ad_astra:desh_ingot" }
+				type: "item"
+			}]
+			x: 15.75d
+			y: -0.75d
+		}
+		{
+			dependencies: ["16A5A9430F624F5E"]
+			icon: {
+				id: "ad_astra:cheese"
+			}
+			id: "2F128A4C0B14569D"
+			optional: true
+			rewards: [{
+				id: "64BCE4C6E1543985"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "ad_astra:moon_cheese"
+				criterion: ""
+				id: "4E33D8A37D609189"
+				type: "advancement"
+			}]
+			x: 15.75d
+			y: 0.75d
+		}
+		{
+			dependencies: ["7C0BF5435A5F1BAE"]
+			icon: {
+				id: "ad_astra:oxygen_distributor"
+			}
+			id: "1906E5A0B1B10A7D"
+			optional: true
+			rewards: [{
+				id: "6F1AE763CCC46906"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "ad_astra:oxygen_distributor"
+				criterion: ""
+				id: "69C222B1457E6CA9"
+				type: "advancement"
+			}]
+			x: 18.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["7C0BF5435A5F1BAE"]
+			icon: {
+				id: "ad_astra:solar_panel"
+			}
+			id: "2F34EB86541712A2"
+			optional: true
+			rewards: [{
+				id: "19A07E3E34A372B5"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "ad_astra:solar_panel"
+				criterion: ""
+				id: "12FDF54DC3A4BC49"
+				type: "advancement"
+			}]
+			x: 18.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["7C0BF5435A5F1BAE"]
+			icon: {
+				id: "ad_astra:tier_2_rocket"
+			}
+			id: "6D9B27DE5D8C976F"
+			rewards: [{
+				id: "2CCC1A70EB609E5D"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				advancement: "ad_astra:tier_2_rocket"
+				criterion: ""
+				id: "0A7C3AFD4F2B5CEB"
+				type: "advancement"
+			}]
+			x: 18.0d
+			y: -0.75d
+		}
+		{
+			dependencies: ["6D9B27DE5D8C976F"]
+			icon: {
+				id: "ad_astra:mars_sand"
+			}
+			id: "1E3CDC9C0AB983EA"
+			rewards: [{
+				id: "2C3B1B7E4F948D80"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "gear"
+			size: 1.5d
+			tags: ["marco"]
+			tasks: [{
+				advancement: "ad_astra:mars"
+				criterion: ""
+				id: "7D841D96FC305DB8"
+				type: "advancement"
+			}]
+			x: 20.25d
+			y: -0.75d
+		}
+		{
+			dependencies: ["1E3CDC9C0AB983EA"]
+			icon: {
+				id: "ad_astra:ostrum_ingot"
+			}
+			id: "2A7BE77EDBD9F19D"
+			rewards: [{
+				id: "40DD6B3ECA63188E"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "23F8BEBF6908055E"
+				item: { count: 1, id: "ad_astra:ostrum_ingot" }
+				type: "item"
+			}]
+			x: 22.5d
+			y: -0.75d
+		}
+		{
+			dependencies: ["2A7BE77EDBD9F19D"]
+			icon: {
+				id: "ad_astra:cryo_fuel_bucket"
+			}
+			id: "422082DAA8ECE841"
+			optional: true
+			rewards: [{
+				id: "5BF7BEFD54A23688"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "ad_astra:cryo_fuel"
+				criterion: ""
+				id: "614F572D3FDA908F"
+				type: "advancement"
+			}]
+			x: 24.75d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"2A7BE77EDBD9F19D"
+				"16390C4C97D169EE"
+			]
+			icon: {
+				id: "ad_astra:netherite_space_suit"
+			}
+			id: "38241B6EE91F26A3"
+			rewards: [{
+				id: "6C5DC7B92B0C2CF0"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "gear"
+			size: 1.5d
+			tags: ["marco"]
+			tasks: [{
+				advancement: "ad_astra:doom_slayer"
+				criterion: ""
+				id: "72F59F5DE8801A04"
+				type: "advancement"
+			}]
+			x: 24.75d
+			y: 0.75d
+		}
+		{
+			dependencies: ["2A7BE77EDBD9F19D"]
+			icon: {
+				id: "ad_astra:tier_3_rocket"
+			}
+			id: "0E81CEEE9B16C083"
+			rewards: [{
+				id: "2125886EF617A55B"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				advancement: "ad_astra:tier_3_rocket"
+				criterion: ""
+				id: "52A40871E3042006"
+				type: "advancement"
+			}]
+			x: 24.75d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"0E81CEEE9B16C083"
+				"38241B6EE91F26A3"
+			]
+			icon: {
+				id: "ad_astra:venus_sand"
+			}
+			id: "49896308CA249BB4"
+			rewards: [{
+				id: "288E5AE1879363DC"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "gear"
+			size: 1.5d
+			tags: ["marco"]
+			tasks: [{
+				advancement: "ad_astra:venus"
+				criterion: ""
+				id: "3994805A5ADA33C5"
+				type: "advancement"
+			}]
+			x: 27.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0E81CEEE9B16C083"
+				"38241B6EE91F26A3"
+			]
+			icon: {
+				id: "ad_astra:mercury_stone"
+			}
+			id: "17C1E8D0AA46B1DD"
+			optional: true
+			rewards: [{
+				id: "20406993FCEBA26F"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "ad_astra:mercury"
+				criterion: ""
+				id: "74D00CA589506935"
+				type: "advancement"
+			}]
+			x: 27.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["49896308CA249BB4"]
+			icon: {
+				id: "ad_astra:calorite_ingot"
+			}
+			id: "52F2961D11C32E0A"
+			rewards: [{
+				id: "697A951CAD046671"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "07E2E7DB10669076"
+				item: { count: 1, id: "ad_astra:calorite_ingot" }
+				type: "item"
+			}]
+			x: 29.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["52F2961D11C32E0A"]
+			icon: {
+				id: "ad_astra:tier_4_rocket"
+			}
+			id: "726C51C6D8F2B35C"
+			rewards: [{
+				id: "58E2CC51572BD9BF"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				advancement: "ad_astra:tier_4_rocket"
+				criterion: ""
+				id: "56FC04CB3D6ED9C8"
+				type: "advancement"
+			}]
+			x: 31.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["726C51C6D8F2B35C"]
+			icon: {
+				id: "ad_astra:glacio_stone"
+			}
+			id: "32FECBB19E2EACB7"
+			rewards: [{
+				id: "4B5739447A4553F4"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "gear"
+			size: 2.0d
+			tags: ["marco"]
+			tasks: [{
+				advancement: "ad_astra:interstellar"
+				criterion: ""
+				id: "5BE587CC448C1257"
+				type: "advancement"
+			}]
+			x: 33.75d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"52F2961D11C32E0A"
+				"38241B6EE91F26A3"
+			]
+			icon: {
+				id: "ad_astra:jet_suit"
+			}
+			id: "406D877D07874A35"
+			optional: true
+			rewards: [{
+				id: "48CE1E7A6CA34F73"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "ad_astra:rocket_man"
+				criterion: ""
+				id: "38D48A0846B9B4B0"
+				type: "advancement"
+			}]
+			x: 31.5d
+			y: 1.5d
+		}
+	]
+}

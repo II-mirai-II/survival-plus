@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "name": "Survival Plus",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
@@ -13,7 +13,7 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha1": "4c9ab5e01c83d9e32fdea9d1d1556552f64abae0",
+      "sha1": "55d8bc402735d534bc130948da54e96ca0510a23",
       "size": 393
     },
     {
@@ -44,6 +44,146 @@
       "sha1": "1007ec01b844f2196ecc156a6cf035d8d9f1316d",
       "size": 1551,
       "overwrite": false
+    },
+    {
+      "path": "config/ftbquests/quests/chapter_groups.snbt",
+      "sha1": "0ece9828741c7fb2698929fee427146143cbcc63",
+      "size": 171
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/ad_astra.snbt",
+      "sha1": "1587b538fb9e422cabd33ae1a43dc4836c39935b",
+      "size": 18128
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/alem_do_end.snbt",
+      "sha1": "39f82a63beceabbf682e3e9bdac64d8e80dc9b3c",
+      "size": 10789
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/armazenamento.snbt",
+      "sha1": "f0bedb2040f28abccc676e993eee5c2881bc9455",
+      "size": 9013
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/aviacao.snbt",
+      "sha1": "195ae43fb02a5f1bae943f2620f6153e3e961e9f",
+      "size": 8034
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/bem_vindo.snbt",
+      "sha1": "8556811bcd553e7a4c4dd7e2bf781748a573b6cd",
+      "size": 8256
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/bosses_rise.snbt",
+      "sha1": "a4f598d6e8be2421f52bb4c19f33750ebf3d4664",
+      "size": 23672
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/cataclysm.snbt",
+      "sha1": "0d7109c7d6778b3a330e07d2eb7b96060746e49e",
+      "size": 35783
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/cozinha.snbt",
+      "sha1": "93fac301438a348bb2bf5f3e3764151b70946123",
+      "size": 10379
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/create_addons.snbt",
+      "sha1": "cce59fc0481d8fede7bc3f36ce4a3629435f75f6",
+      "size": 10061
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/create_latao.snbt",
+      "sha1": "aae97472fef86627918c02dfb99b19a353fecb81",
+      "size": 15672
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/create.snbt",
+      "sha1": "e863a38541719f2bf3b76f3f9300fc3d09d62f74",
+      "size": 16296
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/decoracao.snbt",
+      "sha1": "79865d0a53667f7f6df3d27d08c0e201496dde03",
+      "size": 3083
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/end.snbt",
+      "sha1": "303cbe642597c149767248456bbd51c3286a84a3",
+      "size": 10523
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/estruturas.snbt",
+      "sha1": "e7dbbfba41ae89a7b7534307d833421a8ae7b630",
+      "size": 19222
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/fauna.snbt",
+      "sha1": "b9afad2414b043daa92ea6fc65e4c18a0003028e",
+      "size": 5042
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/ilagers.snbt",
+      "sha1": "8b3d41c756c6dab4f126080998e2e2243447ffa1",
+      "size": 19877
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/legendary.snbt",
+      "sha1": "e778ee0aa4b6e507865a436086fbec1f2b180fe1",
+      "size": 35017
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/mapa.snbt",
+      "sha1": "ea24f4cd221634af5ec304554d8c0b9d11f5546d",
+      "size": 51024
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/mowzies.snbt",
+      "sha1": "2e0df223b82d1a8db61d338866c8d76f327b5a80",
+      "size": 29235
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/nether.snbt",
+      "sha1": "342f0a32cc573bccad80a5952c7944884f4378d9",
+      "size": 9359
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/oceanos.snbt",
+      "sha1": "9b6dd9953cb486e4209bfb49d4d3b8588f8ed0ef",
+      "size": 13995
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/overworld.snbt",
+      "sha1": "f6e9bc8de38315611737d7481a03c407760dfd2d",
+      "size": 11787
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/portal_end.snbt",
+      "sha1": "e777a0878886bfc3070807750c31b299991fba2d",
+      "size": 25491
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/portal_nether.snbt",
+      "sha1": "7f3831be1b8dddd7aff0951d8d69beeb45b62d0d",
+      "size": 19463
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/qualidade_de_vida.snbt",
+      "sha1": "1887cfb0e43f93a66da84511d66a98a2d11ecd12",
+      "size": 8102
+    },
+    {
+      "path": "config/ftbquests/quests/data.snbt",
+      "sha1": "30633ea165740f66d0137dc2d21451e26063f4fa",
+      "size": 748
+    },
+    {
+      "path": "config/ftbquests/quests/lang/pt_br.snbt",
+      "sha1": "acb556f3a918d7da4f1eb0c0977096c8610ae79d",
+      "size": 160976
     },
     {
       "path": "config/guardvillagers-common.toml",
@@ -100,8 +240,13 @@
     },
     {
       "path": "config/waterframes-server.toml",
-      "sha1": "61d6597571efcb3579c8c71ac794038c04e6aa99",
-      "size": 4510
+      "sha1": "5931dea389636c7a6f2bb538a914a3d2058d35b8",
+      "size": 2911
+    },
+    {
+      "path": "config/watermedia.toml",
+      "sha1": "717411dc5ab0495643bd0d39f82937f924232b64",
+      "size": 10211
     },
     {
       "path": "config/waveycapes.json",
@@ -383,9 +528,9 @@
       "url": "https://cdn.modrinth.com/data/Adega8YN/versions/DldwQTMc/dummmmmmy-1.21-2.1.2-neoforge.jar"
     },
     {
-      "path": "mods/dynamicportals-3.0.0.jar",
-      "sha1": "6eaff1281bf376d148473dc802caf1967d267127",
-      "size": 278431
+      "path": "mods/dynamicportals-3.1.0.jar",
+      "sha1": "5927e71e4cd27641ea9b315edc5ec8b1f9f52411",
+      "size": 282421
     },
     {
       "path": "mods/EasyAnvils-v21.1.0-1.21.1-NeoForge.jar",
@@ -470,6 +615,26 @@
       "sha1": "9563692efb708b6b568df27a01ec52f6311928ef",
       "size": 121559,
       "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar"
+    },
+    {
+      "path": "mods/ftb-library-neoforge-2101.1.41.jar",
+      "sha1": "74f01c5288fa370996e18260597b46ec58bc4c55",
+      "size": 1709635
+    },
+    {
+      "path": "mods/ftb-quests-neoforge-2101.1.41.jar",
+      "sha1": "775d2baf1de8005db76b89dc88c8de566f535729",
+      "size": 1748472
+    },
+    {
+      "path": "mods/ftb-teams-neoforge-2101.1.12.jar",
+      "sha1": "9c831fbbbccf2178827c3ccf278b2f2a0ce57306",
+      "size": 308430
+    },
+    {
+      "path": "mods/ftb-xmod-compat-neoforge-21.1.15.jar",
+      "sha1": "8c5fe7c6f070ef82603a9a95ee84bd6bfac4e38f",
+      "size": 156168
     },
     {
       "path": "mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
@@ -985,28 +1150,22 @@
       "url": "https://cdn.modrinth.com/data/oUoetxfR/versions/VgNrRENG/walljump-1.21.1-1.3.8-neoforge.jar"
     },
     {
-      "path": "mods/waterframes-NEOFORGE-mc1.21.1-v2.1.23.jar",
-      "sha1": "855fad475a0a0be7a8ac20d70f2adc2d91ce0d0b",
-      "size": 256825,
-      "url": "https://cdn.modrinth.com/data/eBzFuVTM/versions/ygogZrIE/waterframes-NEOFORGE-mc1.21.1-v2.1.23.jar"
+      "path": "mods/waterframes-NEOFORGE-mc1.21.1-v3.0.0-alpha.2.jar",
+      "sha1": "6176c25900fe60afefce0a64d93b463e77b40481",
+      "size": 570318,
+      "url": "https://cdn.modrinth.com/data/eBzFuVTM/versions/k9CuyOlM/waterframes-NEOFORGE-mc1.21.1-v3.0.0-alpha.2.jar"
     },
     {
-      "path": "mods/watermedia_youtube_plugin-2.1.2.jar",
-      "sha1": "1f4d208ed9292189dd99147a9dae7c1d4bc95ad5",
-      "size": 3830072,
-      "url": "https://cdn.modrinth.com/data/P0w3IrnX/versions/rDtJujm2/watermedia_youtube_plugin-2.1.2.jar"
+      "path": "mods/watermedia_binaries-3.0.4.jar",
+      "sha1": "351b4a0af4f304da9607ad8fa8a1421dd6047536",
+      "size": 152516392,
+      "url": "https://cdn.modrinth.com/data/4997XcoK/versions/1SMre5UN/watermedia_binaries-3.0.4.jar"
     },
     {
-      "path": "mods/watermedia-2.1.37.jar",
-      "sha1": "4a91d20d9a3aa8d66e01f7962d77c974ad538f4f",
-      "size": 37046674,
-      "url": "https://cdn.modrinth.com/data/G922NeHS/versions/fB0LmHnR/watermedia-2.1.37.jar"
-    },
-    {
-      "path": "mods/watervision-NF-mc1.21.1-v0.1.0-alpha.jar",
-      "sha1": "3fc5620a518583b8a7ea293a6d79584861e75335",
-      "size": 78233,
-      "url": "https://cdn.modrinth.com/data/dGGbEGoV/versions/fYHfGRbK/watervision-NF-mc1.21.1-v0.1.0-alpha.jar"
+      "path": "mods/watermedia-3.0.4.jar",
+      "sha1": "0103c0d7e272b733026d44be0a43e4d8f2d8dc27",
+      "size": 3481766,
+      "url": "https://cdn.modrinth.com/data/G922NeHS/versions/Gx14WSSj/watermedia-3.0.4.jar"
     },
     {
       "path": "mods/watut-neoforge-1.21.0-1.2.7.jar",
@@ -1052,8 +1211,8 @@
     },
     {
       "path": "options.txt",
-      "sha1": "e719142a8305074a49f7431c9ca095fb4eed56cb",
-      "size": 11073,
+      "sha1": "912c3af0ff5e5a1976c424ddd9ceaa569cec44ef",
+      "size": 11165,
       "overwrite": false
     },
     {
@@ -1088,8 +1247,13 @@
     },
     {
       "path": "resourcepacks/Mirai Controles.zip",
-      "sha1": "2b22df0c5bcb055208d0d1d0acd46fa368f526a8",
-      "size": 1037
+      "sha1": "7dbb3dfa498a6fd11be300f505140fb07cde1784",
+      "size": 1040
+    },
+    {
+      "path": "resourcepacks/Mirai Livro.zip",
+      "sha1": "a6249fb7f59684acb7d83f452119489e83e24855",
+      "size": 77400
     },
     {
       "path": "resourcepacks/Simple Grass Flowers v2.0.0.zip",
@@ -1132,7 +1296,8 @@
       "resourcepacks/waystones_update_7.zip",
       "resourcepacks/Icon Xaero's 1.23.zip",
       "resourcepacks/Cataclysm Reimagined v1.3.5 for NeoForge.zip",
-      "resourcepacks/Mirai Controles.zip"
+      "resourcepacks/Mirai Controles.zip",
+      "resourcepacks/Mirai Livro.zip"
     ],
     "graphics": {
       "forte": {
@@ -1279,7 +1444,7 @@
       "sodium:quality.weather_quality": "DEFAULT"
     },
     "keybinds": {
-      "revision": 1,
+      "revision": 2,
       "keys": {
         "key.attack": "key.mouse.left",
         "key.use": "key.mouse.right",
@@ -1305,7 +1470,8 @@
         "key.swapOffhand": "key.keyboard.f",
         "key.saveToolbarActivator": "key.keyboard.unknown",
         "key.loadToolbarActivator": "key.keyboard.unknown",
-        "key.advancements": "key.keyboard.l",
+        "key.advancements": "key.keyboard.unknown",
+        "key.ftbquests.quests": "key.keyboard.l",
         "key.hotbar.1": "key.keyboard.1",
         "key.hotbar.2": "key.keyboard.2",
         "key.hotbar.3": "key.keyboard.3",
@@ -1510,6 +1676,7 @@
         "key.saveToolbarActivator": "key.keyboard.unknown",
         "key.loadToolbarActivator": "key.keyboard.unknown",
         "key.advancements": "key.keyboard.l",
+        "key.ftbquests.quests": "key.keyboard.unknown",
         "key.hotbar.1": "key.keyboard.1",
         "key.hotbar.2": "key.keyboard.2",
         "key.hotbar.3": "key.keyboard.3",

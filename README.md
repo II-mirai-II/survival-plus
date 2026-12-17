@@ -17,7 +17,7 @@ O launcher e o pack são projetos separados. O pack decide o conteúdo, as confi
 | **Engenharia** | Create 6 com Central Kitchen, Connected, Enchantment Industry e Crafts & Additions (eletricidade); Iron Furnaces |
 | **Espaço e veículos** | Ad Astra (Lua, Marte, Vênus, Mercúrio e Glacio) e Immersive Aircraft |
 | **Chefes e criaturas** | L_Ender's Cataclysm, Mowzie's Mobs, Bosses'Rise, Legendary Monsters, Mutant Monsters, Illager Invasion, Deeper and Darker; Enhanced AI, Guard Villagers, Naturalist, Hybrid Aquatic |
-| **Progressão** | Dynamic Portals: o Nether e o End começam trancados e abrem conforme os chefes caem (tecla P). Soul Debt, mod do grupo: morrer não derruba os itens, mas o jogador perde 1 de 2 pilhas sorteadas, à escolha dele |
+| **Progressão** | Livro de missões (FTB Quests, tecla L): guia do primeiro dia ao fim de jogo, com os chefes de cada portal. Dynamic Portals: o Nether e o End começam trancados e abrem conforme os chefes caem (tecla P). Soul Debt, mod do grupo: morrer não derruba os itens, mas o jogador perde 1 de 2 pilhas sorteadas, à escolha dele |
 | **Mundo** | Tectonic, 12 mods YUNG's, Towns and Towers, Villages&Pillages, Tidal Towns, Luki's Crazy Chambers, estruturas do Moog no Nether e no End |
 | **Culinária** | Farmer's Delight com Ocean's, My Nether's e Ender's Delight |
 | **Armazenamento** | Sophisticated Backpacks, Storage Drawers, Tom's Simple Storage (rede e terminal sem fio) |
@@ -52,8 +52,10 @@ Pronto: os jogadores recebem a versão nova na próxima vez que abrirem o launch
 | `servidor-linux/` | Cópia da configuração do servidor dedicado do grupo (não vai para os jogadores) | Sim, junto com o servidor |
 | `config/`, `defaultconfigs/` | Configs distribuídas, só os arquivos que o pack muda (o que e por quê: [CONFIGS.md](CONFIGS.md)) | Sim |
 | `mods/` | Só para jars que **não existem no Modrinth** (`node tools/cf-fetch.mjs` baixa do CurseForge) | Não (script) |
-| `resourcepacks-src/` | Resource packs do próprio grupo, em texto (hoje: **Mirai Controles**, os botões do controle). O build gera `resourcepacks/<Nome>.zip`, que entra em `client.resourcePacks` pelo caminho | **Sim** |
+| `resourcepacks-src/` | Resource packs do próprio grupo, em texto (hoje: **Mirai Controles**, os botões do controle, e **Mirai Livro**, o visual do livro de missões). O build gera `resourcepacks/<Nome>.zip`, que entra em `client.resourcePacks` pelo caminho | **Sim** |
 | `resourcepacks/` | Os zips gerados a partir de `resourcepacks-src/` | Não (gerado) |
+| `quests-src/` | Fonte do livro de missões: um arquivo por capítulo; os de portal saem da config do Dynamic Portals (como escrever e a regra dos IDs: [QUESTS.md](QUESTS.md)) | **Sim** |
+| `config/ftbquests/quests/` | O livro gerado a partir de `quests-src/` | Não (gerado) |
 | `divulgacao/` | Banners (gerados de `banners.html` por `render.sh`), ícone e textos de divulgação do servidor. Não vai para jogadores nem para o servidor | Sim |
 
 Os mods do Modrinth **não ficam no repositório**: o manifesto aponta para o CDN do Modrinth e o launcher baixa de lá, conferindo o SHA-1.
@@ -80,6 +82,7 @@ As dependências obrigatórias entram sozinhas. O script baixa os jars para `.ca
 node tools/build.mjs             # resolve, confere e gera os arquivos (mantém as versões travadas)
 node tools/build.mjs --update    # atualiza tudo para a versão mais nova compatível
 node tools/build.mjs --no-check  # pula o download/checagem (mais rápido)
+node tools/quests.mjs            # gera e valida só o livro de missões (rápido; o build também gera)
 node tools/cf-fetch.mjs          # baixa os jars só do CurseForge para mods/ (--update troca pelo mais novo)
 node tools/server-pack.mjs       # monta dist/server/ com o que o servidor precisa (ou: server-pack.mjs <pasta>)
 node tools/test-server.mjs       # sobe um servidor NeoForge local com mirai-server.json e confere se inicia
@@ -184,11 +187,12 @@ A base é o padrão do jogo e de cada mod. O pack só muda o que colide e tira a
 | Ctrl+Z / Ctrl+Y | Desfazer / refazer construção |
 | Z | Rolamento de esquiva (Bosses'Rise) |
 | H | Habilidade do capacete (Cataclysm, Legendary Monsters) |
+| L | Livro de missões (FTB Quests). As conquistas do vanilla ficam sem tecla, no menu de pausa |
 | P | Hub do Dynamic Portals: o que falta para liberar o Nether e o End |
 | Shift no ar, encostado na parede | Agarrar a parede e pular de novo (Wall Jump): escala paredes e cercas |
 | J | Habilidade do peitoral (Cataclysm, Legendary Monsters, voo do traje do Ad Astra, boost da Soul Elytra) |
 | X | Habilidade das botas (Cataclysm, Legendary Monsters) |
-| V | Habilidade do item na mão (armas do Cataclysm, transmissor do Deeper Darker) |
+| V | Transmissor do Deeper Darker |
 | O | Menu do Simple Voice Chat. Na primeira vez ele mesmo pergunta push-to-talk ou ativação por voz, e a tecla de falar (o mod vem sem tecla de falar) |
 | R (segurar) | Escavar o veio ou a árvore inteira (Ore Excavation); dentro do rover do Ad Astra, abre o rádio |
 | ` / Shift+` | Trocar / editar a forma de escavação |

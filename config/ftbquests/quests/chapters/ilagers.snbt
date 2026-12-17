@@ -1,0 +1,1122 @@
+{
+	autofocus_id: "5CA383809577415A"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ilagers"
+	group: "705FF375AE13945C"
+	icon: {
+		id: "minecraft:crossbow"
+	}
+	id: "653E24B4E89FFA87"
+	images: [
+		{
+			alpha: 45
+			color: 7064411
+			height: 2.2d
+			id: "29A3250FE82C0056"
+			image: "survivalplus:textures/gui/livro/moldura.png"
+			order: -6
+			rotation: 0.0d
+			width: 11.4606d
+			x: 1.73d
+			y: 0.0d
+		}
+		{
+			alpha: 230
+			color: 7064411
+			height: 0.1167d
+			id: "2A9E3F47836F02B5"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 11.4606d
+			x: 1.73d
+			y: -0.89d
+		}
+		{
+			alpha: 230
+			color: 7064411
+			height: 0.1167d
+			id: "3421E1D13E3BF831"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 11.4606d
+			x: 1.73d
+			y: 0.89d
+		}
+		{
+			alpha: 230
+			color: 7064411
+			height: 2.2d
+			id: "6CA155D7FA5349FA"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 0.1167d
+			x: -3.13d
+			y: 0.0d
+		}
+		{
+			alpha: 230
+			color: 7064411
+			height: 2.2d
+			id: "76E8DB7CF8FD79F1"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 0.1167d
+			x: 6.59d
+			y: 0.0d
+		}
+		{
+			color: 7064411
+			height: 0.35d
+			id: "04CA1D5A236CF36C"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: -3.03d
+			y: -0.79d
+		}
+		{
+			color: 7064411
+			height: 0.35d
+			id: "397E0C0EEA79DDFF"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: 6.49d
+			y: -0.79d
+		}
+		{
+			color: 7064411
+			height: 0.35d
+			id: "139E58037AE5F82E"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: -3.03d
+			y: 0.79d
+		}
+		{
+			color: 7064411
+			height: 0.35d
+			id: "2137A39CF5C0D03A"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: 6.49d
+			y: 0.79d
+		}
+		{
+			alpha: 235
+			color: 7064411
+			height: 0.6533d
+			id: "3DF45037598BD4CF"
+			image: "survivalplus:textures/gui/livro/placa.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.2689d
+			x: -1.96d
+			y: 0.0d
+		}
+		{
+			color: 7064411
+			height: 0.07d
+			id: "168893D311806205"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.2689d
+			x: -1.96d
+			y: -0.25d
+		}
+		{
+			color: 7064411
+			height: 0.07d
+			id: "073A6EC1E45ED8F4"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.2689d
+			x: -1.96d
+			y: 0.25d
+		}
+		{
+			color: 7064411
+			height: 0.6533d
+			id: "2C2E35F62462A55B"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -2.9d
+			y: 0.0d
+		}
+		{
+			color: 7064411
+			height: 0.6533d
+			id: "622D5ED37DDA11D0"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -1.02d
+			y: 0.0d
+		}
+		{
+			height: 0.3267d
+			id: "265A2EC6BC74BCAE"
+			image: "survivalplus:textures/gui/livro/vazio.png"
+			order: 6
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.8624d
+			x: -1.96d
+			y: 0.0d
+		}
+		{
+			alpha: 45
+			color: 9211038
+			height: 5.225d
+			id: "5FDD9020246F3C15"
+			image: "survivalplus:textures/gui/livro/moldura.png"
+			order: -6
+			rotation: 0.0d
+			width: 11.4606d
+			x: 1.73d
+			y: 3.65d
+		}
+		{
+			alpha: 230
+			color: 9211038
+			height: 0.1167d
+			id: "369BEC51494DDAB0"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 11.4606d
+			x: 1.73d
+			y: 1.46d
+		}
+		{
+			alpha: 230
+			color: 9211038
+			height: 0.1167d
+			id: "4AA39ADE168AC99E"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 11.4606d
+			x: 1.73d
+			y: 5.84d
+		}
+		{
+			alpha: 230
+			color: 9211038
+			height: 5.225d
+			id: "4165F9BAAD41D5F9"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 0.1167d
+			x: -3.13d
+			y: 3.65d
+		}
+		{
+			alpha: 230
+			color: 9211038
+			height: 5.225d
+			id: "24A58195C2E6DA68"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 0.1167d
+			x: 6.59d
+			y: 3.65d
+		}
+		{
+			color: 9211038
+			height: 0.35d
+			id: "29225E715ED8EDB3"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: -3.03d
+			y: 1.56d
+		}
+		{
+			color: 9211038
+			height: 0.35d
+			id: "7E59E02DDD63823C"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: 6.49d
+			y: 1.56d
+		}
+		{
+			color: 9211038
+			height: 0.35d
+			id: "115A66A7B5D230BA"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: -3.03d
+			y: 5.74d
+		}
+		{
+			color: 9211038
+			height: 0.35d
+			id: "7E41ABF7D7EC911D"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: 6.49d
+			y: 5.74d
+		}
+		{
+			alpha: 235
+			color: 9211038
+			height: 0.6533d
+			id: "58C97551302EC1B4"
+			image: "survivalplus:textures/gui/livro/placa.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.2689d
+			x: -1.96d
+			y: 3.65d
+		}
+		{
+			color: 9211038
+			height: 0.07d
+			id: "1CDCE134A56B95E0"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.2689d
+			x: -1.96d
+			y: 3.4d
+		}
+		{
+			color: 9211038
+			height: 0.07d
+			id: "218A99CA071D99E3"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.2689d
+			x: -1.96d
+			y: 3.9d
+		}
+		{
+			color: 9211038
+			height: 0.6533d
+			id: "44FC41FB010A73A2"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -2.9d
+			y: 3.65d
+		}
+		{
+			color: 9211038
+			height: 0.6533d
+			id: "37EB77B7E9078722"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -1.02d
+			y: 3.65d
+		}
+		{
+			height: 0.3267d
+			id: "747720F553AA1D79"
+			image: "survivalplus:textures/gui/livro/vazio.png"
+			order: 6
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 1.4112d
+			x: -1.96d
+			y: 3.65d
+		}
+		{
+			alpha: 45
+			color: 10275941
+			height: 8.725d
+			id: "1AF9013AEC64BE15"
+			image: "survivalplus:textures/gui/livro/moldura.png"
+			order: -6
+			rotation: 0.0d
+			width: 11.4606d
+			x: 1.73d
+			y: 10.15d
+		}
+		{
+			alpha: 230
+			color: 10275941
+			height: 0.1167d
+			id: "297F2FE7961B662F"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 11.4606d
+			x: 1.73d
+			y: 6.46d
+		}
+		{
+			alpha: 230
+			color: 10275941
+			height: 0.1167d
+			id: "6F376441BB1C01D6"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 11.4606d
+			x: 1.73d
+			y: 13.84d
+		}
+		{
+			alpha: 230
+			color: 10275941
+			height: 8.725d
+			id: "63E7AC6C5751F9FA"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 0.1167d
+			x: -3.13d
+			y: 10.15d
+		}
+		{
+			alpha: 230
+			color: 10275941
+			height: 8.725d
+			id: "2ADA4D339EF86CD9"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 0.1167d
+			x: 6.59d
+			y: 10.15d
+		}
+		{
+			color: 10275941
+			height: 0.35d
+			id: "434EAE2EA83DD00C"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: -3.03d
+			y: 6.56d
+		}
+		{
+			color: 10275941
+			height: 0.35d
+			id: "3F5333EB285A7B4F"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: 6.49d
+			y: 6.56d
+		}
+		{
+			color: 10275941
+			height: 0.35d
+			id: "1E4EE2F08ED119F8"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: -3.03d
+			y: 13.74d
+		}
+		{
+			color: 10275941
+			height: 0.35d
+			id: "1DA38F31468FEDDD"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: 6.49d
+			y: 13.74d
+		}
+		{
+			alpha: 235
+			color: 10275941
+			height: 0.6533d
+			id: "4B9EB1FF8A41AE8E"
+			image: "survivalplus:textures/gui/livro/placa.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.2689d
+			x: -1.96d
+			y: 10.15d
+		}
+		{
+			color: 10275941
+			height: 0.07d
+			id: "0CFA852128B64948"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.2689d
+			x: -1.96d
+			y: 9.9d
+		}
+		{
+			color: 10275941
+			height: 0.07d
+			id: "4DBA2A0CC22053F4"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.2689d
+			x: -1.96d
+			y: 10.4d
+		}
+		{
+			color: 10275941
+			height: 0.6533d
+			id: "1C9333DE6B1853FB"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -2.9d
+			y: 10.15d
+		}
+		{
+			color: 10275941
+			height: 0.6533d
+			id: "4528C274C26D5636"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -1.02d
+			y: 10.15d
+		}
+		{
+			height: 0.3267d
+			id: "3DFEAAE84FDDF758"
+			image: "survivalplus:textures/gui/livro/vazio.png"
+			order: 6
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 1.6856d
+			x: -1.96d
+			y: 10.15d
+		}
+	]
+	order_index: 7
+	quest_links: [
+		{
+			id: "00BA828E122FDC4A"
+			linked_quest: "378757E4DB9AF497"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "295170DB5A23C6E9"
+			linked_quest: "54E9BEAA9BCDF684"
+			size: 0.8d
+			x: 0.0d
+			y: 2.25d
+		}
+		{
+			id: "37CD2C4480F782D8"
+			linked_quest: "66918E5A59C6B8E6"
+			size: 1.25d
+			x: 1.5d
+			y: 2.25d
+		}
+	]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:ominous_bottle"
+			}
+			id: "5CA383809577415A"
+			rewards: [{
+				id: "30F461DBE7CCA3E3"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tags: ["intro"]
+			tasks: [{
+				id: "1F1C851CD1408C38"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "52527CE5352CD0CA"
+			rewards: [{
+				id: "1C9F990957A5DDF8"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "guardvillagers:adventure/recruit_guard"
+				criterion: ""
+				id: "6D32CEDFCBC77DF0"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "31D672A29AA36E34"
+			rewards: [{
+				id: "6F05BA587128C4E0"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "gear"
+			size: 1.5d
+			tags: ["marco"]
+			tasks: [{
+				advancement: "minecraft:adventure/hero_of_the_village"
+				criterion: ""
+				id: "0727DE99D43FE010"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "illagerinvasion:platinum_chunk"
+			}
+			id: "71AFA5DFE22024B5"
+			rewards: [{
+				id: "0C71A8519FFA86A2"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "63B72E63DDCAFE17"
+				item: { count: 1, id: "illagerinvasion:platinum_chunk" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["71AFA5DFE22024B5"]
+			icon: {
+				id: "illagerinvasion:platinum_sheet"
+			}
+			id: "54ECADB9076617C6"
+			optional: true
+			rewards: [{
+				id: "7E7DE79940DBFB09"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "6BB35084A2AA768F"
+				item: { count: 1, id: "illagerinvasion:platinum_sheet" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["66918E5A59C6B8E6"]
+			icon: {
+				id: "illagerinvasion:primal_essence"
+			}
+			id: "071D242973D5DB44"
+			rewards: [{
+				id: "48E5D2AD102CE475"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "1B9586F7616B2397"
+				item: { count: 1, id: "illagerinvasion:primal_essence" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["071D242973D5DB44"]
+			icon: {
+				id: "illagerinvasion:imbuing_table"
+			}
+			id: "5573DFE89275D9D2"
+			rewards: [{
+				id: "08E3B2D728C63707"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "2C2F4762967A6875"
+				item: { count: 1, id: "illagerinvasion:imbuing_table" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 2.25d
+		}
+		{
+			icon: {
+				id: "illagerinvasion:illusionary_dust"
+			}
+			id: "396B204072FEE670"
+			rewards: [{
+				id: "27F9094FF9D70BD9"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "0E282DBF86123335"
+				structure: "illagerinvasion:illusioner_tower"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: 3.75d
+		}
+		{
+			icon: {
+				id: "illagerinvasion:unusual_dust"
+			}
+			id: "015448D1CD89A091"
+			rewards: [{
+				id: "3BF7B05E375017E7"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "406D4922F5D0E3F7"
+				structure: "illagerinvasion:sorcerer_hut"
+				type: "structure"
+			}]
+			x: 1.5d
+			y: 3.75d
+		}
+		{
+			icon: {
+				id: "illagerinvasion:hallowed_gem"
+			}
+			id: "51EE511209562499"
+			rewards: [{
+				id: "1F4B2D06B4CDFFB1"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "623D7D060AEEA7AB"
+				item: { count: 1, id: "illagerinvasion:hallowed_gem" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.75d
+		}
+		{
+			dependencies: ["51EE511209562499"]
+			icon: {
+				id: "illagerinvasion:horn_of_sight"
+			}
+			id: "13D4056C61BEA6BC"
+			optional: true
+			rewards: [{
+				id: "6ED6A26E8503E5DD"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "5DAEABDDDCD517A6"
+				item: { count: 1, id: "illagerinvasion:horn_of_sight" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 3.75d
+		}
+		{
+			icon: {
+				id: "minecraft:mossy_stone_bricks"
+			}
+			id: "3D121F0452F0B6EB"
+			optional: true
+			rewards: [{
+				id: "24868D531DD00627"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "2167A8935138EFE9"
+				structure: "illagerinvasion:labyrinth"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["3D121F0452F0B6EB"]
+			icon: {
+				id: "illagerinvasion:lost_candle"
+			}
+			id: "1D2653C8129A8B83"
+			optional: true
+			rewards: [{
+				id: "75671158D00B38AA"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "16B87F7813CAE542"
+				item: { count: 1, id: "illagerinvasion:lost_candle" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 5.25d
+		}
+		{
+			icon: {
+				id: "minecraft:fire_charge"
+			}
+			id: "763C79A86786549D"
+			optional: true
+			rewards: [{
+				id: "6E5E63144702245B"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "34E434785693A498"
+				structure: "illagerinvasion:firecaller_hut"
+				type: "structure"
+			}]
+			x: 3.0d
+			y: 5.25d
+		}
+		{
+			icon: {
+				id: "mutantmonsters:mutant_zombie_spawn_egg"
+			}
+			id: "47CF08A08755E68D"
+			rewards: [{
+				id: "013DCDC52C332644"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tags: ["chefe"]
+			tasks: [{
+				entity: "mutantmonsters:mutant_zombie"
+				id: "40D19A0ACF445F97"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 7.25d
+		}
+		{
+			dependencies: ["47CF08A08755E68D"]
+			icon: {
+				id: "mutantmonsters:hulk_hammer"
+			}
+			id: "6E8E63DE5E7C3224"
+			rewards: [{
+				id: "35321167B05FFBAB"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "07D517CD747B460B"
+				item: { count: 1, id: "mutantmonsters:hulk_hammer" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 7.25d
+		}
+		{
+			dependencies: ["47CF08A08755E68D"]
+			icon: {
+				id: "minecraft:flint_and_steel"
+			}
+			id: "7968E89746E45038"
+			optional: true
+			rewards: [{
+				id: "00B79D4801FB6A61"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "mutantmonsters:burn_zombie_burn"
+				criterion: ""
+				id: "2B1A85728374D64C"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 7.25d
+		}
+		{
+			icon: {
+				id: "mutantmonsters:mutant_skeleton_skull"
+			}
+			id: "1CE4B96336D4B4DA"
+			rewards: [{
+				id: "1CEA56FEADCDAA7D"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tags: ["chefe"]
+			tasks: [{
+				entity: "mutantmonsters:mutant_skeleton"
+				id: "413B9AA1CE5FAF47"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["1CE4B96336D4B4DA"]
+			icon: {
+				id: "mutantmonsters:mutant_skeleton_chestplate"
+			}
+			id: "529B63BC4B79F5DA"
+			rewards: [{
+				id: "38107818FB65BB5B"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "7115C0CCBE916E20"
+				item: { count: 1, id: "mutantmonsters:mutant_skeleton_chestplate" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 8.75d
+		}
+		{
+			dependencies: ["529B63BC4B79F5DA"]
+			icon: {
+				id: "minecraft:crossbow"
+			}
+			id: "5CF0C50D707CF880"
+			optional: true
+			rewards: [{
+				id: "1CE293678B05D90C"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "mutantmonsters:no_bones_about_it"
+				criterion: ""
+				id: "1CFE5EC8775C7C09"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 8.75d
+		}
+		{
+			icon: {
+				id: "mutantmonsters:creeper_shard"
+			}
+			id: "5581930630B159BC"
+			rewards: [{
+				id: "4AE84B0A0CDBF2AC"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tags: ["chefe"]
+			tasks: [{
+				entity: "mutantmonsters:mutant_creeper"
+				id: "75D6EFA0205F00FA"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["5581930630B159BC"]
+			icon: {
+				id: "mutantmonsters:creeper_minion_tracker"
+			}
+			id: "6B76975DB3A2C033"
+			optional: true
+			rewards: [{
+				id: "7C79AFE87D4BE7E9"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "mutantmonsters:you_da_bomby"
+				criterion: ""
+				id: "67D130FBC98CFB60"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 10.25d
+		}
+		{
+			icon: {
+				id: "mutantmonsters:mutant_enderman_spawn_egg"
+			}
+			id: "3CCC448CDF7332F9"
+			rewards: [{
+				id: "43E1E0A6722E1C4B"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tags: ["chefe"]
+			tasks: [{
+				entity: "mutantmonsters:mutant_enderman"
+				id: "3DB507170FD04CC1"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 11.75d
+		}
+		{
+			dependencies: ["3CCC448CDF7332F9"]
+			icon: {
+				id: "mutantmonsters:endersoul_hand"
+			}
+			id: "66B9CD2E2AA2023E"
+			rewards: [{
+				id: "6611FFE2D8AFFC5A"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "1D5FCB38C7CBFDE6"
+				item: { count: 1, id: "mutantmonsters:endersoul_hand" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 11.75d
+		}
+		{
+			icon: {
+				id: "minecraft:brewing_stand"
+			}
+			id: "643EDB8A463F7B04"
+			optional: true
+			rewards: [{
+				id: "26618CE8B49FB504"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "mutantmonsters:gunpowder_spice"
+				criterion: ""
+				id: "48469DE6AD2953E8"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 13.25d
+		}
+		{
+			icon: {
+				id: "minecraft:carved_pumpkin"
+			}
+			id: "53954AE82E51563B"
+			optional: true
+			rewards: [{
+				id: "7893DB41CD65EFC2"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "mutantmonsters:frosty_the_snow_golem"
+				criterion: ""
+				id: "4CD80A86C5C7B263"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 13.25d
+		}
+		{
+			icon: {
+				id: "minecraft:fermented_spider_eye"
+			}
+			id: "16D658E37409C083"
+			optional: true
+			rewards: [{
+				id: "4BCEEA351372D3AA"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "mutantmonsters:spider_pig_spider_pig"
+				criterion: ""
+				id: "72A8D1FD13FDA6AA"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 13.25d
+		}
+	]
+}

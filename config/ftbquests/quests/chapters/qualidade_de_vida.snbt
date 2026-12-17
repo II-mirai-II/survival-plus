@@ -1,0 +1,496 @@
+{
+	autofocus_id: "0D1CE8929EAC08AD"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "qualidade_de_vida"
+	group: "39AFCBDAD9E985F4"
+	icon: {
+		id: "sophisticatedbackpacks:backpack"
+	}
+	id: "78CCC71791CA5F19"
+	images: [
+		{
+			alpha: 9
+			height: 3.5d
+			id: "3629BB10A9303FB9"
+			image: "minecraft:block/smooth_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -0.75d
+			y: -3.75d
+		}
+		{
+			alpha: 16
+			height: 3.5d
+			id: "0283E68B5B61D475"
+			image: "minecraft:block/smooth_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -0.75d
+			y: -0.75d
+		}
+		{
+			alpha: 16
+			height: 3.5d
+			id: "7571DE5A912E043A"
+			image: "minecraft:block/smooth_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -0.75d
+			y: 2.25d
+		}
+		{
+			alpha: 9
+			height: 3.5d
+			id: "3C1AEF7F201C916D"
+			image: "minecraft:block/smooth_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -0.75d
+			y: 5.25d
+		}
+		{
+			alpha: 9
+			height: 3.5d
+			id: "4770AB34F0E23967"
+			image: "minecraft:block/smooth_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 2.25d
+			y: -6.75d
+		}
+		{
+			alpha: 23
+			height: 3.5d
+			id: "22366C9A7241F147"
+			image: "minecraft:block/smooth_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 2.25d
+			y: -3.75d
+		}
+		{
+			alpha: 29
+			height: 3.5d
+			id: "7B139C2AB0F933D8"
+			image: "minecraft:block/smooth_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 2.25d
+			y: -0.75d
+		}
+		{
+			alpha: 29
+			height: 3.5d
+			id: "4D06345071423FE7"
+			image: "minecraft:block/smooth_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 2.25d
+			y: 2.25d
+		}
+		{
+			alpha: 23
+			height: 3.5d
+			id: "336CE88066F4AEF1"
+			image: "minecraft:block/smooth_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 2.25d
+			y: 5.25d
+		}
+		{
+			alpha: 9
+			height: 3.5d
+			id: "1BB39E5FE14724F0"
+			image: "minecraft:block/smooth_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 2.25d
+			y: 8.25d
+		}
+		{
+			alpha: 9
+			height: 3.5d
+			id: "3B73577336C86588"
+			image: "minecraft:block/smooth_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 5.25d
+			y: -3.75d
+		}
+		{
+			alpha: 16
+			height: 3.5d
+			id: "2F167AE3826A0A61"
+			image: "minecraft:block/smooth_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 5.25d
+			y: -0.75d
+		}
+		{
+			alpha: 16
+			height: 3.5d
+			id: "663DED34F1A52CA6"
+			image: "minecraft:block/smooth_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 5.25d
+			y: 2.25d
+		}
+		{
+			alpha: 9
+			height: 3.5d
+			id: "14762309F6651064"
+			image: "minecraft:block/smooth_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 5.25d
+			y: 5.25d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "0D1CE8929EAC08AD"
+			rewards: [{
+				id: "0A992AB7A52D76CF"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tags: ["intro"]
+			tasks: [{
+				id: "2FCA85082FDBC853"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0D1CE8929EAC08AD"]
+			icon: {
+				id: "sophisticatedbackpacks:backpack"
+			}
+			id: "1447A6EAE7E06FB8"
+			rewards: [{
+				id: "25A252033EEE8D42"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "14596F789188E80F"
+				item: { count: 1, id: "sophisticatedbackpacks:backpack" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: -6.0d
+		}
+		{
+			dependencies: ["1447A6EAE7E06FB8"]
+			icon: {
+				id: "sophisticatedbackpacks:iron_backpack"
+			}
+			id: "22EC62BC06EEC443"
+			optional: true
+			rewards: [{
+				id: "6D7AB18E8B1A765E"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "6955C71A877A70E1"
+				item: { count: 1, id: "sophisticatedbackpacks:iron_backpack" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["0D1CE8929EAC08AD"]
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "5E8DB98E96FE5256"
+			rewards: [{
+				id: "04FF8F9AAFE59C5D"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "00DE8B3A08CF4B52"
+				type: "checkmark"
+			}]
+			x: 2.25d
+			y: -4.5d
+		}
+		{
+			dependencies: ["0D1CE8929EAC08AD"]
+			icon: {
+				id: "minecraft:totem_of_undying"
+			}
+			id: "3B709F1B896F2F22"
+			rewards: [{
+				id: "336021DA11CA500D"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "0CEC4BB4FCF71EE0"
+				type: "checkmark"
+			}]
+			x: 2.25d
+			y: -3.0d
+		}
+		{
+			dependencies: ["0D1CE8929EAC08AD"]
+			icon: {
+				id: "minecraft:iron_pickaxe"
+			}
+			id: "2E63652D89569715"
+			rewards: [{
+				id: "226F5B8AA436B423"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "2CFD9AA921109698"
+				type: "checkmark"
+			}]
+			x: 2.25d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2E63652D89569715"]
+			icon: {
+				id: "minecraft:bricks"
+			}
+			id: "75B683A825E940DA"
+			rewards: [{
+				id: "48F2667DBFC5FDE6"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "44C1F00EB2676A5C"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2E63652D89569715"]
+			icon: {
+				id: "minecraft:barrel"
+			}
+			id: "0E21583E18EA0892"
+			rewards: [{
+				id: "54D8E5D9D04A209B"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "76FADE62C81E8464"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0D1CE8929EAC08AD"]
+			icon: {
+				id: "minecraft:feather"
+			}
+			id: "1E1E345377325FA5"
+			rewards: [{
+				id: "06ECB825A4C01E78"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "55DA0D82102B0D42"
+				type: "checkmark"
+			}]
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0D1CE8929EAC08AD"]
+			icon: {
+				id: "minecraft:enchanting_table"
+			}
+			id: "71473C2E0DB355B0"
+			rewards: [{
+				id: "733DE852864266B8"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "21BDB410325156FB"
+				type: "checkmark"
+			}]
+			x: 2.25d
+			y: 1.5d
+		}
+		{
+			dependencies: ["71473C2E0DB355B0"]
+			icon: {
+				id: "xpbook:xp_tome"
+			}
+			id: "4CFC59B62692934C"
+			rewards: [{
+				id: "3EF173C8638AE2FE"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "18E0BE059BD6C516"
+				item: { count: 1, id: "xpbook:xp_tome" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0D1CE8929EAC08AD"]
+			icon: {
+				id: "minecraft:wheat"
+			}
+			id: "0E244E319FC0A273"
+			rewards: [
+				{
+					id: "71891AD87F7F14DC"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 16
+					id: "7F3AA3AAAD2BFFBE"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "2F335E248DB4626B"
+				type: "checkmark"
+			}]
+			x: 2.25d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0D1CE8929EAC08AD"]
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "000EFCD90771E562"
+			rewards: [{
+				id: "066AD86E64AB61A6"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "485FF94966716367"
+				type: "checkmark"
+			}]
+			x: 2.25d
+			y: 4.5d
+		}
+		{
+			dependencies: ["000EFCD90771E562"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "4957A6C1AB995008"
+			rewards: [{
+				id: "11AE4ED02D9D2289"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "guardvillagers:adventure/recruit_guard"
+				criterion: ""
+				id: "2C2A501C982D9B35"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["0D1CE8929EAC08AD"]
+			icon: {
+				id: "horseman:copper_horn"
+			}
+			id: "212FAADD71B86287"
+			optional: true
+			rewards: [{
+				id: "6E0F92A4B8978556"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "44EDF3E75E2921EA"
+				item: { count: 1, id: "horseman:copper_horn" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0D1CE8929EAC08AD"]
+			icon: {
+				id: "minecraft:shield"
+			}
+			id: "71E16921AA52D7B5"
+			rewards: [{
+				id: "69CEE102EEE7F2C1"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "3033A2DBEDA5B276"
+				type: "checkmark"
+			}]
+			x: 2.25d
+			y: 6.0d
+		}
+	]
+}

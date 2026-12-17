@@ -1,5 +1,5 @@
 {
-  "revision": 1,
+  "revision": 2,
   "guiOnly": [
     "key.jei.",
     "key.trashslot.",
@@ -44,7 +44,8 @@
     "key.swapOffhand": "key.keyboard.f",
     "key.saveToolbarActivator": "key.keyboard.unknown",
     "key.loadToolbarActivator": "key.keyboard.unknown",
-    "key.advancements": "key.keyboard.l",
+    "key.advancements": "key.keyboard.unknown",
+    "key.ftbquests.quests": "key.keyboard.l",
     "key.hotbar.1": "key.keyboard.1",
     "key.hotbar.2": "key.keyboard.2",
     "key.hotbar.3": "key.keyboard.3",
@@ -249,6 +250,7 @@
     "key.saveToolbarActivator": "key.keyboard.unknown",
     "key.loadToolbarActivator": "key.keyboard.unknown",
     "key.advancements": "key.keyboard.l",
+    "key.ftbquests.quests": "key.keyboard.unknown",
     "key.hotbar.1": "key.keyboard.1",
     "key.hotbar.2": "key.keyboard.2",
     "key.hotbar.3": "key.keyboard.3",

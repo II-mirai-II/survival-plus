@@ -26,6 +26,32 @@ Dá para liberar vários de uma vez: `whitelist.sh add Nick1 Nick2 Nick3`. Maiú
 | Tirar (sai do jogo na hora) | `ssh nilvs@192.168.18.189 "~/survival/scripts/whitelist.sh remove Nick"` |
 | Amigo trocou de PC ou reinstalou o launcher e o nick "já pertence a outro jogador" | `ssh nilvs@192.168.18.189 "echo Nick >> ~/survival/sessao/dados/liberar-nicks.txt"` e ele clica em **Jogar** de novo |
 
+## Jogador com conta original em outro launcher (Prism e parecidos)
+
+Exceção para quem tem Minecraft original (conta Microsoft) e não quer usar o Mirai Launcher.
+
+**Liberar:**
+```powershell
+ssh nilvs@192.168.18.189 "echo NickDele >> ~/survival/sessao/dados/contas-mojang.txt; ~/survival/scripts/whitelist.sh add NickDele"
+```
+Se o `whitelist.sh` responder `ainda nao entrou pelo launcher`, peça para ele tentar entrar uma vez e rode o `add` de novo.
+
+**Como funciona:**
+- Quando ele entra, o servidor de sessão pergunta à Mojang se a conta original com esse nome entrou. Ninguém consegue se passar por ele.
+- O Mirai Launcher fica proibido de registrar esse nick.
+- Ele entra com o UUID offline de sempre, o mesmo de quem usa o launcher.
+
+**Para tirar:** apague a linha do arquivo e rode `whitelist.sh remove NickDele`.
+
+**O que ele precisa fazer:**
+- Montar à mão os mesmos mods e as mesmas versões do pack, a cada atualização. Senão o servidor recusa a conexão.
+- Para ver as skins de quem usa o launcher: instalar o mod CustomSkinLoader e criar o arquivo `minecraft/CustomSkinLoader/ExtraList/SurvivalPlus.json` na instância, com:
+  ```json
+  { "name": "SurvivalPlus", "type": "CustomSkinAPI", "root": "http://100.96.77.4:25585/csl/" }
+  ```
+
+Hoje a lista tem o Erico205 (desde 16/12/2026).
+
 ## Respostas do script
 
 | Resposta | O que fazer |

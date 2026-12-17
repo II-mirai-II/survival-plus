@@ -1,0 +1,193 @@
+{
+	autofocus_id: "22BECA3C8864C8EB"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "decoracao"
+	group: "3BFE2293CBFD5009"
+	icon: {
+		id: "handcrafted:oak_chair"
+	}
+	id: "77E1EB5A2651715D"
+	images: [
+		{
+			alpha: 9
+			height: 3.5d
+			id: "132E80F7794B05B3"
+			image: "minecraft:block/bricks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -3.0d
+			y: -0.75d
+		}
+		{
+			alpha: 21
+			height: 3.5d
+			id: "61E2B454DC8ED64B"
+			image: "minecraft:block/bricks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -3.0d
+			y: 2.25d
+		}
+		{
+			alpha: 9
+			height: 3.5d
+			id: "7794096EFF44BC95"
+			image: "minecraft:block/bricks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -3.0d
+			y: 5.25d
+		}
+		{
+			alpha: 9
+			height: 3.5d
+			id: "123B86D6273B6C14"
+			image: "minecraft:block/bricks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 0.0d
+			y: -0.75d
+		}
+		{
+			alpha: 21
+			height: 3.5d
+			id: "11811E6C98002604"
+			image: "minecraft:block/bricks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 0.0d
+			y: 2.25d
+		}
+		{
+			alpha: 9
+			height: 3.5d
+			id: "05BF9435909E3101"
+			image: "minecraft:block/bricks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 0.0d
+			y: 5.25d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:painting"
+			}
+			id: "22BECA3C8864C8EB"
+			rewards: [{
+				id: "1B5A62909C2A992C"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tags: ["intro"]
+			tasks: [{
+				id: "322F4B406615AF8C"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 2.25d
+		}
+		{
+			icon: {
+				id: "handcrafted:oak_chair"
+			}
+			id: "769133EFF3CECFF3"
+			rewards: [{
+				id: "6E135BB1D1D59388"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "3332F6236D569FEF"
+				item: { count: 1, id: "handcrafted:oak_chair" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -0.75d
+		}
+		{
+			icon: {
+				id: "immersive_paintings:painting"
+			}
+			id: "7B33BF5911F603C3"
+			rewards: [{
+				id: "20CB9BA987E8FCAF"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "443F857064C94DF2"
+				item: { count: 1, id: "immersive_paintings:painting" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.75d
+		}
+		{
+			icon: {
+				id: "waterframes:tv"
+			}
+			id: "22AC4FF0C4ACDD2F"
+			rewards: [{
+				id: "5F366E2137C41B27"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "0E0767E40F8CB277"
+				item: { count: 1, id: "waterframes:frame" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.25d
+		}
+		{
+			icon: {
+				id: "immersive_melodies:lute"
+			}
+			id: "46F0C5B3ED6DC314"
+			rewards: [{
+				id: "107295ED89E8D7A5"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "749DD7B911954300"
+				item: { count: 1, id: "immersive_melodies:lute" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.75d
+		}
+		{
+			icon: {
+				id: "dummmmmmy:target_dummy"
+			}
+			id: "5A1531996BA3343B"
+			rewards: [{
+				id: "2265D32819E79F67"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "046719242CB69D0B"
+				item: { count: 1, id: "dummmmmmy:target_dummy" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.25d
+		}
+	]
+}

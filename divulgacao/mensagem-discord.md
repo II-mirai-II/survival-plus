@@ -8,7 +8,7 @@ Survival no modo difícil, com mais de 150 mods no Minecraft 1.21.1, instalados 
 **:rocket: Espaço:** foguetes do **Ad Astra** para a Lua, Marte, Vênus, Mercúrio e Glacio.
 **:airplane: Aviões:** biplanos, dirigíveis e mais com **Immersive Aircraft**.
 **:skull: Chefes:** **L_Ender's Cataclysm**, **Mowzie's Mobs**, **Bosses'Rise**, **Legendary Monsters**, mutantes, invasões de illagers e a dimensão sombria do **Deeper and Darker**. Mobs mais espertos e fauna nova.
-**:lock: Progressão:** Nether e End trancados até você derrotar os chefes; a tecla **P** mostra o que falta.
+**:lock: Progressão:** Nether e End trancados até derrotar os chefes (tecla **P**) e um **Livro de Missões** (tecla **L**) que guia a jornada.
 **:map: Mundo:** terreno novo (**Tectonic**) e dezenas de estruturas, vilas e masmorras (**YUNG's** e outros).
 **:stew: Culinária:** **Farmer's Delight** com receitas do mar, do Nether e do End.
 **:school_satchel: Conforto:** mochilas, armazenamento em rede, waystones, minimapa e mapa-múndi, receitas no JEI, construção rápida (**Effortless Building**), colheita com clique direito, ping de marcação e suporte a controle.

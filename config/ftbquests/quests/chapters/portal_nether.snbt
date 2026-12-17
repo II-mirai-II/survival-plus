@@ -1,0 +1,1136 @@
+{
+	autofocus_id: "18CC66EB8098B42E"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "portal_nether"
+	group: "417F075B3AB3869E"
+	icon: {
+		id: "minecraft:obsidian"
+	}
+	id: "7AD0D027D447F27C"
+	images: [
+		{
+			alpha: 5
+			height: 3.5d
+			id: "377E2BFFAB52F163"
+			image: "minecraft:block/netherrack"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -7.5d
+			y: 2.5d
+		}
+		{
+			alpha: 10
+			height: 3.5d
+			id: "43933E75FC05E115"
+			image: "minecraft:block/netherrack"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -7.5d
+			y: 5.5d
+		}
+		{
+			alpha: 5
+			height: 3.5d
+			id: "1DAE678BEBC9EAFE"
+			image: "minecraft:block/netherrack"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -7.5d
+			y: 8.5d
+		}
+		{
+			alpha: 4
+			height: 3.5d
+			id: "1E76104633D15234"
+			image: "minecraft:block/netherrack"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -4.5d
+			y: -0.5d
+		}
+		{
+			alpha: 20
+			height: 3.5d
+			id: "1C5061B2FB95052F"
+			image: "minecraft:block/netherrack"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -4.5d
+			y: 2.5d
+		}
+		{
+			alpha: 26
+			height: 3.5d
+			id: "128BABECD09999E2"
+			image: "minecraft:block/netherrack"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -4.5d
+			y: 5.5d
+		}
+		{
+			alpha: 20
+			height: 3.5d
+			id: "5D98475740FA69E6"
+			image: "minecraft:block/netherrack"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -4.5d
+			y: 8.5d
+		}
+		{
+			alpha: 4
+			height: 3.5d
+			id: "75D53C4794793C19"
+			image: "minecraft:block/netherrack"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -4.5d
+			y: 11.5d
+		}
+		{
+			alpha: 11
+			height: 3.5d
+			id: "5453ED3E9B062DCB"
+			image: "minecraft:block/netherrack"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -1.5d
+			y: -0.5d
+		}
+		{
+			alpha: 28
+			height: 3.5d
+			id: "279B5439F47F26F9"
+			image: "minecraft:block/netherrack"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			alpha: 33
+			height: 3.5d
+			id: "02A53E21ECA995CA"
+			image: "minecraft:block/netherrack"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -1.5d
+			y: 5.5d
+		}
+		{
+			alpha: 28
+			height: 3.5d
+			id: "4CCFBD2A9291DB9F"
+			image: "minecraft:block/netherrack"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -1.5d
+			y: 8.5d
+		}
+		{
+			alpha: 11
+			height: 3.5d
+			id: "65837F11142C81BF"
+			image: "minecraft:block/netherrack"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -1.5d
+			y: 11.5d
+		}
+		{
+			alpha: 11
+			height: 3.5d
+			id: "19D1121888775C45"
+			image: "minecraft:block/netherrack"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 1.5d
+			y: -0.5d
+		}
+		{
+			alpha: 28
+			height: 3.5d
+			id: "3D9E01E0D8AA36E6"
+			image: "minecraft:block/netherrack"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			alpha: 33
+			height: 3.5d
+			id: "42D0FCD088D7FBCD"
+			image: "minecraft:block/netherrack"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 1.5d
+			y: 5.5d
+		}
+		{
+			alpha: 28
+			height: 3.5d
+			id: "63059B075372331D"
+			image: "minecraft:block/netherrack"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 1.5d
+			y: 8.5d
+		}
+		{
+			alpha: 11
+			height: 3.5d
+			id: "6E90159590AB613F"
+			image: "minecraft:block/netherrack"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 1.5d
+			y: 11.5d
+		}
+		{
+			alpha: 4
+			height: 3.5d
+			id: "770FC626D4FF9395"
+			image: "minecraft:block/netherrack"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 4.5d
+			y: -0.5d
+		}
+		{
+			alpha: 20
+			height: 3.5d
+			id: "09E7A585015EA69D"
+			image: "minecraft:block/netherrack"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			alpha: 26
+			height: 3.5d
+			id: "2B2803F9298C71AE"
+			image: "minecraft:block/netherrack"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 4.5d
+			y: 5.5d
+		}
+		{
+			alpha: 20
+			height: 3.5d
+			id: "22C48E6818ACC4C2"
+			image: "minecraft:block/netherrack"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 4.5d
+			y: 8.5d
+		}
+		{
+			alpha: 4
+			height: 3.5d
+			id: "3E2798E3C01BD017"
+			image: "minecraft:block/netherrack"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 4.5d
+			y: 11.5d
+		}
+		{
+			alpha: 5
+			height: 3.5d
+			id: "1855E11DE8320AF7"
+			image: "minecraft:block/netherrack"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			alpha: 10
+			height: 3.5d
+			id: "79C92D4A519E0A37"
+			image: "minecraft:block/netherrack"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 7.5d
+			y: 5.5d
+		}
+		{
+			alpha: 5
+			height: 3.5d
+			id: "662912B8DF02DCC0"
+			image: "minecraft:block/netherrack"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 7.5d
+			y: 8.5d
+		}
+		{
+			alpha: 220
+			dependency: "58C6C97ABC5CAE77"
+			height: 4.6667d
+			id: "54C3FB30DC7C5368"
+			image: "minecraft:block/nether_portal"
+			rotation: 0.0d
+			width: 3.5d
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			height: 1.1667d
+			id: "07B9F30FE3F81708"
+			image: "minecraft:block/obsidian"
+			rotation: 0.0d
+			width: 1.1667d
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			height: 1.1667d
+			id: "793626EC52B9CC66"
+			image: "minecraft:block/obsidian"
+			rotation: 0.0d
+			width: 1.1667d
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			height: 1.1667d
+			id: "3ADC7928D04357EC"
+			image: "minecraft:block/obsidian"
+			rotation: 0.0d
+			width: 1.1667d
+			x: -2.0d
+			y: 5.0d
+		}
+		{
+			height: 1.1667d
+			id: "374F84EDBC237876"
+			image: "minecraft:block/obsidian"
+			rotation: 0.0d
+			width: 1.1667d
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			height: 1.1667d
+			id: "6F1C5D5BC2E0F69D"
+			image: "minecraft:block/obsidian"
+			rotation: 0.0d
+			width: 1.1667d
+			x: -2.0d
+			y: 6.0d
+		}
+		{
+			height: 1.1667d
+			id: "024C048903DBE4E9"
+			image: "minecraft:block/obsidian"
+			rotation: 0.0d
+			width: 1.1667d
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			height: 1.1667d
+			id: "35F114D15996791C"
+			image: "minecraft:block/obsidian"
+			rotation: 0.0d
+			width: 1.1667d
+			x: -2.0d
+			y: 7.0d
+		}
+		{
+			height: 1.1667d
+			id: "544604EB6BDD6764"
+			image: "minecraft:block/obsidian"
+			rotation: 0.0d
+			width: 1.1667d
+			x: 2.0d
+			y: 7.0d
+		}
+		{
+			height: 1.1667d
+			id: "1424F5B3DDFF948A"
+			image: "minecraft:block/obsidian"
+			rotation: 0.0d
+			width: 1.1667d
+			x: -2.0d
+			y: 8.0d
+		}
+		{
+			height: 1.1667d
+			id: "26D8ECDF5F0BB6E3"
+			image: "minecraft:block/obsidian"
+			rotation: 0.0d
+			width: 1.1667d
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			height: 1.1667d
+			id: "53CEE4F251F58124"
+			image: "minecraft:block/obsidian"
+			rotation: 0.0d
+			width: 1.1667d
+			x: -2.0d
+			y: 9.0d
+		}
+		{
+			height: 1.1667d
+			id: "0954E2C9757F5C4A"
+			image: "minecraft:block/obsidian"
+			rotation: 0.0d
+			width: 1.1667d
+			x: 2.0d
+			y: 9.0d
+		}
+		{
+			height: 1.1667d
+			id: "7AC830B9E0A21AEC"
+			image: "minecraft:block/obsidian"
+			rotation: 0.0d
+			width: 1.1667d
+			x: -1.0d
+			y: 4.0d
+		}
+		{
+			height: 1.1667d
+			id: "50ED96D6893C9B55"
+			image: "minecraft:block/obsidian"
+			rotation: 0.0d
+			width: 1.1667d
+			x: -1.0d
+			y: 9.0d
+		}
+		{
+			height: 1.1667d
+			id: "0C1633F74FCC3990"
+			image: "minecraft:block/obsidian"
+			rotation: 0.0d
+			width: 1.1667d
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			height: 1.1667d
+			id: "265E206BB406D619"
+			image: "minecraft:block/obsidian"
+			rotation: 0.0d
+			width: 1.1667d
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			height: 1.1667d
+			id: "7F42991185C2AA4B"
+			image: "minecraft:block/obsidian"
+			rotation: 0.0d
+			width: 1.1667d
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			height: 1.1667d
+			id: "25E9F001015C8E75"
+			image: "minecraft:block/obsidian"
+			rotation: 0.0d
+			width: 1.1667d
+			x: 1.0d
+			y: 9.0d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:obsidian"
+			}
+			id: "18CC66EB8098B42E"
+			rewards: [{
+				id: "49866E956948561A"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tags: ["intro"]
+			tasks: [{
+				id: "07B0E40F51357383"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "0FF58DEB69393223"
+			optional: true
+			rewards: [{
+				id: "44C66BF2DE7452B8"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "105AB354A7E7B68C"
+				structure: "mowziesmobs:wrought_chamber"
+				type: "structure"
+			}]
+			x: -6.25d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "minecraft:iron_axe"
+			}
+			id: "566BCD6951E0D2EF"
+			rewards: [{
+				id: "65844D91E05552A0"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tags: ["chefe"]
+			tasks: [{
+				id: "7A92BC9DFD63E191"
+				stage: "dp.minecraft.the_nether.kill.mowziesmobs.ferrous_wroughtnaut"
+				type: "gamestage"
+			}]
+			x: -4.25d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "5A78CE06B2C1B8D7"
+			optional: true
+			rewards: [{
+				id: "5753B2AA540FCA47"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "1F67215DEABDA4AB"
+				structure: "mowziesmobs:umvuthana_grove"
+				type: "structure"
+			}]
+			x: -6.25d
+			y: 3.5d
+		}
+		{
+			icon: {
+				id: "mowziesmobs:umvuthana_mask_fear"
+			}
+			id: "73B0878A80C1F072"
+			rewards: [{
+				id: "2AD3D6544B6C555E"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tags: ["chefe"]
+			tasks: [{
+				id: "745D45E7B2505FF0"
+				stage: "dp.minecraft.the_nether.kill.mowziesmobs.umvuthi"
+				type: "gamestage"
+			}]
+			x: -4.25d
+			y: 3.5d
+		}
+		{
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "3B169CE20569820D"
+			optional: true
+			rewards: [{
+				id: "7B6BA9CFB35B6B94"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "legendary_monsters:locate_mossy_temple"
+				criterion: ""
+				id: "29620FCD654BAE81"
+				type: "advancement"
+			}]
+			x: -6.25d
+			y: 5.0d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:overgrown_colossus_spawn_egg"
+			}
+			id: "0D14358F8DBFBA3E"
+			rewards: [{
+				id: "7270206674CB6E2A"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tags: ["chefe"]
+			tasks: [{
+				id: "70B154CA4FD5B925"
+				stage: "dp.minecraft.the_nether.kill.legendary_monsters.overgrown_colossus"
+				type: "gamestage"
+			}]
+			x: -4.25d
+			y: 5.0d
+		}
+		{
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "5536BE098195E9E5"
+			optional: true
+			rewards: [{
+				id: "129E603A8E547C89"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "legendary_monsters:locate_ancient_stronghold"
+				criterion: ""
+				id: "40EF2D53C7A8A289"
+				type: "advancement"
+			}]
+			x: -6.25d
+			y: 6.5d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:ancient_guardian_spawn_egg"
+			}
+			id: "76866E025CF03263"
+			rewards: [{
+				id: "3DC24B511C59519F"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tags: ["chefe"]
+			tasks: [{
+				id: "7272AC9A57FFF85C"
+				stage: "dp.minecraft.the_nether.kill.legendary_monsters.ancient_guardian"
+				type: "gamestage"
+			}]
+			x: -4.25d
+			y: 6.5d
+		}
+		{
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "2A27249DC0285CE8"
+			optional: true
+			rewards: [{
+				id: "75F197155B9C0CB7"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "5B7AE83BC82D3DE4"
+				structure: "block_factorys_bosses:sandworm_nest"
+				type: "structure"
+			}]
+			x: -6.25d
+			y: 8.0d
+		}
+		{
+			icon: {
+				id: "block_factorys_bosses:sandworm_spawn_egg"
+			}
+			id: "0A977AD83ED905CD"
+			rewards: [{
+				id: "67D1FF3D5FCF7B12"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tags: ["chefe"]
+			tasks: [{
+				id: "5BC90B1B8C132FB8"
+				stage: "dp.minecraft.the_nether.kill.block_factorys_bosses.sandworm"
+				type: "gamestage"
+			}]
+			x: -4.25d
+			y: 8.0d
+		}
+		{
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "1F95276A59EA8066"
+			optional: true
+			rewards: [{
+				id: "771079B892808A49"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "legendary_monsters:locate_ruined_pyramid"
+				criterion: ""
+				id: "48BEF0F517FCBBDB"
+				type: "advancement"
+			}]
+			x: -6.25d
+			y: 9.5d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:dune_sentinel_spawn_egg"
+			}
+			id: "69DFD097A2AFB2A1"
+			rewards: [{
+				id: "0825B5532E108CD1"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tags: ["chefe"]
+			tasks: [{
+				id: "3827CDA83AD2516D"
+				stage: "dp.minecraft.the_nether.kill.legendary_monsters.dune_sentinel"
+				type: "gamestage"
+			}]
+			x: -4.25d
+			y: 9.5d
+		}
+		{
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "65E9CFC1731238D6"
+			optional: true
+			rewards: [{
+				id: "73BD9456D075F8EF"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "cataclysm:find_cursed_pyramid"
+				criterion: ""
+				id: "0FF826320920D72C"
+				type: "advancement"
+			}]
+			x: -6.25d
+			y: 11.0d
+		}
+		{
+			icon: {
+				id: "cataclysm:kobolediator_spawn_egg"
+			}
+			id: "6063F1FAD278B6D7"
+			rewards: [{
+				id: "7D890DE6407261D0"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tags: ["chefe"]
+			tasks: [{
+				id: "62C7935A9C23EDCA"
+				stage: "dp.minecraft.the_nether.kill.cataclysm.kobolediator"
+				type: "gamestage"
+			}]
+			x: -4.25d
+			y: 11.0d
+		}
+		{
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "5E476C5E6FB7D34B"
+			optional: true
+			rewards: [{
+				id: "2D0564F4E00613AB"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "5AA238C7B53EF388"
+				structure: "mowziesmobs:frostmaw_spawn"
+				type: "structure"
+			}]
+			x: 6.25d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "mowziesmobs:frostmaw_spawn_egg"
+			}
+			id: "2FDA7282CA066EE1"
+			rewards: [{
+				id: "1E5719860985A6B9"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tags: ["chefe"]
+			tasks: [{
+				id: "3782FFD5DA281258"
+				stage: "dp.minecraft.the_nether.kill.mowziesmobs.frostmaw"
+				type: "gamestage"
+			}]
+			x: 4.25d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "01255F235E89FE16"
+			optional: true
+			rewards: [{
+				id: "02DADD18F6A85922"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "013B67887BE1D1B4"
+				structure: "block_factorys_bosses:yeti_hideout"
+				type: "structure"
+			}]
+			x: 6.25d
+			y: 3.5d
+		}
+		{
+			icon: {
+				id: "block_factorys_bosses:yeti_spawn_egg"
+			}
+			id: "5CEDCDBF76423B6B"
+			rewards: [{
+				id: "24B13F05FB731412"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tags: ["chefe"]
+			tasks: [{
+				id: "7E84676873A3DAF6"
+				stage: "dp.minecraft.the_nether.kill.block_factorys_bosses.yeti"
+				type: "gamestage"
+			}]
+			x: 4.25d
+			y: 3.5d
+		}
+		{
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "3EC7EAE08F679336"
+			optional: true
+			rewards: [{
+				id: "1F7FE79D8C5BDB54"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "legendary_monsters:locate_frostbitten_temple"
+				criterion: ""
+				id: "65BFC8657F312D4B"
+				type: "advancement"
+			}]
+			x: 6.25d
+			y: 5.0d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:frostbitten_golem_spawn_egg"
+			}
+			id: "709945B6E86A944B"
+			rewards: [{
+				id: "5C04209DE2185758"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tags: ["chefe"]
+			tasks: [{
+				id: "60AE9C81C7A09F24"
+				stage: "dp.minecraft.the_nether.kill.legendary_monsters.frostbitten_golem"
+				type: "gamestage"
+			}]
+			x: 4.25d
+			y: 5.0d
+		}
+		{
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "5B2F95FFA6EBC5D5"
+			optional: true
+			rewards: [{
+				id: "05FFD7642CBCB4B3"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "cataclysm:find_frosted_prison"
+				criterion: ""
+				id: "0F552F4417EC327D"
+				type: "advancement"
+			}]
+			x: 6.25d
+			y: 6.5d
+		}
+		{
+			icon: {
+				id: "cataclysm:aptrgangr_spawn_egg"
+			}
+			id: "3469B1E6F4EF7DEA"
+			rewards: [{
+				id: "553F44EFA419B838"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tags: ["chefe"]
+			tasks: [{
+				id: "7670DBA7C993CBFC"
+				stage: "dp.minecraft.the_nether.kill.cataclysm.aptrgangr"
+				type: "gamestage"
+			}]
+			x: 4.25d
+			y: 6.5d
+		}
+		{
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "150D39201AC8F883"
+			optional: true
+			rewards: [{
+				id: "3AE1F9EC1C261517"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "67300C12FA145F05"
+				structure: "betteroceanmonuments:ocean_monument"
+				type: "structure"
+			}]
+			x: 6.25d
+			y: 8.0d
+		}
+		{
+			icon: {
+				id: "minecraft:sponge"
+			}
+			id: "312E277DF0FA0108"
+			rewards: [{
+				id: "756EEDBDBF1AB6EE"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tags: ["chefe"]
+			tasks: [{
+				id: "2C3248A45F883FC8"
+				stage: "dp.minecraft.the_nether.kill.minecraft.elder_guardian"
+				type: "gamestage"
+			}]
+			x: 4.25d
+			y: 8.0d
+		}
+		{
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "61A095D8702E7C42"
+			optional: true
+			rewards: [{
+				id: "5844E98D9F5BA4F5"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "3B22DAFDF6CFF9A7"
+				structure: "minecraft:pillager_outpost"
+				type: "structure"
+			}]
+			x: 6.25d
+			y: 9.5d
+		}
+		{
+			icon: {
+				id: "minecraft:crossbow"
+			}
+			id: "378757E4DB9AF497"
+			rewards: [{
+				id: "011780D2AF3DBBB0"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "3CEF8AC8A156CE9C"
+				stage: "dp.minecraft.the_nether.kill.minecraft.pillager"
+				type: "gamestage"
+			}]
+			x: 4.25d
+			y: 9.5d
+		}
+		{
+			dependencies: [
+				"566BCD6951E0D2EF"
+				"73B0878A80C1F072"
+				"0D14358F8DBFBA3E"
+				"76866E025CF03263"
+				"0A977AD83ED905CD"
+				"69DFD097A2AFB2A1"
+				"6063F1FAD278B6D7"
+				"2FDA7282CA066EE1"
+				"5CEDCDBF76423B6B"
+				"709945B6E86A944B"
+				"3469B1E6F4EF7DEA"
+				"312E277DF0FA0108"
+				"378757E4DB9AF497"
+			]
+			icon: {
+				id: "minecraft:obsidian"
+			}
+			id: "58C6C97ABC5CAE77"
+			rewards: [
+				{
+					id: "21B209F4645C8E02"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "1E1B358D60619524"
+					item: {
+						count: 1
+						id: "minecraft:flint_and_steel"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tags: ["marco"]
+			tasks: [{
+				id: "5D0EE84EFCC3DF0D"
+				stage: "dp.minecraft.the_nether.unlocked"
+				type: "gamestage"
+			}]
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["58C6C97ABC5CAE77"]
+			icon: {
+				id: "minecraft:netherrack"
+			}
+			id: "539341EA7EFB08FC"
+			rewards: [
+				{
+					id: "627CD85A044A66C6"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "78736D295035E28F"
+					item: {
+						count: 1
+						id: "minecraft:golden_helmet"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tags: ["marco"]
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "1B5A074C277372A1"
+				type: "dimension"
+			}]
+			x: 0.0d
+			y: 10.75d
+		}
+	]
+}

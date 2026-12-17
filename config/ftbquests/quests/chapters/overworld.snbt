@@ -1,0 +1,694 @@
+{
+	autofocus_id: "67DABD174EEF871E"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "overworld"
+	group: "417F075B3AB3869E"
+	icon: {
+		id: "minecraft:grass_block"
+	}
+	id: "2F71FD5DD7F40503"
+	images: [
+		{
+			alpha: 7
+			color: 8174955
+			height: 3.5d
+			id: "7B3778E543402FF6"
+			image: "minecraft:block/grass_block_top"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -0.37d
+			y: -0.75d
+		}
+		{
+			alpha: 12
+			color: 8174955
+			height: 3.5d
+			id: "0056BB1C02ABB132"
+			image: "minecraft:block/grass_block_top"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -0.37d
+			y: 2.25d
+		}
+		{
+			alpha: 7
+			color: 8174955
+			height: 3.5d
+			id: "69C2DFD2367B0860"
+			image: "minecraft:block/grass_block_top"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -0.37d
+			y: 5.25d
+		}
+		{
+			alpha: 7
+			color: 8174955
+			height: 3.5d
+			id: "4C0E42678DA228C8"
+			image: "minecraft:block/grass_block_top"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 2.63d
+			y: -3.75d
+		}
+		{
+			alpha: 23
+			color: 8174955
+			height: 3.5d
+			id: "48138AF152B5AA0E"
+			image: "minecraft:block/grass_block_top"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 2.63d
+			y: -0.75d
+		}
+		{
+			alpha: 29
+			color: 8174955
+			height: 3.5d
+			id: "138511096AC924A8"
+			image: "minecraft:block/grass_block_top"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 2.63d
+			y: 2.25d
+		}
+		{
+			alpha: 23
+			color: 8174955
+			height: 3.5d
+			id: "7D5EC08193C0C593"
+			image: "minecraft:block/grass_block_top"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 2.63d
+			y: 5.25d
+		}
+		{
+			alpha: 7
+			color: 8174955
+			height: 3.5d
+			id: "0DC0D1678FE2747D"
+			image: "minecraft:block/grass_block_top"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 2.63d
+			y: 8.25d
+		}
+		{
+			alpha: 12
+			color: 8174955
+			height: 3.5d
+			id: "142DC0E0B68391A0"
+			image: "minecraft:block/grass_block_top"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 5.63d
+			y: -3.75d
+		}
+		{
+			alpha: 29
+			color: 8174955
+			height: 3.5d
+			id: "2477299EF3D0BDB7"
+			image: "minecraft:block/grass_block_top"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 5.63d
+			y: -0.75d
+		}
+		{
+			alpha: 34
+			color: 8174955
+			height: 3.5d
+			id: "16C524FB07EFFA3A"
+			image: "minecraft:block/grass_block_top"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 5.63d
+			y: 2.25d
+		}
+		{
+			alpha: 29
+			color: 8174955
+			height: 3.5d
+			id: "73BDD513C18D2B4B"
+			image: "minecraft:block/grass_block_top"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 5.63d
+			y: 5.25d
+		}
+		{
+			alpha: 12
+			color: 8174955
+			height: 3.5d
+			id: "6E8A2FB65DFC98FC"
+			image: "minecraft:block/grass_block_top"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 5.63d
+			y: 8.25d
+		}
+		{
+			alpha: 7
+			color: 8174955
+			height: 3.5d
+			id: "5EDFA14C8A97345E"
+			image: "minecraft:block/grass_block_top"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 8.63d
+			y: -3.75d
+		}
+		{
+			alpha: 23
+			color: 8174955
+			height: 3.5d
+			id: "5779FD8869F1CDAF"
+			image: "minecraft:block/grass_block_top"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 8.63d
+			y: -0.75d
+		}
+		{
+			alpha: 29
+			color: 8174955
+			height: 3.5d
+			id: "605BCA0116BB8150"
+			image: "minecraft:block/grass_block_top"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 8.63d
+			y: 2.25d
+		}
+		{
+			alpha: 23
+			color: 8174955
+			height: 3.5d
+			id: "3235738B7269D634"
+			image: "minecraft:block/grass_block_top"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 8.63d
+			y: 5.25d
+		}
+		{
+			alpha: 7
+			color: 8174955
+			height: 3.5d
+			id: "46FC9E9FFEB61459"
+			image: "minecraft:block/grass_block_top"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 8.63d
+			y: 8.25d
+		}
+		{
+			alpha: 7
+			color: 8174955
+			height: 3.5d
+			id: "269D2BFCB14C04C1"
+			image: "minecraft:block/grass_block_top"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 11.63d
+			y: -0.75d
+		}
+		{
+			alpha: 12
+			color: 8174955
+			height: 3.5d
+			id: "4939AA6A955A66BE"
+			image: "minecraft:block/grass_block_top"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 11.63d
+			y: 2.25d
+		}
+		{
+			alpha: 7
+			color: 8174955
+			height: 3.5d
+			id: "51767012E907BD43"
+			image: "minecraft:block/grass_block_top"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 11.63d
+			y: 5.25d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:crafting_table"
+			}
+			id: "67DABD174EEF871E"
+			rewards: [
+				{
+					id: "3FFC55F704D9C571"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 16
+					id: "5FA0AAC5F051A34F"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tags: ["intro"]
+			tasks: [{
+				id: "53B8C4D62D8A4BA8"
+				item: { count: 1, id: "minecraft:crafting_table" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["67DABD174EEF871E"]
+			icon: {
+				id: "minecraft:red_bed"
+			}
+			id: "1C43B25CCF1478D9"
+			rewards: [{
+				id: "0BE95BC18F5C6330"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				advancement: "minecraft:adventure/sleep_in_bed"
+				criterion: ""
+				id: "126DCEA8EF91C493"
+				type: "advancement"
+			}]
+			x: 2.25d
+			y: -1.5d
+		}
+		{
+			dependencies: ["67DABD174EEF871E"]
+			icon: {
+				id: "minecraft:iron_ingot"
+			}
+			id: "0B5BEF5079B44EAD"
+			rewards: [{
+				id: "2E7E70A1E2C928AD"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "22DCCA249C2DC4D1"
+				item: { count: 1, id: "minecraft:iron_ingot" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0B5BEF5079B44EAD"]
+			icon: {
+				id: "ironfurnaces:iron_furnace"
+			}
+			id: "280DE0FBCFC6FAB2"
+			optional: true
+			rewards: [{
+				id: "6119AA692D6E7643"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "60CF79F18F348BC7"
+				item: { count: 1, id: "ironfurnaces:iron_furnace" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 3.75d
+		}
+		{
+			dependencies: ["0B5BEF5079B44EAD"]
+			icon: {
+				id: "minecraft:iron_chestplate"
+			}
+			id: "0C65265A989F8F9A"
+			rewards: [{
+				id: "4BEC9FFEC7ACC9F1"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "minecraft:story/obtain_armor"
+				criterion: ""
+				id: "3D826D051C187FEA"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -2.25d
+		}
+		{
+			dependencies: ["0B5BEF5079B44EAD"]
+			icon: {
+				id: "minecraft:shield"
+			}
+			id: "38CCD626F95E7F88"
+			rewards: [{
+				id: "1CB4ADE22EC513DC"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "17F521FA67D8D840"
+				item: { count: 1, id: "minecraft:shield" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -0.75d
+		}
+		{
+			dependencies: ["0C65265A989F8F9A"]
+			icon: {
+				id: "minecraft:diamond"
+			}
+			id: "6ECD5728324AFE9F"
+			rewards: [{
+				id: "4FB4C6780950077B"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				advancement: "minecraft:story/mine_diamond"
+				criterion: ""
+				id: "145A777B507CD898"
+				type: "advancement"
+			}]
+			x: 6.75d
+			y: -2.25d
+		}
+		{
+			dependencies: ["6ECD5728324AFE9F"]
+			icon: {
+				id: "minecraft:enchanting_table"
+			}
+			id: "71B5474A2DB59A77"
+			rewards: [
+				{
+					id: "22C6B85B2FC45DF2"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 16
+					id: "6ED44A6D2CA29492"
+					item: {
+						count: 1
+						id: "minecraft:lapis_lazuli"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				advancement: "minecraft:story/enchant_item"
+				criterion: ""
+				id: "3139010BBBC370DB"
+				type: "advancement"
+			}]
+			x: 9.0d
+			y: -3.75d
+		}
+		{
+			dependencies: ["6ECD5728324AFE9F"]
+			icon: {
+				id: "minecraft:diamond_chestplate"
+			}
+			id: "6E47B2CC8C83AAEA"
+			rewards: [{
+				id: "65A5775B4DB13A9D"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				advancement: "minecraft:story/shiny_gear"
+				criterion: ""
+				id: "433A00E8D992C136"
+				type: "advancement"
+			}]
+			x: 9.0d
+			y: -2.25d
+		}
+		{
+			dependencies: ["0B5BEF5079B44EAD"]
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "39EE66D3E66916F2"
+			rewards: [{
+				id: "34A3B99D5D31E5EB"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "542959C2B092D9E5"
+				item: { count: 1, id: "explorerscompass:explorerscompass" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.75d
+		}
+		{
+			dependencies: ["0B5BEF5079B44EAD"]
+			icon: {
+				id: "naturescompass:naturescompass"
+			}
+			id: "52B805AB6BFDD83A"
+			rewards: [{
+				id: "0F259EFA3C42ADAF"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "084971EC237220D7"
+				item: { count: 1, id: "naturescompass:naturescompass" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 2.25d
+		}
+		{
+			dependencies: ["67DABD174EEF871E"]
+			icon: {
+				id: "minecraft:bell"
+			}
+			id: "0F0F187B858647CB"
+			rewards: [
+				{
+					id: "373E960937DFFA99"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "1B763F3B72CA99DC"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "06FD0E83C2DA4C29"
+				type: "checkmark"
+			}]
+			x: 2.25d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0F0F187B858647CB"]
+			icon: {
+				id: "minecraft:spawner"
+			}
+			id: "2AD3325D2BC56EFE"
+			optional: true
+			rewards: [{
+				id: "55899BB1A27EED32"
+				type: "xp"
+				xp: 150
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "betterdungeons:small_dungeon"
+				criterion: ""
+				id: "52961E98DC24ABC6"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["0F0F187B858647CB"]
+			icon: {
+				id: "minecraft:sandstone"
+			}
+			id: "438F97F1BDB31DE0"
+			optional: true
+			rewards: [{
+				id: "1AD73AFD703FB7FF"
+				type: "xp"
+				xp: 150
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "betterdeserttemples:temple_entry"
+				criterion: ""
+				id: "7B52F8887BEF1874"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["0F0F187B858647CB"]
+			icon: {
+				id: "minecraft:trial_key"
+			}
+			id: "098A8DDDD8004E99"
+			optional: true
+			rewards: [{
+				id: "430598B855354BB4"
+				type: "xp"
+				xp: 150
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "minecraft:adventure/minecraft_trials_edition"
+				criterion: ""
+				id: "7684425977C496BD"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 8.25d
+		}
+		{
+			dependencies: ["67DABD174EEF871E"]
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "344F6593FD95B459"
+			optional: true
+			rewards: [{
+				id: "48A757303C28E776"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "5574CACADA2B28B7"
+				item: { count: 1, id: "farmersdelight:cooking_pot" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6ECD5728324AFE9F"]
+			icon: {
+				id: "minecraft:obsidian"
+			}
+			id: "6873F8C6382F2772"
+			rewards: [{
+				id: "25D6CEDF5BB9B80B"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "minecraft:story/form_obsidian"
+				criterion: ""
+				id: "1C02F5E15D2729CA"
+				type: "advancement"
+			}]
+			x: 9.0d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"6873F8C6382F2772"
+				"6E47B2CC8C83AAEA"
+				"39EE66D3E66916F2"
+				"38CCD626F95E7F88"
+				"71B5474A2DB59A77"
+			]
+			icon: {
+				id: "minecraft:flint_and_steel"
+			}
+			id: "10B8EE627A37DC11"
+			rewards: [
+				{
+					id: "3502A86787D599A1"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "296DDEDC9AEA4D7F"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tags: ["marco"]
+			tasks: [{
+				id: "1AB78D7C68AB78C9"
+				type: "checkmark"
+			}]
+			x: 11.25d
+			y: -1.5d
+		}
+	]
+}

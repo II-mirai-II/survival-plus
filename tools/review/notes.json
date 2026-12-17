@@ -155,8 +155,9 @@
     "alltheleaks": "Fecha vazamentos de memória do NeoForge 1.21.1 e de mods populares. Só existe no CurseForge: falta baixar o jar.",
     "c2me-neoforge": "Geração e carregamento de chunks em várias threads (só no servidor). Alpha: testado no pack com o Chunky na seed do servidor, gerou 2,3× mais rápido (de ~30 para ~68 chunks/s) sem erro novo no log.",
     "get-it-together-drops": "Junta itens no chão num raio de 2 blocos, em vez de 0,5 (só no servidor). Menos entidades em farms e mineração. Não repete o Clumps, que é só de XP.",
-    "waterframes": "Telas, molduras e projetores com imagem, vídeo e música por URL (traz Watermedia, CreativeCore e WaterVision). Só sites da lista em config/waterframes-server.toml (servidor aberto).",
-    "watermedia": "Dependência do WaterFrames (reprodução de vídeo e música). Fixado na 2.1.37: o WaterFrames 2.1 não aceita o Watermedia 3.",
+    "waterframes": "Telas, molduras e projetores com imagem, vídeo e música por URL. Versão 3 (alfa): a única que aceita o Watermedia 3, que trouxe o YouTube de volta. Só sites da lista em config/watermedia.toml (servidor aberto).",
+    "watermedia": "Dependência do WaterFrames: toca vídeo e música com FFmpeg e resolve YouTube, Twitch, Kick, TikTok, X, Bluesky, SoundCloud, Instagram, Facebook e outros (yt-dlp baixado e conferido por SHA-256 na primeira vez). O WaterFrames 3 o exige também no servidor. Fixado na 3.0.4, junto com os binários.",
+    "watermedia-binaries": "FFmpeg 9 do Watermedia (153 MB), com decodificação de vídeo pela placa de vídeo. Só nos jogadores: no servidor o Watermedia funciona sem ele.",
     "smooth-chunk-save": "Espalha o salvamento de chunks no tempo, em vez de gravar tudo de uma vez (só no servidor). Tira os picos de lag do autosave. Precisa do Cupboard.",
     "cupboard": "Biblioteca do Smooth Chunk Save (só no servidor)."
   },
@@ -336,6 +337,8 @@
     "chunky": "Pré-geração do mundo, comando de servidor.",
     "krypton-fnp": "Otimiza a rede do lado do servidor.",
     "lithostitched": "O Modrinth marca como só servidor, mas o Hybrid Aquatic o exige nos dois lados no neoforge.mods.toml: sem ele o jogo do jogador não abre.",
-    "responsiveshields": "O Modrinth marca só servidor, mas o mixin em LivingEntity.isBlocking roda nos dois lados: no jogador, deixa o mundo single-player sem o atraso do escudo e mantém a previsão do bloqueio igual à do servidor (a config é de servidor e chega ao jogador ao entrar)."
+    "responsiveshields": "O Modrinth marca só servidor, mas o mixin em LivingEntity.isBlocking roda nos dois lados: no jogador, deixa o mundo single-player sem o atraso do escudo e mantém a previsão do bloqueio igual à do servidor (a config é de servidor e chega ao jogador ao entrar).",
+    "watermedia": "O Modrinth marca só cliente, mas o WaterFrames 3 o exige nos dois lados (neoforge.mods.toml, side BOTH): sem ele o servidor não abre.",
+    "watermedia-binaries": "O Modrinth marca os dois lados, mas o Watermedia só o exige no cliente (neoforge.mods.toml, side CLIENT). São 153 MB que o servidor não usa."
   }
 }

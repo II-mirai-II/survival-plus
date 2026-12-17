@@ -1,0 +1,310 @@
+{
+	autofocus_id: "0AB7AD0998AB7E6A"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "fauna"
+	group: "705FF375AE13945C"
+	icon: {
+		id: "naturalist:butterfly"
+	}
+	id: "6F770746C55E521F"
+	images: [
+		{
+			alpha: 4
+			height: 3.5d
+			id: "1DF6B176A192E1D0"
+			image: "minecraft:block/moss_block"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -3.0d
+			y: -1.5d
+		}
+		{
+			alpha: 19
+			height: 3.5d
+			id: "631EB7204A6B0C5E"
+			image: "minecraft:block/moss_block"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			alpha: 24
+			height: 3.5d
+			id: "5D768C0966E0DB26"
+			image: "minecraft:block/moss_block"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -3.0d
+			y: 4.5d
+		}
+		{
+			alpha: 19
+			height: 3.5d
+			id: "4B201D2A779E621A"
+			image: "minecraft:block/moss_block"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -3.0d
+			y: 7.5d
+		}
+		{
+			alpha: 4
+			height: 3.5d
+			id: "6CBC7B9662366AC8"
+			image: "minecraft:block/moss_block"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -3.0d
+			y: 10.5d
+		}
+		{
+			alpha: 4
+			height: 3.5d
+			id: "0318783305D9551A"
+			image: "minecraft:block/moss_block"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			alpha: 19
+			height: 3.5d
+			id: "15585F97669FF892"
+			image: "minecraft:block/moss_block"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			alpha: 24
+			height: 3.5d
+			id: "57E71E1BC0E6D930"
+			image: "minecraft:block/moss_block"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			alpha: 19
+			height: 3.5d
+			id: "72031955F2D1AB58"
+			image: "minecraft:block/moss_block"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			alpha: 4
+			height: 3.5d
+			id: "251C4883AAC777BF"
+			image: "minecraft:block/moss_block"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 0.0d
+			y: 10.5d
+		}
+	]
+	order_index: 1
+	quest_links: [{
+		id: "061BDC775F123E15"
+		linked_quest: "212FAADD71B86287"
+		size: 0.8d
+		x: 0.0d
+		y: 8.25d
+	}]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "0AB7AD0998AB7E6A"
+			rewards: [{
+				id: "47D14D36F4535AB6"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tags: ["intro"]
+			tasks: [{
+				id: "7DCBB1834693D99D"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 4.5d
+		}
+		{
+			icon: {
+				id: "naturalist:capture_net"
+			}
+			id: "36566A9A816F7570"
+			rewards: [{
+				id: "4B7F39BD2E8A3EF9"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "2002242B3D7465A4"
+				item: { count: 1, id: "naturalist:butterfly" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -0.75d
+		}
+		{
+			icon: {
+				id: "minecraft:honeycomb"
+			}
+			id: "2F7275CE9724A59F"
+			rewards: [{
+				id: "2DEAAD367969A2EF"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "naturalist:husbandry/feed_bear_honeycomb"
+				criterion: ""
+				id: "2C04E06E533E2F30"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.75d
+		}
+		{
+			icon: {
+				id: "minecraft:melon"
+			}
+			id: "1E11094480FEFE32"
+			rewards: [{
+				id: "6444D52DC29BD749"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "naturalist:husbandry/feed_hippo_melon"
+				criterion: ""
+				id: "05341709DE7499E4"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 2.25d
+		}
+		{
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "6E3CE6481D741F22"
+			rewards: [{
+				id: "69A2654AA50B66F8"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				advancement: "naturalist:husbandry/ride_giraffe_with_map"
+				criterion: ""
+				id: "3CCE4BFED205ACBC"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 3.75d
+		}
+		{
+			icon: {
+				id: "naturalist:whistle"
+			}
+			id: "62FC1F56CC04E8BA"
+			optional: true
+			rewards: [{
+				id: "2EBB7A08F54B3638"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "005C9CFD31B20F8F"
+				item: { count: 1, id: "naturalist:whistle" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 9.75d
+		}
+		{
+			icon: {
+				id: "revampedwolf:iron_wolf_armor"
+			}
+			id: "3412C4B03217FD4D"
+			rewards: [{
+				id: "5F748CECFB24B2EF"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "0575F35842EFC6C1"
+				item: { count: 1, id: "revampedwolf:iron_wolf_armor" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.25d
+		}
+		{
+			icon: {
+				id: "minecraft:zombie_head"
+			}
+			id: "4D430C8D3D9E1E1E"
+			rewards: [{
+				id: "475EA835F730FF1C"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "gear"
+			size: 1.5d
+			tags: ["marco"]
+			tasks: [
+				{
+					entity: "variantsandventures:gelid"
+					id: "7BFF42D4881415D6"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "variantsandventures:thicket"
+					id: "5774B7616D0A1794"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "variantsandventures:verdant"
+					id: "76A21AE8E3313BD7"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "variantsandventures:murk"
+					id: "55FE7FF8E2728879"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 0.0d
+			y: 6.75d
+		}
+	]
+}

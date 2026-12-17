@@ -1,0 +1,457 @@
+{
+	autofocus_id: "5E63414298376918"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "aviacao"
+	group: "72B71F1E746CCE4D"
+	icon: {
+		id: "immersive_aircraft:biplane"
+	}
+	id: "36CC567812074EBF"
+	images: [
+		{
+			alpha: 9
+			height: 3.5d
+			id: "5318B545CC12A190"
+			image: "minecraft:block/light_blue_concrete_powder"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -3.37d
+			y: 1.13d
+		}
+		{
+			alpha: 9
+			height: 3.5d
+			id: "7BD8D99F2FB01ADA"
+			image: "minecraft:block/light_blue_concrete_powder"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -0.37d
+			y: -1.87d
+		}
+		{
+			alpha: 23
+			height: 3.5d
+			id: "1FEF315B75615844"
+			image: "minecraft:block/light_blue_concrete_powder"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -0.37d
+			y: 1.13d
+		}
+		{
+			alpha: 9
+			height: 3.5d
+			id: "6B5A65CB7F956505"
+			image: "minecraft:block/light_blue_concrete_powder"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -0.37d
+			y: 4.13d
+		}
+		{
+			alpha: 16
+			height: 3.5d
+			id: "47F4B916F3D78267"
+			image: "minecraft:block/light_blue_concrete_powder"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 2.63d
+			y: -1.87d
+		}
+		{
+			alpha: 29
+			height: 3.5d
+			id: "0C186DABE2313099"
+			image: "minecraft:block/light_blue_concrete_powder"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 2.63d
+			y: 1.13d
+		}
+		{
+			alpha: 16
+			height: 3.5d
+			id: "063AA8323D859FC0"
+			image: "minecraft:block/light_blue_concrete_powder"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 2.63d
+			y: 4.13d
+		}
+		{
+			alpha: 16
+			height: 3.5d
+			id: "419229AF7960A6DF"
+			image: "minecraft:block/light_blue_concrete_powder"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 5.63d
+			y: -1.87d
+		}
+		{
+			alpha: 29
+			height: 3.5d
+			id: "4D66F5E55EF48DDE"
+			image: "minecraft:block/light_blue_concrete_powder"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 5.63d
+			y: 1.13d
+		}
+		{
+			alpha: 16
+			height: 3.5d
+			id: "433E12B718984C6B"
+			image: "minecraft:block/light_blue_concrete_powder"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 5.63d
+			y: 4.13d
+		}
+		{
+			alpha: 9
+			height: 3.5d
+			id: "3EA979EBD087341D"
+			image: "minecraft:block/light_blue_concrete_powder"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 8.63d
+			y: -1.87d
+		}
+		{
+			alpha: 23
+			height: 3.5d
+			id: "715B95593127D2F8"
+			image: "minecraft:block/light_blue_concrete_powder"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 8.63d
+			y: 1.13d
+		}
+		{
+			alpha: 9
+			height: 3.5d
+			id: "253161FC46816684"
+			image: "minecraft:block/light_blue_concrete_powder"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 8.63d
+			y: 4.13d
+		}
+		{
+			alpha: 9
+			height: 3.5d
+			id: "1F55B99CB55E3C39"
+			image: "minecraft:block/light_blue_concrete_powder"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 11.63d
+			y: 1.13d
+		}
+	]
+	order_index: 3
+	quest_links: [
+		{
+			id: "2867DF15DF365FC9"
+			linked_quest: "0B5BEF5079B44EAD"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "5AB8363596233748"
+			linked_quest: "39EE66D3E66916F2"
+			x: 0.0d
+			y: 1.5d
+		}
+	]
+	quests: [
+		{
+			icon: {
+				id: "immersive_aircraft:propeller"
+			}
+			id: "5E63414298376918"
+			rewards: [{
+				id: "7030FFC932EBEE37"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tags: ["intro"]
+			tasks: [{
+				id: "72ADF9883A618C9A"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0B5BEF5079B44EAD"]
+			icon: {
+				id: "immersive_aircraft:hull"
+			}
+			id: "2010A7F3141D6A08"
+			rewards: [{
+				id: "5F04D779B4E8B092"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "5F85CB584176D6C3"
+				item: { count: 1, id: "immersive_aircraft:hull" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2010A7F3141D6A08"]
+			icon: {
+				id: "immersive_aircraft:engine"
+			}
+			id: "168EEBBB329538C4"
+			rewards: [
+				{
+					id: "5D159DE14DEBD092"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 16
+					id: "2E6E8E157BC0B45E"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tags: ["marco"]
+			tasks: [{
+				id: "30CD74EECD997DAD"
+				item: { count: 1, id: "immersive_aircraft:engine" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["168EEBBB329538C4"]
+			icon: {
+				id: "immersive_aircraft:airship"
+			}
+			id: "159296DBAD40E2AB"
+			rewards: [{
+				id: "6C051C8C55793F3A"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "6B7D76A75BFCB3AC"
+				item: { count: 1, id: "immersive_aircraft:airship" }
+				type: "item"
+			}]
+			x: 6.75d
+			y: -0.75d
+		}
+		{
+			dependencies: ["159296DBAD40E2AB"]
+			icon: {
+				id: "immersive_aircraft:cargo_airship"
+			}
+			id: "5625E612DA700500"
+			optional: true
+			rewards: [{
+				id: "017BB4F76E297119"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "08AE8CE143C4FDF7"
+				item: { count: 1, id: "immersive_aircraft:cargo_airship" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -0.75d
+		}
+		{
+			dependencies: ["5625E612DA700500"]
+			icon: {
+				id: "immersive_aircraft:warship"
+			}
+			id: "439B9B09FE952546"
+			optional: true
+			rewards: [{
+				id: "21612378480D4EBB"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "5ADF616D706713D0"
+				item: { count: 1, id: "immersive_aircraft:warship" }
+				type: "item"
+			}]
+			x: 11.25d
+			y: -0.75d
+		}
+		{
+			dependencies: ["168EEBBB329538C4"]
+			icon: {
+				id: "immersive_aircraft:biplane"
+			}
+			id: "23EFDC2361612BE4"
+			rewards: [{
+				id: "1978672FAA03005B"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "gear"
+			size: 1.5d
+			tags: ["marco"]
+			tasks: [{
+				id: "7517C768BAD12DA6"
+				item: { count: 1, id: "immersive_aircraft:biplane" }
+				type: "item"
+			}]
+			x: 6.75d
+			y: 0.75d
+		}
+		{
+			dependencies: ["168EEBBB329538C4"]
+			icon: {
+				id: "immersive_aircraft:quadrocopter"
+			}
+			id: "6B85BDA7D498B323"
+			optional: true
+			rewards: [{
+				id: "30E7DE0E6C860FAD"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "6D34DD0EB960F888"
+				item: { count: 1, id: "immersive_aircraft:quadrocopter" }
+				type: "item"
+			}]
+			x: 6.75d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2010A7F3141D6A08"]
+			icon: {
+				id: "immersive_aircraft:gyrodyne"
+			}
+			id: "342DD7527D16C5DD"
+			optional: true
+			rewards: [{
+				id: "45FB06D6B2F35D06"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "6AD0B38E523CB8CA"
+				item: { count: 1, id: "immersive_aircraft:gyrodyne" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 2.25d
+		}
+		{
+			dependencies: ["23EFDC2361612BE4"]
+			icon: {
+				id: "immersive_aircraft:enhanced_propeller"
+			}
+			id: "473121237EBED19A"
+			rewards: [{
+				id: "009C2C133D12A5BF"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "759E4DBDD80714F0"
+				item: { count: 1, id: "immersive_aircraft:enhanced_propeller" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"473121237EBED19A"
+				"16390C4C97D169EE"
+			]
+			icon: {
+				id: "immersive_aircraft:nether_engine"
+			}
+			id: "59BF070AF0EBDB9C"
+			optional: true
+			rewards: [{
+				id: "1AB1F624F0FFC635"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "030C23A94182DFE9"
+				item: { count: 1, id: "immersive_aircraft:nether_engine" }
+				type: "item"
+			}]
+			x: 11.25d
+			y: 0.75d
+		}
+		{
+			dependencies: ["473121237EBED19A"]
+			icon: {
+				id: "immersive_aircraft:rotary_cannon"
+			}
+			id: "47AE606DE5CE4F6A"
+			optional: true
+			rewards: [{
+				id: "5389B2BB1F498AC2"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "508B4A13749BFE0A"
+				item: { count: 1, id: "immersive_aircraft:rotary_cannon" }
+				type: "item"
+			}]
+			x: 11.25d
+			y: 2.25d
+		}
+	]
+}

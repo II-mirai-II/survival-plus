@@ -1,6 +1,6 @@
 {
   "name": "Survival Plus",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "minCurseForgeDownloads": 1000000,
@@ -209,7 +209,8 @@
       "fresh-waystones-texture",
       "icon-xaeros",
       "cataclysm-reimagined",
-      "resourcepacks/Mirai Controles.zip"
+      "resourcepacks/Mirai Controles.zip",
+      "resourcepacks/Mirai Livro.zip"
     ],
     "graphics": {
       "forte": {
@@ -374,8 +375,11 @@
     "enhanced-boss-bars-mod": "enhanced-boss-bars",
     "responsiveshields": "responsive-shields"
   },
+  "pinsNotes": "Versões fixadas. Watermedia e os binários andam juntos (o Watermedia 3.0.4 aceita só binários 3.0.4 ou mais novos). O WaterFrames 3 ainda é alfa no Modrinth, e sem pin o build pegaria a 2.1.23 (release), que não aceita o Watermedia 3.",
   "pins": {
-    "watermedia": "2.1.37"
+    "watermedia": "3.0.4",
+    "watermedia-binaries": "3.0.4",
+    "waterframes": "NEOFORGE-mc1.21.1-v3.0.0-alpha.2"
   },
   "sidesNotes": "Corrige o lado que o autor declara no Modrinth. ambos = jogadores e servidor; cliente = só jogadores; servidor = só servidor dedicado. Motivos em tools/review/notes.json (sides).",
   "sides": {
@@ -394,7 +398,9 @@
     "krypton-fnp": "servidor",
     "lithostitched": "ambos",
     "responsiveshields": "ambos",
-    "c2me-neoforge": "servidor"
+    "c2me-neoforge": "servidor",
+    "watermedia": "ambos",
+    "watermedia-binaries": "cliente"
   },
   "configSidesNotes": "Lado dos arquivos de config/. Sem regra aqui: nome com client (ex.: x-client.toml, xaero/minimap/client.cfg) vai só para os jogadores; o resto vai para os dois lados, inclusive os *-server.toml, para o mundo single-player usar o mesmo ajuste. Use * para um trecho do nome e ** para pastas.",
   "configSides": {
@@ -413,14 +419,16 @@
   },
   "resetOptionsInNotes": "Versão em que o options.txt do pack substitui o de todos os jogadores (teclas, vídeo e som voltam ao padrão do pack). Vale só para essa versão: nas seguintes o options.txt volta a ser só da primeira instalação.",
   "resetOptionsIn": "1.2.0",
-  "managedConfigsNotes": "Configs que o pack sempre regrava ao atualizar (os outros só entram na primeira instalação, para não apagar ajustes do jogador). O build mantém nome e versão do bcc-common.toml iguais aos deste arquivo. Dynamic Portals e os perfis de servidor do Xaero são regras do servidor: precisam chegar também ao servidor já instalado. O WaterFrames (lista de sites permitidos nas telas) também é regra do servidor.",
+  "managedConfigsNotes": "Configs que o pack sempre regrava ao atualizar (os outros só entram na primeira instalação, para não apagar ajustes do jogador). O build mantém nome e versão do bcc-common.toml iguais aos deste arquivo. Dynamic Portals e os perfis de servidor do Xaero são regras do servidor: precisam chegar também ao servidor já instalado. O Watermedia (config/watermedia.toml: lista de sites das telas, qualidade e cache) e o WaterFrames (limites das telas) também são regras do servidor e valem para todos: a lista de sites é conferida por quem assiste. O livro de quests (config/ftbquests/quests/) é gerado pelo build a partir de quests-src/ e vale igual para todos.",
   "managedConfigs": [
     "config/bcc-common.toml",
     "config/dynamicportals-common.toml",
     "config/xaero/minimap/server_profiles/default.cfg",
     "config/xaero/world-map/server_profiles/default.cfg",
     "config/walljump.json5",
-    "config/waterframes-server.toml"
+    "config/waterframes-server.toml",
+    "config/watermedia.toml",
+    "config/ftbquests/quests/**"
   ],
   "curseforgeManual": {},
   "manual": [
@@ -446,6 +454,38 @@
       "side": "ambos"
     },
     {
+      "name": "FTB Quests",
+      "curseforge": "ftb-quests",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge",
+      "match": "ftb-quests",
+      "category": "interface",
+      "side": "ambos"
+    },
+    {
+      "name": "FTB Library",
+      "curseforge": "404465",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge",
+      "match": "ftb-library",
+      "category": "interface",
+      "side": "ambos"
+    },
+    {
+      "name": "FTB Teams",
+      "curseforge": "ftb-teams",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge",
+      "match": "ftb-teams",
+      "category": "interface",
+      "side": "ambos"
+    },
+    {
+      "name": "FTB XMod Compat",
+      "curseforge": "ftb-xmod-compat",
+      "page": "https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat",
+      "match": "ftb-xmod-compat",
+      "category": "interface",
+      "side": "ambos"
+    },
+    {
       "name": "Soul Debt",
       "local": true,
       "own": true,
@@ -456,9 +496,9 @@
     },
     {
       "name": "Dynamic Portals",
-      "curseforge": "dynamic-portals",
+      "local": true,
       "own": true,
-      "page": "https://www.curseforge.com/minecraft/mc-mods/dynamic-portals",
+      "page": "https://github.com/II-mirai-II/Dynamic-Portals",
       "match": "dynamicportals",
       "category": "chefes e criaturas",
       "side": "ambos"

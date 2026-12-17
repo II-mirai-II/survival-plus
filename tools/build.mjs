@@ -14,6 +14,7 @@ import { dirname, join, relative, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { compareVersions, inRange, readJarInfo } from './lib/modinfo.mjs'
 import { buildLocalResourcePacks } from './lib/packzip.mjs'
+import { buildQuests } from './lib/quests.mjs'
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const ARGS = new Set(process.argv.slice(2))
@@ -127,7 +128,9 @@ const SIDES = ['cliente', 'servidor']
 
 /**
  * Lado final: escolhidos ficam no lado próprio; dependências vão para todo lado em que algum mod que as exige
- * estiver (transitivo), sem entrar num lado que o autor declara "unsupported".
+ * estiver (transitivo), sem entrar num lado que o autor declara "unsupported". O lado escrito em "sides" é a
+ * palavra final: a dependência não o amplia (ex.: os binários do Watermedia, que o neoforge.mods.toml exige só
+ * no cliente, mas o Modrinth marca nos dois lados).
  */
 function applySides(mods) {
   const need = new Map()
@@ -138,6 +141,7 @@ function applySides(mods) {
   for (let changed = true; changed; ) {
     changed = false
     for (const m of mods) {
+      if (cfg.sides?.[m.slug]) continue
       const mine = need.get(m.slug)
       for (const by of m.requiredBy) {
         for (const w of need.get(by) ?? []) {
@@ -451,6 +455,17 @@ async function downloadJars(mods) {
   return (m) => readFileSync(join(dir, `${m.sha1}.jar`))
 }
 
+/** Jars do lado do servidor, um de cada vez (para não segurar todos na memória). */
+async function questJars(mods) {
+  const read = await downloadJars(mods.filter((m) => m.type === 'mod'))
+  const server = mods.filter((m) => m.type === 'mod' && onSide(m.side, 'servidor'))
+  const local = existsSync(join(ROOT, 'mods')) ? readdirSync(join(ROOT, 'mods')).filter((f) => f.endsWith('.jar')) : []
+  return (function* () {
+    for (const m of server) yield read(m)
+    for (const f of local) yield readFileSync(join(ROOT, 'mods', f))
+  })()
+}
+
 /** Confere as dependências do conjunto que roda em `side` ("cliente" ou "servidor"). */
 async function checkDependencies(mods, manualJars, side) {
   const read = await downloadJars(mods.filter((m) => m.type === 'mod'))
@@ -674,6 +689,9 @@ const mods = await resolveAll()
 // Aqui só conferimos presença e downloads; mods do grupo ("own" ou "local") ficam fora da regra de downloads.
 const manual = (cfg.manual ?? []).map((x) => ({ ...x, cfSlug: x.curseforge, slug: x.curseforge ?? x.match, title: x.name, type: 'mod', explicit: true }))
 await curseforgeDownloads([...mods, ...manual.filter((x) => !x.local && !x.own)])
+// Livro de quests (quests-src/ -> config/ftbquests/quests/), antes de listar os arquivos locais. Valida os ids
+// contra os jars que rodam no servidor (os de "ambos" e "servidor", mais os de mods/).
+await buildQuests(ROOT, { mc: cfg.minecraft, jars: CHECK ? await questJars(mods) : null, errors, warnings })
 const locals = localFiles(mods)
 for (const x of manual) {
   x.file = locals.find((f) => f.path.startsWith('mods/') && f.path.toLowerCase().includes(x.match.toLowerCase()))?.path ?? null

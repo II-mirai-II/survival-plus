@@ -1047,7 +1047,6 @@
       "type": "mod",
       "category": "dependências",
       "explicit": false,
-      "ownSide": "cliente",
       "versionId": "7vkRUaIC",
       "versionNumber": "2.13.58",
       "versionType": "release",
@@ -1057,10 +1056,9 @@
       "sha1": "2ca5500e5dfb66a074dd80a7569fdfe866c18b24",
       "size": 1245564,
       "requiredBy": [
-        "itemphysic-lite",
-        "waterframes"
+        "itemphysic-lite"
       ],
-      "side": "ambos"
+      "side": "cliente"
     },
     {
       "slug": "cristel-lib",
@@ -1325,6 +1323,7 @@
       "url": "https://cdn.modrinth.com/data/TDdoftI1/versions/E9VLNOJ7/enhancedai-4.3.8.1.jar",
       "sha1": "cb9e971dea1ab5e01f2708a307c4c66abef07fba",
       "size": 1471861,
+      "latest": "4.3.9.0",
       "requiredBy": [],
       "side": "ambos",
       "curseforge": {
@@ -2037,7 +2036,7 @@
       "url": "https://cdn.modrinth.com/data/USZyvOJq/versions/KsCErKvE/insanelib-2.5.8.0.jar",
       "sha1": "b01509239b677c01b440515b822a8a2eb64094ec",
       "size": 1317046,
-      "latest": "2.5.9.0",
+      "latest": "2.5.10.1",
       "requiredBy": [
         "enhanced-ai"
       ],
@@ -4190,15 +4189,14 @@
       "type": "mod",
       "category": "decoração",
       "explicit": true,
-      "versionId": "ygogZrIE",
-      "versionNumber": "NEOFORGE-mc1.21.1-v2.1.23",
-      "versionType": "release",
-      "published": "2026-05-08",
-      "path": "mods/waterframes-NEOFORGE-mc1.21.1-v2.1.23.jar",
-      "url": "https://cdn.modrinth.com/data/eBzFuVTM/versions/ygogZrIE/waterframes-NEOFORGE-mc1.21.1-v2.1.23.jar",
-      "sha1": "855fad475a0a0be7a8ac20d70f2adc2d91ce0d0b",
-      "size": 256825,
-      "latest": "NEOFORGE-mc1.21.1-v3.0.0-alpha.2",
+      "versionId": "k9CuyOlM",
+      "versionNumber": "NEOFORGE-mc1.21.1-v3.0.0-alpha.2",
+      "versionType": "alpha",
+      "published": "2026-12-03",
+      "path": "mods/waterframes-NEOFORGE-mc1.21.1-v3.0.0-alpha.2.jar",
+      "url": "https://cdn.modrinth.com/data/eBzFuVTM/versions/k9CuyOlM/waterframes-NEOFORGE-mc1.21.1-v3.0.0-alpha.2.jar",
+      "sha1": "6176c25900fe60afefce0a64d93b463e77b40481",
+      "size": 570318,
       "requiredBy": [],
       "side": "ambos",
       "curseforge": {
@@ -4214,62 +4212,39 @@
       "type": "mod",
       "category": "dependências",
       "explicit": false,
-      "versionId": "fB0LmHnR",
-      "versionNumber": "2.1.37",
+      "versionId": "Gx14WSSj",
+      "versionNumber": "3.0.4",
       "versionType": "release",
-      "published": "2025-12-01",
-      "path": "mods/watermedia-2.1.37.jar",
-      "url": "https://cdn.modrinth.com/data/G922NeHS/versions/fB0LmHnR/watermedia-2.1.37.jar",
-      "sha1": "4a91d20d9a3aa8d66e01f7962d77c974ad538f4f",
-      "size": 37046674,
-      "latest": "3.0.4",
+      "published": "2026-12-03",
+      "path": "mods/watermedia-3.0.4.jar",
+      "url": "https://cdn.modrinth.com/data/G922NeHS/versions/Gx14WSSj/watermedia-3.0.4.jar",
+      "sha1": "0103c0d7e272b733026d44be0a43e4d8f2d8dc27",
+      "size": 3481766,
       "requiredBy": [
         "waterframes",
-        "watermedia-platform-extension",
-        "watervision"
+        "watermedia-binaries"
       ],
-      "side": "cliente"
+      "side": "ambos"
     },
     {
-      "slug": "watermedia-platform-extension",
-      "title": "WATERMeDIA: Platform Extension",
-      "projectId": "P0w3IrnX",
+      "slug": "watermedia-binaries",
+      "title": "WATERMEDIA: Binaries",
+      "projectId": "4997XcoK",
       "type": "mod",
       "category": "dependências",
       "explicit": false,
-      "versionId": "rDtJujm2",
-      "versionNumber": "2.1.2",
+      "versionId": "1SMre5UN",
+      "versionNumber": "3.0.4",
       "versionType": "release",
-      "published": "2026-01-29",
-      "path": "mods/watermedia_youtube_plugin-2.1.2.jar",
-      "url": "https://cdn.modrinth.com/data/P0w3IrnX/versions/rDtJujm2/watermedia_youtube_plugin-2.1.2.jar",
-      "sha1": "1f4d208ed9292189dd99147a9dae7c1d4bc95ad5",
-      "size": 3830072,
-      "latest": "3.0.0-beta.7",
+      "published": "2026-12-03",
+      "path": "mods/watermedia_binaries-3.0.4.jar",
+      "url": "https://cdn.modrinth.com/data/4997XcoK/versions/1SMre5UN/watermedia_binaries-3.0.4.jar",
+      "sha1": "351b4a0af4f304da9607ad8fa8a1421dd6047536",
+      "size": 152516392,
       "requiredBy": [
         "watermedia"
       ],
       "side": "cliente"
-    },
-    {
-      "slug": "watervision",
-      "title": "WATERViSION: VideoPlayer",
-      "projectId": "dGGbEGoV",
-      "type": "mod",
-      "category": "dependências",
-      "explicit": false,
-      "versionId": "fYHfGRbK",
-      "versionNumber": "NF-mc1.21.1-v0.1.0-alpha",
-      "versionType": "release",
-      "published": "2025-09-28",
-      "path": "mods/watervision-NF-mc1.21.1-v0.1.0-alpha.jar",
-      "url": "https://cdn.modrinth.com/data/dGGbEGoV/versions/fYHfGRbK/watervision-NF-mc1.21.1-v0.1.0-alpha.jar",
-      "sha1": "3fc5620a518583b8a7ea293a6d79584861e75335",
-      "size": 78233,
-      "requiredBy": [
-        "waterframes"
-      ],
-      "side": "ambos"
     },
     {
       "slug": "wavey-capes",

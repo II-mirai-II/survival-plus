@@ -1,0 +1,62 @@
+// Tema do livro de missões do Survival Plus. O FTB Quests junta este arquivo ao tema padrão dele: só o que muda está
+// aqui. Cores em #AARRGGBB (ou #RRGGBB). Seletores: [*] tudo; [#tag] quests com a tag (o gerador em
+// tools/lib/quests.mjs põe as tags); várias regras para a mesma quest: veja a nota antes das tags.
+
+[*]
+background:               survivalplus:textures/gui/livro/fundo.png; tile_size=128
+chapter_panel_background: hollow_rectangle:{{widget_border}}; round_edges + survivalplus:textures/gui/livro/painel.png; tile_size=128; padding=1
+key_reference_background: survivalplus:textures/gui/livro/painel.png; tile_size=128
+selected_chapter_highlight_1: #50E8B85A
+selected_chapter_highlight_2: #20E8B85A
+
+text_color:          #ECEFF4
+hover_text_color:    #FFD98A
+disabled_text_color: #7C8494
+
+widget_border:     #3B4354
+widget_background: #33000000
+symbol_in:         #E8B85A
+symbol_out:        #9A7432
+
+context_menu:          hollow_rectangle:{{widget_border}}; round_edges + survivalplus:textures/gui/livro/painel.png; tile_size=128; padding=1
+
+quest_view_title:   #E8B85A
+tasks_text_color:   #7FB2FF
+rewards_text_color: #FFB347
+
+// estado da quest (contorno da forma)
+quest_completed_color:   #E65FD36A
+quest_started_color:     #E64FD1E8
+quest_not_started_color: #C8F2EAD8
+quest_locked_color:      #FF5C6270
+
+// linhas: verde = feita, dourada = dá para fazer, cinza = trancada; a selecionada anda
+dependency_line_completed_color:    #5FD36A
+dependency_line_uncompleted_color:  #C8E8B85A
+dependency_line_unavailable_color:  #786A7080
+dependency_line_requires_color:     #4FD1E8
+dependency_line_required_for_color: #E8B85A
+dependency_line_selected_speed:     1.5
+dependency_line_unselected_speed:   0.0
+dependency_line_thickness:          0.22
+
+// Com duas tags na mesma quest, vale a regra que vem primeiro neste arquivo.
+
+// segredos: lilás
+[#segredo]
+quest_not_started_color: #FFC77DFF
+quest_completed_color:   #FFC77DFF
+
+// chefes: contorno vermelho até cair
+[#chefe]
+quest_not_started_color: #FFE05555
+quest_started_color:     #FFFF8A3D
+
+// marcos (fim de etapa, portais, estações): dourado
+[#marco]
+quest_not_started_color: #FFE8B85A
+
+// opcionais: mais apagadas, para o caminho principal saltar aos olhos
+[#opcional]
+quest_not_started_color: #78C8C8C8
+quest_locked_color:      #643C4250

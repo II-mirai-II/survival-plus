@@ -1,0 +1,947 @@
+{
+	autofocus_id: "49CB7463964E51C8"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create_latao"
+	group: "72B71F1E746CCE4D"
+	icon: {
+		id: "create:brass_ingot"
+	}
+	id: "710C49988012338B"
+	images: [
+		{
+			alpha: 5
+			height: 3.5d
+			id: "5C6246412E7FED85"
+			image: "create:block/brass_casing"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -3.0d
+			y: 1.88d
+		}
+		{
+			alpha: 14
+			height: 3.5d
+			id: "76BF45F7F61EB3AC"
+			image: "create:block/brass_casing"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 0.0d
+			y: 1.88d
+		}
+		{
+			alpha: 6
+			height: 3.5d
+			id: "4CFB2E53662E186B"
+			image: "create:block/brass_casing"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 3.0d
+			y: -1.12d
+		}
+		{
+			alpha: 21
+			height: 3.5d
+			id: "236BAA1964F2B59C"
+			image: "create:block/brass_casing"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 3.0d
+			y: 1.88d
+		}
+		{
+			alpha: 6
+			height: 3.5d
+			id: "0991CF721AEF20DD"
+			image: "create:block/brass_casing"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 3.0d
+			y: 4.88d
+		}
+		{
+			alpha: 12
+			height: 3.5d
+			id: "174EE7B05FF1C5D4"
+			image: "create:block/brass_casing"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 6.0d
+			y: -1.12d
+		}
+		{
+			alpha: 27
+			height: 3.5d
+			id: "0F1137AD6EE0F160"
+			image: "create:block/brass_casing"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 6.0d
+			y: 1.88d
+		}
+		{
+			alpha: 12
+			height: 3.5d
+			id: "674EF3114134E05A"
+			image: "create:block/brass_casing"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 6.0d
+			y: 4.88d
+		}
+		{
+			alpha: 16
+			height: 3.5d
+			id: "2525492019F2864B"
+			image: "create:block/brass_casing"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 9.0d
+			y: -1.12d
+		}
+		{
+			alpha: 31
+			height: 3.5d
+			id: "0308B896D02325C1"
+			image: "create:block/brass_casing"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 9.0d
+			y: 1.88d
+		}
+		{
+			alpha: 16
+			height: 3.5d
+			id: "01716A98C3A51E77"
+			image: "create:block/brass_casing"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 9.0d
+			y: 4.88d
+		}
+		{
+			alpha: 18
+			height: 3.5d
+			id: "5DC9F141EE9CE434"
+			image: "create:block/brass_casing"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 12.0d
+			y: -1.12d
+		}
+		{
+			alpha: 33
+			height: 3.5d
+			id: "00A1AA7765789CCE"
+			image: "create:block/brass_casing"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 12.0d
+			y: 1.88d
+		}
+		{
+			alpha: 18
+			height: 3.5d
+			id: "0D93A787A273487A"
+			image: "create:block/brass_casing"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 12.0d
+			y: 4.88d
+		}
+		{
+			alpha: 19
+			height: 3.5d
+			id: "7433D34CE14B45A1"
+			image: "create:block/brass_casing"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 15.0d
+			y: -1.12d
+		}
+		{
+			alpha: 34
+			height: 3.5d
+			id: "7C1E76A17C9015A4"
+			image: "create:block/brass_casing"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 15.0d
+			y: 1.88d
+		}
+		{
+			alpha: 19
+			height: 3.5d
+			id: "39148752F49F2ABA"
+			image: "create:block/brass_casing"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 15.0d
+			y: 4.88d
+		}
+		{
+			alpha: 18
+			height: 3.5d
+			id: "4ACC082E97669306"
+			image: "create:block/brass_casing"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 18.0d
+			y: -1.12d
+		}
+		{
+			alpha: 33
+			height: 3.5d
+			id: "3070551321DC63D2"
+			image: "create:block/brass_casing"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 18.0d
+			y: 1.88d
+		}
+		{
+			alpha: 18
+			height: 3.5d
+			id: "12CAAD2E39F9F560"
+			image: "create:block/brass_casing"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 18.0d
+			y: 4.88d
+		}
+		{
+			alpha: 16
+			height: 3.5d
+			id: "2254D2BBEF54F28D"
+			image: "create:block/brass_casing"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 21.0d
+			y: -1.12d
+		}
+		{
+			alpha: 31
+			height: 3.5d
+			id: "17410A63024E2FF7"
+			image: "create:block/brass_casing"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 21.0d
+			y: 1.88d
+		}
+		{
+			alpha: 16
+			height: 3.5d
+			id: "6693414CC2E9E1AE"
+			image: "create:block/brass_casing"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 21.0d
+			y: 4.88d
+		}
+		{
+			alpha: 12
+			height: 3.5d
+			id: "7FF50AEE04238B62"
+			image: "create:block/brass_casing"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 24.0d
+			y: -1.12d
+		}
+		{
+			alpha: 27
+			height: 3.5d
+			id: "282EF30C684D22A5"
+			image: "create:block/brass_casing"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 24.0d
+			y: 1.88d
+		}
+		{
+			alpha: 12
+			height: 3.5d
+			id: "3EC415C17E6ED5E4"
+			image: "create:block/brass_casing"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 24.0d
+			y: 4.88d
+		}
+		{
+			alpha: 6
+			height: 3.5d
+			id: "151CAE9E5B07B8D1"
+			image: "create:block/brass_casing"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 27.0d
+			y: -1.12d
+		}
+		{
+			alpha: 21
+			height: 3.5d
+			id: "05CACEBDF44EFC0F"
+			image: "create:block/brass_casing"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 27.0d
+			y: 1.88d
+		}
+		{
+			alpha: 6
+			height: 3.5d
+			id: "016EE0A06F16554E"
+			image: "create:block/brass_casing"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 27.0d
+			y: 4.88d
+		}
+		{
+			alpha: 14
+			height: 3.5d
+			id: "5776EAC3AC17CA46"
+			image: "create:block/brass_casing"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 30.0d
+			y: 1.88d
+		}
+		{
+			alpha: 5
+			height: 3.5d
+			id: "027403495091D168"
+			image: "create:block/brass_casing"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 33.0d
+			y: 1.88d
+		}
+	]
+	order_index: 1
+	quest_links: [
+		{
+			id: "271E98E4611A5425"
+			linked_quest: "16390C4C97D169EE"
+			size: 1.5d
+			x: 0.0d
+			y: -0.75d
+		}
+		{
+			id: "041A3990A56D59A7"
+			linked_quest: "0327170CC6B7F551"
+			size: 1.5d
+			x: 2.25d
+			y: 1.5d
+		}
+	]
+	quests: [
+		{
+			icon: {
+				id: "create:brass_casing"
+			}
+			id: "49CB7463964E51C8"
+			rewards: [{
+				id: "6A4387044C286864"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tags: ["intro"]
+			tasks: [{
+				id: "6617658D964AEC6E"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["16390C4C97D169EE"]
+			icon: {
+				id: "create:blaze_burner"
+			}
+			id: "66B34FFD0105029A"
+			rewards: [{
+				id: "583B0E3FA50D6EE2"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "gear"
+			size: 1.5d
+			tags: ["marco"]
+			tasks: [{
+				advancement: "create:burner"
+				criterion: ""
+				id: "0DB4A0A301C3658D"
+				type: "advancement"
+			}]
+			x: 2.25d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"66B34FFD0105029A"
+				"0327170CC6B7F551"
+			]
+			icon: {
+				id: "create:brass_ingot"
+			}
+			id: "140807C11C806BD4"
+			rewards: [{
+				id: "65ECB41A660230FF"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "gear"
+			size: 1.5d
+			tags: ["marco"]
+			tasks: [{
+				advancement: "create:brass"
+				criterion: ""
+				id: "5AB3C7D5ACEAF3A2"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 0.75d
+		}
+		{
+			dependencies: ["140807C11C806BD4"]
+			icon: {
+				id: "create:brass_casing"
+			}
+			id: "6F09B1BE8EC5FDD0"
+			rewards: [{
+				id: "7DC860E278C05A71"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "create:brass_casing"
+				criterion: ""
+				id: "4DAA15CD62A57667"
+				type: "advancement"
+			}]
+			x: 6.75d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"66B34FFD0105029A"
+				"4D0358AA88F756A6"
+			]
+			icon: {
+				id: "create:steam_engine"
+			}
+			id: "444146763F33F15B"
+			optional: true
+			rewards: [{
+				id: "36B26244286D4941"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "create:steam_engine_maxed"
+				criterion: ""
+				id: "3BB904CD4E05DC77"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6F09B1BE8EC5FDD0"]
+			icon: {
+				id: "create:polished_rose_quartz"
+			}
+			id: "287FB19A3A0CD231"
+			rewards: [{
+				id: "68EA8B21853ED7EF"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "create:rose_quartz"
+				criterion: ""
+				id: "0BEAC8C886C774FF"
+				type: "advancement"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["287FB19A3A0CD231"]
+			icon: {
+				id: "create:deployer"
+			}
+			id: "7A23FA86BD288E8E"
+			rewards: [{
+				id: "3C8C4421FE75F831"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				advancement: "create:deployer"
+				criterion: ""
+				id: "5E976A866117E799"
+				type: "advancement"
+			}]
+			x: 11.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7A23FA86BD288E8E"]
+			icon: {
+				id: "create:precision_mechanism"
+			}
+			id: "42A75630AD1A7D98"
+			rewards: [{
+				id: "3D8B1EB7F3BE6902"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				advancement: "create:precision_mechanism"
+				criterion: ""
+				id: "79618FD1CD6F9B43"
+				type: "advancement"
+			}]
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["42A75630AD1A7D98"]
+			icon: {
+				id: "create:mechanical_arm"
+			}
+			id: "1FD3A0B72718F58E"
+			rewards: [{
+				id: "03B7E6A42531AAC7"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				advancement: "create:mechanical_arm"
+				criterion: ""
+				id: "76E31CBD459E2989"
+				type: "advancement"
+			}]
+			x: 15.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1FD3A0B72718F58E"]
+			icon: {
+				id: "create:mechanical_crafter"
+			}
+			id: "3E832166DA698214"
+			rewards: [{
+				id: "246ACF847AEFA346"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				advancement: "create:mechanical_crafter"
+				criterion: ""
+				id: "7BD7DB6C78BE9E6B"
+				type: "advancement"
+			}]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3E832166DA698214"]
+			icon: {
+				id: "create:crushing_wheel"
+			}
+			id: "4E15070720D6EDE6"
+			rewards: [{
+				id: "32AA4442EE91234C"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "gear"
+			size: 1.5d
+			tags: ["marco"]
+			tasks: [{
+				advancement: "create:crushing_wheel"
+				criterion: ""
+				id: "26D4906E2973B455"
+				type: "advancement"
+			}]
+			x: 20.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4E15070720D6EDE6"]
+			icon: {
+				id: "create:sturdy_sheet"
+			}
+			id: "301F23CE1420066E"
+			rewards: [{
+				id: "01C550EFFF8ADDB3"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				advancement: "create:sturdy_sheet"
+				criterion: ""
+				id: "2C57995E71EF01AD"
+				type: "advancement"
+			}]
+			x: 22.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["301F23CE1420066E"]
+			icon: {
+				id: "create:track"
+			}
+			id: "34413784DA0DFD0C"
+			rewards: [{
+				id: "13163D6078159324"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				advancement: "create:track_0"
+				criterion: ""
+				id: "532703A8DDB74593"
+				type: "advancement"
+			}]
+			x: 24.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["34413784DA0DFD0C"]
+			icon: {
+				id: "create:controls"
+			}
+			id: "6A18AFA730300BF9"
+			rewards: [{
+				id: "7DDF94CCBAC6D0A7"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "gear"
+			size: 1.5d
+			tags: ["marco"]
+			tasks: [{
+				advancement: "create:train"
+				criterion: ""
+				id: "0E097827F4B63E2F"
+				type: "advancement"
+			}]
+			x: 27.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6A18AFA730300BF9"]
+			icon: {
+				id: "create:schedule"
+			}
+			id: "38ADA0DF854452E2"
+			rewards: [{
+				id: "50D19D79B726242F"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				advancement: "create:conductor"
+				criterion: ""
+				id: "7E2BA886D90DB957"
+				type: "advancement"
+			}]
+			x: 29.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["38ADA0DF854452E2"]
+			icon: {
+				id: "create:track_signal"
+			}
+			id: "5130417382D0D1E5"
+			rewards: [{
+				id: "5622EC53F4A239D6"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				advancement: "create:track_signal"
+				criterion: ""
+				id: "30C4D5C8A2C3D41D"
+				type: "advancement"
+			}]
+			x: 31.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6A18AFA730300BF9"]
+			icon: {
+				id: "minecraft:obsidian"
+			}
+			id: "1288D53D00BD5ABF"
+			optional: true
+			rewards: [{
+				id: "099777AAE80A0535"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "create:train_portal"
+				criterion: ""
+				id: "56D3C6BEA79E7679"
+				type: "advancement"
+			}]
+			x: 29.25d
+			y: 1.5d
+		}
+		{
+			dependencies: ["140807C11C806BD4"]
+			icon: {
+				id: "create:cardboard"
+			}
+			id: "01C1CACAC917B2E4"
+			rewards: [{
+				id: "235D83384E9621E5"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "create:cardboard"
+				criterion: ""
+				id: "6449B67D5F87CAD0"
+				type: "advancement"
+			}]
+			x: 6.75d
+			y: 1.5d
+		}
+		{
+			dependencies: ["01C1CACAC917B2E4"]
+			icon: {
+				id: "create:packager"
+			}
+			id: "2CB4C9CFBEBFB97B"
+			rewards: [{
+				id: "73064C907F35DF6D"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				advancement: "create:packager"
+				criterion: ""
+				id: "5266CC9E156D46E5"
+				type: "advancement"
+			}]
+			x: 9.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2CB4C9CFBEBFB97B"]
+			icon: {
+				id: "create:stock_ticker"
+			}
+			id: "3234570DB91ADF2A"
+			rewards: [{
+				id: "79C4A2AC154114CE"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				advancement: "create:stock_ticker"
+				criterion: ""
+				id: "1C9CF6F29D41D75C"
+				type: "advancement"
+			}]
+			x: 11.25d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3234570DB91ADF2A"]
+			icon: {
+				id: "create:package_frogport"
+			}
+			id: "284261CB3428D073"
+			rewards: [{
+				id: "2DDC4FC592725B12"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				advancement: "create:frogport"
+				criterion: ""
+				id: "1504102BBC34B6C1"
+				type: "advancement"
+			}]
+			x: 13.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["284261CB3428D073"]
+			icon: {
+				id: "create:factory_gauge"
+			}
+			id: "27BE39B19D39461A"
+			rewards: [{
+				id: "1FEAC394375E6692"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				advancement: "create:factory_gauge"
+				criterion: ""
+				id: "70A8E3C1E8B65FCA"
+				type: "advancement"
+			}]
+			x: 15.75d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3234570DB91ADF2A"]
+			icon: {
+				id: "create:white_table_cloth"
+			}
+			id: "0B05F41BCC011BF6"
+			optional: true
+			rewards: [{
+				id: "2E8D9E0F29928E5B"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "create:table_cloth_shop"
+				criterion: ""
+				id: "66F4F2514B4F3382"
+				type: "advancement"
+			}]
+			x: 13.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7A23FA86BD288E8E"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:amethyst_shard"
+			}
+			id: "7F7C1C619AC15229"
+			optional: true
+			rewards: [{
+				id: "579F27E1C35859FF"
+				type: "xp"
+				xp: 150
+			}]
+			shape: "heart"
+			size: 0.8d
+			tags: [
+				"segredo"
+				"opcional"
+			]
+			tasks: [{
+				advancement: "create:fist_bump"
+				criterion: ""
+				id: "6344070A3E75318B"
+				type: "advancement"
+			}]
+			x: 13.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5130417382D0D1E5"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:amethyst_shard"
+			}
+			id: "5A836E3D86948D11"
+			optional: true
+			rewards: [{
+				id: "23520D1C35317143"
+				type: "xp"
+				xp: 150
+			}]
+			shape: "heart"
+			size: 0.8d
+			tags: [
+				"segredo"
+				"opcional"
+			]
+			tasks: [{
+				advancement: "create:red_signal"
+				criterion: ""
+				id: "3AB7BF368D4127A1"
+				type: "advancement"
+			}]
+			x: 33.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6A18AFA730300BF9"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:amethyst_shard"
+			}
+			id: "6046C231FB801493"
+			optional: true
+			rewards: [{
+				id: "681A882438657BF3"
+				type: "xp"
+				xp: 150
+			}]
+			shape: "heart"
+			size: 0.8d
+			tags: [
+				"segredo"
+				"opcional"
+			]
+			tasks: [{
+				advancement: "create:train_roadkill"
+				criterion: ""
+				id: "5DC6C48238A25227"
+				type: "advancement"
+			}]
+			x: 29.25d
+			y: 3.0d
+		}
+	]
+}

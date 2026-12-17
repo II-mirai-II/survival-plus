@@ -1,0 +1,608 @@
+{
+	autofocus_id: "47E4F667958B632B"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cozinha"
+	group: "3BFE2293CBFD5009"
+	icon: {
+		id: "farmersdelight:cooking_pot"
+	}
+	id: "15A570954132AE9F"
+	images: [
+		{
+			alpha: 10
+			height: 3.5d
+			id: "3C7686C6FCD6055C"
+			image: "minecraft:block/oak_planks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -4.12d
+			y: 0.75d
+		}
+		{
+			alpha: 10
+			height: 3.5d
+			id: "74EC610376BA9DA3"
+			image: "minecraft:block/oak_planks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -4.12d
+			y: 3.75d
+		}
+		{
+			alpha: 9
+			height: 3.5d
+			id: "27A6D8AFB9D0080A"
+			image: "minecraft:block/oak_planks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -1.12d
+			y: -2.25d
+		}
+		{
+			alpha: 25
+			height: 3.5d
+			id: "43BDB0583BEB87D3"
+			image: "minecraft:block/oak_planks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -1.12d
+			y: 0.75d
+		}
+		{
+			alpha: 25
+			height: 3.5d
+			id: "1728367B2C1B81C5"
+			image: "minecraft:block/oak_planks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -1.12d
+			y: 3.75d
+		}
+		{
+			alpha: 9
+			height: 3.5d
+			id: "274CD2E759B85820"
+			image: "minecraft:block/oak_planks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -1.12d
+			y: 6.75d
+		}
+		{
+			alpha: 14
+			height: 3.5d
+			id: "4E18C293E3D4E5F7"
+			image: "minecraft:block/oak_planks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 1.88d
+			y: -2.25d
+		}
+		{
+			alpha: 30
+			height: 3.5d
+			id: "64CAC431E9A83C02"
+			image: "minecraft:block/oak_planks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 1.88d
+			y: 0.75d
+		}
+		{
+			alpha: 30
+			height: 3.5d
+			id: "6913E9FE854E8595"
+			image: "minecraft:block/oak_planks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 1.88d
+			y: 3.75d
+		}
+		{
+			alpha: 14
+			height: 3.5d
+			id: "24D8EBD0E5CFA432"
+			image: "minecraft:block/oak_planks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 1.88d
+			y: 6.75d
+		}
+		{
+			alpha: 9
+			height: 3.5d
+			id: "6305FC6B97350F26"
+			image: "minecraft:block/oak_planks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 4.88d
+			y: -2.25d
+		}
+		{
+			alpha: 25
+			height: 3.5d
+			id: "3E3E1FFD714D49C4"
+			image: "minecraft:block/oak_planks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 4.88d
+			y: 0.75d
+		}
+		{
+			alpha: 25
+			height: 3.5d
+			id: "62C370B53A431CC5"
+			image: "minecraft:block/oak_planks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 4.88d
+			y: 3.75d
+		}
+		{
+			alpha: 9
+			height: 3.5d
+			id: "5F798993E013D44D"
+			image: "minecraft:block/oak_planks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 4.88d
+			y: 6.75d
+		}
+		{
+			alpha: 10
+			height: 3.5d
+			id: "1FDE1589E29EEB26"
+			image: "minecraft:block/oak_planks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 7.88d
+			y: 0.75d
+		}
+		{
+			alpha: 10
+			height: 3.5d
+			id: "4D91DF719CEBDCCA"
+			image: "minecraft:block/oak_planks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 7.88d
+			y: 3.75d
+		}
+	]
+	order_index: 0
+	quest_links: [
+		{
+			id: "770A4DC2421EE1F6"
+			linked_quest: "344F6593FD95B459"
+			size: 0.8d
+			x: 0.0d
+			y: 6.75d
+		}
+		{
+			id: "3F9C38529FC52A85"
+			linked_quest: "2382FA8A6B01CB9B"
+			size: 0.8d
+			x: 0.0d
+			y: 5.25d
+		}
+	]
+	quests: [
+		{
+			icon: {
+				id: "farmersdelight:tomato"
+			}
+			id: "47E4F667958B632B"
+			rewards: [{
+				id: "3BCB1C309AABFB2D"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tags: ["intro"]
+			tasks: [{
+				id: "0F8874F87108A346"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 2.25d
+		}
+		{
+			icon: {
+				id: "farmersdelight:iron_knife"
+			}
+			id: "37AB2500AD3674D5"
+			rewards: [{
+				id: "37ED387FBFD38E24"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				advancement: "farmersdelight:main/craft_knife"
+				criterion: ""
+				id: "02D72E80F85C9944"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: -0.75d
+		}
+		{
+			dependencies: ["37AB2500AD3674D5"]
+			icon: {
+				id: "farmersdelight:cutting_board"
+			}
+			id: "417D79DC96153241"
+			rewards: [{
+				id: "215CA089A1802820"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "farmersdelight:main/use_cutting_board"
+				criterion: ""
+				id: "08D935C3E643B4D0"
+				type: "advancement"
+			}]
+			x: 2.25d
+			y: -2.25d
+		}
+		{
+			dependencies: ["417D79DC96153241"]
+			icon: {
+				id: "farmersdelight:netherite_knife"
+			}
+			id: "4C0A55AFFB4AE910"
+			optional: true
+			rewards: [{
+				id: "01AE3AEAAE0BB0E9"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "farmersdelight:main/obtain_netherite_knife"
+				criterion: ""
+				id: "5E2762C802D7B327"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -2.25d
+		}
+		{
+			dependencies: ["37AB2500AD3674D5"]
+			icon: {
+				id: "farmersdelight:straw"
+			}
+			id: "5FD4D34F2210AF7D"
+			rewards: [{
+				id: "30D9A93607622696"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				advancement: "farmersdelight:main/harvest_straw"
+				criterion: ""
+				id: "2B3D60550E941450"
+				type: "advancement"
+			}]
+			x: 2.25d
+			y: -0.75d
+		}
+		{
+			dependencies: ["5FD4D34F2210AF7D"]
+			icon: {
+				id: "farmersdelight:organic_compost"
+			}
+			id: "1F990BC80E111722"
+			rewards: [{
+				id: "352347D001CF2E12"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				advancement: "farmersdelight:main/place_organic_compost"
+				criterion: ""
+				id: "06DF3F039017768C"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -0.75d
+		}
+		{
+			dependencies: ["1F990BC80E111722"]
+			icon: {
+				id: "farmersdelight:rich_soil"
+			}
+			id: "06FA115E7D67D518"
+			rewards: [{
+				id: "723387D6DDB4966C"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				advancement: "farmersdelight:main/get_rich_soil"
+				criterion: ""
+				id: "70417BD760139466"
+				type: "advancement"
+			}]
+			x: 6.75d
+			y: -0.75d
+		}
+		{
+			icon: {
+				id: "farmersdelight:wild_cabbages"
+			}
+			id: "6D60EBF532425562"
+			rewards: [{
+				id: "1F2BA6136CB2A5A0"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "farmersdelight:main/get_fd_seed"
+				criterion: ""
+				id: "4F5DE885A6170AB0"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["6D60EBF532425562"]
+			icon: {
+				id: "farmersdelight:rice"
+			}
+			id: "733E986120EE3F60"
+			rewards: [{
+				id: "4F04ED92EAF9B524"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				advancement: "farmersdelight:main/plant_rice"
+				criterion: ""
+				id: "5B5E9711F8DAC807"
+				type: "advancement"
+			}]
+			x: 2.25d
+			y: 0.75d
+		}
+		{
+			dependencies: ["6D60EBF532425562"]
+			icon: {
+				id: "farmersdelight:rope"
+			}
+			id: "006D0984C51F9256"
+			rewards: [{
+				id: "5EACE09B43DF881E"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				advancement: "farmersdelight:main/harvest_ropelogged_tomato"
+				criterion: ""
+				id: "373CE4B732E259B4"
+				type: "advancement"
+			}]
+			x: 2.25d
+			y: 2.25d
+		}
+		{
+			icon: {
+				id: "farmersdelight:skillet"
+			}
+			id: "73FF3E09E400AE0C"
+			rewards: [{
+				id: "1845B8293D4ECAE9"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				advancement: "farmersdelight:main/use_skillet"
+				criterion: ""
+				id: "384588EFB278B3C6"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["344F6593FD95B459"]
+			icon: {
+				id: "farmersdelight:beef_stew"
+			}
+			id: "10CFD405A6A58E6E"
+			rewards: [
+				{
+					id: "191A85376A2F7D09"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "4724C0A286A93A4D"
+					item: {
+						count: 1
+						id: "farmersdelight:rice"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				advancement: "farmersdelight:main/eat_nourishing_food"
+				criterion: ""
+				id: "6926E9C47E48B225"
+				type: "advancement"
+			}]
+			x: 2.25d
+			y: 3.75d
+		}
+		{
+			dependencies: ["10CFD405A6A58E6E"]
+			icon: {
+				id: "farmersdelight:roast_chicken_block"
+			}
+			id: "3F2A44B43872100C"
+			rewards: [{
+				id: "0A9FEA9966E4765E"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				advancement: "farmersdelight:main/place_feast"
+				criterion: ""
+				id: "68F3D1261AC7C7C1"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 3.75d
+		}
+		{
+			dependencies: ["3F2A44B43872100C"]
+			icon: {
+				id: "farmersdelight:honey_glazed_ham_block"
+			}
+			id: "0196BB6C438532DC"
+			optional: true
+			rewards: [{
+				id: "61E2589078F5B68C"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "gear"
+			size: 1.5d
+			tags: [
+				"marco"
+				"opcional"
+			]
+			tasks: [{
+				advancement: "farmersdelight:main/master_chef"
+				criterion: ""
+				id: "1FE0EA25A9D802CD"
+				type: "advancement"
+			}]
+			x: 6.75d
+			y: 3.75d
+		}
+		{
+			dependencies: ["417D79DC96153241"]
+			icon: {
+				id: "oceansdelight:squid_rings"
+			}
+			id: "4115966854A8305D"
+			optional: true
+			rewards: [{
+				id: "6254D938B0F7382E"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "423F6C7DDC74FF09"
+				item: { count: 1, id: "oceansdelight:squid_rings" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.75d
+		}
+		{
+			dependencies: [
+				"312E277DF0FA0108"
+				"417D79DC96153241"
+			]
+			icon: {
+				id: "oceansdelight:elder_guardian_roll"
+			}
+			id: "24290F5F30D5E1B1"
+			optional: true
+			rewards: [{
+				id: "449D6A69BEC00B8E"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "4CFD226D04C0E2AD"
+				item: { count: 1, id: "oceansdelight:elder_guardian_slice" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 2.25d
+		}
+		{
+			dependencies: [
+				"16390C4C97D169EE"
+				"37AB2500AD3674D5"
+			]
+			icon: {
+				id: "mynethersdelight:hoglin_loin"
+			}
+			id: "34C63E6BCDA01DDD"
+			optional: true
+			rewards: [{
+				id: "21CA0CF01A1D324D"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "498486732F11E43C"
+				item: { count: 1, id: "mynethersdelight:hoglin_loin" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"631ECBAD2D3A9A3B"
+				"344F6593FD95B459"
+			]
+			icon: {
+				id: "endersdelight:chorus_stew"
+			}
+			id: "7F35ECE78FFEB4EF"
+			optional: true
+			rewards: [{
+				id: "01C96FBDD792C5AA"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "594FEE192B73C1E0"
+				item: { count: 1, id: "endersdelight:chorus_stew" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 6.75d
+		}
+	]
+}

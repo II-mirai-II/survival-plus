@@ -1,0 +1,545 @@
+{
+	autofocus_id: "16390C4C97D169EE"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "nether"
+	group: "417F075B3AB3869E"
+	icon: {
+		id: "minecraft:netherrack"
+	}
+	id: "72D73408021DCBEC"
+	images: [
+		{
+			alpha: 11
+			height: 3.5d
+			id: "656CE6D2CDBDBB8D"
+			image: "minecraft:block/nether_bricks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			alpha: 18
+			height: 3.5d
+			id: "17B8DB60CE2B1E11"
+			image: "minecraft:block/nether_bricks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			alpha: 11
+			height: 3.5d
+			id: "5E9493A71515094B"
+			image: "minecraft:block/nether_bricks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			alpha: 12
+			height: 3.5d
+			id: "5BDAC9D8A1CD0FEB"
+			image: "minecraft:block/nether_bricks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 3.0d
+			y: -4.5d
+		}
+		{
+			alpha: 31
+			height: 3.5d
+			id: "01AFC3DCA8C88ABE"
+			image: "minecraft:block/nether_bricks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			alpha: 38
+			height: 3.5d
+			id: "03FE088AF4BCC7D8"
+			image: "minecraft:block/nether_bricks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			alpha: 31
+			height: 3.5d
+			id: "68564A1B914F7D63"
+			image: "minecraft:block/nether_bricks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			alpha: 12
+			height: 3.5d
+			id: "3D9C08650E1ADA09"
+			image: "minecraft:block/nether_bricks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 3.0d
+			y: 7.5d
+		}
+		{
+			alpha: 12
+			height: 3.5d
+			id: "5003ABBBE00AA6AF"
+			image: "minecraft:block/nether_bricks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 6.0d
+			y: -4.5d
+		}
+		{
+			alpha: 31
+			height: 3.5d
+			id: "67C5915B0A2FF19F"
+			image: "minecraft:block/nether_bricks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			alpha: 38
+			height: 3.5d
+			id: "41B652F87E2678F2"
+			image: "minecraft:block/nether_bricks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			alpha: 31
+			height: 3.5d
+			id: "7F5A10809D66106F"
+			image: "minecraft:block/nether_bricks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			alpha: 12
+			height: 3.5d
+			id: "783301D8BE1C6744"
+			image: "minecraft:block/nether_bricks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 6.0d
+			y: 7.5d
+		}
+		{
+			alpha: 11
+			height: 3.5d
+			id: "3992B2F7F65ED6A7"
+			image: "minecraft:block/nether_bricks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 9.0d
+			y: -1.5d
+		}
+		{
+			alpha: 18
+			height: 3.5d
+			id: "19C9A5A4DC7FE3CD"
+			image: "minecraft:block/nether_bricks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 9.0d
+			y: 1.5d
+		}
+		{
+			alpha: 11
+			height: 3.5d
+			id: "4B4F6C2198938637"
+			image: "minecraft:block/nether_bricks"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 9.0d
+			y: 4.5d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:netherrack"
+			}
+			id: "16390C4C97D169EE"
+			rewards: [{
+				id: "1A164E622B9FD341"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tags: ["intro"]
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "5FEBAAAB781F7F17"
+				type: "dimension"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["16390C4C97D169EE"]
+			icon: {
+				id: "minecraft:nether_bricks"
+			}
+			id: "1D1B94DA42B2F567"
+			rewards: [{
+				id: "19E783EF9B572F97"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "031E13B75772EF49"
+				structure: "betterfortresses:fortress"
+				type: "structure"
+			}]
+			x: 2.25d
+			y: -2.25d
+		}
+		{
+			dependencies: ["1D1B94DA42B2F567"]
+			icon: {
+				id: "minecraft:blaze_rod"
+			}
+			id: "627878B485E29787"
+			rewards: [{
+				id: "22CDB12FDF05F9CD"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "27F115D65FF09F36"
+				item: { count: 1, id: "minecraft:blaze_rod" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["627878B485E29787"]
+			icon: {
+				id: "minecraft:brewing_stand"
+			}
+			id: "7CDC2E254B076A95"
+			rewards: [
+				{
+					id: "1C0AD70582DEE6F6"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 8
+					id: "63383E9A852740DB"
+					item: {
+						count: 1
+						id: "minecraft:nether_wart"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				advancement: "minecraft:nether/brew_potion"
+				criterion: ""
+				id: "44757182D3481125"
+				type: "advancement"
+			}]
+			x: 6.75d
+			y: -3.75d
+		}
+		{
+			dependencies: ["1D1B94DA42B2F567"]
+			icon: {
+				id: "minecraft:wither_skeleton_skull"
+			}
+			id: "54C04F11E06A77EE"
+			rewards: [{
+				id: "412560E68830F148"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "6C11FE595DE1FF0B"
+				item: { count: 1, id: "minecraft:wither_skeleton_skull" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["54C04F11E06A77EE"]
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "5DC4B4765D1571BC"
+			rewards: [{
+				id: "37D3850F7E98EBE0"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tags: ["chefe"]
+			tasks: [{
+				advancement: "minecraft:nether/summon_wither"
+				criterion: ""
+				id: "4ADCAA5ACE0A051F"
+				type: "advancement"
+			}]
+			x: 6.75d
+			y: -0.75d
+		}
+		{
+			dependencies: ["5DC4B4765D1571BC"]
+			icon: {
+				id: "minecraft:beacon"
+			}
+			id: "63CD1B195EA96F1D"
+			optional: true
+			rewards: [{
+				id: "71091DCBDFD4666F"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "minecraft:nether/create_beacon"
+				criterion: ""
+				id: "5A4E60D9C175C8AD"
+				type: "advancement"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["16390C4C97D169EE"]
+			icon: {
+				id: "minecraft:gold_ingot"
+			}
+			id: "3E40D541DBB48E79"
+			rewards: [{
+				id: "730062F504AEDFB4"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				advancement: "minecraft:nether/distract_piglin"
+				criterion: ""
+				id: "6CFBCB30243621F6"
+				type: "advancement"
+			}]
+			x: 2.25d
+			y: -0.75d
+		}
+		{
+			dependencies: ["16390C4C97D169EE"]
+			icon: {
+				id: "minecraft:gilded_blackstone"
+			}
+			id: "18845D210892627E"
+			rewards: [{
+				id: "2403633777462E65"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				advancement: "minecraft:nether/find_bastion"
+				criterion: ""
+				id: "49C7BCB2F2A39D9A"
+				type: "advancement"
+			}]
+			x: 2.25d
+			y: 0.75d
+		}
+		{
+			dependencies: ["16390C4C97D169EE"]
+			icon: {
+				id: "minecraft:ancient_debris"
+			}
+			id: "0041A1636296637C"
+			rewards: [{
+				id: "2B373A42223E163B"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				advancement: "minecraft:nether/obtain_ancient_debris"
+				criterion: ""
+				id: "0CE40D7E53D73A78"
+				type: "advancement"
+			}]
+			x: 2.25d
+			y: 2.25d
+		}
+		{
+			dependencies: ["0041A1636296637C"]
+			icon: {
+				id: "minecraft:netherite_ingot"
+			}
+			id: "347E345DDD286F2C"
+			rewards: [{
+				id: "2BCD45F8E36D0C76"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "gear"
+			size: 1.5d
+			tags: ["marco"]
+			tasks: [{
+				id: "00A26B5F456C548D"
+				item: { count: 1, id: "minecraft:netherite_ingot" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["16390C4C97D169EE"]
+			icon: {
+				id: "minecraft:crimson_nylium"
+			}
+			id: "49133C16CE89D81D"
+			optional: true
+			rewards: [{
+				id: "6259086A012F4E62"
+				type: "xp"
+				xp: 150
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "mns:root"
+				criterion: ""
+				id: "42574BB4DC62FE38"
+				type: "advancement"
+			}]
+			x: 2.25d
+			y: 3.75d
+		}
+		{
+			dependencies: ["16390C4C97D169EE"]
+			icon: {
+				id: "minecraft:blackstone"
+			}
+			id: "652F65AB982FB863"
+			optional: true
+			rewards: [{
+				id: "35D786F85337E018"
+				type: "xp"
+				xp: 150
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "betterdungeons:small_nether_dungeon"
+				criterion: ""
+				id: "6EC0E82900E42C65"
+				type: "advancement"
+			}]
+			x: 2.25d
+			y: 5.25d
+		}
+		{
+			dependencies: ["16390C4C97D169EE"]
+			icon: {
+				id: "minecraft:warped_fungus_on_a_stick"
+			}
+			id: "60D2AA8195435270"
+			optional: true
+			rewards: [{
+				id: "199304F4ACAAA656"
+				type: "xp"
+				xp: 150
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "minecraft:nether/ride_strider"
+				criterion: ""
+				id: "7AC70F0B4317CD52"
+				type: "advancement"
+			}]
+			x: 2.25d
+			y: 6.75d
+		}
+		{
+			dependencies: ["627878B485E29787"]
+			icon: {
+				id: "minecraft:ender_eye"
+			}
+			id: "0BD7D947F581336D"
+			rewards: [{
+				id: "39C42244F463382D"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				count: 12L
+				id: "0D7C544DE4FF875A"
+				item: { count: 1, id: "minecraft:ender_eye" }
+				type: "item"
+			}]
+			x: 6.75d
+			y: -2.25d
+		}
+		{
+			dependencies: ["0BD7D947F581336D"]
+			icon: {
+				id: "minecraft:end_portal_frame"
+			}
+			id: "3B3D7BD3A68D7054"
+			rewards: [{
+				id: "5B6275EEF5B1A71D"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "gear"
+			size: 1.5d
+			tags: ["marco"]
+			tasks: [{
+				id: "0E0F4E36C33D9DBF"
+				structure: "betterstrongholds:stronghold"
+				type: "structure"
+			}]
+			x: 9.0d
+			y: -2.25d
+		}
+	]
+}

@@ -1,0 +1,624 @@
+{
+	autofocus_id: "631ECBAD2D3A9A3B"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "end"
+	group: "417F075B3AB3869E"
+	icon: {
+		id: "minecraft:end_stone"
+	}
+	id: "0B7B2D234C9C9148"
+	images: [
+		{
+			alpha: 6
+			height: 3.5d
+			id: "414D9EF86D536055"
+			image: "minecraft:block/end_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -1.12d
+			y: 1.13d
+		}
+		{
+			alpha: 11
+			height: 3.5d
+			id: "78C633F612A1E947"
+			image: "minecraft:block/end_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -1.12d
+			y: 4.13d
+		}
+		{
+			alpha: 6
+			height: 3.5d
+			id: "060A87A69F6330A2"
+			image: "minecraft:block/end_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -1.12d
+			y: 7.13d
+		}
+		{
+			alpha: 6
+			height: 3.5d
+			id: "35F75C926E6379D8"
+			image: "minecraft:block/end_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 1.88d
+			y: -1.87d
+		}
+		{
+			alpha: 20
+			height: 3.5d
+			id: "7CE23A404CFC5D71"
+			image: "minecraft:block/end_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 1.88d
+			y: 1.13d
+		}
+		{
+			alpha: 25
+			height: 3.5d
+			id: "452271FC40392049"
+			image: "minecraft:block/end_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 1.88d
+			y: 4.13d
+		}
+		{
+			alpha: 20
+			height: 3.5d
+			id: "0E8A46ABF63E11A8"
+			image: "minecraft:block/end_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 1.88d
+			y: 7.13d
+		}
+		{
+			alpha: 6
+			height: 3.5d
+			id: "685C55CC74158B08"
+			image: "minecraft:block/end_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 1.88d
+			y: 10.13d
+		}
+		{
+			alpha: 11
+			height: 3.5d
+			id: "0E266FC1D9D7C740"
+			image: "minecraft:block/end_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 4.88d
+			y: -1.87d
+		}
+		{
+			alpha: 25
+			height: 3.5d
+			id: "1C3D080789B00E8E"
+			image: "minecraft:block/end_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 4.88d
+			y: 1.13d
+		}
+		{
+			alpha: 30
+			height: 3.5d
+			id: "3B49A4C39A14AD67"
+			image: "minecraft:block/end_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 4.88d
+			y: 4.13d
+		}
+		{
+			alpha: 25
+			height: 3.5d
+			id: "280201CB6F5499C2"
+			image: "minecraft:block/end_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 4.88d
+			y: 7.13d
+		}
+		{
+			alpha: 11
+			height: 3.5d
+			id: "2AB9F00B5B24643B"
+			image: "minecraft:block/end_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 4.88d
+			y: 10.13d
+		}
+		{
+			alpha: 6
+			height: 3.5d
+			id: "48D57CBC7C945392"
+			image: "minecraft:block/end_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 7.88d
+			y: -1.87d
+		}
+		{
+			alpha: 20
+			height: 3.5d
+			id: "4A466FBFDF03491F"
+			image: "minecraft:block/end_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 7.88d
+			y: 1.13d
+		}
+		{
+			alpha: 25
+			height: 3.5d
+			id: "57DF2992BAEA741D"
+			image: "minecraft:block/end_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 7.88d
+			y: 4.13d
+		}
+		{
+			alpha: 20
+			height: 3.5d
+			id: "55DF61F5121A9763"
+			image: "minecraft:block/end_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 7.88d
+			y: 7.13d
+		}
+		{
+			alpha: 6
+			height: 3.5d
+			id: "4F06ABCA4EAB74E0"
+			image: "minecraft:block/end_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 7.88d
+			y: 10.13d
+		}
+		{
+			alpha: 6
+			height: 3.5d
+			id: "5B9A1D4A95C603A9"
+			image: "minecraft:block/end_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 10.88d
+			y: 1.13d
+		}
+		{
+			alpha: 11
+			height: 3.5d
+			id: "5EFC3B3506E04D2D"
+			image: "minecraft:block/end_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 10.88d
+			y: 4.13d
+		}
+		{
+			alpha: 6
+			height: 3.5d
+			id: "31FF246FADEEAADF"
+			image: "minecraft:block/end_stone"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 10.88d
+			y: 7.13d
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:end_stone"
+			}
+			id: "631ECBAD2D3A9A3B"
+			rewards: [{
+				id: "1823C2056EDB76DE"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tags: ["intro"]
+			tasks: [{
+				dimension: "minecraft:the_end"
+				id: "5BCD74A00F44F47E"
+				type: "dimension"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["631ECBAD2D3A9A3B"]
+			icon: {
+				id: "minecraft:dragon_head"
+			}
+			id: "06044F32E5F8A6CD"
+			rewards: [{
+				id: "59AE6672E5424606"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "diamond"
+			size: 2.0d
+			tags: ["chefe"]
+			tasks: [{
+				advancement: "minecraft:end/kill_dragon"
+				criterion: ""
+				id: "5B4989FED1EDDFA3"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -0.75d
+		}
+		{
+			dependencies: ["06044F32E5F8A6CD"]
+			icon: {
+				id: "minecraft:dragon_egg"
+			}
+			id: "334AE0C229C6E551"
+			optional: true
+			rewards: [{
+				id: "7856C34C41E8576D"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "minecraft:end/dragon_egg"
+				criterion: ""
+				id: "3F90997DA8213338"
+				type: "advancement"
+			}]
+			x: 5.25d
+			y: -0.75d
+		}
+		{
+			dependencies: ["631ECBAD2D3A9A3B"]
+			icon: {
+				id: "minecraft:ender_pearl"
+			}
+			id: "7F4E47B70CE63284"
+			rewards: [{
+				id: "44FCF49A0803F1BF"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				advancement: "minecraft:end/enter_end_gateway"
+				criterion: ""
+				id: "4B168A7779B92CB0"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7F4E47B70CE63284"]
+			icon: {
+				id: "minecraft:purpur_block"
+			}
+			id: "03F9ACE3A4720F14"
+			rewards: [{
+				id: "5E60943A3BA7938B"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				advancement: "minecraft:end/find_end_city"
+				criterion: ""
+				id: "517F07C3356DC826"
+				type: "advancement"
+			}]
+			x: 5.25d
+			y: 0.75d
+		}
+		{
+			dependencies: ["03F9ACE3A4720F14"]
+			icon: {
+				id: "minecraft:elytra"
+			}
+			id: "5AA96C229DA3AEAB"
+			rewards: [
+				{
+					id: "563EF71B90C73F3B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 32
+					id: "1645B373773DFEED"
+					item: {
+						count: 1
+						id: "minecraft:firework_rocket"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tags: ["marco"]
+			tasks: [{
+				advancement: "minecraft:end/elytra"
+				criterion: ""
+				id: "791CB6F5627FC4C3"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["03F9ACE3A4720F14"]
+			icon: {
+				id: "minecraft:shulker_box"
+			}
+			id: "09907045007E4ACF"
+			rewards: [{
+				id: "7E1399CD33FFBFF5"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "6056976A9DBC2007"
+				item: { count: 1, id: "minecraft:shulker_box" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7F4E47B70CE63284"]
+			icon: {
+				id: "minecraft:end_stone_bricks"
+			}
+			id: "73BEA8418674D3E4"
+			optional: true
+			rewards: [{
+				id: "31A953E04A25DF1D"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "mes:root"
+				criterion: ""
+				id: "0271EC456EEA395A"
+				type: "advancement"
+			}]
+			x: 5.25d
+			y: 3.75d
+		}
+		{
+			dependencies: ["73BEA8418674D3E4"]
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "01818EEB3986A051"
+			optional: true
+			rewards: [{
+				id: "42521F09C9A3E61C"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "mes:mega_ship"
+				criterion: ""
+				id: "4E5C7E8C830218B3"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7F4E47B70CE63284"]
+			icon: {
+				id: "cataclysm:void_core"
+			}
+			id: "221BC813E46EBF78"
+			rewards: [{
+				id: "10C1BF404BD621B7"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				advancement: "cataclysm:find_ruined_citadel"
+				criterion: ""
+				id: "2631203573D421AA"
+				type: "advancement"
+			}]
+			x: 5.25d
+			y: 2.25d
+		}
+		{
+			dependencies: ["221BC813E46EBF78"]
+			icon: {
+				id: "cataclysm:ender_guardian_spawn_egg"
+			}
+			id: "6338890ED616A691"
+			optional: true
+			rewards: [{
+				id: "27D61B195DEB16FF"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tags: [
+				"chefe"
+				"opcional"
+			]
+			tasks: [{
+				advancement: "cataclysm:kill_ender_guardian"
+				criterion: ""
+				id: "3427C31E2343A1E1"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 3.75d
+		}
+		{
+			dependencies: ["7F4E47B70CE63284"]
+			icon: {
+				id: "minecraft:shulker_shell"
+			}
+			id: "213EA52F70790390"
+			optional: true
+			rewards: [{
+				id: "7B159613584C91A3"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "legendary_monsters:locate_shulker_tower"
+				criterion: ""
+				id: "70274183F513B352"
+				type: "advancement"
+			}]
+			x: 5.25d
+			y: 5.25d
+		}
+		{
+			dependencies: ["213EA52F70790390"]
+			icon: {
+				id: "minecraft:shulker_box"
+			}
+			id: "548962E145C62422"
+			optional: true
+			rewards: [{
+				id: "2096A0E9AE555581"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "legendary_monsters:defeat_shulker_mimic"
+				criterion: ""
+				id: "779BC67EF6357387"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["7F4E47B70CE63284"]
+			icon: {
+				id: "minecraft:chorus_flower"
+			}
+			id: "4E7D8E9063AB8C7D"
+			optional: true
+			rewards: [{
+				id: "4CA9973E16980B5B"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "legendary_monsters:locate_ancient_tower_remains"
+				criterion: ""
+				id: "06A47BB3102DACEF"
+				type: "advancement"
+			}]
+			x: 5.25d
+			y: 6.75d
+		}
+		{
+			dependencies: ["4E7D8E9063AB8C7D"]
+			icon: {
+				id: "legendary_monsters:endersent_spawn_egg"
+			}
+			id: "02F531A60FF05F1A"
+			optional: true
+			rewards: [{
+				id: "7B58F5D2D11899AB"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "legendary_monsters:defeat_endersent"
+				criterion: ""
+				id: "64CBEF391D4C4E8D"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"5AA96C229DA3AEAB"
+				"09907045007E4ACF"
+			]
+			icon: {
+				id: "minecraft:end_crystal"
+			}
+			id: "057A3A2F9C343973"
+			rewards: [{
+				id: "6C0871C207EE3BDA"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "gear"
+			size: 1.5d
+			tags: ["marco"]
+			tasks: [{
+				id: "41B5DD959DE3F52B"
+				type: "checkmark"
+			}]
+			x: 9.75d
+			y: 0.75d
+		}
+	]
+}

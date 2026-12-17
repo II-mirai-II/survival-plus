@@ -1,6 +1,6 @@
 version:3955
-incompatibleResourcePacks:["file/SodiumTranslations.zip","file/LowOnFire v26.2§8.zip","file/Low Shield.zip","file/Fancy Crops v1.3.zip","file/Simple Grass Flowers v2.0.0.zip","file/waystones_update_7.zip","file/Icon Xaero's 1.23.zip","file/Cataclysm Reimagined v1.3.5 for NeoForge.zip","file/Mirai Controles.zip"]
-resourcePacks:["vanilla","mod_resources","file/SodiumTranslations.zip","file/LowOnFire v26.2§8.zip","file/Low Shield.zip","file/Fancy Crops v1.3.zip","file/Simple Grass Flowers v2.0.0.zip","file/waystones_update_7.zip","file/Icon Xaero's 1.23.zip","file/Cataclysm Reimagined v1.3.5 for NeoForge.zip","file/Mirai Controles.zip"]
+incompatibleResourcePacks:["file/SodiumTranslations.zip","file/LowOnFire v26.2§8.zip","file/Low Shield.zip","file/Fancy Crops v1.3.zip","file/Simple Grass Flowers v2.0.0.zip","file/waystones_update_7.zip","file/Icon Xaero's 1.23.zip","file/Cataclysm Reimagined v1.3.5 for NeoForge.zip","file/Mirai Controles.zip","file/Mirai Livro.zip"]
+resourcePacks:["vanilla","mod_resources","file/SodiumTranslations.zip","file/LowOnFire v26.2§8.zip","file/Low Shield.zip","file/Fancy Crops v1.3.zip","file/Simple Grass Flowers v2.0.0.zip","file/waystones_update_7.zip","file/Icon Xaero's 1.23.zip","file/Cataclysm Reimagined v1.3.5 for NeoForge.zip","file/Mirai Controles.zip","file/Mirai Livro.zip"]
 lang:pt_br
 guiScale:2
 renderDistance:12
@@ -44,7 +44,8 @@ key_key.spectatorOutlines:key.keyboard.unknown
 key_key.swapOffhand:key.keyboard.f
 key_key.saveToolbarActivator:key.keyboard.unknown
 key_key.loadToolbarActivator:key.keyboard.unknown
-key_key.advancements:key.keyboard.l
+key_key.advancements:key.keyboard.unknown
+key_key.ftbquests.quests:key.keyboard.l
 key_key.hotbar.1:key.keyboard.1
 key_key.hotbar.2:key.keyboard.2
 key_key.hotbar.3:key.keyboard.3

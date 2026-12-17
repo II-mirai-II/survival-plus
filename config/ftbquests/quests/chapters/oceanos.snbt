@@ -1,0 +1,831 @@
+{
+	autofocus_id: "5C264AE727C27F12"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "oceanos"
+	group: "705FF375AE13945C"
+	icon: {
+		id: "hybrid_aquatic:diving_helmet"
+	}
+	id: "2402945C65E6B2DB"
+	images: [
+		{
+			alpha: 9
+			height: 3.5d
+			id: "159A2C5FBD921659"
+			image: "minecraft:block/prismarine"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -3.0d
+			y: 1.13d
+		}
+		{
+			alpha: 12
+			height: 3.5d
+			id: "73B61AE42514001C"
+			image: "minecraft:block/prismarine"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -3.0d
+			y: 4.13d
+		}
+		{
+			alpha: 9
+			height: 3.5d
+			id: "290709CB8E8247E5"
+			image: "minecraft:block/prismarine"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -3.0d
+			y: 7.13d
+		}
+		{
+			alpha: 4
+			height: 3.5d
+			id: "7FAB1FB058A43C93"
+			image: "minecraft:block/prismarine"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 0.0d
+			y: -4.87d
+		}
+		{
+			alpha: 17
+			height: 3.5d
+			id: "50663F92653891BA"
+			image: "minecraft:block/prismarine"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 0.0d
+			y: -1.87d
+		}
+		{
+			alpha: 26
+			height: 3.5d
+			id: "41D6FC2E0D2C2EC9"
+			image: "minecraft:block/prismarine"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 0.0d
+			y: 1.13d
+		}
+		{
+			alpha: 29
+			height: 3.5d
+			id: "7E5B34F466AA73F0"
+			image: "minecraft:block/prismarine"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 0.0d
+			y: 4.13d
+		}
+		{
+			alpha: 26
+			height: 3.5d
+			id: "2F7BA8B8AFFC5508"
+			image: "minecraft:block/prismarine"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 0.0d
+			y: 7.13d
+		}
+		{
+			alpha: 17
+			height: 3.5d
+			id: "7C09F3DD1A38A260"
+			image: "minecraft:block/prismarine"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 0.0d
+			y: 10.13d
+		}
+		{
+			alpha: 4
+			height: 3.5d
+			id: "155D08BB62B80ED4"
+			image: "minecraft:block/prismarine"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 0.0d
+			y: 13.13d
+		}
+		{
+			alpha: 9
+			height: 3.5d
+			id: "63DF64753CD54898"
+			image: "minecraft:block/prismarine"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 3.0d
+			y: -4.87d
+		}
+		{
+			alpha: 23
+			height: 3.5d
+			id: "6F6D0F87923403F9"
+			image: "minecraft:block/prismarine"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 3.0d
+			y: -1.87d
+		}
+		{
+			alpha: 31
+			height: 3.5d
+			id: "1500429E160229C9"
+			image: "minecraft:block/prismarine"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 3.0d
+			y: 1.13d
+		}
+		{
+			alpha: 34
+			height: 3.5d
+			id: "034E1006FF5FC919"
+			image: "minecraft:block/prismarine"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 3.0d
+			y: 4.13d
+		}
+		{
+			alpha: 31
+			height: 3.5d
+			id: "5004B206EA19434A"
+			image: "minecraft:block/prismarine"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 3.0d
+			y: 7.13d
+		}
+		{
+			alpha: 23
+			height: 3.5d
+			id: "748D47295FC8EF91"
+			image: "minecraft:block/prismarine"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 3.0d
+			y: 10.13d
+		}
+		{
+			alpha: 9
+			height: 3.5d
+			id: "7528469FEE9F83C5"
+			image: "minecraft:block/prismarine"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 3.0d
+			y: 13.13d
+		}
+		{
+			alpha: 4
+			height: 3.5d
+			id: "2510210C4E8B6B36"
+			image: "minecraft:block/prismarine"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 6.0d
+			y: -4.87d
+		}
+		{
+			alpha: 17
+			height: 3.5d
+			id: "183D12F41EF7EAA8"
+			image: "minecraft:block/prismarine"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 6.0d
+			y: -1.87d
+		}
+		{
+			alpha: 26
+			height: 3.5d
+			id: "15447E6F187486FE"
+			image: "minecraft:block/prismarine"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 6.0d
+			y: 1.13d
+		}
+		{
+			alpha: 29
+			height: 3.5d
+			id: "4F2DFA87B764AFBF"
+			image: "minecraft:block/prismarine"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 6.0d
+			y: 4.13d
+		}
+		{
+			alpha: 26
+			height: 3.5d
+			id: "0F7D9940466D2762"
+			image: "minecraft:block/prismarine"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 6.0d
+			y: 7.13d
+		}
+		{
+			alpha: 17
+			height: 3.5d
+			id: "4A248FDBBE17F079"
+			image: "minecraft:block/prismarine"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 6.0d
+			y: 10.13d
+		}
+		{
+			alpha: 4
+			height: 3.5d
+			id: "3CB7A20DB6F0B6F1"
+			image: "minecraft:block/prismarine"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 6.0d
+			y: 13.13d
+		}
+		{
+			alpha: 9
+			height: 3.5d
+			id: "6785A81742F2B55D"
+			image: "minecraft:block/prismarine"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 9.0d
+			y: 1.13d
+		}
+		{
+			alpha: 12
+			height: 3.5d
+			id: "4CC126216988EBD4"
+			image: "minecraft:block/prismarine"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 9.0d
+			y: 4.13d
+		}
+		{
+			alpha: 9
+			height: 3.5d
+			id: "20C66204BDDFE04A"
+			image: "minecraft:block/prismarine"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 9.0d
+			y: 7.13d
+		}
+	]
+	order_index: 0
+	quest_links: [
+		{
+			id: "17B017C0517BFBBB"
+			linked_quest: "7A1E463BFCCE9AD5"
+			size: 0.8d
+			x: 0.0d
+			y: 0.75d
+		}
+		{
+			id: "7C22D1CE9D2439E3"
+			linked_quest: "312E277DF0FA0108"
+			size: 1.25d
+			x: 6.75d
+			y: 1.5d
+		}
+		{
+			id: "4306919BA3F59CAF"
+			linked_quest: "3A6330BFA877741C"
+			size: 1.5d
+			x: 6.75d
+			y: 3.75d
+		}
+		{
+			id: "49FF3AD2C44C1219"
+			linked_quest: "198D86DFD85FE611"
+			size: 1.5d
+			x: 6.75d
+			y: 6.0d
+		}
+		{
+			id: "38E8661EF0705454"
+			linked_quest: "1AC93AD23671641F"
+			size: 1.25d
+			x: 6.75d
+			y: 8.25d
+		}
+		{
+			id: "0948B1898FED1738"
+			linked_quest: "4115966854A8305D"
+			size: 0.8d
+			x: 0.0d
+			y: 2.25d
+		}
+	]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:heart_of_the_sea"
+			}
+			id: "5C264AE727C27F12"
+			rewards: [{
+				id: "41C11C3477718F9D"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tags: ["intro"]
+			tasks: [{
+				id: "48B2FD77C89BE0EE"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 4.5d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:moon_jellyfish_hat"
+			}
+			id: "744F39703F21EA0D"
+			rewards: [{
+				id: "638DBE591A69262A"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				advancement: "hybrid_aquatic:root"
+				criterion: ""
+				id: "59E41BFCD37273F5"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: -0.75d
+		}
+		{
+			dependencies: ["744F39703F21EA0D"]
+			icon: {
+				id: "hybrid_aquatic:diving_weight"
+			}
+			id: "36ED8F46CD4456D0"
+			rewards: [{
+				id: "7519F0CBC33490CA"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "hybrid_aquatic:diving_weight"
+				criterion: ""
+				id: "54D17AE67D47E5CC"
+				type: "advancement"
+			}]
+			x: 2.25d
+			y: -3.75d
+		}
+		{
+			dependencies: ["36ED8F46CD4456D0"]
+			icon: {
+				id: "hybrid_aquatic:diving_suit"
+			}
+			id: "57DC2916DCFFEA2F"
+			rewards: [{
+				id: "2C7B623CD4B5BFA9"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "gear"
+			size: 1.5d
+			tags: ["marco"]
+			tasks: [{
+				advancement: "hybrid_aquatic:diving_suit"
+				criterion: ""
+				id: "286E03DF5043BE41"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -3.75d
+		}
+		{
+			dependencies: ["57DC2916DCFFEA2F"]
+			icon: {
+				id: "hybrid_aquatic:reinforced_diving_helmet"
+			}
+			id: "3BC22C8C9DC67B51"
+			optional: true
+			rewards: [{
+				id: "53760AEC3BC7470D"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "hybrid_aquatic:diving_upgrade"
+				criterion: ""
+				id: "35C3D67C33DE06D4"
+				type: "advancement"
+			}]
+			x: 6.75d
+			y: 10.5d
+		}
+		{
+			dependencies: ["744F39703F21EA0D"]
+			icon: {
+				id: "hybrid_aquatic:glowstick"
+			}
+			id: "168595CCF9621B13"
+			rewards: [{
+				id: "5804EDAFA45EAE4B"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "hybrid_aquatic:glowstick"
+				criterion: ""
+				id: "00B9821642B59477"
+				type: "advancement"
+			}]
+			x: 2.25d
+			y: -2.25d
+		}
+		{
+			dependencies: ["168595CCF9621B13"]
+			icon: {
+				id: "hybrid_aquatic:sulfur"
+			}
+			id: "0FE479736E86E044"
+			optional: true
+			rewards: [{
+				id: "27E64358780EDCAF"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "hybrid_aquatic:sulfur"
+				criterion: ""
+				id: "622326D9F203F614"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["744F39703F21EA0D"]
+			icon: {
+				id: "hybrid_aquatic:barbed_hook"
+			}
+			id: "2C25F96D6343FA78"
+			rewards: [{
+				id: "36987FC2248E9BF8"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "hybrid_aquatic:hook"
+				criterion: ""
+				id: "3698EE9AE3DB8669"
+				type: "advancement"
+			}]
+			x: 2.25d
+			y: -0.75d
+		}
+		{
+			dependencies: ["744F39703F21EA0D"]
+			icon: {
+				id: "hybrid_aquatic:pearl"
+			}
+			id: "5A8F2E4AC9ECE56F"
+			optional: true
+			rewards: [{
+				id: "2F40BC49B303E3B5"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "hybrid_aquatic:pearl"
+				criterion: ""
+				id: "16FDB10899A6FFCF"
+				type: "advancement"
+			}]
+			x: 2.25d
+			y: 3.75d
+		}
+		{
+			dependencies: ["744F39703F21EA0D"]
+			icon: {
+				id: "hybrid_aquatic:coral_pickaxe"
+			}
+			id: "4E39075A9E37BAF6"
+			optional: true
+			rewards: [{
+				id: "53FF211BDE619CF8"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "hybrid_aquatic:coral_tools"
+				criterion: ""
+				id: "2F083E7F36BB6C19"
+				type: "advancement"
+			}]
+			x: 2.25d
+			y: 5.25d
+		}
+		{
+			dependencies: ["744F39703F21EA0D"]
+			icon: {
+				id: "hybrid_aquatic:great_white_shark_plushie"
+			}
+			id: "03D6068DFE42437F"
+			rewards: [{
+				id: "6BD5AD0C1EBA05D0"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				advancement: "hybrid_aquatic:bigger_boat"
+				criterion: ""
+				id: "3A53EEA54FBF3B7C"
+				type: "advancement"
+			}]
+			x: 2.25d
+			y: 0.75d
+		}
+		{
+			dependencies: ["03D6068DFE42437F"]
+			icon: {
+				id: "minecraft:trident"
+			}
+			id: "46EF0C58DDD4024C"
+			optional: true
+			rewards: [{
+				id: "2A24A0A5ED151438"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "hybrid_aquatic:trident"
+				criterion: ""
+				id: "3912DF54B433ADF5"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2C25F96D6343FA78"]
+			icon: {
+				id: "hybrid_aquatic:ominous_hook"
+			}
+			id: "5C2337CD143DD8CD"
+			rewards: [{
+				id: "298B327F83EC7251"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				advancement: "hybrid_aquatic:ominous_hook"
+				criterion: ""
+				id: "4FF8E4300B3197B5"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -0.75d
+		}
+		{
+			dependencies: ["5C2337CD143DD8CD"]
+			icon: {
+				id: "hybrid_aquatic:karkinos_claw"
+			}
+			id: "059F4CE5E258921F"
+			rewards: [{
+				id: "7D7C413DCBE6BC4D"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tags: ["chefe"]
+			tasks: [{
+				advancement: "hybrid_aquatic:kill_karkinos"
+				criterion: ""
+				id: "66A8651B7587F98F"
+				type: "advancement"
+			}]
+			x: 6.75d
+			y: -2.25d
+		}
+		{
+			dependencies: ["744F39703F21EA0D"]
+			icon: {
+				id: "hybrid_aquatic:ominous_conch"
+			}
+			id: "7D6C70A1FFE673F9"
+			rewards: [{
+				id: "59D11D6C1A442F2C"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				advancement: "hybrid_aquatic:ominous_conch"
+				criterion: ""
+				id: "4F86FE6A845CF206"
+				type: "advancement"
+			}]
+			x: 2.25d
+			y: 2.25d
+		}
+		{
+			dependencies: ["7D6C70A1FFE673F9"]
+			icon: {
+				id: "minecraft:nautilus_shell"
+			}
+			id: "712494914ACE27DB"
+			rewards: [{
+				id: "0511635AEF9E76BC"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tags: ["chefe"]
+			tasks: [{
+				advancement: "hybrid_aquatic:shell_beast"
+				criterion: ""
+				id: "3486B48D8415CD23"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 2.25d
+		}
+		{
+			dependencies: ["712494914ACE27DB"]
+			icon: {
+				id: "hybrid_aquatic:argonaut"
+			}
+			id: "33088A72CF6F24CD"
+			optional: true
+			rewards: [{
+				id: "13A5BD42E5E5BFE1"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "hybrid_aquatic:argonaut"
+				criterion: ""
+				id: "2550E227AA5FC023"
+				type: "advancement"
+			}]
+			x: 6.75d
+			y: 12.0d
+		}
+		{
+			dependencies: ["744F39703F21EA0D"]
+			icon: {
+				id: "minecraft:prismarine_bricks"
+			}
+			id: "0295ED55E272849C"
+			optional: true
+			rewards: [{
+				id: "28CA90DDEDFC648F"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "hopo:minecraft/adventure/locate_underwater_city"
+				criterion: ""
+				id: "52B29F0F33ECF9FF"
+				type: "advancement"
+			}]
+			x: 2.25d
+			y: 6.75d
+		}
+		{
+			dependencies: ["744F39703F21EA0D"]
+			icon: {
+				id: "minecraft:oak_boat"
+			}
+			id: "5AB031CA654E6873"
+			optional: true
+			rewards: [{
+				id: "498684591DE95CC9"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "12D6A9F6495C93A8"
+				structure: "joshie:village_ocean"
+				type: "structure"
+			}]
+			x: 2.25d
+			y: 8.25d
+		}
+		{
+			dependencies: ["744F39703F21EA0D"]
+			icon: {
+				id: "minecraft:bone_block"
+			}
+			id: "0D31053F9005B90A"
+			optional: true
+			rewards: [{
+				id: "6D5A876137545769"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "62E29934AC8A6B1C"
+				structure: "hybrid_aquatic:whale_fall"
+				type: "structure"
+			}]
+			x: 2.25d
+			y: 9.75d
+		}
+		{
+			dependencies: [
+				"059F4CE5E258921F"
+				"712494914ACE27DB"
+				"312E277DF0FA0108"
+				"3A6330BFA877741C"
+				"198D86DFD85FE611"
+				"1AC93AD23671641F"
+			]
+			icon: {
+				id: "minecraft:conduit"
+			}
+			id: "0DE03970EAD023E0"
+			optional: true
+			rewards: [{
+				id: "6D53CC88ACF98A4B"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "gear"
+			size: 1.5d
+			tags: [
+				"marco"
+				"opcional"
+			]
+			tasks: [{
+				id: "7C7446D4B48D22DA"
+				type: "checkmark"
+			}]
+			x: 9.0d
+			y: 3.0d
+		}
+	]
+}

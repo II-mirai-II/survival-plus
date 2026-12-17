@@ -1,0 +1,1329 @@
+{
+	autofocus_id: "594E11A0E19D1FC1"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "bosses_rise"
+	group: "705FF375AE13945C"
+	icon: {
+		id: "block_factorys_bosses:knight_sword"
+	}
+	id: "0391EF3E883F713D"
+	images: [
+		{
+			alpha: 45
+			color: 8377599
+			height: 1.95d
+			id: "5A5F27F921335B6A"
+			image: "survivalplus:textures/gui/livro/moldura.png"
+			order: -6
+			rotation: 0.0d
+			width: 9.8282d
+			x: 1.12d
+			y: 0.0d
+		}
+		{
+			alpha: 230
+			color: 8377599
+			height: 0.1167d
+			id: "6AF9DFE32091A336"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 9.8282d
+			x: 1.12d
+			y: -0.79d
+		}
+		{
+			alpha: 230
+			color: 8377599
+			height: 0.1167d
+			id: "2A2B14BB5EA45DE0"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 9.8282d
+			x: 1.12d
+			y: 0.79d
+		}
+		{
+			alpha: 230
+			color: 8377599
+			height: 1.95d
+			id: "788D5298427952F1"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 0.1167d
+			x: -3.04d
+			y: 0.0d
+		}
+		{
+			alpha: 230
+			color: 8377599
+			height: 1.95d
+			id: "4192E3783EA505D6"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 0.1167d
+			x: 5.29d
+			y: 0.0d
+		}
+		{
+			color: 8377599
+			height: 0.35d
+			id: "2309C12C25AD518A"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: -2.94d
+			y: -0.69d
+		}
+		{
+			color: 8377599
+			height: 0.35d
+			id: "1CB2C84D5BADF86E"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: 5.19d
+			y: -0.69d
+		}
+		{
+			color: 8377599
+			height: 0.35d
+			id: "492433FA8AFC6901"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: -2.94d
+			y: 0.69d
+		}
+		{
+			color: 8377599
+			height: 0.35d
+			id: "4C82C3D0B0ABAD21"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: 5.19d
+			y: 0.69d
+		}
+		{
+			alpha: 235
+			color: 8377599
+			height: 0.6533d
+			id: "3889B6DCEB0BF1C7"
+			image: "survivalplus:textures/gui/livro/placa.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.3865d
+			x: -1.82d
+			y: 0.0d
+		}
+		{
+			color: 8377599
+			height: 0.07d
+			id: "5A54730BD7A5C3BD"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.3865d
+			x: -1.82d
+			y: -0.25d
+		}
+		{
+			color: 8377599
+			height: 0.07d
+			id: "1C66BB8EC53E8EA7"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.3865d
+			x: -1.82d
+			y: 0.25d
+		}
+		{
+			color: 8377599
+			height: 0.6533d
+			id: "3CBAB9A8D18839F8"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -2.81d
+			y: 0.0d
+		}
+		{
+			color: 8377599
+			height: 0.6533d
+			id: "67893931DC90388E"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -0.82d
+			y: 0.0d
+		}
+		{
+			height: 0.3267d
+			id: "3C8610362FA0C74C"
+			image: "survivalplus:textures/gui/livro/vazio.png"
+			order: 6
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.8624d
+			x: -1.82d
+			y: 0.0d
+		}
+		{
+			alpha: 45
+			color: 15253872
+			height: 1.95d
+			id: "263F1DDFC55F78F5"
+			image: "survivalplus:textures/gui/livro/moldura.png"
+			order: -6
+			rotation: 0.0d
+			width: 9.8282d
+			x: 1.12d
+			y: 2.25d
+		}
+		{
+			alpha: 230
+			color: 15253872
+			height: 0.1167d
+			id: "620542F2B69805B1"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 9.8282d
+			x: 1.12d
+			y: 1.46d
+		}
+		{
+			alpha: 230
+			color: 15253872
+			height: 0.1167d
+			id: "6427270B83B658FB"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 9.8282d
+			x: 1.12d
+			y: 3.04d
+		}
+		{
+			alpha: 230
+			color: 15253872
+			height: 1.95d
+			id: "678025B0167D6913"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 0.1167d
+			x: -3.04d
+			y: 2.25d
+		}
+		{
+			alpha: 230
+			color: 15253872
+			height: 1.95d
+			id: "08447564E0BD3BBC"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 0.1167d
+			x: 5.29d
+			y: 2.25d
+		}
+		{
+			color: 15253872
+			height: 0.35d
+			id: "710893276063D531"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: -2.94d
+			y: 1.56d
+		}
+		{
+			color: 15253872
+			height: 0.35d
+			id: "330F006D40E0B0D9"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: 5.19d
+			y: 1.56d
+		}
+		{
+			color: 15253872
+			height: 0.35d
+			id: "66B2B3ADA26F97C2"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: -2.94d
+			y: 2.94d
+		}
+		{
+			color: 15253872
+			height: 0.35d
+			id: "7CAF7C3B9D9F1A88"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: 5.19d
+			y: 2.94d
+		}
+		{
+			alpha: 235
+			color: 15253872
+			height: 0.6533d
+			id: "536562B80B64B6A0"
+			image: "survivalplus:textures/gui/livro/placa.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.3865d
+			x: -1.82d
+			y: 2.25d
+		}
+		{
+			color: 15253872
+			height: 0.07d
+			id: "409FC1842B3FDF1E"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.3865d
+			x: -1.82d
+			y: 2.0d
+		}
+		{
+			color: 15253872
+			height: 0.07d
+			id: "6AB6FF511AC66711"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.3865d
+			x: -1.82d
+			y: 2.5d
+		}
+		{
+			color: 15253872
+			height: 0.6533d
+			id: "0CE996025049237A"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -2.81d
+			y: 2.25d
+		}
+		{
+			color: 15253872
+			height: 0.6533d
+			id: "364D14A0D2F7F919"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -0.82d
+			y: 2.25d
+		}
+		{
+			height: 0.3267d
+			id: "00C18A467DF263FB"
+			image: "survivalplus:textures/gui/livro/vazio.png"
+			order: 6
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.9408d
+			x: -1.82d
+			y: 2.25d
+		}
+		{
+			alpha: 45
+			color: 16740419
+			height: 2.2d
+			id: "19F42B29E039A014"
+			image: "survivalplus:textures/gui/livro/moldura.png"
+			order: -6
+			rotation: 0.0d
+			width: 9.8282d
+			x: 1.12d
+			y: 4.5d
+		}
+		{
+			alpha: 230
+			color: 16740419
+			height: 0.1167d
+			id: "2BFC6F4DD30F57B8"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 9.8282d
+			x: 1.12d
+			y: 3.61d
+		}
+		{
+			alpha: 230
+			color: 16740419
+			height: 0.1167d
+			id: "3741A65FA9D10091"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 9.8282d
+			x: 1.12d
+			y: 5.39d
+		}
+		{
+			alpha: 230
+			color: 16740419
+			height: 2.2d
+			id: "40502C3C67BEB25D"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 0.1167d
+			x: -3.04d
+			y: 4.5d
+		}
+		{
+			alpha: 230
+			color: 16740419
+			height: 2.2d
+			id: "3B9E51BF76DDF7B9"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 0.1167d
+			x: 5.29d
+			y: 4.5d
+		}
+		{
+			color: 16740419
+			height: 0.35d
+			id: "51C10A63FB08AAA2"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: -2.94d
+			y: 3.71d
+		}
+		{
+			color: 16740419
+			height: 0.35d
+			id: "4409C415EAF713EB"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: 5.19d
+			y: 3.71d
+		}
+		{
+			color: 16740419
+			height: 0.35d
+			id: "3BB1A89E21A5D424"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: -2.94d
+			y: 5.29d
+		}
+		{
+			color: 16740419
+			height: 0.35d
+			id: "4905A31D77F7814D"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: 5.19d
+			y: 5.29d
+		}
+		{
+			alpha: 235
+			color: 16740419
+			height: 0.6533d
+			id: "1FE1060DB76A74FB"
+			image: "survivalplus:textures/gui/livro/placa.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.3865d
+			x: -1.82d
+			y: 4.5d
+		}
+		{
+			color: 16740419
+			height: 0.07d
+			id: "27453EF567CA38E5"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.3865d
+			x: -1.82d
+			y: 4.25d
+		}
+		{
+			color: 16740419
+			height: 0.07d
+			id: "0769038579819D81"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.3865d
+			x: -1.82d
+			y: 4.75d
+		}
+		{
+			color: 16740419
+			height: 0.6533d
+			id: "42AB9C0C7310B088"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -2.81d
+			y: 4.5d
+		}
+		{
+			color: 16740419
+			height: 0.6533d
+			id: "6EA9CECA8AFB67F6"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -0.82d
+			y: 4.5d
+		}
+		{
+			height: 0.3267d
+			id: "037731A98CE8DEC9"
+			image: "survivalplus:textures/gui/livro/vazio.png"
+			order: 6
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 1.2544d
+			x: -1.82d
+			y: 4.5d
+		}
+		{
+			alpha: 45
+			color: 4175272
+			height: 2.2d
+			id: "45705963B7F4AE30"
+			image: "survivalplus:textures/gui/livro/moldura.png"
+			order: -6
+			rotation: 0.0d
+			width: 9.8282d
+			x: 1.12d
+			y: 7.0d
+		}
+		{
+			alpha: 230
+			color: 4175272
+			height: 0.1167d
+			id: "612E064346FA42AA"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 9.8282d
+			x: 1.12d
+			y: 6.11d
+		}
+		{
+			alpha: 230
+			color: 4175272
+			height: 0.1167d
+			id: "2A1D06A6C29A23A2"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 9.8282d
+			x: 1.12d
+			y: 7.89d
+		}
+		{
+			alpha: 230
+			color: 4175272
+			height: 2.2d
+			id: "52F311DE5A8833D3"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 0.1167d
+			x: -3.04d
+			y: 7.0d
+		}
+		{
+			alpha: 230
+			color: 4175272
+			height: 2.2d
+			id: "4FFB6FE8C3553ECE"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 0.1167d
+			x: 5.29d
+			y: 7.0d
+		}
+		{
+			color: 4175272
+			height: 0.35d
+			id: "44FEBEAC76DCD1A7"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: -2.94d
+			y: 6.21d
+		}
+		{
+			color: 4175272
+			height: 0.35d
+			id: "16AE1B3B56ACCE79"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: 5.19d
+			y: 6.21d
+		}
+		{
+			color: 4175272
+			height: 0.35d
+			id: "05B82E8BABECB8B4"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: -2.94d
+			y: 7.79d
+		}
+		{
+			color: 4175272
+			height: 0.35d
+			id: "6F773B2AD69BB088"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: 5.19d
+			y: 7.79d
+		}
+		{
+			alpha: 235
+			color: 4175272
+			height: 0.6533d
+			id: "423B48C7BE9CD439"
+			image: "survivalplus:textures/gui/livro/placa.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.3865d
+			x: -1.82d
+			y: 7.0d
+		}
+		{
+			color: 4175272
+			height: 0.07d
+			id: "7966F0493170D844"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.3865d
+			x: -1.82d
+			y: 6.75d
+		}
+		{
+			color: 4175272
+			height: 0.07d
+			id: "2A3BF620189061E5"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.3865d
+			x: -1.82d
+			y: 7.25d
+		}
+		{
+			color: 4175272
+			height: 0.6533d
+			id: "77F2DB8800F29958"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -2.81d
+			y: 7.0d
+		}
+		{
+			color: 4175272
+			height: 0.6533d
+			id: "53AC0EC7AC3AF4D4"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -0.82d
+			y: 7.0d
+		}
+		{
+			height: 0.3267d
+			id: "50CA6D5BB7B796A4"
+			image: "survivalplus:textures/gui/livro/vazio.png"
+			order: 6
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 1.8032d
+			x: -1.82d
+			y: 7.0d
+		}
+		{
+			alpha: 45
+			color: 14263361
+			height: 2.2d
+			id: "3519616245E0F771"
+			image: "survivalplus:textures/gui/livro/moldura.png"
+			order: -6
+			rotation: 0.0d
+			width: 9.8282d
+			x: 1.12d
+			y: 9.5d
+		}
+		{
+			alpha: 230
+			color: 14263361
+			height: 0.1167d
+			id: "6BC572F71BB5F1F1"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 9.8282d
+			x: 1.12d
+			y: 8.61d
+		}
+		{
+			alpha: 230
+			color: 14263361
+			height: 0.1167d
+			id: "171DD3A5AB952A72"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 9.8282d
+			x: 1.12d
+			y: 10.39d
+		}
+		{
+			alpha: 230
+			color: 14263361
+			height: 2.2d
+			id: "4931C32BAED045AF"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 0.1167d
+			x: -3.04d
+			y: 9.5d
+		}
+		{
+			alpha: 230
+			color: 14263361
+			height: 2.2d
+			id: "7EB9BE0623998064"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 0.1167d
+			x: 5.29d
+			y: 9.5d
+		}
+		{
+			color: 14263361
+			height: 0.35d
+			id: "036B59E023A70DD2"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: -2.94d
+			y: 8.71d
+		}
+		{
+			color: 14263361
+			height: 0.35d
+			id: "2D8A2A25D556C80C"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: 5.19d
+			y: 8.71d
+		}
+		{
+			color: 14263361
+			height: 0.35d
+			id: "6915C46031CB3405"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: -2.94d
+			y: 10.29d
+		}
+		{
+			color: 14263361
+			height: 0.35d
+			id: "528B8056D6207829"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: 5.19d
+			y: 10.29d
+		}
+		{
+			alpha: 235
+			color: 14263361
+			height: 0.6533d
+			id: "419D7382FB36DC47"
+			image: "survivalplus:textures/gui/livro/placa.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.3865d
+			x: -1.82d
+			y: 9.5d
+		}
+		{
+			color: 14263361
+			height: 0.07d
+			id: "2AF56EF4C3AC1B3F"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.3865d
+			x: -1.82d
+			y: 9.25d
+		}
+		{
+			color: 14263361
+			height: 0.07d
+			id: "7C4C33F529666373"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.3865d
+			x: -1.82d
+			y: 9.75d
+		}
+		{
+			color: 14263361
+			height: 0.6533d
+			id: "0D40F10A80178341"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -2.81d
+			y: 9.5d
+		}
+		{
+			color: 14263361
+			height: 0.6533d
+			id: "7B8D6041B79B0E30"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -0.82d
+			y: 9.5d
+		}
+		{
+			height: 0.3267d
+			id: "086C0259C982295E"
+			image: "survivalplus:textures/gui/livro/vazio.png"
+			order: 6
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 1.4896d
+			x: -1.82d
+			y: 9.5d
+		}
+		{
+			alpha: 45
+			color: 15251546
+			height: 2.2d
+			id: "0E95FADCC124C4BC"
+			image: "survivalplus:textures/gui/livro/moldura.png"
+			order: -6
+			rotation: 0.0d
+			width: 9.8282d
+			x: 1.12d
+			y: 12.0d
+		}
+		{
+			alpha: 230
+			color: 15251546
+			height: 0.1167d
+			id: "1F044CF578EE3EBB"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 9.8282d
+			x: 1.12d
+			y: 11.11d
+		}
+		{
+			alpha: 230
+			color: 15251546
+			height: 0.1167d
+			id: "1B0C5A4D27F7445A"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 9.8282d
+			x: 1.12d
+			y: 12.89d
+		}
+		{
+			alpha: 230
+			color: 15251546
+			height: 2.2d
+			id: "79A60999DF2CDFA2"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 0.1167d
+			x: -3.04d
+			y: 12.0d
+		}
+		{
+			alpha: 230
+			color: 15251546
+			height: 2.2d
+			id: "79DACA89027CDCF9"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 0.1167d
+			x: 5.29d
+			y: 12.0d
+		}
+		{
+			color: 15251546
+			height: 0.35d
+			id: "5E888E6A6864A5C3"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: -2.94d
+			y: 11.21d
+		}
+		{
+			color: 15251546
+			height: 0.35d
+			id: "70BCE460C60B4E44"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: 5.19d
+			y: 11.21d
+		}
+		{
+			color: 15251546
+			height: 0.35d
+			id: "62690DB14EDEF075"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: -2.94d
+			y: 12.79d
+		}
+		{
+			color: 15251546
+			height: 0.35d
+			id: "6121ADA72907F9BE"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: 5.19d
+			y: 12.79d
+		}
+		{
+			alpha: 235
+			color: 15251546
+			height: 0.6533d
+			id: "043B53AA721DD74A"
+			image: "survivalplus:textures/gui/livro/placa.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.3865d
+			x: -1.82d
+			y: 12.0d
+		}
+		{
+			color: 15251546
+			height: 0.07d
+			id: "61B20BF0821B08AD"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.3865d
+			x: -1.82d
+			y: 11.75d
+		}
+		{
+			color: 15251546
+			height: 0.07d
+			id: "225CF4EA9E323DBF"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.3865d
+			x: -1.82d
+			y: 12.25d
+		}
+		{
+			color: 15251546
+			height: 0.6533d
+			id: "50FC3CF9483BE06B"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -2.81d
+			y: 12.0d
+		}
+		{
+			color: 15251546
+			height: 0.6533d
+			id: "167F44ADDB34E43A"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -0.82d
+			y: 12.0d
+		}
+		{
+			height: 0.3267d
+			id: "5EDA8A57184D6F52"
+			image: "survivalplus:textures/gui/livro/vazio.png"
+			order: 6
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 1.6464d
+			x: -1.82d
+			y: 12.0d
+		}
+	]
+	order_index: 6
+	quest_links: [
+		{
+			id: "5D1823530D164202"
+			linked_quest: "01255F235E89FE16"
+			size: 0.8d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "38ED06B191027D38"
+			linked_quest: "5CEDCDBF76423B6B"
+			size: 1.25d
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "461F1F5CA56D4203"
+			linked_quest: "2A27249DC0285CE8"
+			size: 0.8d
+			x: 0.0d
+			y: 2.25d
+		}
+		{
+			id: "55F28C0901E25069"
+			linked_quest: "0A977AD83ED905CD"
+			size: 1.25d
+			x: 3.0d
+			y: 2.25d
+		}
+		{
+			id: "208B6DE8BCFB96FA"
+			linked_quest: "258064041CF2D752"
+			size: 0.8d
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			id: "14EA83EFE8AF7BA3"
+			linked_quest: "45929CEF949C99E2"
+			size: 1.5d
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			id: "1D8C3B51B979CC21"
+			linked_quest: "279D394A61118313"
+			size: 0.8d
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			id: "6C27003AD6FD83AF"
+			linked_quest: "3A6330BFA877741C"
+			size: 1.5d
+			x: 3.0d
+			y: 7.0d
+		}
+		{
+			id: "41753EDAFB2CB495"
+			linked_quest: "12E9074C84FA4161"
+			size: 0.8d
+			x: 0.0d
+			y: 9.5d
+		}
+		{
+			id: "79F95DF16B966FD3"
+			linked_quest: "32A35DC6F348280A"
+			size: 1.5d
+			x: 3.0d
+			y: 9.5d
+		}
+		{
+			id: "63807F859613C603"
+			linked_quest: "053475D06E354C44"
+			size: 1.25d
+			x: 4.5d
+			y: 12.0d
+		}
+	]
+	quests: [
+		{
+			icon: {
+				id: "block_factorys_bosses:knight_sword"
+			}
+			id: "594E11A0E19D1FC1"
+			rewards: [{
+				id: "35F6A33305950DBC"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tags: ["intro"]
+			tasks: [{
+				id: "0F6D920A5CD1963C"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5CEDCDBF76423B6B"]
+			icon: {
+				id: "block_factorys_bosses:ice_gauntlet"
+			}
+			id: "103C70FE5DA42F84"
+			rewards: [{
+				id: "10AB8FE21C7A3832"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "1861089BA2B62817"
+				item: { count: 1, id: "block_factorys_bosses:ice_gauntlet" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0A977AD83ED905CD"]
+			icon: {
+				id: "block_factorys_bosses:sandworm_gauntlet"
+			}
+			id: "48676F350980DA14"
+			rewards: [{
+				id: "13E394C347237025"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "6D6D2FEA4BCE7E3A"
+				item: { count: 1, id: "block_factorys_bosses:sandworm_gauntlet" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 2.25d
+		}
+		{
+			icon: {
+				id: "block_factorys_bosses:underworld_arena_key"
+			}
+			id: "3DEB987F820611C2"
+			rewards: [{
+				id: "2864A1C6EE47C8A8"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "7D98DB5406ABF0C9"
+				item: { count: 1, id: "block_factorys_bosses:underworld_arena_key" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["45929CEF949C99E2"]
+			icon: {
+				id: "block_factorys_bosses:knight_sword"
+			}
+			id: "411EE2AD22DD0A78"
+			rewards: [{
+				id: "04D54E860AD66FB9"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "13708D93DE307D9E"
+				item: { count: 1, id: "block_factorys_bosses:knight_sword" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3A6330BFA877741C"]
+			icon: {
+				id: "block_factorys_bosses:kraken_trident"
+			}
+			id: "3D2A1B3A2CBDD24D"
+			rewards: [{
+				id: "1F77EB1A16419EAF"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "6F71E1027BBEFC9F"
+				item: { count: 1, id: "block_factorys_bosses:kraken_trident" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["32A35DC6F348280A"]
+			icon: {
+				id: "block_factorys_bosses:dragon_bones_chestplate"
+			}
+			id: "3FE3388B079D2029"
+			rewards: [{
+				id: "616A738175882F3E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "2A079A6D85E35341"
+				item: { count: 1, id: "block_factorys_bosses:dragon_bones_chestplate" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 9.5d
+		}
+		{
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "514B5EB370AD0325"
+			optional: true
+			rewards: [{
+				id: "5AD631851323EF91"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "block_factorys_bosses:kill_boss_under_minute"
+				criterion: ""
+				id: "6CFBA9A1B620001F"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 12.0d
+		}
+		{
+			icon: {
+				id: "minecraft:totem_of_undying"
+			}
+			id: "746E348A33F4EAA2"
+			optional: true
+			rewards: [{
+				id: "3AFEADD5CC6C79E5"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "gear"
+			size: 1.5d
+			tags: [
+				"marco"
+				"opcional"
+			]
+			tasks: [
+				{
+					advancement: "block_factorys_bosses:no_hit_yeti"
+					criterion: ""
+					id: "5B81C7AB7DDE64E6"
+					type: "advancement"
+				}
+				{
+					advancement: "block_factorys_bosses:no_hit_sandworm"
+					criterion: ""
+					id: "7B59145B322F1055"
+					type: "advancement"
+				}
+				{
+					advancement: "block_factorys_bosses:no_hit_underworld_knight"
+					criterion: ""
+					id: "59A09071A0387762"
+					type: "advancement"
+				}
+				{
+					advancement: "block_factorys_bosses:no_hit_kraken"
+					criterion: ""
+					id: "1A06B26F3BA07308"
+					type: "advancement"
+				}
+				{
+					advancement: "block_factorys_bosses:no_hit_dragon"
+					criterion: ""
+					id: "2F3A576E36256C73"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 12.0d
+		}
+	]
+}

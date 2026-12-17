@@ -1,0 +1,621 @@
+{
+	autofocus_id: "4BACA2ED0B2895BA"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "alem_do_end"
+	group: "417F075B3AB3869E"
+	icon: {
+		id: "minecraft:dragon_egg"
+	}
+	id: "73711328D501B5B8"
+	images: [
+		{
+			alpha: 11
+			height: 3.5d
+			id: "43AED26711CCC636"
+			image: "minecraft:block/sculk"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -0.75d
+			y: 0.0d
+		}
+		{
+			alpha: 18
+			height: 3.5d
+			id: "3E2D9AC7752A1D31"
+			image: "minecraft:block/sculk"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -0.75d
+			y: 3.0d
+		}
+		{
+			alpha: 11
+			height: 3.5d
+			id: "69601653DB27DCA4"
+			image: "minecraft:block/sculk"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: -0.75d
+			y: 6.0d
+		}
+		{
+			alpha: 12
+			height: 3.5d
+			id: "1B50245EF92D4520"
+			image: "minecraft:block/sculk"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 2.25d
+			y: -3.0d
+		}
+		{
+			alpha: 31
+			height: 3.5d
+			id: "49A3528BFEAD3746"
+			image: "minecraft:block/sculk"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			alpha: 38
+			height: 3.5d
+			id: "7B42D63805D49CE0"
+			image: "minecraft:block/sculk"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 2.25d
+			y: 3.0d
+		}
+		{
+			alpha: 31
+			height: 3.5d
+			id: "269CBA968A59B22D"
+			image: "minecraft:block/sculk"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 2.25d
+			y: 6.0d
+		}
+		{
+			alpha: 12
+			height: 3.5d
+			id: "09757CE0BFC0BA77"
+			image: "minecraft:block/sculk"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 2.25d
+			y: 9.0d
+		}
+		{
+			alpha: 12
+			height: 3.5d
+			id: "5C989CE8569B37E5"
+			image: "minecraft:block/sculk"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 5.25d
+			y: -3.0d
+		}
+		{
+			alpha: 31
+			height: 3.5d
+			id: "0462D41BBD82C8D9"
+			image: "minecraft:block/sculk"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 5.25d
+			y: 0.0d
+		}
+		{
+			alpha: 38
+			height: 3.5d
+			id: "6055834FBDAE5F4B"
+			image: "minecraft:block/sculk"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 5.25d
+			y: 3.0d
+		}
+		{
+			alpha: 31
+			height: 3.5d
+			id: "33E768AE52B4A5D3"
+			image: "minecraft:block/sculk"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 5.25d
+			y: 6.0d
+		}
+		{
+			alpha: 12
+			height: 3.5d
+			id: "1A9F65629C05857C"
+			image: "minecraft:block/sculk"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 5.25d
+			y: 9.0d
+		}
+		{
+			alpha: 11
+			height: 3.5d
+			id: "23739342A7EBB356"
+			image: "minecraft:block/sculk"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 8.25d
+			y: 0.0d
+		}
+		{
+			alpha: 18
+			height: 3.5d
+			id: "5D5804DCD6F90C12"
+			image: "minecraft:block/sculk"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 8.25d
+			y: 3.0d
+		}
+		{
+			alpha: 11
+			height: 3.5d
+			id: "6B11952C50BF8748"
+			image: "minecraft:block/sculk"
+			order: -10
+			rotation: 0.0d
+			width: 3.5d
+			x: 8.25d
+			y: 6.0d
+		}
+	]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "4BACA2ED0B2895BA"
+			rewards: [{
+				id: "3B60D58BEF19EB6F"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tags: ["intro"]
+			tasks: [{
+				id: "00C1330B938F4D16"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4BACA2ED0B2895BA"]
+			icon: {
+				id: "deeperdarker:heart_of_the_deep"
+			}
+			id: "4424BE24F6B74729"
+			rewards: [{
+				id: "43425CAE78A9A251"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				advancement: "deeperdarker:main/kill_warden"
+				criterion: ""
+				id: "2E9E7F1A78F66F4D"
+				type: "advancement"
+			}]
+			x: 2.25d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4424BE24F6B74729"]
+			icon: {
+				id: "minecraft:sculk"
+			}
+			id: "777693B82CD2B2E8"
+			rewards: [{
+				id: "367FFF4E71E79F82"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "gear"
+			size: 1.5d
+			tags: ["marco"]
+			tasks: [{
+				advancement: "deeperdarker:main/enter_otherside"
+				criterion: ""
+				id: "5336B6777C460D83"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["777693B82CD2B2E8"]
+			icon: {
+				id: "minecraft:reinforced_deepslate"
+			}
+			id: "55F5E48C792CA23F"
+			optional: true
+			rewards: [{
+				id: "1B6DA473A13D34F2"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "deeperdarker:main/find_ancient_temple"
+				criterion: ""
+				id: "2652AE9F55B48F8E"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["777693B82CD2B2E8"]
+			icon: {
+				id: "deeperdarker:warden_chestplate"
+			}
+			id: "4B88667D82B7BF21"
+			optional: true
+			rewards: [{
+				id: "067FB3E0AC049AD9"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "deeperdarker:main/warden_armor"
+				criterion: ""
+				id: "1843825E1C330BF1"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 2.25d
+		}
+		{
+			dependencies: ["4424BE24F6B74729"]
+			icon: {
+				id: "deeperdarker:reinforced_echo_shard"
+			}
+			id: "2749C7E11EA329B9"
+			optional: true
+			rewards: [{
+				id: "04173576CEA1806E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "deeperdarker:main/obtain_reinforced_echo_shard"
+				criterion: ""
+				id: "4A25D289FED1778A"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["777693B82CD2B2E8"]
+			icon: {
+				id: "deeperdarker:sonorous_staff"
+			}
+			id: "054155DAFEFF47F8"
+			optional: true
+			rewards: [{
+				id: "5775E880CDD65FCF"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "deeperdarker:main/obtain_sonorous_staff"
+				criterion: ""
+				id: "34A9553B1E90818B"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 3.75d
+		}
+		{
+			dependencies: ["777693B82CD2B2E8"]
+			icon: {
+				id: "deeperdarker:sculk_transmitter"
+			}
+			id: "61A8F5F42AD91B2B"
+			optional: true
+			rewards: [{
+				id: "16E3B7B40AF35D22"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "deeperdarker:main/obtain_sculk_transmitter"
+				criterion: ""
+				id: "6709EE2DC694BDFF"
+				type: "advancement"
+			}]
+			x: 7.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["777693B82CD2B2E8"]
+			icon: {
+				id: "minecraft:sculk_sensor"
+			}
+			id: "517F361078FBD532"
+			optional: true
+			rewards: [{
+				id: "408200D868A16DB0"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [
+				{
+					advancement: "deeperdarker:main/explore_otherside"
+					criterion: ""
+					id: "1E2404C81242560A"
+					type: "advancement"
+				}
+				{
+					advancement: "deeperdarker:main/kill_all_sculk_mobs"
+					criterion: ""
+					id: "24AC8AA8AAD717A7"
+					type: "advancement"
+				}
+			]
+			x: 7.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["4BACA2ED0B2895BA"]
+			icon: {
+				id: "cataclysm:scylla_spawn_egg"
+			}
+			id: "1AC93AD23671641F"
+			rewards: [{
+				id: "71493FC2499109ED"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tags: ["chefe"]
+			tasks: [{
+				advancement: "cataclysm:kill_scylla"
+				criterion: ""
+				id: "09C7402D8DE1A799"
+				type: "advancement"
+			}]
+			x: 2.25d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4BACA2ED0B2895BA"]
+			icon: {
+				id: "cataclysm:storm_eye"
+			}
+			id: "26C85238DB79D18C"
+			optional: true
+			rewards: [{
+				id: "4820ED5666DBACA1"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "cataclysm:find_acropolis"
+				criterion: ""
+				id: "10A43048DF785EF8"
+				type: "advancement"
+			}]
+			x: 2.25d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4BACA2ED0B2895BA"]
+			icon: {
+				id: "minecraft:totem_of_undying"
+			}
+			id: "66918E5A59C6B8E6"
+			rewards: [{
+				id: "6488A45AEF00221C"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tags: ["chefe"]
+			tasks: [{
+				entity: "illagerinvasion:invoker"
+				id: "3369E4DD306EF851"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4BACA2ED0B2895BA"]
+			icon: {
+				id: "minecraft:dark_oak_log"
+			}
+			id: "54E9BEAA9BCDF684"
+			optional: true
+			rewards: [{
+				id: "03AF7EF009BECE9B"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "309191E87878C35E"
+				structure: "illagerinvasion:illager_fort"
+				type: "structure"
+			}]
+			x: 2.25d
+			y: 7.5d
+		}
+		{
+			dependencies: ["4BACA2ED0B2895BA"]
+			icon: {
+				id: "minecraft:end_crystal"
+			}
+			id: "2E60DE4CC752AF66"
+			rewards: [{
+				id: "3751B2305FF4D059"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tags: ["chefe"]
+			tasks: [{
+				advancement: "legendary_monsters:defeat_the_obliterator"
+				criterion: ""
+				id: "7A148BD0E3F053DC"
+				type: "advancement"
+			}]
+			x: 2.25d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4BACA2ED0B2895BA"]
+			icon: {
+				id: "minecraft:end_rod"
+			}
+			id: "4CF1B60FBE7B490E"
+			optional: true
+			rewards: [{
+				id: "10AEBDF603B48E16"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "legendary_monsters:locate_space_station"
+				criterion: ""
+				id: "77B1F4794B1A5029"
+				type: "advancement"
+			}]
+			x: 2.25d
+			y: 9.0d
+		}
+		{
+			dependencies: ["1AC93AD23671641F"]
+			icon: {
+				id: "cataclysm:ignitium_ingot"
+			}
+			id: "10FEC2B4565D67AE"
+			rewards: [{
+				id: "519A8541A3441921"
+				type: "xp_levels"
+				xp_levels: 30
+			}]
+			shape: "gear"
+			size: 1.5d
+			tags: ["marco"]
+			tasks: [{
+				advancement: "cataclysm:kill_all_bosses"
+				criterion: ""
+				id: "2D84E2CFAD6EBBA6"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -0.75d
+		}
+		{
+			dependencies: ["4BACA2ED0B2895BA"]
+			icon: {
+				id: "block_factorys_bosses:infernal_dragon_spawn_egg"
+			}
+			id: "053475D06E354C44"
+			rewards: [{
+				id: "53481F7CF9153B12"
+				type: "xp_levels"
+				xp_levels: 25
+			}]
+			shape: "gear"
+			size: 1.5d
+			tags: ["marco"]
+			tasks: [{
+				advancement: "block_factorys_bosses:kill_all_bosses"
+				criterion: ""
+				id: "5F1EC3B0CAC60B2B"
+				type: "advancement"
+			}]
+			x: 2.25d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"777693B82CD2B2E8"
+				"10FEC2B4565D67AE"
+				"053475D06E354C44"
+				"66918E5A59C6B8E6"
+				"2E60DE4CC752AF66"
+			]
+			icon: {
+				id: "minecraft:dragon_head"
+			}
+			id: "37A34230661C1A07"
+			rewards: [{
+				id: "09530718C4DF7A66"
+				type: "xp_levels"
+				xp_levels: 30
+			}]
+			shape: "gear"
+			size: 2.0d
+			tags: ["marco"]
+			tasks: [{
+				id: "4F08E17BC875408E"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+	]
+}

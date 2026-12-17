@@ -140,7 +140,12 @@ Nicks (servidor de sessao): cada nick pertence ao primeiro launcher que entrou c
   Passar um nick para outro launcher (amigo trocou de PC ou reinstalou o launcher):
     echo NickDoAmigo >> ~/survival/sessao/dados/liberar-nicks.txt
   O proximo Jogar com esse nick o assume; o launcher antigo perde o nick e a linha sai do arquivo.
-  Versao anterior do servidor de sessao: sessao/mirai-session-server.cjs.antes-2026-12-15
+  Conta original em outro launcher (Prism etc.): nick numa linha de ~/survival/sessao/dados/contas-mojang.txt
+    (+ whitelist.sh add). O servidor de sessao confirma com a Mojang quem entrou; o Mirai Launcher nao
+    registra esses nicks; tirar a linha corta o acesso. Hoje: Erico205. Detalhes em COMO-LIBERAR-JOGADOR.md.
+  Skins para quem joga sem o launcher: /csl/<nick>.json (formato CustomSkinAPI do mod CustomSkinLoader).
+  Versao anterior do servidor de sessao: sessao/mirai-session-server.cjs.antes-2026-12-16
+    (e a de antes dela: .antes-2026-12-15)
 
 Senha da sessao: DESLIGADA (o Tailscale ja barra quem nao recebeu convite)
   A senha antiga continua em sessao/sessao.env (SESSION_PASSWORD).
@@ -190,6 +195,28 @@ Regras do mundo
   Mundo novo: com o servidor parado, apague servidor/world e servidor/config/chunky/tasks e abra de novo.
     Assim que o mundo novo responde, o survival-vigia aplica a regra de dormir e comeca a pre-geracao
     sozinho, uma vez (marca world/.survival-preparado). Seed nova a cada vez (level-seed vazio).
+
+Livro de missoes (FTB Quests, desde o pack 1.7.0; tecla L no jogo)
+  As missoes nascem no repositorio do pack (quests-src/, gerado pelo node tools/build.mjs; ver QUESTS.md)
+  e chegam em servidor/config/ftbquests/quests/, que o atualizar-pack.sh apaga e regrava a cada versao.
+  NAO edite missoes no jogo (ftbquests editing_mode): a proxima atualizacao do pack apaga a edicao.
+  O progresso de cada time fica em servidor/world/ftbquests/ (vai junto no backup do mundo) e nao se
+  perde quando as missoes mudam, desde que a chave da missao no quests-src continue a mesma.
+  Comandos de op (no console, sem a barra):
+    ftbquests change_progress <jogador> reset <id>      zera uma missao (ou um capitulo) do time dele
+    ftbquests change_progress <jogador> complete <id>   completa
+    ftbquests reload                                    rele as missoes sem reiniciar
+  Times das missoes: os jogadores criam no chat (ftbteams party create <nome>, ftbteams party invite <nick>).
+  Nao tem relacao com a party do Dynamic Portals (tecla P).
+
+Portais trancados (Dynamic Portals 3.1, config servidor/config/dynamicportals-common.toml)
+  O progresso vira tags de jogador: dp.<dimensao>.unlocked e dp.<dimensao>.kill.<alvo> (com ":" trocado
+  por "."). Os capitulos Portal do Nether e Portal do End do livro leem essas tags.
+    tag <jogador> list                      ver as tags
+    dp debug complete nether <jogador>      completa os requisitos do Nether (as missoes acompanham)
+    dp debug reset all <jogador>            zera o DP do jogador (tira as tags; missoes ja completas ficam;
+                                            para desfazer missoes, use ftbquests change_progress)
+  Mudou a lista de chefes no toml? Ela vem do pack: mude no repositorio e rode o build, que refaz as missoes.
 
 Sistema
   Ubuntu Server 24.04 LTS. Atualizar: sudo apt update && sudo apt full-upgrade (reinicie se pedir)

@@ -1,6 +1,6 @@
-# Survival Plus 1.6.0
+# Survival Plus 1.7.0
 
-Minecraft 1.21.1 · NeoForge 21.1.268 · 214 projetos (171 escolhidos + 43 dependências)
+Minecraft 1.21.1 · NeoForge 21.1.268 · 217 projetos (175 escolhidos + 42 dependências)
 
 > Gerado por `node tools/build.mjs`. Não edite à mão.
 
@@ -8,10 +8,10 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · 214 projetos (171 escolhidos + 43 depen
 
 | Manifesto | Quem usa | Mods | Download |
 |---|---|---|---|
-| `mirai-pack.json` | Jogadores (launcher) | 151 | 410 MB |
-| `mirai-server.json` | Servidor dedicado (`node tools/server-pack.mjs`) | 163 | 361 MB |
+| `mirai-pack.json` | Jogadores (launcher) | 154 | 525 MB |
+| `mirai-server.json` | Servidor dedicado (`node tools/server-pack.mjs`) | 166 | 367 MB |
 
-Lado: **ambos** (109) vai nos dois; **cliente** (51) só nos jogadores (visual, interface, som); **servidor** (54) só no servidor (geração de mundo, IA, otimização do servidor). Os mods de servidor não precisam estar no jogador: não registram blocos nem itens e seus canais de rede são opcionais.
+Lado: **ambos** (112) vai nos dois; **cliente** (51) só nos jogadores (visual, interface, som); **servidor** (54) só no servidor (geração de mundo, IA, otimização do servidor). Os mods de servidor não precisam estar no jogador: não registram blocos nem itens e seus canais de rede são opcionais.
 
 ## Performance (34)
 
@@ -231,7 +231,7 @@ Lado: **ambos** (109) vai nos dois; **cliente** (51) só nos jogadores (visual, 
 |---|---|---|---|
 | [Handcrafted](https://modrinth.com/mod/handcrafted) | 4.0.3 | ambos | 117,7 mi |
 | [Immersive Paintings](https://modrinth.com/mod/immersive-paintings) | 0.8.2+1.21.1 | ambos | 22,2 mi |
-| [WATERFrAMES: Multimedia Displays](https://modrinth.com/mod/waterframes) | NEOFORGE-mc1.21.1-v2.1.23 | ambos | 7,5 mi |
+| [WATERFrAMES: Multimedia Displays](https://modrinth.com/mod/waterframes) | NEOFORGE-mc1.21.1-v3.0.0-alpha.2 | ambos | 7,5 mi |
 
 ## Servidor (9)
 
@@ -247,7 +247,7 @@ Lado: **ambos** (109) vai nos dois; **cliente** (51) só nos jogadores (visual, 
 | [Simple Discord Link](https://modrinth.com/mod/sdlink) | 3.4.5 | servidor | ? |
 | [Too Fast](https://modrinth.com/mod/too-fast) | 0.4.3.5 | servidor | 71,4 mi |
 
-## Dependências (43)
+## Dependências (42)
 
 | Projeto | Versão | Lado | Exigido por |
 |---|---|---|---|
@@ -264,7 +264,7 @@ Lado: **ambos** (109) vai nos dois; **cliente** (51) só nos jogadores (visual, 
 | [CoroUtil](https://modrinth.com/mod/coroutil) | 1.21.0-1.3.8 | ambos | what-are-they-up-to |
 | [CraterLib](https://modrinth.com/mod/craterlib) | 1.21-3.1.3 | servidor | sdlink |
 | [Create: Dragons Plus](https://modrinth.com/mod/create-dragons-plus) | 1.11.9 | ambos | create-central-kitchen, create-enchantment-industry |
-| [CreativeCore](https://modrinth.com/mod/creativecore) | 2.13.58 | ambos | itemphysic-lite, waterframes |
+| [CreativeCore](https://modrinth.com/mod/creativecore) | 2.13.58 | cliente | itemphysic-lite |
 | [Cristel Lib](https://modrinth.com/mod/cristel-lib) | neoforge-1.21.1-3.1.7 | servidor | towns-and-towers |
 | [Curios API](https://modrinth.com/mod/curios) | 9.6.1+1.21.1 | ambos | charm-of-undying, elytra-slot, l_enders-cataclysm |
 | [Fzzy Config](https://modrinth.com/mod/fzzy-config) | 0.7.7+fix1+1.21+neoforge | ambos | immersive-paintings, particle-core |
@@ -289,20 +289,23 @@ Lado: **ambos** (109) vai nos dois; **cliente** (51) só nos jogadores (visual, 
 | [Sodium Options API](https://modrinth.com/mod/sodium-options-api) | 2.0.0+1.21.1-neoforge | cliente | sodium-dynamic-lights |
 | [Sophisticated Core](https://modrinth.com/mod/sophisticated-core) | 1.21.1-1.5.49.2524 | ambos | sophisticated-backpacks |
 | [TxniLib](https://modrinth.com/mod/txnilib) | 2.0.0+1.21.1-neoforge | cliente | immersive-armor-hud, sodium-dynamic-lights |
-| [WATERMeDIA: Multimedia API](https://modrinth.com/mod/watermedia) | 2.1.37 | cliente | waterframes, watermedia-platform-extension, watervision |
-| [WATERMeDIA: Platform Extension](https://modrinth.com/mod/watermedia-platform-extension) | 2.1.2 | cliente | watermedia |
-| [WATERViSION: VideoPlayer](https://modrinth.com/mod/watervision) | NF-mc1.21.1-v0.1.0-alpha | ambos | waterframes |
+| [WATERMeDIA: Multimedia API](https://modrinth.com/mod/watermedia) | 3.0.4 | ambos | waterframes, watermedia-binaries |
+| [WATERMEDIA: Binaries](https://modrinth.com/mod/watermedia-binaries) | 3.0.4 | cliente | watermedia |
 | [YetAnotherConfigLib (YACL)](https://modrinth.com/mod/yacl) | 3.8.2+1.21.1-neoforge | cliente | bridging-mod, controlify |
 | [YUNG's API](https://modrinth.com/mod/yungs-api) | 1.21.1-NeoForge-5.1.9 | servidor | yungs-better-desert-temples, yungs-better-dungeons, yungs-better-end-island, yungs-better-jungle-temples, yungs-better-mineshafts, yungs-better-nether-fortresses, yungs-better-ocean-monuments, yungs-better-strongholds, yungs-better-witch-huts, yungs-bridges, yungs-extras |
 
-## Jars em `mods/`: só no CurseForge ou do grupo (7)
+## Jars em `mods/`: só no CurseForge ou do grupo (11)
 
 | Projeto | Arquivo | Categoria | Lado | Downloads CF |
 |---|---|---|---|---|
 | [Inventory Sorter](https://www.curseforge.com/minecraft/mc-mods/inventory-sorter) | inventorysorter-1.21.1-24.0.24.jar | interface | ambos | 92,4 mi |
 | [Ore Excavation](https://www.curseforge.com/minecraft/mc-mods/ore-excavation) | OreExcavation-NeoForge-1.21.1-1.16.43.jar | qualidade de vida | ambos | 109,8 mi |
 | [AllTheLeaks](https://www.curseforge.com/minecraft/mc-mods/alltheleaks) | alltheleaks-1.1.16-1.21.1-neoforge.jar | performance | ambos | 85,5 mi |
+| [FTB Quests](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge) | ftb-quests-neoforge-2101.1.41.jar | interface | ambos | 236,7 mi |
+| [FTB Library](https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge) | ftb-library-neoforge-2101.1.41.jar | interface | ambos | 260,8 mi |
+| [FTB Teams](https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge) | ftb-teams-neoforge-2101.1.12.jar | interface | ambos | 232,7 mi |
+| [FTB XMod Compat](https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat) | ftb-xmod-compat-neoforge-21.1.15.jar | interface | ambos | 142,2 mi |
 | [Soul Debt](https://github.com/II-mirai-II/Soul-Debt-v4) | souldebt-4.2.0.jar | qualidade de vida | ambos | mod do grupo |
-| [Dynamic Portals](https://www.curseforge.com/minecraft/mc-mods/dynamic-portals) | dynamicportals-3.0.0.jar | chefes e criaturas | ambos | mod do grupo |
+| [Dynamic Portals](https://github.com/II-mirai-II/Dynamic-Portals) | dynamicportals-3.1.0.jar | chefes e criaturas | ambos | mod do grupo |
 | [Smooth Chunk Save](https://www.curseforge.com/minecraft/mc-mods/smooth-chunk-save) | smoothchunk-1.21-4.4.jar | performance | servidor | 129,9 mi |
 | [Cupboard](https://www.curseforge.com/minecraft/mc-mods/cupboard) | cupboard-1.21.1-4.2.jar | performance | servidor | 223,9 mi |
