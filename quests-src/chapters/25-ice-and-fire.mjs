@@ -438,7 +438,7 @@ export default (ctx) => {
           '',
           '&6Pular&r decola e sobe, &e[X]&r desce, &e[R]&r solta o sopro, &e[V]&r morde e &e[F7]&r troca a câmera. Estas teclas só valem montado.',
           '',
-          'O sopro do seu dragão também &cdestrói blocos&r. Terreno protegido (tecla &e[\']&r) não é atingido; o resto da casa é.'
+          'O sopro do seu dragão também &cdestrói blocos&r. Terreno protegido (tecla &e[~]&r) não é atingido; o resto da casa é.'
         ],
         tasks: [check()],
         rewards: [xp(100)]

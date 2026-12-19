@@ -103,10 +103,10 @@ A `baseline` é o padrão de cada ação: o `options.txt` original do pack, o pa
 | **L** | Livro de missões (FTB Quests) | O FTB Quests vem sem tecla. O L era das conquistas do vanilla, que o livro substitui como guia; as conquistas continuam no menu de pausa e ficam sem tecla (`revision` 2). |
 | **V** | Transmissor do Deeper Darker. A "habilidade" do Cataclysm também fica no V, mas nenhum item do mod usa essa tecla nesta versão (conferido no jar); as armas dele funcionam pelo botão direito. | Sem mudança (é o que o `options.txt` do pack já fazia). |
 | **O** | Menu do Simple Voice Chat | O padrão do mod é o V, que no pack é da habilidade do item. O O fica junto dos outros menus (U, I, P). Na primeira entrada no servidor o mod avisa no chat "aperte O para configurar" e pergunta push-to-talk ou ativação por voz e a tecla de falar, por isso o pack não escolhe tecla de falar (o mod também vem sem). |
-| **R**, **`** | Escavar em veio (segurar), forma da escavação | Sem mudança. O rádio do Ad Astra também é R, mas só abre dentro do rover. |
+| **R**, **'** (à esquerda do 1) | Escavar em veio (segurar), forma da escavação | Sem mudança. O rádio do Ad Astra também é R, mas só abre dentro do rover. |
 | **G**, **Ctrl+G** | Menu radial e modificadores do Effortless Building | Sem mudança. |
 | **Z / C / B / Y / I / P / N / U / M** | Rolamento, zoom, mochila, terminal sem fio, acessórios, portais, novo waypoint, waypoints, mapa | Sem mudança. |
-| **'** | Menu de terrenos do Open Parties and Claims | Sem mudança: é o padrão do mod e estava livre (`revision` 3). A tela de party dele (padrão G) fica sem tecla: o G é do Effortless Building e as parties do pack são as do FTB Teams. |
+| **~** (ao lado do Ç) | Menu de terrenos do Open Parties and Claims | O id é `key.keyboard.apostrophe`, a posição do apóstrofo no teclado americano; no ABNT2 essa tecla é o `~`. Sem mudança: é o padrão do mod e estava livre (`revision` 3). A tela de party dele (padrão G) fica sem tecla: o G é do Effortless Building e as parties do pack são as do FTB Teams. |
 | Sem tecla | Mutar, desligar o voice, grupos e esconder ícones (padrões M, N, G e H, que batiam com mapa, waypoint, Effortless e capacete); rastros e asas do Placebo (8 e 9 do teclado numérico); alternar upgrades da mochila (Alt+Z/X); escolher shader (O); teclas do Jade no teclado numérico; configurações do Xaero (]) e waypoint instantâneo (+ do teclado numérico) | Não é jogabilidade: tem botão no menu do próprio mod ou em *Vídeo*, ou é cosmético. Dá para ligar em *Opções → Controles*. |
 
 ## Os dois lados
@@ -128,7 +128,7 @@ A `baseline` é o padrão de cada ação: o `options.txt` original do pack, o pa
 | `ad_astra.jsonc` | `planetRandomTickSpeed = 10` (era 20) | É o random tick dos planetas: plantas secando, água congelando. 20 é quase 7× o vanilla em cada chunk carregado num planeta. Com 10 o efeito continua visível e custa metade. |
 | `enhancedai/server.toml` | `Max visited nodes multiplier = 2.0` (era 4.0); `Enable Drowned attack during day = false`; `Enable Sun resistant drowned = false` | O primeiro é quantos blocos um mob pode testar ao procurar caminho até você. O vanilla é 1. Com 2 os mobs continuam achando caminhos longos e o pior caso de pathfinding no servidor cai pela metade. Os outros dois devolvem o Afogado ao vanilla: queima no sol e de dia só ataca quem está na água. Veja *Afogados*. |
 | `iceandfire/iaf-common.json` | `seaSerpent.spawnChance = 0.0004` (era 0.004); `troll.spawnWeight = 15` (era 60) | **Serpente Marinha dez vezes mais rara**, mas não removida: só ela dá as escamas da armadura da Maré e as presas do Tridente da Maré. O troll tinha 60 de peso, contra 95 do zumbi: de noite, metade do que aparecia nas florestas era troll. Os dragões seguem o padrão do mod, inclusive **quebrando blocos** (`griefing`, `tamedGriefing`), selvagens e domados. |
-| `iceandfire/iaf-client.json` (só jogadores) | `customMainMenu = false` | O mod troca a tela inicial do jogo pela dele. |
+| `iceandfire/iaf-client.json` (só jogadores) | `customMainMenu = false` | O mod troca a tela inicial do jogo pela dele. O arquivo é sempre regravado, então o menu fica fixo no padrão do Minecraft. |
 | `immersive_melodies.json` | `instrumentVolumeFactor = 0.4` (era 1.0) | Instrumentos 60% mais baixos. O volume é de quem ouve, e o servidor não manda nele; por isso o arquivo é sempre regravado. |
 
 ### Guard Villagers: vilas protegidas de verdade
@@ -175,6 +175,8 @@ O Guard Villagers tinha um conserto parecido, só abaixo de 60 de vida e 3 vezes
 | `neoforge-server.toml` | `advertiseDedicatedServerToLan = false` | Não anuncia o servidor dedicado na rede local. |
 | `dimensionviewer-common.toml` | Dimensão de cada jogador no Tab, com nomes em português e cor por dimensão | O Dimension Viewer mostra onde cada um está. |
 | `global_packs/required_data/survival-plus/` | Datapack do pack, carregado pelo GlobalPacks: limite de densidade do Afogado (`neoforge:add_spawn_costs`) e cidade submersa do Hopo | Veja *Afogados*. |
+| `boasvindas.json` | Textos do mod Boas-vindas, do grupo | O que cada jogador lê no chat ao entrar: os atalhos (com a tecla que ele usa), o convite para a party aberta do mirai no Dynamic Portals e uma dica sorteada. O convite some para quem já tem party, e para todos quando ela lota (8 pessoas) ou acaba. Se o código da party mudar, troque `party.codigo`. Detalhes em `mods-src/boas-vindas/README.md`. |
+| `world/effortlessbuilding/server_config.json` (na pasta do mundo, fora do pack) | `showWelcomeMessage = false` | O Effortless Building dava boas-vindas em inglês a cada jogador novo. A dica dele entrou no Boas-vindas. |
 
 ### Afogados
 

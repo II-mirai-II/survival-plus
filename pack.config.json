@@ -1,6 +1,6 @@
 {
   "name": "Survival Plus",
-  "version": "1.8.0",
+  "version": "1.8.1",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "minCurseForgeDownloads": 1000000,
@@ -424,12 +424,13 @@
       "config/neoforge-server.toml",
       "config/structure_layout_optimizer.jsonc",
       "config/dimensionviewer-common.toml",
-      "config/immersive_optimization.json"
+      "config/immersive_optimization.json",
+      "config/boasvindas.json"
     ]
   },
   "resetOptionsInNotes": "Versão em que o options.txt do pack substitui o de todos os jogadores (teclas, vídeo e som voltam ao padrão do pack). Vale só para essa versão: nas seguintes o options.txt volta a ser só da primeira instalação.",
   "resetOptionsIn": "1.2.0",
-  "managedConfigsNotes": "Configs que o pack sempre regrava ao atualizar (os outros só entram na primeira instalação, para não apagar ajustes do jogador). O build mantém nome e versão do bcc-common.toml iguais aos deste arquivo. Dynamic Portals e os perfis de servidor do Xaero são regras do servidor: precisam chegar também ao servidor já instalado. O Watermedia (config/watermedia.toml: lista de sites das telas, qualidade e cache) e o WaterFrames (limites das telas) também são regras do servidor e valem para todos: a lista de sites é conferida por quem assiste. O livro de quests (config/ftbquests/quests/) é gerado pelo build a partir de quests-src/ e vale igual para todos. Os terrenos do Open Parties and Claims (config/openpartiesandclaims-server.toml: parties do FTB Teams, limites e exceções) também são regra do servidor. O volume dos instrumentos (config/immersive_melodies.json) só existe no jogo de cada um: precisa chegar a quem já joga.",
+  "managedConfigsNotes": "Configs que o pack sempre regrava ao atualizar (os outros só entram na primeira instalação, para não apagar ajustes do jogador). O build mantém nome e versão do bcc-common.toml iguais aos deste arquivo. Dynamic Portals e os perfis de servidor do Xaero são regras do servidor: precisam chegar também ao servidor já instalado. O Watermedia (config/watermedia.toml: lista de sites das telas, qualidade e cache) e o WaterFrames (limites das telas) também são regras do servidor e valem para todos: a lista de sites é conferida por quem assiste. O livro de quests (config/ftbquests/quests/) é gerado pelo build a partir de quests-src/ e vale igual para todos. Os terrenos do Open Parties and Claims (config/openpartiesandclaims-server.toml: parties do FTB Teams, limites e exceções) também são regra do servidor. O volume dos instrumentos (config/immersive_melodies.json) só existe no jogo de cada um: precisa chegar a quem já joga. O do Ice and Fire (config/iceandfire/iaf-client.json) mantém o menu padrão do Minecraft. Os textos de entrada (config/boasvindas.json) só existem no servidor.",
   "managedConfigs": [
     "config/bcc-common.toml",
     "config/dynamicportals-common.toml",
@@ -441,6 +442,8 @@
     "config/openpartiesandclaims-server.toml",
     "config/immersive_melodies.json",
     "config/iceandfire/iaf-common.json",
+    "config/iceandfire/iaf-client.json",
+    "config/boasvindas.json",
     "config/carryon-common.toml",
     "config/immersive_optimization.json",
     "config/enhancedai/server.toml",
@@ -544,7 +547,17 @@
       "name": "Claim Guard",
       "local": true,
       "own": true,
+      "page": "https://github.com/II-mirai-II/survival-plus/tree/main/mods-src/claim-guard",
       "match": "claimguard",
+      "category": "servidor",
+      "side": "servidor"
+    },
+    {
+      "name": "Boas-vindas",
+      "local": true,
+      "own": true,
+      "page": "https://github.com/II-mirai-II/survival-plus/tree/main/mods-src/boas-vindas",
+      "match": "boasvindas",
       "category": "servidor",
       "side": "servidor"
     },

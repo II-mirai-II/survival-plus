@@ -90,7 +90,7 @@ export default {
       desc: [
         'Segure &e[R]&r &b[View]&r enquanto quebra um bloco: o veio inteiro (ou a árvore inteira) sai de uma vez. Gasta durabilidade e fome por bloco.',
         '',
-        '&e[`]&r (a tecla do acento grave, à esquerda do 1) troca o formato da escavação; &eShift+`&r edita o formato.'
+        "&e[']&r (a tecla à esquerda do 1) troca o formato da escavação; com &eShift&r, edita o formato."
       ],
       tasks: [check()],
       rewards: [xp(50)]

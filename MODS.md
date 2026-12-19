@@ -1,6 +1,6 @@
-# Survival Plus 1.8.0
+# Survival Plus 1.8.1
 
-Minecraft 1.21.1 · NeoForge 21.1.268 · 227 projetos (185 escolhidos + 42 dependências)
+Minecraft 1.21.1 · NeoForge 21.1.268 · 228 projetos (186 escolhidos + 42 dependências)
 
 > Gerado por `node tools/build.mjs`. Não edite à mão.
 
@@ -9,9 +9,9 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · 227 projetos (185 escolhidos + 42 depen
 | Manifesto | Quem usa | Mods | Download |
 |---|---|---|---|
 | `mirai-pack.json` | Jogadores (launcher) | 161 | 555 MB |
-| `mirai-server.json` | Servidor dedicado (`node tools/server-pack.mjs`) | 173 | 390 MB |
+| `mirai-server.json` | Servidor dedicado (`node tools/server-pack.mjs`) | 174 | 390 MB |
 
-Lado: **ambos** (116) vai nos dois; **cliente** (54) só nos jogadores (visual, interface, som); **servidor** (57) só no servidor (geração de mundo, IA, otimização do servidor). Os mods de servidor não precisam estar no jogador: não registram blocos nem itens e seus canais de rede são opcionais.
+Lado: **ambos** (116) vai nos dois; **cliente** (54) só nos jogadores (visual, interface, som); **servidor** (58) só no servidor (geração de mundo, IA, otimização do servidor). Os mods de servidor não precisam estar no jogador: não registram blocos nem itens e seus canais de rede são opcionais.
 
 ## Performance (34)
 
@@ -300,7 +300,7 @@ Lado: **ambos** (116) vai nos dois; **cliente** (54) só nos jogadores (visual, 
 | [YetAnotherConfigLib (YACL)](https://modrinth.com/mod/yacl) | 3.8.2+1.21.1-neoforge | cliente | bridging-mod, controlify |
 | [YUNG's API](https://modrinth.com/mod/yungs-api) | 1.21.1-NeoForge-5.1.9 | servidor | yungs-better-desert-temples, yungs-better-dungeons, yungs-better-end-island, yungs-better-jungle-temples, yungs-better-mineshafts, yungs-better-nether-fortresses, yungs-better-ocean-monuments, yungs-better-strongholds, yungs-better-witch-huts, yungs-bridges, yungs-extras |
 
-## Jars em `mods/`: só no CurseForge ou do grupo (15)
+## Jars em `mods/`: só no CurseForge ou do grupo (16)
 
 | Projeto | Arquivo | Categoria | Lado | Downloads CF |
 |---|---|---|---|---|
@@ -316,6 +316,7 @@ Lado: **ambos** (116) vai nos dois; **cliente** (54) só nos jogadores (visual, 
 | [FTB XMod Compat](https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat) | ftb-xmod-compat-neoforge-21.1.15.jar | interface | ambos | 142,2 mi |
 | [Soul Debt](https://github.com/II-mirai-II/Soul-Debt-v4) | souldebt-4.2.0.jar | qualidade de vida | ambos | mod do grupo |
 | [Dynamic Portals](https://github.com/II-mirai-II/Dynamic-Portals) | dynamicportals-3.1.0.jar | chefes e criaturas | ambos | mod do grupo |
-| [Claim Guard](https://www.curseforge.com/minecraft/mc-mods/undefined) | claimguard-1.0.0.jar | servidor | servidor | mod do grupo |
+| [Claim Guard](https://github.com/II-mirai-II/survival-plus/tree/main/mods-src/claim-guard) | claimguard-1.0.0.jar | servidor | servidor | mod do grupo |
+| [Boas-vindas](https://github.com/II-mirai-II/survival-plus/tree/main/mods-src/boas-vindas) | boasvindas-1.0.0.jar | servidor | servidor | mod do grupo |
 | [Smooth Chunk Save](https://www.curseforge.com/minecraft/mc-mods/smooth-chunk-save) | smoothchunk-1.21-4.4.jar | performance | servidor | 129,9 mi |
 | [Cupboard](https://www.curseforge.com/minecraft/mc-mods/cupboard) | cupboard-1.21.1-4.2.jar | performance | servidor | 223,9 mi |

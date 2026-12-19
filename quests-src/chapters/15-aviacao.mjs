@@ -19,7 +19,7 @@ export default {
         '&6Pilotar:&r clique no veículo para sentar (com espaço para a party). Os comandos são os de andar, pular e agachar (no controle: analógico esquerdo, &b[A]&r e analógico direito).',
         '&7-&r sentado, &e[E]&r &b[Y]&r abre o inventário do veículo: combustível, melhorias, arma e estandarte;',
         '&7-&r &e[R]&r &b[Radial › Desmontar]&r desce (no ar, aperte de novo para pular);',
-        '&7-&r &e[Ctrl]&r usa o impulso de foguete, &e[Alt]&r olha em volta, &e[`]&r troca para pilotar com o mouse.',
+        "&7-&r &e[Ctrl]&r usa o impulso de foguete, &e[Alt]&r olha em volta, &e[']&r (à esquerda do 1) troca para pilotar com o mouse.",
         '',
         '&6Combustível:&r o motor queima o mesmo que uma fornalha (carvão, carvão vegetal, madeira).'
       ],

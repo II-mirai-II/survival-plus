@@ -1,0 +1,31 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT License"
+
+[[mods]]
+modId = "boasvindas"
+version = "${version}"
+displayName = "Boas-vindas"
+authors = "Mirai"
+description = "Mensagem curta no chat de quem entra: atalhos, convite para a party aberta do grupo e uma dica sorteada. Só servidor."
+
+[[dependencies.boasvindas]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.boasvindas]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.boasvindas]]
+modId = "dynamicportals"
+type = "required"
+versionRange = "[3.1,)"
+ordering = "AFTER"
+side = "BOTH"

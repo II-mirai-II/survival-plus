@@ -1214,7 +1214,7 @@
 	quest.2E63652D89569715.quest_desc: [
 		"Segure &e[R]&r &b[View]&r enquanto quebra um bloco: o veio inteiro (ou a árvore inteira) sai de uma vez. Gasta durabilidade e fome por bloco."
 		""
-		"&e[`]&r (a tecla do acento grave, à esquerda do 1) troca o formato da escavação; &eShift+`&r edita o formato."
+		"&e[']&r (a tecla à esquerda do 1) troca o formato da escavação; com &eShift&r, edita o formato."
 	]
 	quest.2E63652D89569715.quest_subtitle: "Ore Excavation"
 	quest.2E63652D89569715.title: "Minerar o veio inteiro"
@@ -1513,7 +1513,7 @@
 		"Marque os chunks da sua casa e só você e a sua equipe do FTB mexem neles. Ninguém de fora abre baú, quebra ou põe bloco; explosão, fogo e até &cdragão&r também não quebram nada ali."
 		""
 		"&7-&r No mapa-múndi (&e[M]&r &b[Radial › Mapa]&r), clique com o &ebotão direito&r num chunk para protegê-lo, ou arraste com ele para marcar vários;"
-		"&7-&r &e[']&r (apóstrofo) abre o menu de terrenos, com os limites e o que os outros podem fazer no seu."
+		"&7-&r &e[~]&r (ao lado do Ç; no teclado americano é &e[']&r) abre o menu de terrenos, com os limites e o que os outros podem fazer no seu."
 		""
 		"Cada jogador protege até 500 chunks. Um monstro ainda entra e ataca você: a proteção é dos blocos."
 	]
@@ -1735,7 +1735,7 @@
 		""
 		"&6Pular&r decola e sobe, &e[X]&r desce, &e[R]&r solta o sopro, &e[V]&r morde e &e[F7]&r troca a câmera. Estas teclas só valem montado."
 		""
-		"O sopro do seu dragão também &cdestrói blocos&r. Terreno protegido (tecla &e[']&r) não é atingido; o resto da casa é."
+		"O sopro do seu dragão também &cdestrói blocos&r. Terreno protegido (tecla &e[~]&r) não é atingido; o resto da casa é."
 	]
 	quest.4985D68C14AE02FF.quest_subtitle: "A partir da terceira fase"
 	quest.4985D68C14AE02FF.title: "Montar no dragão"
@@ -2097,7 +2097,7 @@
 		"&6Pilotar:&r clique no veículo para sentar (com espaço para a party). Os comandos são os de andar, pular e agachar (no controle: analógico esquerdo, &b[A]&r e analógico direito)."
 		"&7-&r sentado, &e[E]&r &b[Y]&r abre o inventário do veículo: combustível, melhorias, arma e estandarte;"
 		"&7-&r &e[R]&r &b[Radial › Desmontar]&r desce (no ar, aperte de novo para pular);"
-		"&7-&r &e[Ctrl]&r usa o impulso de foguete, &e[Alt]&r olha em volta, &e[`]&r troca para pilotar com o mouse."
+		"&7-&r &e[Ctrl]&r usa o impulso de foguete, &e[Alt]&r olha em volta, &e[']&r (à esquerda do 1) troca para pilotar com o mouse."
 		""
 		"&6Combustível:&r o motor queima o mesmo que uma fornalha (carvão, carvão vegetal, madeira)."
 	]

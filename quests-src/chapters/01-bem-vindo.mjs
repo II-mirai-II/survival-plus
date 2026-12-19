@@ -159,7 +159,7 @@ export default {
         'Marque os chunks da sua casa e só você e a sua equipe do FTB mexem neles. Ninguém de fora abre baú, quebra ou põe bloco; explosão, fogo e até &cdragão&r também não quebram nada ali.',
         '',
         '&7-&r No mapa-múndi (&e[M]&r &b[Radial › Mapa]&r), clique com o &ebotão direito&r num chunk para protegê-lo, ou arraste com ele para marcar vários;',
-        "&7-&r &e[']&r (apóstrofo) abre o menu de terrenos, com os limites e o que os outros podem fazer no seu.",
+        "&7-&r &e[~]&r (ao lado do Ç; no teclado americano é &e[']&r) abre o menu de terrenos, com os limites e o que os outros podem fazer no seu.",
         '',
         'Cada jogador protege até 500 chunks. Um monstro ainda entra e ataca você: a proteção é dos blocos.'
       ],

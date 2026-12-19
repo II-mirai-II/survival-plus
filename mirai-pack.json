@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "name": "Survival Plus",
-  "version": "1.8.0",
+  "version": "1.8.1",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
@@ -13,7 +13,7 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha1": "713710ff3692ca939b2794eeb4c2e3ccd40896d7",
+      "sha1": "ea5c41818acc647f62ce169e79bfdb2a162ccbe3",
       "size": 393
     },
     {
@@ -185,8 +185,8 @@
     },
     {
       "path": "config/ftbquests/quests/lang/pt_br.snbt",
-      "sha1": "6bb0f23a9518b8b9b2b7eb3a565788f36df19c29",
-      "size": 179559
+      "sha1": "a5cdebc683f1c8bde82227630592690b75c5ca26",
+      "size": 179600
     },
     {
       "path": "config/guardvillagers-common.toml",
@@ -203,8 +203,7 @@
     {
       "path": "config/iceandfire/iaf-client.json",
       "sha1": "a81d5282552a54572c7c9a65dea259f10f1de482",
-      "size": 110,
-      "overwrite": false
+      "size": 110
     },
     {
       "path": "config/iceandfire/iaf-common.json",

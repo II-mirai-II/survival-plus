@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "name": "Survival Plus",
-  "version": "1.8.0",
+  "version": "1.8.1",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
@@ -13,8 +13,13 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha1": "713710ff3692ca939b2794eeb4c2e3ccd40896d7",
+      "sha1": "ea5c41818acc647f62ce169e79bfdb2a162ccbe3",
       "size": 393
+    },
+    {
+      "path": "config/boasvindas.json",
+      "sha1": "8f1130d7128517d5789093726e8ac09fd26e8cf5",
+      "size": 2436
     },
     {
       "path": "config/carryon-common.toml",
@@ -185,8 +190,8 @@
     },
     {
       "path": "config/ftbquests/quests/lang/pt_br.snbt",
-      "sha1": "6bb0f23a9518b8b9b2b7eb3a565788f36df19c29",
-      "size": 179559
+      "sha1": "a5cdebc683f1c8bde82227630592690b75c5ca26",
+      "size": 179600
     },
     {
       "path": "config/guardvillagers-common.toml",
@@ -366,6 +371,11 @@
       "sha1": "249a5f2ba43fd341d4a2831691c154d92aa5a12d",
       "size": 23943105,
       "url": "https://cdn.modrinth.com/data/q2bV1Tm1/versions/lE9PF6Wp/block_factorys_bosses-2.1.2-neo-1.21.1.jar"
+    },
+    {
+      "path": "mods/boasvindas-1.0.0.jar",
+      "sha1": "1fd9ad09a7ad81106994e4651535125e24ee0a83",
+      "size": 3814
     },
     {
       "path": "mods/bookshelf-neoforge-1.21.1-21.1.81.jar",

@@ -1,0 +1,19 @@
+{
+  "linhas": [
+    ["", {"text": "✦ ", "color": "gold"}, {"text": "[", "color": "yellow", "extra": [{"keybind": "key.ftbquests.quests"}, "]"]}, " missões  ", {"text": "[", "color": "yellow", "extra": [{"keybind": "key.dynamicportals.open_hub"}, "]"]}, " portais e party  ", {"text": "[", "color": "yellow", "extra": [{"keybind": "gui.xaero_pac_key_open_menu"}, "]"]}, " terrenos"]
+  ],
+  "party": {
+    "codigo": "KP77Q",
+    "convite": ["", {"text": "✦ ", "color": "gold"}, "Party aberta do mirai: ", {"text": "{codigo}", "color": "green", "underlined": true, "clickEvent": {"action": "run_command", "value": "/dp party join {codigo}"}, "hoverEvent": {"action": "show_text", "contents": "Clique para entrar.\nO chefe que um derrota conta para todos,\ne o Nether e o End abrem juntos."}}, " (clique para entrar)"]
+  },
+  "dicas": [
+    ["", {"text": "✦ Dica: ", "color": "gold"}, "proteja sua casa no mapa (", {"text": "[", "color": "yellow", "extra": [{"keybind": "gui.xaero_open_map"}, "]"]}, "): clique com o botão direito num chunk. Nem dragão quebra nada ali."],
+    ["", {"text": "✦ Dica: ", "color": "gold"}, "ao morrer, o inventário fica com você, mas uma pilha vai embora. Deixe em casa o que não vai usar."],
+    ["", {"text": "✦ Dica: ", "color": "gold"}, "passe o mouse num item e aperte ", {"text": "[", "color": "yellow", "extra": [{"keybind": "key.jei.showRecipe"}, "]"]}, " para ver a receita ou ", {"text": "[", "color": "yellow", "extra": [{"keybind": "key.jei.showUses"}, "]"]}, " para ver os usos."],
+    ["", {"text": "✦ Dica: ", "color": "gold"}, "segure ", {"text": "[", "color": "yellow", "extra": [{"keybind": "oreexcavation.key.excavate"}, "]"]}, " enquanto minera para tirar o veio inteiro. Vale para árvores."],
+    ["", {"text": "✦ Dica: ", "color": "gold"}, "segure ", {"text": "[", "color": "yellow", "extra": [{"keybind": "key.effortlessbuilding.open_radial_menu"}, "]"]}, " para construir linhas, paredes e pisos de uma vez."],
+    ["", {"text": "✦ Dica: ", "color": "gold"}, {"text": "[", "color": "yellow", "extra": [{"keybind": "gui.xaero_new_waypoint"}, "]"]}, " cria um marcador no mapa onde você está."],
+    ["", {"text": "✦ Dica: ", "color": "gold"}, "ative os Obeliscos que encontrar: de um você viaja para os outros."],
+    ["", {"text": "✦ Dica: ", "color": "gold"}, "dragões e criaturas do Ice and Fire vivem a mais de 2.000 blocos do centro do mapa."]
+  ]
+}

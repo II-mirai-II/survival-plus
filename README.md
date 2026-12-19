@@ -190,7 +190,7 @@ A base é o padrão do jogo e de cada mod. O pack só muda o que colide e tira a
 | H | Habilidade do capacete (Cataclysm, Legendary Monsters) |
 | L | Livro de missões (FTB Quests). As conquistas do vanilla ficam sem tecla, no menu de pausa |
 | P | Hub do Dynamic Portals: o que falta para liberar o Nether e o End |
-| ' (apóstrofo) | Menu de terrenos (Open Parties and Claims): proteger o chunk onde você está, ver limites e ajustar o que os outros podem fazer no seu terreno. No mapa (M), clique com o botão direito ou arraste com ele para marcar vários chunks |
+| ~ (ao lado do Ç; no teclado americano, ') | Menu de terrenos (Open Parties and Claims): proteger o chunk onde você está, ver limites e ajustar o que os outros podem fazer no seu terreno. No mapa (M), clique com o botão direito ou arraste com ele para marcar vários chunks |
 | Shift no ar, encostado na parede | Agarrar a parede e pular de novo (Wall Jump): escala paredes e cercas |
 | J | Habilidade do peitoral (Cataclysm, Legendary Monsters, voo do traje do Ad Astra, boost da Soul Elytra) |
 | X | Habilidade das botas (Cataclysm, Legendary Monsters) |
