@@ -812,7 +812,7 @@
       "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/dJmFvXIg/collective-1.21.1-8.92.jar",
       "sha1": "8090b525607fe31cbb5b8f850f0025f7223c0691",
       "size": 1704972,
-      "latest": "1.21.1-9.3-fabric+forge+neo",
+      "latest": "1.21.1-9.4-fabric+forge+neo",
       "requiredBy": [
         "followers-teleport-too",
         "stack-refill"

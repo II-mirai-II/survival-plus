@@ -66,6 +66,7 @@ O tema do FTB Quests vem no resource pack **Mirai Livro**, ligado por padrão. A
 | `assets/survivalplus/textures/gui/livro/mobs/` | Retratos 3D animados das criaturas | Filmados no jogo. Sem o mod, ficam parados no primeiro quadro. |
 | `assets/dynamicportals/textures/gui/mob_heads/` | Ícones dos chefes de mods no painel dos portais (tecla P) | O Dynamic Portals só traz os do vanilla; os outros apareciam como uma letra. |
 | `assets/iceandfire/lang/pt_br.json` | As 69 frases que faltavam em português no Ice and Fire | O jogo junta as traduções de todos os resource packs. |
+| `assets/voicechat/lang/pt_br.json` | O aviso de entrada do Simple Voice Chat diz "para configurar seu microfone" | O original dizia só "Pressione O para configurar". Ele some quando o jogador configura. |
 | `assets/survivalplus/textures/gui/livro/` | `fundo.png` e `painel.png` (o tema); `moldura.png`, `linha.png` e `rebite.png` (miolo, borda e cantos das molduras); `placa.png` (as plaquinhas de nome); `vazio.png` (transparente, só carrega um texto) | As molduras e plaquinhas dos capítulos usam essas texturas. Quem desligar o resource pack vê o livro sem tema e as molduras sem textura. |
 
 ## Gráficos por PC (só jogadores)
@@ -174,8 +175,8 @@ O Guard Villagers tinha um conserto parecido, só abaixo de 60 de vida e 3 vezes
 | `structure_layout_optimizer.jsonc` | `deduplicateShuffledTemplatePoolElementList = true` | Gera as estruturas um pouco mais rápido, o que pesa com YUNG's, Towns and Towers e Moog's juntos. O layout continua correto; só deixa de bater com a mesma seed do vanilla puro. |
 | `neoforge-server.toml` | `advertiseDedicatedServerToLan = false` | Não anuncia o servidor dedicado na rede local. |
 | `dimensionviewer-common.toml` | Dimensão de cada jogador no Tab, com nomes em português e cor por dimensão | O Dimension Viewer mostra onde cada um está. |
-| `global_packs/required_data/survival-plus/` | Datapack do pack, carregado pelo GlobalPacks: limite de densidade do Afogado (`neoforge:add_spawn_costs`) e cidade submersa do Hopo | Veja *Afogados*. |
-| `boasvindas.json` | Textos do mod Boas-vindas, do grupo | O que cada jogador lê no chat ao entrar: os atalhos (com a tecla que ele usa), o convite para a party aberta do mirai no Dynamic Portals e uma dica sorteada. O convite some para quem já tem party, e para todos quando ela lota (8 pessoas) ou acaba. Se o código da party mudar, troque `party.codigo`. Detalhes em `mods-src/boas-vindas/README.md`. |
+| `global_packs/required_data/survival-plus/` | Datapack do pack, carregado pelo GlobalPacks: limite de densidade do Afogado (`neoforge:add_spawn_costs`) e cidade submersa do Hopo; conquista raiz do Ice and Fire sem anúncio no chat | Veja *Afogados*. A conquista se ganha só por entrar no mundo, e o anúncio ia para todo mundo. |
+| `boasvindas.json` | Textos do mod Boas-vindas, do grupo | O que cada jogador lê no chat ao entrar, conforme a situação dele: o Livro de Missões, quantos chefes faltam para o próximo portal, o convite para a party aberta do mirai no Dynamic Portals e uma dica sorteada. O convite some para quem já tem party, e para todos quando ela lota (20 pessoas) ou acaba. Se o código da party mudar, troque `party.codigo`. Detalhes em `mods-src/boas-vindas/README.md`. |
 | `world/effortlessbuilding/server_config.json` (na pasta do mundo, fora do pack) | `showWelcomeMessage = false` | O Effortless Building dava boas-vindas em inglês a cada jogador novo. A dica dele entrou no Boas-vindas. |
 
 ### Afogados

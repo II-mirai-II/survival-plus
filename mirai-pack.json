@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "name": "Survival Plus",
-  "version": "1.8.1",
+  "version": "1.8.2",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
@@ -13,7 +13,7 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha1": "ea5c41818acc647f62ce169e79bfdb2a162ccbe3",
+      "sha1": "d829d92f41c8163fca61e11d639ae8c2cec800ea",
       "size": 393
     },
     {
@@ -575,9 +575,9 @@
       "url": "https://cdn.modrinth.com/data/Adega8YN/versions/DldwQTMc/dummmmmmy-1.21-2.1.2-neoforge.jar"
     },
     {
-      "path": "mods/dynamicportals-3.1.0.jar",
-      "sha1": "5927e71e4cd27641ea9b315edc5ec8b1f9f52411",
-      "size": 282421
+      "path": "mods/dynamicportals-3.1.1.jar",
+      "sha1": "91d6eaac7133bab1b2b014149378fbe342fb7456",
+      "size": 282386
     },
     {
       "path": "mods/EasyAnvils-v21.1.0-1.21.1-NeoForge.jar",
@@ -1320,8 +1320,8 @@
     },
     {
       "path": "resourcepacks/Mirai Livro.zip",
-      "sha1": "9b5a784ed2354b746043e8fb1fc6762dc0f1e117",
-      "size": 7026726
+      "sha1": "5e9a0f547f4d16e98228d012487ef4ebc2c85979",
+      "size": 7026940
     },
     {
       "path": "resourcepacks/Simple Grass Flowers v2.0.0.zip",

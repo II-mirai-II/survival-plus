@@ -1,19 +1,22 @@
 {
-  "linhas": [
-    ["", {"text": "✦ ", "color": "gold"}, {"text": "[", "color": "yellow", "extra": [{"keybind": "key.ftbquests.quests"}, "]"]}, " missões  ", {"text": "[", "color": "yellow", "extra": [{"keybind": "key.dynamicportals.open_hub"}, "]"]}, " portais e party  ", {"text": "[", "color": "yellow", "extra": [{"keybind": "gui.xaero_pac_key_open_menu"}, "]"]}, " terrenos"]
-  ],
+  "primeira_vez": ["", {"text": "✦ ", "color": "gold"}, "Primeira vez aqui? Aperte ", {"text": "[", "color": "yellow", "extra": [{"keybind": "key.ftbquests.quests"}, "]"]}, ": o Livro de Missões explica os mods e diz por onde começar."],
+  "volta": ["", {"text": "✦ ", "color": "gold"}, "Sem saber o que fazer? O Livro de Missões ", {"text": "[", "color": "yellow", "extra": [{"keybind": "key.ftbquests.quests"}, "]"]}, " mostra por onde seguir em cada mod."],
+  "portais": {
+    "minecraft:the_nether": ["", {"text": "✦ ", "color": "gold"}, "O Nether só abre depois de {total} chefes. Até agora, {quem} venceu {feitos}. Aperte ", {"text": "[", "color": "yellow", "extra": [{"keybind": "key.dynamicportals.open_hub"}, "]"]}, " para ver quais faltam."],
+    "minecraft:the_end": ["", {"text": "✦ ", "color": "gold"}, "O End só abre depois de {total} chefes. Até agora, {quem} venceu {feitos}. Aperte ", {"text": "[", "color": "yellow", "extra": [{"keybind": "key.dynamicportals.open_hub"}, "]"]}, " para ver quais faltam."]
+  },
   "party": {
     "codigo": "KP77Q",
-    "convite": ["", {"text": "✦ ", "color": "gold"}, "Party aberta do mirai: ", {"text": "{codigo}", "color": "green", "underlined": true, "clickEvent": {"action": "run_command", "value": "/dp party join {codigo}"}, "hoverEvent": {"action": "show_text", "contents": "Clique para entrar.\nO chefe que um derrota conta para todos,\ne o Nether e o End abrem juntos."}}, " (clique para entrar)"]
+    "convite": ["", {"text": "✦ ", "color": "gold"}, "Dá para abrir os portais em grupo: na party do mirai, o chefe que um vence vale para todos. Entrar: ", {"text": "[{codigo}]", "color": "green", "clickEvent": {"action": "run_command", "value": "/dp party join {codigo}"}, "hoverEvent": {"action": "show_text", "contents": "Clique para entrar.\n\nA party já venceu: Nether {nether}, End {end}.\n\nLá dentro vale o progresso da party. O seu fica\nguardado e volta a valer se você sair."}}]
   },
   "dicas": [
-    ["", {"text": "✦ Dica: ", "color": "gold"}, "proteja sua casa no mapa (", {"text": "[", "color": "yellow", "extra": [{"keybind": "gui.xaero_open_map"}, "]"]}, "): clique com o botão direito num chunk. Nem dragão quebra nada ali."],
-    ["", {"text": "✦ Dica: ", "color": "gold"}, "ao morrer, o inventário fica com você, mas uma pilha vai embora. Deixe em casa o que não vai usar."],
-    ["", {"text": "✦ Dica: ", "color": "gold"}, "passe o mouse num item e aperte ", {"text": "[", "color": "yellow", "extra": [{"keybind": "key.jei.showRecipe"}, "]"]}, " para ver a receita ou ", {"text": "[", "color": "yellow", "extra": [{"keybind": "key.jei.showUses"}, "]"]}, " para ver os usos."],
-    ["", {"text": "✦ Dica: ", "color": "gold"}, "segure ", {"text": "[", "color": "yellow", "extra": [{"keybind": "oreexcavation.key.excavate"}, "]"]}, " enquanto minera para tirar o veio inteiro. Vale para árvores."],
-    ["", {"text": "✦ Dica: ", "color": "gold"}, "segure ", {"text": "[", "color": "yellow", "extra": [{"keybind": "key.effortlessbuilding.open_radial_menu"}, "]"]}, " para construir linhas, paredes e pisos de uma vez."],
-    ["", {"text": "✦ Dica: ", "color": "gold"}, {"text": "[", "color": "yellow", "extra": [{"keybind": "gui.xaero_new_waypoint"}, "]"]}, " cria um marcador no mapa onde você está."],
-    ["", {"text": "✦ Dica: ", "color": "gold"}, "ative os Obeliscos que encontrar: de um você viaja para os outros."],
-    ["", {"text": "✦ Dica: ", "color": "gold"}, "dragões e criaturas do Ice and Fire vivem a mais de 2.000 blocos do centro do mapa."]
+    ["", {"text": "✦ Dica: ", "color": "gold"}, "proteja sua casa no mapa ", {"text": "[", "color": "yellow", "extra": [{"keybind": "gui.xaero_open_map"}, "]"]}, ", com o botão direito nos chunks dela. Nem dragão quebra blocos ali."],
+    ["", {"text": "✦ Dica: ", "color": "gold"}, "quem morre fica com o inventário, mas perde uma pilha dele. Guarde os itens valiosos antes de se arriscar."],
+    ["", {"text": "✦ Dica: ", "color": "gold"}, "passe o mouse num item e aperte ", {"text": "[", "color": "yellow", "extra": [{"keybind": "key.jei.showRecipe"}, "]"]}, " para ver como fabricar, ou ", {"text": "[", "color": "yellow", "extra": [{"keybind": "key.jei.showUses"}, "]"]}, " para ver no que ele é usado."],
+    ["", {"text": "✦ Dica: ", "color": "gold"}, "segure ", {"text": "[", "color": "yellow", "extra": [{"keybind": "oreexcavation.key.excavate"}, "]"]}, " enquanto quebra um minério ou uma árvore, e o resto sai junto."],
+    ["", {"text": "✦ Dica: ", "color": "gold"}, "para obras grandes, segure ", {"text": "[", "color": "yellow", "extra": [{"keybind": "key.effortlessbuilding.open_radial_menu"}, "]"]}, " e escolha linha, parede ou piso: os blocos entram todos de uma vez."],
+    ["", {"text": "✦ Dica: ", "color": "gold"}, "achou um lugar para onde quer voltar? Aperte ", {"text": "[", "color": "yellow", "extra": [{"keybind": "gui.xaero_new_waypoint"}, "]"]}, " para marcá-lo no mapa."],
+    ["", {"text": "✦ Dica: ", "color": "gold"}, "os Obeliscos das vilas são viagem rápida. Ative os que encontrar e vá de um para o outro."],
+    ["", {"text": "✦ Dica: ", "color": "gold"}, "quer um dragão? Os covis ficam a mais de 2.000 blocos do centro. O livro ", {"text": "[", "color": "yellow", "extra": [{"keybind": "key.ftbquests.quests"}, "]"]}, " ensina a se preparar."]
   ]
 }

@@ -1,4 +1,4 @@
-# Survival Plus 1.8.1
+# Survival Plus 1.8.2
 
 Minecraft 1.21.1 · NeoForge 21.1.268 · 228 projetos (186 escolhidos + 42 dependências)
 
@@ -315,8 +315,8 @@ Lado: **ambos** (116) vai nos dois; **cliente** (54) só nos jogadores (visual, 
 | [FTB Teams](https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge) | ftb-teams-neoforge-2101.1.12.jar | interface | ambos | 232,7 mi |
 | [FTB XMod Compat](https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat) | ftb-xmod-compat-neoforge-21.1.15.jar | interface | ambos | 142,2 mi |
 | [Soul Debt](https://github.com/II-mirai-II/Soul-Debt-v4) | souldebt-4.2.0.jar | qualidade de vida | ambos | mod do grupo |
-| [Dynamic Portals](https://github.com/II-mirai-II/Dynamic-Portals) | dynamicportals-3.1.0.jar | chefes e criaturas | ambos | mod do grupo |
+| [Dynamic Portals](https://github.com/II-mirai-II/Dynamic-Portals) | dynamicportals-3.1.1.jar | chefes e criaturas | ambos | mod do grupo |
 | [Claim Guard](https://github.com/II-mirai-II/survival-plus/tree/main/mods-src/claim-guard) | claimguard-1.0.0.jar | servidor | servidor | mod do grupo |
-| [Boas-vindas](https://github.com/II-mirai-II/survival-plus/tree/main/mods-src/boas-vindas) | boasvindas-1.0.0.jar | servidor | servidor | mod do grupo |
+| [Boas-vindas](https://github.com/II-mirai-II/survival-plus/tree/main/mods-src/boas-vindas) | boasvindas-1.1.0.jar | servidor | servidor | mod do grupo |
 | [Smooth Chunk Save](https://www.curseforge.com/minecraft/mc-mods/smooth-chunk-save) | smoothchunk-1.21-4.4.jar | performance | servidor | 129,9 mi |
 | [Cupboard](https://www.curseforge.com/minecraft/mc-mods/cupboard) | cupboard-1.21.1-4.2.jar | performance | servidor | 223,9 mi |
