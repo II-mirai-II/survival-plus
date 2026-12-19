@@ -8,9 +8,34 @@ export default {
   title: 'Create: energia e magia',
   subtitle: 'Crafts and Additions, Enchantment Industry, Connected, Central Kitchen',
   icon: 'createaddition:alternator',
-  fundo: { texture: 'create:block/copper_casing', alpha: 34 },
   autofocus: 'intro',
-  layout: { dx: 0.6 },
+  // um link também desenha a linha da missão original: o fabricador fica entre as três trilhas que saem dele
+  pos: {
+    intro: [-3, 3.75],
+    // energia
+    connected: [2.25, -1.5],
+    'create/revestimento': [0, 0],
+    laminador: [2.25, 0],
+    alternador: [4.5, 0],
+    motor_eletrico: [6.75, -0.75],
+    acumulador: [6.75, 0.75],
+    tesla: [8.25, 0.75],
+    'create_latao/fabricador': [2.25, 1.5],
+    // cozinha
+    'create_latao/braco': [6.75, 2.25],
+    'overworld/comida': [6.75, 3.75],
+    central_kitchen: [9, 3],
+    // experiência
+    'create_latao/rodas_moer': [0, 6],
+    pepitas_xp: [2.25, 6],
+    segredo_banho: [4.5, 3],
+    escotilha: [4.5, 4.5],
+    mo: [4.5, 6],
+    'create_latao/queimador': [2.25, 7.5],
+    encantador: [4.5, 7.5],
+    'create_latao/latao': [2.25, 9],
+    impressora: [4.5, 9]
+  },
   quests: [
     quest('intro', {
       title: 'Além da rotação',
@@ -82,6 +107,8 @@ export default {
 
     /* Enchantment Industry */
     link('create_latao/rodas_moer'),
+    link('create_latao/queimador'),
+    link('create_latao/latao'),
     quest('pepitas_xp', {
       title: 'Pepitas de Experiência',
       subtitle: 'Enchantment Industry',

@@ -10,8 +10,8 @@ export default (ctx) => {
     title: 'Cozinha',
     subtitle: "Farmer's Delight e os pratos de cada dimensão",
     icon: 'farmersdelight:cooking_pot',
-    fundo: { texture: 'minecraft:block/oak_planks', alpha: 32 },
     autofocus: 'intro',
+    pos: { nether: [2.25, -3.75], mar: [4.5, -3.75], guardiao_anciao: [4.5, -5.25] },
     quests: [
       quest('intro', {
         title: 'Comer bem',
@@ -181,7 +181,7 @@ export default (ctx) => {
         optional: true,
         deps: elder ? [elder, 'tabua'] : ['tabua'],
         desc: [
-          'Derrote o &6Guardião Ancião&r com a faca na mão: ele deixa um pedaço inteiro, que a Tábua de corte divide em nove fatias.',
+          'Derrote o &6Guardião-Mestre&r com a faca na mão: ele deixa um pedaço inteiro, que a Tábua de corte divide em nove fatias.',
           '',
           elder ? 'Ele é um dos requisitos do &6Portal do Nether&r: dá para resolver os dois de uma vez.' : 'Ele vive no centro dos Monumentos Oceânicos.'
         ],

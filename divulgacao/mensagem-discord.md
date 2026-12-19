@@ -2,29 +2,29 @@
 <!-- Mensagem 1 de 2 -->
 
 # ✦ SURVIVAL PLUS Online! ✦
-Survival no modo difícil, com mais de 150 mods no Minecraft 1.21.1, instalados e atualizados pelo **Mirai Launcher**.
+Survival com mais de 150 mods escolhidos pela qualidade no Minecraft 1.21.1, instalados e atualizados sozinhos pelo **Mirai Launcher**.
 
-**:gear: Engenharia:** **Create 6** com addons: máquinas, trens, esteiras, eletricidade, cozinha automática e encantamento industrial.
-**:rocket: Espaço:** foguetes do **Ad Astra** para a Lua, Marte, Vênus, Mercúrio e Glacio.
+**:book: Livro de Missões:** aperte **L** (**FTB Quests**): mais de 450 missões guiam você do primeiro dia até além do End, com recompensas.
+**:gear: Engenharia:** **Create** com addons: máquinas, trens, eletricidade e cozinha automática.
+**:rocket: Espaço:** foguetes e planetas com o **Ad Astra**.
 **:airplane: Aviões:** biplanos, dirigíveis e mais com **Immersive Aircraft**.
-**:skull: Chefes:** **L_Ender's Cataclysm**, **Mowzie's Mobs**, **Bosses'Rise**, **Legendary Monsters**, mutantes, invasões de illagers e a dimensão sombria do **Deeper and Darker**. Mobs mais espertos e fauna nova.
-**:lock: Progressão:** Nether e End trancados até derrotar os chefes (tecla **P**) e um **Livro de Missões** (tecla **L**) que guia a jornada.
-**:map: Mundo:** terreno novo (**Tectonic**) e dezenas de estruturas, vilas e masmorras (**YUNG's** e outros).
+**:skull: Chefes:** **L_Ender's Cataclysm**, **Mowzie's Mobs**, **Bosses'Rise**, **Legendary Monsters**, dragões do **Ice and Fire**, mutantes, invasões de illagers e o **Deeper and Darker**.
+**:lock: Progressão:** Nether e End trancados até você derrotar os chefes (tecla **P**); o livro marca cada chefe vencido.
+**:map: Mundo:** terreno novo (**Tectonic**) e estruturas, vilas e masmorras (**YUNG's** e outros).
 **:stew: Culinária:** **Farmer's Delight** com receitas do mar, do Nether e do End.
-**:school_satchel: Conforto:** mochilas, armazenamento em rede, waystones, minimapa e mapa-múndi, receitas no JEI, construção rápida (**Effortless Building**), colheita com clique direito, ping de marcação e suporte a controle.
-**:frame_photo: Decoração:** móveis, quadros com imagem própria e telas de vídeo (**WaterFrames**).
-**:sparkles: Visual e som:** shader **Complementary Reimagined**, luz dinâmica, skins 3D, som com eco realista e **voz de proximidade**. Tudo otimizado para rodar liso.
+**:school_satchel: Conforto:** mochilas, armazenamento em rede, waystones, minimapa, JEI, construção rápida e suporte a controle.
+**:frame_photo: Decoração:** móveis, quadros e telas que tocam YouTube e Twitch (**WaterFrames**).
+**:sparkles: Visual e som:** shader **Complementary Reimagined**, luz dinâmica, skins 3D, som com eco realista e **voz de proximidade**.
 
 **:scroll: Regras da Casa:**
 - **Dívida de Alma:** ao morrer você mantém os itens, mas perde 1 de 2 pilhas sorteadas (você escolhe qual);
 - Metade dos jogadores dormindo já pula a noite;
 - Aviso no chat 5 minutos antes de fechar;
-- Chat, mortes e liga/desliga aparecem em #🗺️・world, com nick e cabeça da skin;
-- O canal de status muda de nome sozinho: 💚・online, 🔴・offline ou 🛠️・manutenção.
+- Chat e mortes aparecem em #🗺️・world, com a cabeça da skin;
+- O canal de status mostra: :green_heart:・online, :red_circle:・offline ou :tools:・manutenção.
 
 **:clock3: Horários do Servidor:**
-· Segunda a sexta: 16h às 3h
-· Sábado e domingo: 14h às 3h
+· Todos os dias: 9h às 3h30
 
 <!-- Mensagem 2 de 2 -->
 

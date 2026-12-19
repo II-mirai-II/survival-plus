@@ -1,5 +1,5 @@
 {
-  "revision": 2,
+  "revision": 4,
   "guiOnly": [
     "key.jei.",
     "key.trashslot.",
@@ -11,7 +11,8 @@
   ],
   "vehicleOnly": [
     "key.immersive_aircraft.",
-    "key.ad_astra.open_radio"
+    "key.ad_astra.open_radio",
+    "key.dragon_"
   ],
   "shared": [
     "key.walljump.",
@@ -20,6 +21,10 @@
     "key.carry.desc"
   ],
   "keys": {
+    "key.dragon_fireAttack": "key.keyboard.r",
+    "key.dragon_strike": "key.keyboard.v",
+    "key.dragon_down": "key.keyboard.x",
+    "key.dragon_change_view": "key.keyboard.f7",
     "key.attack": "key.mouse.left",
     "key.use": "key.mouse.right",
     "key.forward": "key.keyboard.w",
@@ -222,9 +227,15 @@
     "create.keyinfo.alt_modifier": "key.keyboard.left.alt",
     "key.ad_astra.toggle_suit_flight": "key.keyboard.j",
     "key.ad_astra.open_radio": "key.keyboard.r",
-    "key.entityculling.toggle": "key.keyboard.unknown"
+    "key.entityculling.toggle": "key.keyboard.unknown",
+    "gui.xaero_pac_key_open_menu": "key.keyboard.apostrophe",
+    "gui.xaero_pac_key_open_party_screen": "key.keyboard.unknown"
   },
   "baseline": {
+    "key.dragon_fireAttack": "key.keyboard.r",
+    "key.dragon_strike": "key.keyboard.g",
+    "key.dragon_down": "key.keyboard.x",
+    "key.dragon_change_view": "key.keyboard.f7",
     "key.attack": "key.mouse.left",
     "key.use": "key.mouse.right",
     "key.forward": "key.keyboard.w",
@@ -427,6 +438,8 @@
     "create.keyinfo.alt_modifier": "key.keyboard.left.alt",
     "key.ad_astra.toggle_suit_flight": "key.keyboard.v",
     "key.ad_astra.open_radio": "key.keyboard.r",
-    "key.entityculling.toggle": "key.keyboard.unknown"
+    "key.entityculling.toggle": "key.keyboard.unknown",
+    "gui.xaero_pac_key_open_menu": "key.keyboard.apostrophe",
+    "gui.xaero_pac_key_open_party_screen": "key.keyboard.g"
   }
 }

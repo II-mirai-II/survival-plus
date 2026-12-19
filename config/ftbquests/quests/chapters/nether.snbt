@@ -1,5 +1,5 @@
 {
-	autofocus_id: "16390C4C97D169EE"
+	autofocus_id: "70A753D8916AC4FA"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "nether"
@@ -10,180 +10,175 @@
 	id: "72D73408021DCBEC"
 	images: [
 		{
-			alpha: 11
-			height: 3.5d
-			id: "656CE6D2CDBDBB8D"
-			image: "minecraft:block/nether_bricks"
-			order: -10
+			alpha: 45
+			color: 15251546
+			height: 1.9433d
+			id: "47FE1128481C3C52"
+			image: "survivalplus:textures/gui/livro/moldura.png"
+			order: -6
 			rotation: 0.0d
-			width: 3.5d
-			x: 0.0d
-			y: -1.5d
+			width: 6.75d
+			x: 2.25d
+			y: 5.81d
 		}
 		{
-			alpha: 18
-			height: 3.5d
-			id: "17B8DB60CE2B1E11"
-			image: "minecraft:block/nether_bricks"
-			order: -10
+			alpha: 230
+			color: 15251546
+			height: 0.1167d
+			id: "22E2EE3255854E5B"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
 			rotation: 0.0d
-			width: 3.5d
-			x: 0.0d
-			y: 1.5d
+			width: 6.75d
+			x: 2.25d
+			y: 5.03d
 		}
 		{
-			alpha: 11
-			height: 3.5d
-			id: "5E9493A71515094B"
-			image: "minecraft:block/nether_bricks"
-			order: -10
+			alpha: 230
+			color: 15251546
+			height: 0.1167d
+			id: "57B0ADAB4C7C6DF0"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
 			rotation: 0.0d
-			width: 3.5d
-			x: 0.0d
-			y: 4.5d
+			width: 6.75d
+			x: 2.25d
+			y: 6.59d
 		}
 		{
-			alpha: 12
-			height: 3.5d
-			id: "5BDAC9D8A1CD0FEB"
-			image: "minecraft:block/nether_bricks"
-			order: -10
+			alpha: 230
+			color: 15251546
+			height: 1.9433d
+			id: "4E42544F5DDBAFEB"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
 			rotation: 0.0d
-			width: 3.5d
-			x: 3.0d
-			y: -4.5d
+			width: 0.1167d
+			x: -0.59d
+			y: 5.81d
 		}
 		{
-			alpha: 31
-			height: 3.5d
-			id: "01AFC3DCA8C88ABE"
-			image: "minecraft:block/nether_bricks"
-			order: -10
+			alpha: 230
+			color: 15251546
+			height: 1.9433d
+			id: "214D9838B142F551"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
 			rotation: 0.0d
-			width: 3.5d
-			x: 3.0d
-			y: -1.5d
+			width: 0.1167d
+			x: 5.09d
+			y: 5.81d
 		}
 		{
-			alpha: 38
-			height: 3.5d
-			id: "03FE088AF4BCC7D8"
-			image: "minecraft:block/nether_bricks"
-			order: -10
+			color: 15251546
+			height: 0.35d
+			id: "1276188CBB5AC0D0"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
 			rotation: 0.0d
-			width: 3.5d
-			x: 3.0d
-			y: 1.5d
+			width: 0.35d
+			x: -0.49d
+			y: 5.13d
 		}
 		{
-			alpha: 31
-			height: 3.5d
-			id: "68564A1B914F7D63"
-			image: "minecraft:block/nether_bricks"
-			order: -10
+			color: 15251546
+			height: 0.35d
+			id: "764F6402D4099D40"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
 			rotation: 0.0d
-			width: 3.5d
-			x: 3.0d
-			y: 4.5d
+			width: 0.35d
+			x: 4.99d
+			y: 5.13d
 		}
 		{
-			alpha: 12
-			height: 3.5d
-			id: "3D9C08650E1ADA09"
-			image: "minecraft:block/nether_bricks"
-			order: -10
+			color: 15251546
+			height: 0.35d
+			id: "768EFF19CD86F4D1"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
 			rotation: 0.0d
-			width: 3.5d
-			x: 3.0d
-			y: 7.5d
+			width: 0.35d
+			x: -0.49d
+			y: 6.49d
 		}
 		{
-			alpha: 12
-			height: 3.5d
-			id: "5003ABBBE00AA6AF"
-			image: "minecraft:block/nether_bricks"
-			order: -10
+			color: 15251546
+			height: 0.35d
+			id: "394FCBC958252A55"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
 			rotation: 0.0d
-			width: 3.5d
-			x: 6.0d
-			y: -4.5d
+			width: 0.35d
+			x: 4.99d
+			y: 6.49d
 		}
 		{
-			alpha: 31
-			height: 3.5d
-			id: "67C5915B0A2FF19F"
-			image: "minecraft:block/nether_bricks"
-			order: -10
+			alpha: 235
+			color: 15251546
+			height: 0.6533d
+			id: "572AC6BD783D0A7A"
+			image: "survivalplus:textures/gui/livro/placa.png"
+			order: 3
 			rotation: 0.0d
-			width: 3.5d
-			x: 6.0d
-			y: -1.5d
+			width: 3.4057d
+			x: 1.17d
+			y: 4.98d
 		}
 		{
-			alpha: 38
-			height: 3.5d
-			id: "41B652F87E2678F2"
-			image: "minecraft:block/nether_bricks"
-			order: -10
+			color: 15251546
+			height: 0.07d
+			id: "734E8AD12249AB4C"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
 			rotation: 0.0d
-			width: 3.5d
-			x: 6.0d
-			y: 1.5d
+			width: 3.4057d
+			x: 1.17d
+			y: 4.73d
 		}
 		{
-			alpha: 31
-			height: 3.5d
-			id: "7F5A10809D66106F"
-			image: "minecraft:block/nether_bricks"
-			order: -10
+			color: 15251546
+			height: 0.07d
+			id: "3BFBFC4602D1B074"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
 			rotation: 0.0d
-			width: 3.5d
-			x: 6.0d
-			y: 4.5d
+			width: 3.4057d
+			x: 1.17d
+			y: 5.23d
 		}
 		{
-			alpha: 12
-			height: 3.5d
-			id: "783301D8BE1C6744"
-			image: "minecraft:block/nether_bricks"
-			order: -10
+			color: 15251546
+			height: 0.6533d
+			id: "6869982C8D73449F"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
 			rotation: 0.0d
-			width: 3.5d
-			x: 6.0d
-			y: 7.5d
+			width: 0.07d
+			x: -0.26d
+			y: 4.98d
 		}
 		{
-			alpha: 11
-			height: 3.5d
-			id: "3992B2F7F65ED6A7"
-			image: "minecraft:block/nether_bricks"
-			order: -10
+			color: 15251546
+			height: 0.6533d
+			id: "6B7674D96E154CE8"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
 			rotation: 0.0d
-			width: 3.5d
-			x: 9.0d
-			y: -1.5d
+			width: 0.07d
+			x: 2.6d
+			y: 4.98d
 		}
 		{
-			alpha: 18
-			height: 3.5d
-			id: "19C9A5A4DC7FE3CD"
-			image: "minecraft:block/nether_bricks"
-			order: -10
+			height: 0.3267d
+			id: "1E4AE09FF2C500C8"
+			image: "survivalplus:textures/gui/livro/vazio.png"
+			order: 6
 			rotation: 0.0d
-			width: 3.5d
-			x: 9.0d
-			y: 1.5d
-		}
-		{
-			alpha: 11
-			height: 3.5d
-			id: "4B4F6C2198938637"
-			image: "minecraft:block/nether_bricks"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 9.0d
-			y: 4.5d
+			text_on_image: 1b
+			width: 2.8224d
+			x: 1.17d
+			y: 4.98d
 		}
 	]
 	order_index: 2
@@ -208,7 +203,7 @@
 				type: "dimension"
 			}]
 			x: 0.0d
-			y: 0.0d
+			y: 0.75d
 		}
 		{
 			dependencies: ["16390C4C97D169EE"]
@@ -227,7 +222,7 @@
 				type: "structure"
 			}]
 			x: 2.25d
-			y: -2.25d
+			y: -1.5d
 		}
 		{
 			dependencies: ["1D1B94DA42B2F567"]
@@ -246,7 +241,7 @@
 				type: "item"
 			}]
 			x: 4.5d
-			y: -3.0d
+			y: -2.25d
 		}
 		{
 			dependencies: ["627878B485E29787"]
@@ -296,7 +291,7 @@
 				type: "item"
 			}]
 			x: 4.5d
-			y: -1.5d
+			y: -0.75d
 		}
 		{
 			dependencies: ["54C04F11E06A77EE"]
@@ -343,7 +338,7 @@
 				type: "advancement"
 			}]
 			x: 9.0d
-			y: 0.0d
+			y: -0.75d
 		}
 		{
 			dependencies: ["16390C4C97D169EE"]
@@ -363,7 +358,7 @@
 				type: "advancement"
 			}]
 			x: 2.25d
-			y: -0.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["16390C4C97D169EE"]
@@ -383,7 +378,88 @@
 				type: "advancement"
 			}]
 			x: 2.25d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1D1B94DA42B2F567"]
+			icon: {
+				id: "minecraft:blaze_spawn_egg"
+			}
+			id: "70A753D8916AC4FA"
+			optional: true
+			rewards: [{
+				id: "26127A3FBAA82C1B"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [
+				{
+					entity: "minecraft:blaze"
+					id: "409FAAA0EC1DA46C"
+					type: "kill"
+					value: 10L
+				}
+				{
+					entity: "minecraft:wither_skeleton"
+					id: "7C1547A426869FBE"
+					type: "kill"
+					value: 10L
+				}
+			]
+			x: 4.5d
 			y: 0.75d
+		}
+		{
+			dependencies: ["16390C4C97D169EE"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:ghast_tear"
+			}
+			id: "19A7F9DFF92FE0A9"
+			optional: true
+			rewards: [{
+				id: "25A447CA6F2DEA6D"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				entity: "minecraft:ghast"
+				id: "65F7B19EEFC57988"
+				type: "kill"
+				value: 3L
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["18845D210892627E"]
+			icon: {
+				id: "minecraft:golden_axe"
+			}
+			id: "49F8C32CD4CCB555"
+			optional: true
+			rewards: [{
+				id: "68D158A9EF0F9C1E"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				entity: "minecraft:piglin_brute"
+				id: "351FCFAAD49DFD42"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.5d
+			y: 2.25d
 		}
 		{
 			dependencies: ["16390C4C97D169EE"]
@@ -403,7 +479,7 @@
 				type: "advancement"
 			}]
 			x: 2.25d
-			y: 2.25d
+			y: 3.0d
 		}
 		{
 			dependencies: ["0041A1636296637C"]
@@ -425,10 +501,11 @@
 				type: "item"
 			}]
 			x: 4.5d
-			y: 1.5d
+			y: 3.75d
 		}
 		{
 			dependencies: ["16390C4C97D169EE"]
+			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:crimson_nylium"
 			}
@@ -448,11 +525,12 @@
 				id: "42574BB4DC62FE38"
 				type: "advancement"
 			}]
-			x: 2.25d
-			y: 3.75d
+			x: 1.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["16390C4C97D169EE"]
+			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:blackstone"
 			}
@@ -472,11 +550,12 @@
 				id: "6EC0E82900E42C65"
 				type: "advancement"
 			}]
-			x: 2.25d
-			y: 5.25d
+			x: 3.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["16390C4C97D169EE"]
+			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:warped_fungus_on_a_stick"
 			}
@@ -496,8 +575,8 @@
 				id: "7AC70F0B4317CD52"
 				type: "advancement"
 			}]
-			x: 2.25d
-			y: 6.75d
+			x: 4.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["627878B485E29787"]

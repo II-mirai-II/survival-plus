@@ -7,8 +7,8 @@ export default {
   title: 'Armazenamento',
   subtitle: 'Mochila, gavetas e terminal',
   icon: 'toms_storage:storage_terminal',
-  fundo: { texture: 'minecraft:block/barrel_side', alpha: 30 },
   autofocus: 'intro',
+  pos: { upgrade_gaveta: [2.25, -5.25] },
   quests: [
     quest('intro', {
       title: 'Onde eu guardei aquilo?',

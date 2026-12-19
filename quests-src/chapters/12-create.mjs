@@ -8,7 +8,6 @@ export default {
   title: 'Create: andesito e cobre',
   subtitle: 'Máquinas movidas a rotação',
   icon: 'create:cogwheel',
-  fundo: { texture: 'create:block/andesite_casing', alpha: 34 },
   autofocus: 'intro',
   layout: { dx: 0.6 },
   quests: [

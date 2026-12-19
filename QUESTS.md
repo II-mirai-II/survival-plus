@@ -21,10 +21,11 @@ quests-src/
   pack.mjs                 título, ícone, configurações gerais e grupos (ordem dos grupos)
   chapters/NN-nome.mjs     um capítulo por arquivo, na ordem do nome
   lib/portal.mjs           gerador dos capítulos de portal + dicas de cada chefe (HINTS)
-  lib/refs.mjs             ligações que dependem da config do DP: dpQuest, dpFind, boss, bossKey
+  lib/refs.mjs             ligações que dependem da config do DP: chefes(), dpQuest, dpFind, boss, bossKey
   lib/faixas.mjs           faixa(): moldura com o nome de uma região, nos capítulos desenhados em grade
-resourcepacks-src/Mirai Livro/   tema do livro (cores, fundo, painéis) e as texturas das molduras e plaquinhas
+resourcepacks-src/Mirai Livro/   tema do livro (cores, painéis), texturas, fundos animados e retratos 3D
 tools/art/livro-fundo.py   gera as texturas de resourcepacks-src/Mirai Livro (python + Pillow)
+tools/retratos/            filma as criaturas no jogo e monta os retratos 3D (ver "Retratos 3D")
 tools/lib/quests.mjs       compilador: IDs, layout, validação e gravação
 tools/lib/quests/          dsl.mjs (ajudantes), snbt.mjs, registry.mjs (ids dos jars), vanilla.mjs, dp.mjs
 ```
@@ -65,6 +66,12 @@ quest('mochila', {
 - `minDeps`;
 - `invisible`.
 
+**Desenho à mão** (opções do capítulo, para quando o layout automático embaralha as linhas):
+- `pos: { chave: [x, y] }`: posição de cada missão ou link (`'capitulo/quest'`). O que ficar de fora segue automático.
+- `explorar: { y, x, quests: [...] }`: fileira das opcionais avulsas numa moldura "Para explorar", sem as linhas até a primeira missão.
+- `centrar: true`: põe o meio do capítulo no ponto (0, 0). Só o primeiro capítulo precisa: o FTB abre o livro nesse ponto e ignora o `autofocus`.
+- Dois links também se ligam por uma linha quando a missão original de um depende da do outro: deixe-os perto.
+
 **Grupos:** Início, Jornada (a espinha, com os portais do DP), Aventura (um capítulo por mod de chefes e exploração), Casa e Tecnologia. A ordem fica em `pack.mjs`.
 
 **Links entre capítulos:** `link('capitulo/quest', { x, y, size, shape })` põe no capítulo uma cópia visual de uma missão de outro capítulo. O progresso é o da original: nada se completa duas vezes. Use link em vez de repetir uma missão: um chefe aparece na espinha e no capítulo do mod dele, mas a missão é uma só. No layout automático, o link entra como nó sem dependências, e a missão local que depende do alvo fica à direita dele.
@@ -72,7 +79,8 @@ quest('mochila', {
 **Chefes do DP:** nunca escreva `portal_end/req_...` à mão. Use `quests-src/lib/refs.mjs`:
 - `boss(ctx, alvo, missaoLocal, pos)`: link para a missão do portal, ou a missão local quando o chefe sai da config do DP;
 - `bossKey(ctx, alvo, chaveLocal)`: a chave certa para `deps`;
-- `dpFind(ctx, alvo)`: a missão "encontre o covil" do portal, ou `null`.
+- `dpFind(ctx, alvo)`: a missão "encontre o covil" do portal, ou `null`;
+- `chefes(ctx, { nivel })`: devolve `{ chefe, covil, k }`, as três formas acima prontas para os capítulos de mod de chefes. `covil` cria a missão "encontre" própria quando o chefe não está no DP.
 
 Capítulos que usam isso exportam uma função `(ctx) => ({ ... })` em vez de um objeto.
 
@@ -128,7 +136,31 @@ O FTB desenha as linhas de dependência por baixo das imagens: não ponha imagem
 
 **Escala:** `w` e `h` usam a mesma medida de `x` e `y`, então duas imagens 1 × 1 a uma casa de distância encostam. O FTB desenha imagens e missões menores que a grade: com o `quest_spacing` padrão do tema (1,0), uma imagem de 10 casas cobre só 8,6. Por isso o gerador grava o tamanho multiplicado por 1,75/1,5 (`IMG_K` em `tools/lib/quests.mjs`). Pela mesma conta, uma missão de tamanho 1 ocupa 0,86 casa na tela. Se o tema mudar o `quest_spacing`, mude `QUEST_SPACING` no gerador.
 
-**Fundo do capítulo:** `fundo: { texture, alpha, color, tile, margin }` cobre a área das missões com uma textura do jogo, apagada nas bordas. Cada capítulo usa a de seu tema (estantes no Bem-vindo, netherrack no Portal do Nether, invólucro de andesito no Create...).
+**Fundo animado (`cena`):** cada cena é um shader de `resourcepacks-src/Mirai Livro/assets/survivalplus/shaders/core/livro_<cena>.fsh`: inicio, jornada, nether, end, aventura, oceano, gelo_fogo, casa, tecnologia e espaco. O grupo dá a cena dos capítulos dele (`pack.mjs`), e um capítulo troca com `cena: 'nome'`. O gerador escreve o `livro_<cena>.json` e o `chapter_shaders.json` sozinho.
+
+Quem desenha o fundo é o **Certain Questing Additions**, um mod só de cliente. Sem ele, o livro continua inteiro, com o fundo liso do tema. A opção vem ligada por `defaultconfigs/certain_questing_additions/client-config.snbt` (o padrão do mod é desligada); o jogador muda nas configurações do mod.
+
+### Retratos 3D
+
+As criaturas que giram no livro são imagens animadas (APNG), filmadas no jogo. Ficam em `resourcepacks-src/Mirai Livro/assets/survivalplus/textures/gui/livro/mobs/<mod>/<criatura>.png`.
+
+- **Como imagem:** `mob('iceandfire:hydra', { x, y, size, quest, hover })`, em `images`. Sem o arquivo, o build dá erro.
+- **Como ícone:** nada a fazer. Um `icon` terminado em `_spawn_egg` vira o retrato quando o arquivo existe. Sem retrato, o ovo precisa existir.
+- **Sem o mod:** aparece o primeiro quadro, parado. Por isso ele é a pose de 3/4.
+- **Limite do mod:** três retratos se mexem ao mesmo tempo; os outros ficam no primeiro quadro.
+
+Não use o `entity:<id>` do Certain Questing Additions: o servidor dedicado não entende esse ícone e descarta a imagem. Também não instale o mod no servidor: ele derruba o servidor ao abrir.
+
+**Filmar uma criatura nova:**
+1. Abra um mundo plano e criativo: `node tools/test-client.mjs --world="Novo mundo"`, com a janela em 1920 × 1009 e a interface no tamanho 2.
+2. `python tools/retratos/filmar.py estudio mod:criatura outro_mod:outra`. Ele troca o livro da instância de teste por um estúdio de fundo magenta. No jogo, `/ftbquests reload`.
+3. `python tools/retratos/filmar.py medir` ajusta o tamanho de cada uma. Depois, `estudio` (sem lista) e `/ftbquests reload` de novo.
+4. `python tools/retratos/filmar.py filmar`: 20 segundos por criatura.
+5. `python tools/retratos/apng.py .cache/retratos/filmes`. Ele também grava o ícone do painel do Dynamic Portals, se a criatura for requisito.
+
+Criatura comprida balança em torno da frente, em vez de dar a volta. Se o corpo sair do centro do pedestal, ajuste `BALANCO_DE` no `apng.py`, como no Guardião-Mestre.
+
+A Naga, o Umvuthi e o Escultor do Mowzie's derrubam o jogo ou saem errados nesse desenho: ficam sem retrato.
 
 **Molduras e plaquinhas** (em `images`, calculadas pelo gerador depois do layout):
 - `moldura('Nome', { color, area: { x: [a, b], y: [c, d] }, rotulo, alinhar, hover })`: moldura em volta de tudo cujo centro cai na área (missões, links, plaquinhas, imagens), do tamanho real de cada coisa e com folga. O nome fica dentro: numa coluna à esquerda (`rotulo: 'esquerda'`, o padrão) ou numa plaquinha sobre a borda de cima (`'topo'`). Molduras com o mesmo `alinhar` dividem as bordas laterais e a coluna do nome, e ficam com o mesmo vão entre si: o gerador sobe ou desce a de baixo, junto com tudo que está abaixo dela.
@@ -137,7 +169,7 @@ O FTB desenha as linhas de dependência por baixo das imagens: não ponha imagem
 
 A borda é montada em pedaços (miolo esticado, quatro traços por cima e um rebite em cada canto): uma textura só, esticada, deixaria a borda mais grossa no lado comprido. O FTB encolhe o texto de uma imagem até caber nela; por isso o texto vai numa imagem transparente do tamanho exato dele.
 
-**Capítulos de portal:** a moldura (obsidiana no Nether, o anel do portal do End) é desenhada com imagens em volta de "Portal liberado". O miolo do portal acende quando o portal é liberado (`after`).
+**Capítulos de portal:** cada chefe fica num pedestal em volta do portal, com o retrato 3D, a missão embaixo (o ícone é o que ele deixa cair, `trofeu` em `HINTS`), a plaquinha com o nome e o selo "Derrotado", que aparece quando a missão se completa. A posição sai da ordem da lista do toml. A moldura (obsidiana no Nether, o anel do portal do End) é desenhada com imagens em volta de "Portal liberado". O miolo do portal acende quando o portal é liberado (`after`).
 
 **Mapa do livro** (`01b-mapa.mjs`): um capítulo-índice com links para a entrada de cada capítulo, na estrada da Jornada, e os grupos Aventura, Casa e Tecnologia em volta. Capítulo novo: ponha um link nele.
 
@@ -161,7 +193,8 @@ O build recusa:
 - missões sobrepostas;
 - missão sem tarefa;
 - opção desconhecida em `quest()` ou `image()`, `kind` desconhecido;
-- textura de imagem ou de fundo que não existe nos jars, no Minecraft ou em `resourcepacks-src/`.
+- `cena` que não existe;
+- textura de imagem que não existe nos jars, no Minecraft ou em `resourcepacks-src/`.
 
 ## Dynamic Portals
 
@@ -181,7 +214,9 @@ Para ver as tags de alguém: `/tag <jogador> list`.
 
 `/dp debug reset` tira as tags, mas não desfaz as missões já completas: o FTB não volta atrás. Para isso, use `/ftbquests change_progress`.
 
-**Mudou a config do DP? Rode o build de novo.** Um chefe novo sem dica em `HINTS` gera um AVISO, e a missão sai com texto genérico: escreva a dica.
+**Mudou a config do DP? Rode o build de novo.** Um chefe novo sem dica em `HINTS` ou sem retrato 3D gera um AVISO, e a missão sai com texto genérico ou com o pedestal vazio.
+
+**Cuidado:** acrescentar um requisito depois que uma party abriu o portal **tranca o portal de novo** para ela. Tirar um requisito nunca atrapalha.
 
 ## Equipes
 

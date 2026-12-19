@@ -6,12 +6,37 @@ import { boss, bossKey } from '../lib/refs.mjs'
 export default (ctx) => ({
   key: 'oceanos',
   group: 'aventura',
+  cena: 'oceano',
   title: 'Oceanos',
   subtitle: 'Mergulho, tubarões e os chefes do mar',
   icon: 'hybrid_aquatic:diving_helmet',
-  fundo: { texture: 'minecraft:block/prismarine', alpha: 34 },
   autofocus: 'intro',
-  layout: { dx: 0.6 },
+  pos: {
+    // preparo, uma trilha por linha
+    intro: [-3, 3],
+    raiz: [0, 3],
+    peso: [2.25, 0],
+    roupa: [4.5, 0],
+    roupa_melhorada: [6.75, 0],
+    'create/mergulho': [6.75, -1.5],
+    bastao: [2.25, 1.5],
+    enxofre: [4.5, 1.5],
+    anzol: [2.25, 3],
+    anzol_sinistro: [4.5, 3],
+    karkinos: [6.75, 3],
+    concha_sinistra: [2.25, 4.5],
+    fera_conchas: [4.5, 4.5],
+    argonauta: [6.75, 5.25],
+    tubarao: [2.25, 6],
+    tridente: [4.5, 6],
+    // chefes
+    [bossKey(ctx, 'minecraft:elder_guardian', 'guardiao_anciao')]: [9, 0],
+    [bossKey(ctx, 'block_factorys_bosses:kraken', 'bosses_rise/nerakyss')]: [9, 1.5],
+    [bossKey(ctx, 'cataclysm:the_leviathan', 'cataclysm/leviata')]: [9, 5.25],
+    'alem_do_end/scylla': [9, 6.75],
+    mar_dominado: [11.25, 3.75]
+  },
+  explorar: { y: 8.25, quests: ['perola', 'coral', 'cidade_submersa', 'vila_mar', 'baleia', 'cozinha/mar'] },
   quests: [
     quest('intro', {
       title: 'O mar mudou',
@@ -20,7 +45,7 @@ export default (ctx) => ({
       desc: [
         'O &6Hybrid Aquatic&r enche o mar de vida: mais de cem peixes, caranguejos, águas-vivas, lulas gigantes e &ctubarões que caçam você&r. Águas-vivas queimam, e no fundo do mar a luz acaba.',
         '',
-        'Este capítulo prepara o mergulho e leva até os chefes do mar, inclusive os que o &6Dynamic Portals&r pede para abrir os portais.',
+        'Este capítulo prepara o mergulho e leva até os chefes do mar, inclusive os dois que o &6Dynamic Portals&r pede: o Guardião-Mestre (Nether) e o Kraken (End).',
         '',
         'Olhe para uma criatura e o &6Jade&r mostra o nome dela; no JEI, &e[U]&r num item mostra para que ele serve.'
       ],
@@ -134,10 +159,22 @@ export default (ctx) => ({
 
     /* chefes do Hybrid Aquatic */
     quest('anzol_sinistro', {
-      title: 'Anzol Sinistro',
+      title: 'Gancho Sinistro',
       icon: 'hybrid_aquatic:ominous_hook',
       deps: ['anzol'],
-      desc: ['Junte uma garra de cada tipo de caranguejo e faça o &6Anzol Sinistro&r. Ele não pesca peixe: ele chama o &6Karkinos&r.'],
+      desc: [
+        'Junte uma garra de cada um dos nove caranguejos e faça o &6Gancho Sinistro&r. Ele não pesca peixe: ele chama o &6Karkinos&r.',
+        '',
+        '&6Onde estão os caranguejos:&r',
+        '&7-&r praias de areia: de Coco, Fantasma e Dungeness;',
+        '&7-&r praias de pedra: Aratu-Vermelho;',
+        '&7-&r mangues e pântanos: Chora-maré e Flor;',
+        '&7-&r selvas e rios tropicais: Vampiro;',
+        '&7-&r mares frios e temperados: Caranguejo-Aranha;',
+        '&7-&r fossas dos oceanos frios e gelados: Yeti.',
+        '',
+        '&7Dica:&r às vezes a pesca traz um &6Crab Pot&r. Ponha no chão e quebre com machado: dentro vêm garras de qualquer tipo.'
+      ],
       tasks: [adv('hybrid_aquatic:ominous_hook')],
       rewards: [xp(200)]
     }),
@@ -208,13 +245,13 @@ export default (ctx) => ({
       rewards: [xp(100)]
     }),
 
-    /* chefes do mar no Dynamic Portals */
+    /* chefes do mar: link para a missão do DP ou para a do capítulo do mod */
     boss(
       ctx,
       'minecraft:elder_guardian',
       quest('guardiao_anciao', {
-        title: 'Guardião Ancião',
-        icon: 'minecraft:prismarine_crystals',
+        title: 'Guardião-Mestre',
+        icon: 'minecraft:elder_guardian_spawn_egg',
         kind: 'chefe',
         desc: ['O chefe dos Monumentos Oceânicos.'],
         tasks: [kill('minecraft:elder_guardian')],
@@ -224,26 +261,12 @@ export default (ctx) => ({
     boss(
       ctx,
       'block_factorys_bosses:kraken',
-      quest('kraken', {
-        title: 'Kraken',
-        icon: 'block_factorys_bosses:kraken_tooth',
-        kind: 'chefe',
-        desc: ['O chefe do navio afundado do Bosses\'Rise.'],
-        tasks: [adv('block_factorys_bosses:kill_kraken')],
-        rewards: [levels(10)]
-      })
+      link('bosses_rise/nerakyss')
     ),
     boss(
       ctx,
       'cataclysm:the_leviathan',
-      quest('leviata', {
-        title: 'Leviatã',
-        icon: 'cataclysm:tidal_claws',
-        kind: 'chefe',
-        desc: ['O chefe da Cidade Abissal do Cataclysm.'],
-        tasks: [adv('cataclysm:kill_leviathan')],
-        rewards: [levels(15)]
-      })
+      link('cataclysm/leviata')
     ),
     link('alem_do_end/scylla'),
     quest('mar_dominado', {
@@ -255,12 +278,12 @@ export default (ctx) => ({
         'karkinos',
         'fera_conchas',
         bossKey(ctx, 'minecraft:elder_guardian', 'guardiao_anciao'),
-        bossKey(ctx, 'block_factorys_bosses:kraken', 'kraken'),
-        bossKey(ctx, 'cataclysm:the_leviathan', 'leviata'),
+        bossKey(ctx, 'block_factorys_bosses:kraken', 'bosses_rise/nerakyss'),
+        bossKey(ctx, 'cataclysm:the_leviathan', 'cataclysm/leviata'),
         'alem_do_end/scylla'
       ],
       desc: [
-        'Derrote todos os chefes do mar: Karkinos, Fera das Conchas, Guardião Ancião, Kraken, Leviatã e Scylla.',
+        'Derrote todos os chefes do mar: Karkinos, Fera das Conchas, Guardião-Mestre, Kraken, Leviatã e Scylla.',
         '',
         'Marque quando todos estiverem derrotados. Para comemorar, um &6Conduíte&r dá respiração e visão debaixo d\'água em volta dele.'
       ],

@@ -7,7 +7,6 @@ export default {
   title: 'Qualidade de vida',
   subtitle: 'Os atalhos que fazem falta no vanilla',
   icon: 'sophisticatedbackpacks:backpack',
-  fundo: { texture: 'minecraft:block/smooth_stone', alpha: 30 },
   autofocus: 'intro',
   quests: [
     quest('intro', {

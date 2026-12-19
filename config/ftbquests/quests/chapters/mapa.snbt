@@ -1,5 +1,5 @@
 {
-	autofocus_id: "68182EFA1EDED165"
+	autofocus_id: "740FAD0CC4BAD228"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "mapa"
@@ -926,7 +926,7 @@
 			order: 3
 			rotation: 0.0d
 			width: 2.4313d
-			x: 6.57d
+			x: 6.22d
 			y: -2.85d
 		}
 		{
@@ -937,7 +937,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 2.4313d
-			x: 6.57d
+			x: 6.22d
 			y: -3.08d
 		}
 		{
@@ -948,7 +948,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 2.4313d
-			x: 6.57d
+			x: 6.22d
 			y: -2.62d
 		}
 		{
@@ -959,7 +959,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 0.07d
-			x: 5.56d
+			x: 5.21d
 			y: -2.85d
 		}
 		{
@@ -970,7 +970,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 0.07d
-			x: 7.58d
+			x: 7.23d
 			y: -2.85d
 		}
 		{
@@ -982,7 +982,7 @@
 			rotation: 0.0d
 			text_on_image: 1b
 			width: 1.848d
-			x: 6.57d
+			x: 6.22d
 			y: -2.85d
 		}
 		{
@@ -995,7 +995,7 @@
 			order: 3
 			rotation: 0.0d
 			width: 1.7929d
-			x: 9.39d
+			x: 8.69d
 			y: -2.85d
 		}
 		{
@@ -1006,7 +1006,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 1.7929d
-			x: 9.39d
+			x: 8.69d
 			y: -3.08d
 		}
 		{
@@ -1017,7 +1017,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 1.7929d
-			x: 9.39d
+			x: 8.69d
 			y: -2.62d
 		}
 		{
@@ -1028,7 +1028,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 0.07d
-			x: 8.65d
+			x: 7.95d
 			y: -2.85d
 		}
 		{
@@ -1039,7 +1039,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 0.07d
-			x: 10.13d
+			x: 9.43d
 			y: -2.85d
 		}
 		{
@@ -1051,7 +1051,7 @@
 			rotation: 0.0d
 			text_on_image: 1b
 			width: 1.2096d
-			x: 9.39d
+			x: 8.69d
 			y: -2.85d
 		}
 		{
@@ -1064,7 +1064,7 @@
 			order: 3
 			rotation: 0.0d
 			width: 1.9273d
-			x: 12.21d
+			x: 11.16d
 			y: -2.85d
 		}
 		{
@@ -1075,7 +1075,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 1.9273d
-			x: 12.21d
+			x: 11.16d
 			y: -3.08d
 		}
 		{
@@ -1086,7 +1086,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 1.9273d
-			x: 12.21d
+			x: 11.16d
 			y: -2.62d
 		}
 		{
@@ -1097,7 +1097,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 0.07d
-			x: 11.41d
+			x: 10.36d
 			y: -2.85d
 		}
 		{
@@ -1108,7 +1108,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 0.07d
-			x: 13.01d
+			x: 11.96d
 			y: -2.85d
 		}
 		{
@@ -1120,7 +1120,7 @@
 			rotation: 0.0d
 			text_on_image: 1b
 			width: 1.344d
-			x: 12.21d
+			x: 11.16d
 			y: -2.85d
 		}
 		{
@@ -1133,7 +1133,7 @@
 			order: 3
 			rotation: 0.0d
 			width: 2.3641d
-			x: 15.04d
+			x: 13.63d
 			y: -2.85d
 		}
 		{
@@ -1144,7 +1144,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 2.3641d
-			x: 15.04d
+			x: 13.63d
 			y: -3.08d
 		}
 		{
@@ -1155,7 +1155,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 2.3641d
-			x: 15.04d
+			x: 13.63d
 			y: -2.62d
 		}
 		{
@@ -1166,7 +1166,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 0.07d
-			x: 14.06d
+			x: 12.65d
 			y: -2.85d
 		}
 		{
@@ -1177,7 +1177,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 0.07d
-			x: 16.02d
+			x: 14.61d
 			y: -2.85d
 		}
 		{
@@ -1189,7 +1189,7 @@
 			rotation: 0.0d
 			text_on_image: 1b
 			width: 1.7808d
-			x: 15.04d
+			x: 13.63d
 			y: -2.85d
 		}
 		{
@@ -1202,7 +1202,7 @@
 			order: 3
 			rotation: 0.0d
 			width: 2.5321d
-			x: 17.86d
+			x: 16.09d
 			y: -2.85d
 		}
 		{
@@ -1213,7 +1213,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 2.5321d
-			x: 17.86d
+			x: 16.09d
 			y: -3.08d
 		}
 		{
@@ -1224,7 +1224,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 2.5321d
-			x: 17.86d
+			x: 16.09d
 			y: -2.62d
 		}
 		{
@@ -1235,7 +1235,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 0.07d
-			x: 16.8d
+			x: 15.03d
 			y: -2.85d
 		}
 		{
@@ -1246,7 +1246,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 0.07d
-			x: 18.92d
+			x: 17.15d
 			y: -2.85d
 		}
 		{
@@ -1258,7 +1258,7 @@
 			rotation: 0.0d
 			text_on_image: 1b
 			width: 1.9488d
-			x: 17.86d
+			x: 16.09d
 			y: -2.85d
 		}
 		{
@@ -1271,7 +1271,7 @@
 			order: 3
 			rotation: 0.0d
 			width: 1.9609d
-			x: 20.68d
+			x: 18.56d
 			y: -2.85d
 		}
 		{
@@ -1282,7 +1282,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 1.9609d
-			x: 20.68d
+			x: 18.56d
 			y: -3.08d
 		}
 		{
@@ -1293,7 +1293,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 1.9609d
-			x: 20.68d
+			x: 18.56d
 			y: -2.62d
 		}
 		{
@@ -1304,7 +1304,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 0.07d
-			x: 19.87d
+			x: 17.75d
 			y: -2.85d
 		}
 		{
@@ -1315,7 +1315,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 0.07d
-			x: 21.49d
+			x: 19.37d
 			y: -2.85d
 		}
 		{
@@ -1327,7 +1327,7 @@
 			rotation: 0.0d
 			text_on_image: 1b
 			width: 1.3776d
-			x: 20.68d
+			x: 18.56d
 			y: -2.85d
 		}
 		{
@@ -1340,7 +1340,7 @@
 			order: 3
 			rotation: 0.0d
 			width: 2.1961d
-			x: 23.5d
+			x: 21.03d
 			y: -2.85d
 		}
 		{
@@ -1351,7 +1351,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 2.1961d
-			x: 23.5d
+			x: 21.03d
 			y: -3.08d
 		}
 		{
@@ -1362,7 +1362,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 2.1961d
-			x: 23.5d
+			x: 21.03d
 			y: -2.62d
 		}
 		{
@@ -1373,7 +1373,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 0.07d
-			x: 22.59d
+			x: 20.12d
 			y: -2.85d
 		}
 		{
@@ -1384,7 +1384,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 0.07d
-			x: 24.41d
+			x: 21.94d
 			y: -2.85d
 		}
 		{
@@ -1396,6 +1396,75 @@
 			rotation: 0.0d
 			text_on_image: 1b
 			width: 1.6128d
+			x: 21.03d
+			y: -2.85d
+		}
+		{
+			alpha: 235
+			click_action: "open_quest:7CB7ADB467E5B5DF"
+			color: 14701909
+			height: 0.6067d
+			id: "1FAED40CCFBDD921"
+			image: "survivalplus:textures/gui/livro/placa.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.6329d
+			x: 23.5d
+			y: -2.85d
+		}
+		{
+			color: 14701909
+			height: 0.07d
+			id: "37194EE18D8668D3"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.6329d
+			x: 23.5d
+			y: -3.08d
+		}
+		{
+			color: 14701909
+			height: 0.07d
+			id: "1373CC4132924130"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.6329d
+			x: 23.5d
+			y: -2.62d
+		}
+		{
+			color: 14701909
+			height: 0.6067d
+			id: "055770791826A89F"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: 22.4d
+			y: -2.85d
+		}
+		{
+			color: 14701909
+			height: 0.6067d
+			id: "2E0F15E7F5F0AF62"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: 24.6d
+			y: -2.85d
+		}
+		{
+			click_action: "open_quest:7CB7ADB467E5B5DF"
+			height: 0.28d
+			id: "31DE795DC5CA814B"
+			image: "survivalplus:textures/gui/livro/vazio.png"
+			order: 6
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 2.0496d
 			x: 23.5d
 			y: -2.85d
 		}
@@ -2130,8 +2199,8 @@
 			image: "survivalplus:textures/gui/livro/moldura.png"
 			order: -6
 			rotation: 0.0d
-			width: 25.6186d
-			x: 13.76d
+			width: 25.837d
+			x: 13.86d
 			y: -3.81d
 		}
 		{
@@ -2142,8 +2211,8 @@
 			image: "survivalplus:textures/gui/livro/linha.png"
 			order: -5
 			rotation: 0.0d
-			width: 25.6186d
-			x: 13.76d
+			width: 25.837d
+			x: 13.86d
 			y: -5.27d
 		}
 		{
@@ -2154,8 +2223,8 @@
 			image: "survivalplus:textures/gui/livro/linha.png"
 			order: -5
 			rotation: 0.0d
-			width: 25.6186d
-			x: 13.76d
+			width: 25.837d
+			x: 13.86d
 			y: -2.34d
 		}
 		{
@@ -2179,7 +2248,7 @@
 			order: -5
 			rotation: 0.0d
 			width: 0.1167d
-			x: 24.69d
+			x: 24.88d
 			y: -3.81d
 		}
 		{
@@ -2201,7 +2270,7 @@
 			order: -4
 			rotation: 0.0d
 			width: 0.35d
-			x: 24.59d
+			x: 24.78d
 			y: -5.17d
 		}
 		{
@@ -2223,7 +2292,7 @@
 			order: -4
 			rotation: 0.0d
 			width: 0.35d
-			x: 24.59d
+			x: 24.78d
 			y: -2.44d
 		}
 		{
@@ -2705,47 +2774,54 @@
 			id: "4496BD66FEB3358D"
 			linked_quest: "0487B1D88A0E103D"
 			size: 1.5d
-			x: 6.57d
+			x: 6.22d
 			y: -4.0d
 		}
 		{
 			id: "128EED54F2502784"
 			linked_quest: "5CA383809577415A"
 			size: 1.5d
-			x: 9.39d
+			x: 8.69d
 			y: -4.0d
 		}
 		{
 			id: "09C45CE92B3A4122"
 			linked_quest: "34313C299CE27EF8"
 			size: 1.5d
-			x: 12.21d
+			x: 11.16d
 			y: -4.0d
 		}
 		{
 			id: "3A334D7AE802F32B"
 			linked_quest: "6BAC239A0C005630"
 			size: 1.5d
-			x: 15.04d
+			x: 13.63d
 			y: -4.0d
 		}
 		{
 			id: "18FC16404066083B"
 			linked_quest: "594E11A0E19D1FC1"
 			size: 1.5d
-			x: 17.86d
+			x: 16.09d
 			y: -4.0d
 		}
 		{
 			id: "673F4B6D86A281A9"
 			linked_quest: "5C264AE727C27F12"
 			size: 1.5d
-			x: 20.68d
+			x: 18.56d
 			y: -4.0d
 		}
 		{
 			id: "34FCB723E1892D6E"
 			linked_quest: "3BB97B4130FB2828"
+			size: 1.5d
+			x: 21.03d
+			y: -4.0d
+		}
+		{
+			id: "4E31514460FC6C39"
+			linked_quest: "7CB7ADB467E5B5DF"
 			size: 1.5d
 			x: 23.5d
 			y: -4.0d

@@ -1,5 +1,5 @@
 {
-	autofocus_id: "0AC01DC64A0655CF"
+	autofocus_id: "096B3EB1A39CB081"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "armazenamento"
@@ -8,184 +8,7 @@
 		id: "toms_storage:storage_terminal"
 	}
 	id: "62ADE4B6DD4D394C"
-	images: [
-		{
-			alpha: 8
-			height: 3.5d
-			id: "3DCAB5CD57EF9A3E"
-			image: "minecraft:block/barrel_side"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -3.75d
-			y: -0.75d
-		}
-		{
-			alpha: 13
-			height: 3.5d
-			id: "4E4A145D3F1BBF78"
-			image: "minecraft:block/barrel_side"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -3.75d
-			y: 2.25d
-		}
-		{
-			alpha: 8
-			height: 3.5d
-			id: "15B58965A8AB6495"
-			image: "minecraft:block/barrel_side"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -3.75d
-			y: 5.25d
-		}
-		{
-			alpha: 9
-			height: 3.5d
-			id: "03CA77420913C077"
-			image: "minecraft:block/barrel_side"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -0.75d
-			y: -3.75d
-		}
-		{
-			alpha: 23
-			height: 3.5d
-			id: "505131BD406362A8"
-			image: "minecraft:block/barrel_side"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -0.75d
-			y: -0.75d
-		}
-		{
-			alpha: 28
-			height: 3.5d
-			id: "5A8F5391C0029486"
-			image: "minecraft:block/barrel_side"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -0.75d
-			y: 2.25d
-		}
-		{
-			alpha: 23
-			height: 3.5d
-			id: "585EADB8B97C6CEA"
-			image: "minecraft:block/barrel_side"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -0.75d
-			y: 5.25d
-		}
-		{
-			alpha: 9
-			height: 3.5d
-			id: "1F4B70DF0A2E6CD4"
-			image: "minecraft:block/barrel_side"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -0.75d
-			y: 8.25d
-		}
-		{
-			alpha: 9
-			height: 3.5d
-			id: "418315C6138B7EB0"
-			image: "minecraft:block/barrel_side"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 2.25d
-			y: -3.75d
-		}
-		{
-			alpha: 23
-			height: 3.5d
-			id: "7E552F3DD8A1E8B2"
-			image: "minecraft:block/barrel_side"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 2.25d
-			y: -0.75d
-		}
-		{
-			alpha: 28
-			height: 3.5d
-			id: "0F916A080A854A64"
-			image: "minecraft:block/barrel_side"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 2.25d
-			y: 2.25d
-		}
-		{
-			alpha: 23
-			height: 3.5d
-			id: "298C1E9147A09FD4"
-			image: "minecraft:block/barrel_side"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 2.25d
-			y: 5.25d
-		}
-		{
-			alpha: 9
-			height: 3.5d
-			id: "5208C4457A6C5401"
-			image: "minecraft:block/barrel_side"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 2.25d
-			y: 8.25d
-		}
-		{
-			alpha: 8
-			height: 3.5d
-			id: "7BB23014A9D2790C"
-			image: "minecraft:block/barrel_side"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 5.25d
-			y: -0.75d
-		}
-		{
-			alpha: 13
-			height: 3.5d
-			id: "427B355F14221674"
-			image: "minecraft:block/barrel_side"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 5.25d
-			y: 2.25d
-		}
-		{
-			alpha: 8
-			height: 3.5d
-			id: "1BF855C571F887E7"
-			image: "minecraft:block/barrel_side"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 5.25d
-			y: 5.25d
-		}
-	]
+	images: [ ]
 	order_index: 1
 	quest_links: [
 		{
@@ -221,7 +44,7 @@
 				type: "checkmark"
 			}]
 			x: -3.0d
-			y: 2.25d
+			y: 0.75d
 		}
 		{
 			dependencies: ["1447A6EAE7E06FB8"]
@@ -421,7 +244,7 @@
 				type: "item"
 			}]
 			x: 2.25d
-			y: 8.25d
+			y: -5.25d
 		}
 		{
 			icon: {

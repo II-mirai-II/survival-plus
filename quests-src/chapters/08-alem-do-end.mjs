@@ -4,11 +4,29 @@ import { adv, check, kill, levels, quest, structure, xp } from '../../tools/lib/
 export default {
   key: 'alem_do_end',
   group: 'jornada',
+  cena: 'end',
   title: 'Além do End',
   subtitle: 'Os desafios que sobram',
   icon: 'minecraft:dragon_egg',
-  fundo: { texture: 'minecraft:block/sculk', alpha: 40 },
   autofocus: 'intro',
+  pos: {
+    intro: [0, 0],
+    eco_reforcado: [2.25, -5.25],
+    coracao: [2.25, -3.75],
+    otherside: [4.5, -3.75],
+    otherside_todo: [4.5, -5.25],
+    templo_ancestral: [7.5, -6.75],
+    armadura_warden: [7.5, -5.25],
+    cajado: [7.5, -3.75],
+    transmissor: [7.5, -2.25],
+    scylla: [2.25, -1.5],
+    todos_cataclysm: [4.5, -1.5],
+    invocador: [2.25, 0],
+    obliterador: [2.25, 1.5],
+    todos_bosses_rise: [2.25, 3],
+    lenda: [9.75, 0.75]
+  },
+  explorar: { y: 5.25, quests: ['acropole', 'forte_ilager', 'estacao'] },
   quests: [
     quest('intro', {
       title: 'Fim de jogo',
@@ -182,7 +200,7 @@ export default {
       icon: 'cataclysm:ignitium_ingot',
       kind: 'marco',
       deps: ['scylla'],
-      desc: ['Derrote todos os chefes do Cataclysm: Ignis, Leviatã, Remanescente Ancestral, Harbinger, Monstruosidade de Netherita, Guardião Ender, Maledictus e Scylla.', '', 'Vale a conquista do próprio mod: chefes derrotados antes contam.'],
+      desc: ['Derrote todos os chefes do Cataclysm: Ignis, Leviatã, Fóssil Ancestral, Wither Robô-Mecânico (Harbinger), Monstruosidade de Netherita, Guardião Ender, Maledictus e Scylla.', '', 'Vale a conquista do próprio mod: chefes derrotados antes contam.'],
       tasks: [adv('cataclysm:kill_all_bosses')],
       rewards: [levels(30)]
     }),

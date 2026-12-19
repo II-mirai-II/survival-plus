@@ -1,5 +1,5 @@
 {
-	autofocus_id: "133094B87D7E9949"
+	autofocus_id: "48A618C48DBDA48B"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "create_addons"
@@ -8,272 +8,54 @@
 		id: "createaddition:alternator"
 	}
 	id: "38076BC78504DC17"
-	images: [
-		{
-			alpha: 7
-			height: 3.5d
-			id: "1BB289D69702C45A"
-			image: "create:block/copper_casing"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -3.37d
-			y: -1.5d
-		}
-		{
-			alpha: 12
-			height: 3.5d
-			id: "72BF41F93BD80F45"
-			image: "create:block/copper_casing"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -3.37d
-			y: 1.5d
-		}
-		{
-			alpha: 7
-			height: 3.5d
-			id: "762932CE816B176E"
-			image: "create:block/copper_casing"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -3.37d
-			y: 4.5d
-		}
-		{
-			alpha: 7
-			height: 3.5d
-			id: "1F7351FDC40F8BB0"
-			image: "create:block/copper_casing"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -0.37d
-			y: -4.5d
-		}
-		{
-			alpha: 23
-			height: 3.5d
-			id: "024FE70991233CDB"
-			image: "create:block/copper_casing"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -0.37d
-			y: -1.5d
-		}
-		{
-			alpha: 29
-			height: 3.5d
-			id: "0BA63E5CCEF5A185"
-			image: "create:block/copper_casing"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -0.37d
-			y: 1.5d
-		}
-		{
-			alpha: 23
-			height: 3.5d
-			id: "38B8FEF1DC5565F7"
-			image: "create:block/copper_casing"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -0.37d
-			y: 4.5d
-		}
-		{
-			alpha: 7
-			height: 3.5d
-			id: "5F78C13DC90D8D55"
-			image: "create:block/copper_casing"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -0.37d
-			y: 7.5d
-		}
-		{
-			alpha: 12
-			height: 3.5d
-			id: "66A80FADBF0C1FF0"
-			image: "create:block/copper_casing"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 2.63d
-			y: -4.5d
-		}
-		{
-			alpha: 29
-			height: 3.5d
-			id: "74919EADC5F3FD1E"
-			image: "create:block/copper_casing"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 2.63d
-			y: -1.5d
-		}
-		{
-			alpha: 34
-			height: 3.5d
-			id: "24C30525F7183F33"
-			image: "create:block/copper_casing"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 2.63d
-			y: 1.5d
-		}
-		{
-			alpha: 29
-			height: 3.5d
-			id: "0AD87591AA725616"
-			image: "create:block/copper_casing"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 2.63d
-			y: 4.5d
-		}
-		{
-			alpha: 12
-			height: 3.5d
-			id: "3385CD1058E124D4"
-			image: "create:block/copper_casing"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 2.63d
-			y: 7.5d
-		}
-		{
-			alpha: 7
-			height: 3.5d
-			id: "675FD56FA3479266"
-			image: "create:block/copper_casing"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 5.63d
-			y: -4.5d
-		}
-		{
-			alpha: 23
-			height: 3.5d
-			id: "4DE67173EA37C840"
-			image: "create:block/copper_casing"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 5.63d
-			y: -1.5d
-		}
-		{
-			alpha: 29
-			height: 3.5d
-			id: "0160BF4324DFDAB5"
-			image: "create:block/copper_casing"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 5.63d
-			y: 1.5d
-		}
-		{
-			alpha: 23
-			height: 3.5d
-			id: "5B36E0F8C7003E00"
-			image: "create:block/copper_casing"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 5.63d
-			y: 4.5d
-		}
-		{
-			alpha: 7
-			height: 3.5d
-			id: "0D5FBAA6908A7FF4"
-			image: "create:block/copper_casing"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 5.63d
-			y: 7.5d
-		}
-		{
-			alpha: 7
-			height: 3.5d
-			id: "783015884A5C7752"
-			image: "create:block/copper_casing"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 8.63d
-			y: -1.5d
-		}
-		{
-			alpha: 12
-			height: 3.5d
-			id: "2F85200E63346335"
-			image: "create:block/copper_casing"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 8.63d
-			y: 1.5d
-		}
-		{
-			alpha: 7
-			height: 3.5d
-			id: "740E089CDAB8819E"
-			image: "create:block/copper_casing"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 8.63d
-			y: 4.5d
-		}
-	]
+	images: [ ]
 	order_index: 2
 	quest_links: [
 		{
 			id: "5956AFE99CD44ACC"
 			linked_quest: "2963142E1F5724B8"
 			x: 0.0d
-			y: -1.5d
+			y: 0.0d
 		}
 		{
 			id: "6FF6FADF20C961BD"
 			linked_quest: "3E832166DA698214"
 			x: 2.25d
-			y: 3.75d
+			y: 1.5d
 		}
 		{
 			id: "6FD4DAF5236F02B1"
 			linked_quest: "4E15070720D6EDE6"
 			size: 1.5d
 			x: 0.0d
-			y: -3.75d
+			y: 6.0d
+		}
+		{
+			id: "4E57DA304FC8ED2E"
+			linked_quest: "66B34FFD0105029A"
+			size: 1.5d
+			x: 2.25d
+			y: 7.5d
+		}
+		{
+			id: "18102892B2EFEF57"
+			linked_quest: "140807C11C806BD4"
+			size: 1.5d
+			x: 2.25d
+			y: 9.0d
 		}
 		{
 			id: "6D23FA81C483D3CC"
 			linked_quest: "344F6593FD95B459"
 			size: 0.8d
-			x: 0.0d
-			y: 5.25d
+			x: 6.75d
+			y: 3.75d
 		}
 		{
 			id: "235C59FCBBEC9121"
 			linked_quest: "1FD3A0B72718F58E"
-			x: 0.0d
-			y: 6.75d
+			x: 6.75d
+			y: 2.25d
 		}
 	]
 	quests: [
@@ -295,7 +77,7 @@
 				type: "checkmark"
 			}]
 			x: -3.0d
-			y: 1.5d
+			y: 3.75d
 		}
 		{
 			dependencies: ["2963142E1F5724B8"]
@@ -314,7 +96,7 @@
 				type: "item"
 			}]
 			x: 2.25d
-			y: -0.75d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -339,7 +121,7 @@
 				type: "item"
 			}]
 			x: 4.5d
-			y: 3.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["6B4B513B9A644864"]
@@ -358,7 +140,7 @@
 				type: "item"
 			}]
 			x: 6.75d
-			y: 3.0d
+			y: -0.75d
 		}
 		{
 			dependencies: ["6B4B513B9A644864"]
@@ -377,7 +159,7 @@
 				type: "item"
 			}]
 			x: 6.75d
-			y: 4.5d
+			y: 0.75d
 		}
 		{
 			dependencies: ["75179DBC9EC6081E"]
@@ -400,7 +182,7 @@
 				type: "item"
 			}]
 			x: 8.25d
-			y: 4.5d
+			y: 0.75d
 		}
 		{
 			dependencies: ["4E15070720D6EDE6"]
@@ -420,7 +202,7 @@
 				type: "advancement"
 			}]
 			x: 2.25d
-			y: 0.75d
+			y: 6.0d
 		}
 		{
 			dependencies: ["0C7DBEA5177C1848"]
@@ -440,7 +222,7 @@
 				type: "advancement"
 			}]
 			x: 4.5d
-			y: -2.25d
+			y: 4.5d
 		}
 		{
 			dependencies: ["0C7DBEA5177C1848"]
@@ -460,7 +242,7 @@
 				type: "advancement"
 			}]
 			x: 4.5d
-			y: -0.75d
+			y: 6.0d
 		}
 		{
 			dependencies: [
@@ -486,7 +268,7 @@
 				type: "advancement"
 			}]
 			x: 4.5d
-			y: 0.75d
+			y: 7.5d
 		}
 		{
 			dependencies: [
@@ -509,7 +291,7 @@
 				type: "advancement"
 			}]
 			x: 4.5d
-			y: 2.25d
+			y: 9.0d
 		}
 		{
 			dependencies: ["2963142E1F5724B8"]
@@ -533,7 +315,7 @@
 				type: "advancement"
 			}]
 			x: 2.25d
-			y: 2.25d
+			y: -1.5d
 		}
 		{
 			dependencies: [
@@ -557,8 +339,8 @@
 				id: "088D7ED44C7310C5"
 				type: "checkmark"
 			}]
-			x: 2.25d
-			y: 5.25d
+			x: 9.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["48A618C48DBDA48B"]
@@ -585,8 +367,8 @@
 				id: "74877C1E16E34984"
 				type: "advancement"
 			}]
-			x: 6.75d
-			y: -2.25d
+			x: 4.5d
+			y: 3.0d
 		}
 	]
 }

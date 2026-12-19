@@ -1,25 +1,14 @@
 import { adv, check, item, levels, link, quest, xp } from '../../tools/lib/quests/dsl.mjs'
-import { boss, bossKey, dpFind } from '../lib/refs.mjs'
+import { chefes } from '../lib/refs.mjs'
 import { faixa } from '../lib/faixas.mjs'
 
-// Legendary Monsters. Oito chefes do mod estão nos portais (links); os do End estão na Era do End e em Além do End
+// Legendary Monsters. Os chefes que o DP pede entram por link, os outros têm a missão aqui; os do End estão na Era do End e em Além do End
 // (links também). Aqui fica o saque de cada templo e os monstros que só este capítulo apresenta.
 const G = 1.5
 const at = (col, row) => ({ x: col * G, y: row * G })
 
 export default (ctx) => {
-  const chefe = (target, key, title, task, pos, desc) =>
-    boss(
-      ctx,
-      target,
-      quest(key, { title, icon: `${target}_spawn_egg`, kind: 'chefe', ...pos, desc, tasks: [task], rewards: [levels(10)] }),
-      { ...pos }
-    )
-  const covil = (target, pos) => {
-    const f = dpFind(ctx, target)
-    return f ? [link(f, pos)] : []
-  }
-  const k = (target, local) => bossKey(ctx, target, local)
+  const { chefe, covil, k } = chefes(ctx)
   const LM = 'legendary_monsters'
 
   return {
@@ -49,7 +38,7 @@ export default (ctx) => {
         desc: [
           'Cada templo do Legendary Monsters tem um chefe, e cada chefe deixa um material que vira arma, escudo ou armadura.',
           '',
-          'Os chefes que o Dynamic Portals pede aparecem por link, com o caminho até o templo. Os do End estão na &6Era do End&r e em &6Além do End&r.',
+          'O &6Colosso do Musgo&r tranca o portal do Nether, e o &6Paladino Possuído&r, o do End: os dois aparecem por link. Os outros são desafio por conta própria. Os do End estão na &6Era do End&r e em &6Além do End&r.',
           '',
           '&6Achar os templos:&r cada um tem um &6Olho&r próprio (pérola do Ender + material do bioma; veja no JEI) que, jogado, voa na direção dele.',
           '',

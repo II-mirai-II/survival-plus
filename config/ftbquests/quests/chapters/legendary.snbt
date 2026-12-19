@@ -1,5 +1,5 @@
 {
-	autofocus_id: "6BAC239A0C005630"
+	autofocus_id: "1719D4A6D105A313"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "legendary"
@@ -12,7 +12,7 @@
 		{
 			alpha: 45
 			color: 8377599
-			height: 1.95d
+			height: 2.2d
 			id: "60ECFA7B350F7177"
 			image: "survivalplus:textures/gui/livro/moldura.png"
 			order: -6
@@ -31,7 +31,7 @@
 			rotation: 0.0d
 			width: 11.3252d
 			x: 0.59d
-			y: -0.79d
+			y: -0.89d
 		}
 		{
 			alpha: 230
@@ -43,12 +43,12 @@
 			rotation: 0.0d
 			width: 11.3252d
 			x: 0.59d
-			y: 0.79d
+			y: 0.89d
 		}
 		{
 			alpha: 230
 			color: 8377599
-			height: 1.95d
+			height: 2.2d
 			id: "45879C3ABDF36EF2"
 			image: "survivalplus:textures/gui/livro/linha.png"
 			order: -5
@@ -60,7 +60,7 @@
 		{
 			alpha: 230
 			color: 8377599
-			height: 1.95d
+			height: 2.2d
 			id: "28B51FD7A802742E"
 			image: "survivalplus:textures/gui/livro/linha.png"
 			order: -5
@@ -78,7 +78,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: -4.11d
-			y: -0.69d
+			y: -0.79d
 		}
 		{
 			color: 8377599
@@ -89,7 +89,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: 5.29d
-			y: -0.69d
+			y: -0.79d
 		}
 		{
 			color: 8377599
@@ -100,7 +100,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: -4.11d
-			y: 0.69d
+			y: 0.79d
 		}
 		{
 			color: 8377599
@@ -111,7 +111,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: 5.29d
-			y: 0.69d
+			y: 0.79d
 		}
 		{
 			alpha: 235
@@ -183,14 +183,14 @@
 		{
 			alpha: 45
 			color: 15253872
-			height: 1.95d
+			height: 2.2d
 			id: "5D99B166534FCC97"
 			image: "survivalplus:textures/gui/livro/moldura.png"
 			order: -6
 			rotation: 0.0d
 			width: 11.3252d
 			x: 0.59d
-			y: 2.25d
+			y: 2.5d
 		}
 		{
 			alpha: 230
@@ -202,7 +202,7 @@
 			rotation: 0.0d
 			width: 11.3252d
 			x: 0.59d
-			y: 1.46d
+			y: 1.61d
 		}
 		{
 			alpha: 230
@@ -214,31 +214,31 @@
 			rotation: 0.0d
 			width: 11.3252d
 			x: 0.59d
-			y: 3.04d
+			y: 3.39d
 		}
 		{
 			alpha: 230
 			color: 15253872
-			height: 1.95d
+			height: 2.2d
 			id: "2D1BF7851EDD1ED0"
 			image: "survivalplus:textures/gui/livro/linha.png"
 			order: -5
 			rotation: 0.0d
 			width: 0.1167d
 			x: -4.21d
-			y: 2.25d
+			y: 2.5d
 		}
 		{
 			alpha: 230
 			color: 15253872
-			height: 1.95d
+			height: 2.2d
 			id: "7A42F4CEC7C0BB65"
 			image: "survivalplus:textures/gui/livro/linha.png"
 			order: -5
 			rotation: 0.0d
 			width: 0.1167d
 			x: 5.39d
-			y: 2.25d
+			y: 2.5d
 		}
 		{
 			color: 15253872
@@ -249,7 +249,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: -4.11d
-			y: 1.56d
+			y: 1.71d
 		}
 		{
 			color: 15253872
@@ -260,7 +260,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: 5.29d
-			y: 1.56d
+			y: 1.71d
 		}
 		{
 			color: 15253872
@@ -271,7 +271,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: -4.11d
-			y: 2.94d
+			y: 3.29d
 		}
 		{
 			color: 15253872
@@ -282,7 +282,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: 5.29d
-			y: 2.94d
+			y: 3.29d
 		}
 		{
 			alpha: 235
@@ -294,7 +294,7 @@
 			rotation: 0.0d
 			width: 3.7585d
 			x: -2.4d
-			y: 2.25d
+			y: 2.5d
 		}
 		{
 			color: 15253872
@@ -305,7 +305,7 @@
 			rotation: 0.0d
 			width: 3.7585d
 			x: -2.4d
-			y: 2.0d
+			y: 2.25d
 		}
 		{
 			color: 15253872
@@ -316,7 +316,7 @@
 			rotation: 0.0d
 			width: 3.7585d
 			x: -2.4d
-			y: 2.5d
+			y: 2.75d
 		}
 		{
 			color: 15253872
@@ -327,7 +327,7 @@
 			rotation: 0.0d
 			width: 0.07d
 			x: -3.98d
-			y: 2.25d
+			y: 2.5d
 		}
 		{
 			color: 15253872
@@ -338,7 +338,7 @@
 			rotation: 0.0d
 			width: 0.07d
 			x: -0.82d
-			y: 2.25d
+			y: 2.5d
 		}
 		{
 			height: 0.3267d
@@ -349,7 +349,7 @@
 			text_on_image: 1b
 			width: 1.5288d
 			x: -2.4d
-			y: 2.25d
+			y: 2.5d
 		}
 		{
 			alpha: 45
@@ -361,7 +361,7 @@
 			rotation: 0.0d
 			width: 11.3252d
 			x: 0.59d
-			y: 4.5d
+			y: 4.75d
 		}
 		{
 			alpha: 230
@@ -373,7 +373,7 @@
 			rotation: 0.0d
 			width: 11.3252d
 			x: 0.59d
-			y: 3.71d
+			y: 3.96d
 		}
 		{
 			alpha: 230
@@ -385,7 +385,7 @@
 			rotation: 0.0d
 			width: 11.3252d
 			x: 0.59d
-			y: 5.29d
+			y: 5.54d
 		}
 		{
 			alpha: 230
@@ -397,7 +397,7 @@
 			rotation: 0.0d
 			width: 0.1167d
 			x: -4.21d
-			y: 4.5d
+			y: 4.75d
 		}
 		{
 			alpha: 230
@@ -409,7 +409,7 @@
 			rotation: 0.0d
 			width: 0.1167d
 			x: 5.39d
-			y: 4.5d
+			y: 4.75d
 		}
 		{
 			color: 7064411
@@ -420,7 +420,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: -4.11d
-			y: 3.81d
+			y: 4.06d
 		}
 		{
 			color: 7064411
@@ -431,7 +431,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: 5.29d
-			y: 3.81d
+			y: 4.06d
 		}
 		{
 			color: 7064411
@@ -442,7 +442,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: -4.11d
-			y: 5.19d
+			y: 5.44d
 		}
 		{
 			color: 7064411
@@ -453,7 +453,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: 5.29d
-			y: 5.19d
+			y: 5.44d
 		}
 		{
 			alpha: 235
@@ -465,7 +465,7 @@
 			rotation: 0.0d
 			width: 3.7585d
 			x: -2.4d
-			y: 4.5d
+			y: 4.75d
 		}
 		{
 			color: 7064411
@@ -476,7 +476,7 @@
 			rotation: 0.0d
 			width: 3.7585d
 			x: -2.4d
-			y: 4.25d
+			y: 4.5d
 		}
 		{
 			color: 7064411
@@ -487,7 +487,7 @@
 			rotation: 0.0d
 			width: 3.7585d
 			x: -2.4d
-			y: 4.75d
+			y: 5.0d
 		}
 		{
 			color: 7064411
@@ -498,7 +498,7 @@
 			rotation: 0.0d
 			width: 0.07d
 			x: -3.98d
-			y: 4.5d
+			y: 4.75d
 		}
 		{
 			color: 7064411
@@ -509,7 +509,7 @@
 			rotation: 0.0d
 			width: 0.07d
 			x: -0.82d
-			y: 4.5d
+			y: 4.75d
 		}
 		{
 			height: 0.3267d
@@ -520,19 +520,19 @@
 			text_on_image: 1b
 			width: 3.0576d
 			x: -2.4d
-			y: 4.5d
+			y: 4.75d
 		}
 		{
 			alpha: 45
 			color: 9412730
-			height: 1.95d
+			height: 2.2d
 			id: "464DC2B74D24848C"
 			image: "survivalplus:textures/gui/livro/moldura.png"
 			order: -6
 			rotation: 0.0d
 			width: 11.3252d
 			x: 0.59d
-			y: 6.75d
+			y: 7.0d
 		}
 		{
 			alpha: 230
@@ -544,7 +544,7 @@
 			rotation: 0.0d
 			width: 11.3252d
 			x: 0.59d
-			y: 5.96d
+			y: 6.11d
 		}
 		{
 			alpha: 230
@@ -556,31 +556,31 @@
 			rotation: 0.0d
 			width: 11.3252d
 			x: 0.59d
-			y: 7.54d
+			y: 7.89d
 		}
 		{
 			alpha: 230
 			color: 9412730
-			height: 1.95d
+			height: 2.2d
 			id: "775A61F09C16FE29"
 			image: "survivalplus:textures/gui/livro/linha.png"
 			order: -5
 			rotation: 0.0d
 			width: 0.1167d
 			x: -4.21d
-			y: 6.75d
+			y: 7.0d
 		}
 		{
 			alpha: 230
 			color: 9412730
-			height: 1.95d
+			height: 2.2d
 			id: "2161F6E3425AA271"
 			image: "survivalplus:textures/gui/livro/linha.png"
 			order: -5
 			rotation: 0.0d
 			width: 0.1167d
 			x: 5.39d
-			y: 6.75d
+			y: 7.0d
 		}
 		{
 			color: 9412730
@@ -591,7 +591,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: -4.11d
-			y: 6.06d
+			y: 6.21d
 		}
 		{
 			color: 9412730
@@ -602,7 +602,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: 5.29d
-			y: 6.06d
+			y: 6.21d
 		}
 		{
 			color: 9412730
@@ -613,7 +613,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: -4.11d
-			y: 7.44d
+			y: 7.79d
 		}
 		{
 			color: 9412730
@@ -624,7 +624,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: 5.29d
-			y: 7.44d
+			y: 7.79d
 		}
 		{
 			alpha: 235
@@ -636,7 +636,7 @@
 			rotation: 0.0d
 			width: 3.7585d
 			x: -2.4d
-			y: 6.75d
+			y: 7.0d
 		}
 		{
 			color: 9412730
@@ -647,7 +647,7 @@
 			rotation: 0.0d
 			width: 3.7585d
 			x: -2.4d
-			y: 6.5d
+			y: 6.75d
 		}
 		{
 			color: 9412730
@@ -658,7 +658,7 @@
 			rotation: 0.0d
 			width: 3.7585d
 			x: -2.4d
-			y: 7.0d
+			y: 7.25d
 		}
 		{
 			color: 9412730
@@ -669,7 +669,7 @@
 			rotation: 0.0d
 			width: 0.07d
 			x: -3.98d
-			y: 6.75d
+			y: 7.0d
 		}
 		{
 			color: 9412730
@@ -680,7 +680,7 @@
 			rotation: 0.0d
 			width: 0.07d
 			x: -0.82d
-			y: 6.75d
+			y: 7.0d
 		}
 		{
 			height: 0.3267d
@@ -691,19 +691,19 @@
 			text_on_image: 1b
 			width: 3.136d
 			x: -2.4d
-			y: 6.75d
+			y: 7.0d
 		}
 		{
 			alpha: 45
 			color: 9211038
-			height: 3.6d
+			height: 3.475d
 			id: "55ED9A62BB749FDE"
 			image: "survivalplus:textures/gui/livro/moldura.png"
 			order: -6
 			rotation: 0.0d
 			width: 11.3252d
 			x: 0.59d
-			y: 9.6d
+			y: 9.9d
 		}
 		{
 			alpha: 230
@@ -715,7 +715,7 @@
 			rotation: 0.0d
 			width: 11.3252d
 			x: 0.59d
-			y: 8.11d
+			y: 8.46d
 		}
 		{
 			alpha: 230
@@ -727,31 +727,31 @@
 			rotation: 0.0d
 			width: 11.3252d
 			x: 0.59d
-			y: 11.09d
+			y: 11.34d
 		}
 		{
 			alpha: 230
 			color: 9211038
-			height: 3.6d
+			height: 3.475d
 			id: "6A14B8758E9402D4"
 			image: "survivalplus:textures/gui/livro/linha.png"
 			order: -5
 			rotation: 0.0d
 			width: 0.1167d
 			x: -4.21d
-			y: 9.6d
+			y: 9.9d
 		}
 		{
 			alpha: 230
 			color: 9211038
-			height: 3.6d
+			height: 3.475d
 			id: "3A09C4DDC0AA4747"
 			image: "survivalplus:textures/gui/livro/linha.png"
 			order: -5
 			rotation: 0.0d
 			width: 0.1167d
 			x: 5.39d
-			y: 9.6d
+			y: 9.9d
 		}
 		{
 			color: 9211038
@@ -762,7 +762,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: -4.11d
-			y: 8.21d
+			y: 8.56d
 		}
 		{
 			color: 9211038
@@ -773,7 +773,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: 5.29d
-			y: 8.21d
+			y: 8.56d
 		}
 		{
 			color: 9211038
@@ -784,7 +784,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: -4.11d
-			y: 10.99d
+			y: 11.24d
 		}
 		{
 			color: 9211038
@@ -795,7 +795,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: 5.29d
-			y: 10.99d
+			y: 11.24d
 		}
 		{
 			alpha: 235
@@ -807,7 +807,7 @@
 			rotation: 0.0d
 			width: 3.7585d
 			x: -2.4d
-			y: 9.6d
+			y: 9.9d
 		}
 		{
 			color: 9211038
@@ -818,7 +818,7 @@
 			rotation: 0.0d
 			width: 3.7585d
 			x: -2.4d
-			y: 9.35d
+			y: 9.65d
 		}
 		{
 			color: 9211038
@@ -829,7 +829,7 @@
 			rotation: 0.0d
 			width: 3.7585d
 			x: -2.4d
-			y: 9.85d
+			y: 10.15d
 		}
 		{
 			color: 9211038
@@ -840,7 +840,7 @@
 			rotation: 0.0d
 			width: 0.07d
 			x: -3.98d
-			y: 9.6d
+			y: 9.9d
 		}
 		{
 			color: 9211038
@@ -851,7 +851,7 @@
 			rotation: 0.0d
 			width: 0.07d
 			x: -0.82d
-			y: 9.6d
+			y: 9.9d
 		}
 		{
 			height: 0.3267d
@@ -862,7 +862,7 @@
 			text_on_image: 1b
 			width: 1.1368d
 			x: -2.4d
-			y: 9.6d
+			y: 9.9d
 		}
 		{
 			alpha: 45
@@ -874,7 +874,7 @@
 			rotation: 0.0d
 			width: 11.3252d
 			x: 0.59d
-			y: 13.95d
+			y: 14.2d
 		}
 		{
 			alpha: 230
@@ -886,7 +886,7 @@
 			rotation: 0.0d
 			width: 11.3252d
 			x: 0.59d
-			y: 11.61d
+			y: 11.86d
 		}
 		{
 			alpha: 230
@@ -898,7 +898,7 @@
 			rotation: 0.0d
 			width: 11.3252d
 			x: 0.59d
-			y: 16.29d
+			y: 16.54d
 		}
 		{
 			alpha: 230
@@ -910,7 +910,7 @@
 			rotation: 0.0d
 			width: 0.1167d
 			x: -4.21d
-			y: 13.95d
+			y: 14.2d
 		}
 		{
 			alpha: 230
@@ -922,7 +922,7 @@
 			rotation: 0.0d
 			width: 0.1167d
 			x: 5.39d
-			y: 13.95d
+			y: 14.2d
 		}
 		{
 			color: 16740419
@@ -933,7 +933,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: -4.11d
-			y: 11.71d
+			y: 11.96d
 		}
 		{
 			color: 16740419
@@ -944,7 +944,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: 5.29d
-			y: 11.71d
+			y: 11.96d
 		}
 		{
 			color: 16740419
@@ -955,7 +955,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: -4.11d
-			y: 16.19d
+			y: 16.44d
 		}
 		{
 			color: 16740419
@@ -966,7 +966,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: 5.29d
-			y: 16.19d
+			y: 16.44d
 		}
 		{
 			alpha: 235
@@ -978,7 +978,7 @@
 			rotation: 0.0d
 			width: 3.7585d
 			x: -2.4d
-			y: 13.95d
+			y: 14.2d
 		}
 		{
 			color: 16740419
@@ -989,7 +989,7 @@
 			rotation: 0.0d
 			width: 3.7585d
 			x: -2.4d
-			y: 13.7d
+			y: 13.95d
 		}
 		{
 			color: 16740419
@@ -1000,7 +1000,7 @@
 			rotation: 0.0d
 			width: 3.7585d
 			x: -2.4d
-			y: 14.2d
+			y: 14.45d
 		}
 		{
 			color: 16740419
@@ -1011,7 +1011,7 @@
 			rotation: 0.0d
 			width: 0.07d
 			x: -3.98d
-			y: 13.95d
+			y: 14.2d
 		}
 		{
 			color: 16740419
@@ -1022,7 +1022,7 @@
 			rotation: 0.0d
 			width: 0.07d
 			x: -0.82d
-			y: 13.95d
+			y: 14.2d
 		}
 		{
 			height: 0.3267d
@@ -1033,7 +1033,7 @@
 			text_on_image: 1b
 			width: 1.2936d
 			x: -2.4d
-			y: 13.95d
+			y: 14.2d
 		}
 		{
 			alpha: 45
@@ -1045,7 +1045,7 @@
 			rotation: 0.0d
 			width: 11.3252d
 			x: 0.59d
-			y: 17.75d
+			y: 18.0d
 		}
 		{
 			alpha: 230
@@ -1057,7 +1057,7 @@
 			rotation: 0.0d
 			width: 11.3252d
 			x: 0.59d
-			y: 16.86d
+			y: 17.11d
 		}
 		{
 			alpha: 230
@@ -1069,7 +1069,7 @@
 			rotation: 0.0d
 			width: 11.3252d
 			x: 0.59d
-			y: 18.64d
+			y: 18.89d
 		}
 		{
 			alpha: 230
@@ -1081,7 +1081,7 @@
 			rotation: 0.0d
 			width: 0.1167d
 			x: -4.21d
-			y: 17.75d
+			y: 18.0d
 		}
 		{
 			alpha: 230
@@ -1093,7 +1093,7 @@
 			rotation: 0.0d
 			width: 0.1167d
 			x: 5.39d
-			y: 17.75d
+			y: 18.0d
 		}
 		{
 			color: 11584734
@@ -1104,7 +1104,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: -4.11d
-			y: 16.96d
+			y: 17.21d
 		}
 		{
 			color: 11584734
@@ -1115,7 +1115,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: 5.29d
-			y: 16.96d
+			y: 17.21d
 		}
 		{
 			color: 11584734
@@ -1126,7 +1126,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: -4.11d
-			y: 18.54d
+			y: 18.79d
 		}
 		{
 			color: 11584734
@@ -1137,7 +1137,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: 5.29d
-			y: 18.54d
+			y: 18.79d
 		}
 		{
 			alpha: 235
@@ -1149,7 +1149,7 @@
 			rotation: 0.0d
 			width: 3.7585d
 			x: -2.4d
-			y: 17.75d
+			y: 18.0d
 		}
 		{
 			color: 11584734
@@ -1160,7 +1160,7 @@
 			rotation: 0.0d
 			width: 3.7585d
 			x: -2.4d
-			y: 17.5d
+			y: 17.75d
 		}
 		{
 			color: 11584734
@@ -1171,7 +1171,7 @@
 			rotation: 0.0d
 			width: 3.7585d
 			x: -2.4d
-			y: 18.0d
+			y: 18.25d
 		}
 		{
 			color: 11584734
@@ -1182,7 +1182,7 @@
 			rotation: 0.0d
 			width: 0.07d
 			x: -3.98d
-			y: 17.75d
+			y: 18.0d
 		}
 		{
 			color: 11584734
@@ -1193,7 +1193,7 @@
 			rotation: 0.0d
 			width: 0.07d
 			x: -0.82d
-			y: 17.75d
+			y: 18.0d
 		}
 		{
 			height: 0.3267d
@@ -1204,7 +1204,7 @@
 			text_on_image: 1b
 			width: 3.1752d
 			x: -2.4d
-			y: 17.75d
+			y: 18.0d
 		}
 		{
 			alpha: 45
@@ -1216,7 +1216,7 @@
 			rotation: 0.0d
 			width: 11.3252d
 			x: 0.59d
-			y: 20.65d
+			y: 20.9d
 		}
 		{
 			alpha: 230
@@ -1228,7 +1228,7 @@
 			rotation: 0.0d
 			width: 11.3252d
 			x: 0.59d
-			y: 19.16d
+			y: 19.41d
 		}
 		{
 			alpha: 230
@@ -1240,7 +1240,7 @@
 			rotation: 0.0d
 			width: 11.3252d
 			x: 0.59d
-			y: 22.14d
+			y: 22.39d
 		}
 		{
 			alpha: 230
@@ -1252,7 +1252,7 @@
 			rotation: 0.0d
 			width: 0.1167d
 			x: -4.21d
-			y: 20.65d
+			y: 20.9d
 		}
 		{
 			alpha: 230
@@ -1264,7 +1264,7 @@
 			rotation: 0.0d
 			width: 0.1167d
 			x: 5.39d
-			y: 20.65d
+			y: 20.9d
 		}
 		{
 			color: 11832575
@@ -1275,7 +1275,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: -4.11d
-			y: 19.26d
+			y: 19.51d
 		}
 		{
 			color: 11832575
@@ -1286,7 +1286,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: 5.29d
-			y: 19.26d
+			y: 19.51d
 		}
 		{
 			color: 11832575
@@ -1297,7 +1297,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: -4.11d
-			y: 22.04d
+			y: 22.29d
 		}
 		{
 			color: 11832575
@@ -1308,7 +1308,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: 5.29d
-			y: 22.04d
+			y: 22.29d
 		}
 		{
 			alpha: 235
@@ -1320,7 +1320,7 @@
 			rotation: 0.0d
 			width: 3.7585d
 			x: -2.4d
-			y: 20.65d
+			y: 20.9d
 		}
 		{
 			color: 11832575
@@ -1331,7 +1331,7 @@
 			rotation: 0.0d
 			width: 3.7585d
 			x: -2.4d
-			y: 20.4d
+			y: 20.65d
 		}
 		{
 			color: 11832575
@@ -1342,7 +1342,7 @@
 			rotation: 0.0d
 			width: 3.7585d
 			x: -2.4d
-			y: 20.9d
+			y: 21.15d
 		}
 		{
 			color: 11832575
@@ -1353,7 +1353,7 @@
 			rotation: 0.0d
 			width: 0.07d
 			x: -3.98d
-			y: 20.65d
+			y: 20.9d
 		}
 		{
 			color: 11832575
@@ -1364,7 +1364,7 @@
 			rotation: 0.0d
 			width: 0.07d
 			x: -0.82d
-			y: 20.65d
+			y: 20.9d
 		}
 		{
 			height: 0.3267d
@@ -1375,150 +1375,66 @@
 			text_on_image: 1b
 			width: 0.6664d
 			x: -2.4d
-			y: 20.65d
+			y: 20.9d
 		}
 	]
 	order_index: 5
 	quest_links: [
 		{
-			id: "02B0F1CFFD504159"
-			linked_quest: "3EC7EAE08F679336"
-			size: 0.8d
-			x: 0.0d
-			y: 0.0d
-		}
-		{
-			id: "1CA27976117B641D"
-			linked_quest: "709945B6E86A944B"
-			size: 1.25d
-			x: 1.5d
-			y: 0.0d
-		}
-		{
-			id: "7B330E374FEA1B09"
-			linked_quest: "1F95276A59EA8066"
-			size: 0.8d
-			x: 0.0d
-			y: 2.25d
-		}
-		{
-			id: "46147E1694B7F3CE"
-			linked_quest: "69DFD097A2AFB2A1"
-			size: 1.25d
-			x: 3.0d
-			y: 2.25d
-		}
-		{
 			id: "396FE48759886875"
 			linked_quest: "3B169CE20569820D"
 			size: 0.8d
 			x: 0.0d
-			y: 4.5d
+			y: 4.75d
 		}
 		{
 			id: "1719D4A6D105A313"
 			linked_quest: "0D14358F8DBFBA3E"
 			size: 1.25d
 			x: 1.5d
-			y: 4.5d
-		}
-		{
-			id: "2CFA82F42EBF74B3"
-			linked_quest: "5536BE098195E9E5"
-			size: 0.8d
-			x: 0.0d
-			y: 6.75d
-		}
-		{
-			id: "3ED0FD698D4C3F63"
-			linked_quest: "76866E025CF03263"
-			size: 1.25d
-			x: 1.5d
-			y: 6.75d
+			y: 4.75d
 		}
 		{
 			id: "00281BD47B155AD1"
 			linked_quest: "0A4D689010ED6F67"
 			size: 0.8d
 			x: 0.0d
-			y: 9.0d
+			y: 9.25d
 		}
 		{
 			id: "05C0E1DD55681016"
 			linked_quest: "4A03D16D5341D27D"
-			size: 1.5d
+			size: 1.25d
 			x: 3.0d
-			y: 9.0d
-		}
-		{
-			id: "7320022D3C8175D5"
-			linked_quest: "4859DCAF90F7A30E"
-			size: 0.8d
-			x: 0.0d
-			y: 12.5d
-		}
-		{
-			id: "337F5C5242AD9B8B"
-			linked_quest: "74A56B78004CBE1F"
-			size: 1.5d
-			x: 1.5d
-			y: 12.5d
-		}
-		{
-			id: "78D685BDF0C6DE0F"
-			linked_quest: "2D4446EDEF7AB389"
-			size: 0.8d
-			x: 0.0d
-			y: 14.0d
-		}
-		{
-			id: "69FCDCF06612A2E7"
-			linked_quest: "563994722D6283ED"
-			size: 1.5d
-			x: 1.5d
-			y: 14.0d
-		}
-		{
-			id: "511FB54EDB720F35"
-			linked_quest: "5EBCDA263C6513B6"
-			size: 0.8d
-			x: 0.0d
-			y: 17.75d
-		}
-		{
-			id: "5188BAAA450D47EF"
-			linked_quest: "6849D03D4AF97E72"
-			size: 1.5d
-			x: 1.5d
-			y: 17.75d
+			y: 9.25d
 		}
 		{
 			id: "412F59B2757578D5"
 			linked_quest: "548962E145C62422"
 			size: 0.8d
 			x: 0.0d
-			y: 19.75d
+			y: 20.0d
 		}
 		{
 			id: "515273460601CF82"
 			linked_quest: "02F531A60FF05F1A"
 			size: 0.8d
 			x: 3.0d
-			y: 19.75d
+			y: 20.0d
 		}
 		{
 			id: "3B4C1199C7B19AD5"
 			linked_quest: "4CF1B60FBE7B490E"
 			size: 0.8d
 			x: 0.0d
-			y: 21.25d
+			y: 21.5d
 		}
 		{
 			id: "2B0EEE5BF5EAF577"
 			linked_quest: "2E60DE4CC752AF66"
 			size: 1.25d
 			x: 3.0d
-			y: 21.25d
+			y: 21.5d
 		}
 	]
 	quests: [
@@ -1543,7 +1459,56 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["709945B6E86A944B"]
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "1D58EE4EA0E1879C"
+			optional: true
+			rewards: [{
+				id: "215A6DCCDCA58B78"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "legendary_monsters:locate_frostbitten_temple"
+				criterion: ""
+				id: "3C015215A37235E9"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "survivalplus:textures/gui/livro/mobs/legendary_monsters/frostbitten_golem.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "032BACB6E3C7DA3A"
+			rewards: [{
+				id: "7B5AF5ED66D2A583"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tags: ["chefe"]
+			tasks: [{
+				advancement: "legendary_monsters:defeat_frostbitten_golem"
+				criterion: ""
+				id: "19EA0B95D160EF97"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["032BACB6E3C7DA3A"]
 			icon: {
 				id: "legendary_monsters:the_great_frost"
 			}
@@ -1563,6 +1528,29 @@
 		}
 		{
 			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "5D976CAA55A6EDE7"
+			optional: true
+			rewards: [{
+				id: "3F7B06927D0A3A6B"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "legendary_monsters:locate_ruined_pyramid"
+				criterion: ""
+				id: "5E1FA762D73B1E21"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			icon: {
 				id: "legendary_monsters:ancient_sandstone_shard"
 			}
 			id: "1E239A38B04DF4EE"
@@ -1578,11 +1566,37 @@
 				type: "advancement"
 			}]
 			x: 1.5d
-			y: 2.25d
+			y: 2.5d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "survivalplus:textures/gui/livro/mobs/legendary_monsters/dune_sentinel.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "1BB8D51130FF25A8"
+			rewards: [{
+				id: "77B69104DC768064"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tags: ["chefe"]
+			tasks: [{
+				advancement: "legendary_monsters:defeat_dune_sentinel"
+				criterion: ""
+				id: "448A8468606929D1"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 2.5d
 		}
 		{
 			dependencies: [
-				"69DFD097A2AFB2A1"
+				"1BB8D51130FF25A8"
 				"1E239A38B04DF4EE"
 			]
 			icon: {
@@ -1600,7 +1614,7 @@
 				type: "item"
 			}]
 			x: 4.5d
-			y: 2.25d
+			y: 2.5d
 		}
 		{
 			dependencies: ["0D14358F8DBFBA3E"]
@@ -1619,7 +1633,7 @@
 				type: "item"
 			}]
 			x: 3.0d
-			y: 4.5d
+			y: 4.75d
 		}
 		{
 			dependencies: ["0D14358F8DBFBA3E"]
@@ -1642,10 +1656,59 @@
 				type: "item"
 			}]
 			x: 4.5d
-			y: 4.5d
+			y: 4.75d
 		}
 		{
-			dependencies: ["76866E025CF03263"]
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "63A3EB57AC4495DA"
+			optional: true
+			rewards: [{
+				id: "4E600A7C9DFB8747"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "legendary_monsters:locate_ancient_stronghold"
+				criterion: ""
+				id: "6380EDC526CE9792"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "survivalplus:textures/gui/livro/mobs/legendary_monsters/ancient_guardian.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "64DA7E53FADF6CE3"
+			rewards: [{
+				id: "1B06A4CBCE354337"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tags: ["chefe"]
+			tasks: [{
+				advancement: "legendary_monsters:defeat_the_ancient_guardian"
+				criterion: ""
+				id: "4608B64D414E1268"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["64DA7E53FADF6CE3"]
 			icon: {
 				id: "legendary_monsters:monstrous_anchor"
 			}
@@ -1661,10 +1724,10 @@
 				type: "item"
 			}]
 			x: 3.0d
-			y: 6.75d
+			y: 7.0d
 		}
 		{
-			dependencies: ["76866E025CF03263"]
+			dependencies: ["64DA7E53FADF6CE3"]
 			icon: {
 				id: "legendary_monsters:spiky_shield"
 			}
@@ -1684,7 +1747,7 @@
 				type: "item"
 			}]
 			x: 4.5d
-			y: 6.75d
+			y: 7.0d
 		}
 		{
 			icon: {
@@ -1707,7 +1770,7 @@
 				type: "advancement"
 			}]
 			x: 1.5d
-			y: 9.0d
+			y: 9.25d
 		}
 		{
 			dependencies: ["4A03D16D5341D27D"]
@@ -1726,7 +1789,7 @@
 				type: "item"
 			}]
 			x: 4.5d
-			y: 9.0d
+			y: 9.25d
 		}
 		{
 			icon: {
@@ -1749,10 +1812,59 @@
 				type: "advancement"
 			}]
 			x: 1.5d
-			y: 10.5d
+			y: 10.75d
 		}
 		{
-			dependencies: ["74A56B78004CBE1F"]
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "2D9604D4AF1F43D5"
+			optional: true
+			rewards: [{
+				id: "675A7882BA036DF0"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "legendary_monsters:locate_lava_eater"
+				criterion: ""
+				id: "6D46E6C2E89D6E5C"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 12.75d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "survivalplus:textures/gui/livro/mobs/legendary_monsters/lava_eater.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "441825FE06B2C7C8"
+			rewards: [{
+				id: "50453F4A0EF08A7A"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tags: ["chefe"]
+			tasks: [{
+				advancement: "legendary_monsters:defeat_lava_eater"
+				criterion: ""
+				id: "325B2601D20BC30E"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 12.75d
+		}
+		{
+			dependencies: ["441825FE06B2C7C8"]
 			icon: {
 				id: "legendary_monsters:fiery_boots"
 			}
@@ -1768,10 +1880,59 @@
 				type: "item"
 			}]
 			x: 3.0d
-			y: 12.5d
+			y: 12.75d
 		}
 		{
-			dependencies: ["563994722D6283ED"]
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "58F6E24AE15634D0"
+			optional: true
+			rewards: [{
+				id: "593DA810631A4BF7"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "legendary_monsters:locate_soul_fortress_remains"
+				criterion: ""
+				id: "3D48306375E7FC46"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 14.25d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "survivalplus:textures/gui/livro/mobs/legendary_monsters/withered_abomination.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "45CB9D78E4DE6D97"
+			rewards: [{
+				id: "7BFD79ECBA02617D"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tags: ["chefe"]
+			tasks: [{
+				advancement: "legendary_monsters:defeat_withered_abomination"
+				criterion: ""
+				id: "33D3C7050E9CE5C5"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 14.25d
+		}
+		{
+			dependencies: ["45CB9D78E4DE6D97"]
 			icon: {
 				id: "legendary_monsters:withered_scythe"
 			}
@@ -1787,7 +1948,7 @@
 				type: "item"
 			}]
 			x: 3.0d
-			y: 14.0d
+			y: 14.25d
 		}
 		{
 			icon: {
@@ -1810,7 +1971,7 @@
 				type: "advancement"
 			}]
 			x: 0.0d
-			y: 15.5d
+			y: 15.75d
 		}
 		{
 			icon: {
@@ -1836,7 +1997,7 @@
 				type: "advancement"
 			}]
 			x: 1.5d
-			y: 15.5d
+			y: 15.75d
 		}
 		{
 			icon: {
@@ -1859,10 +2020,59 @@
 				type: "advancement"
 			}]
 			x: 3.0d
-			y: 15.5d
+			y: 15.75d
 		}
 		{
-			dependencies: ["6849D03D4AF97E72"]
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "694FEF1C9A385602"
+			optional: true
+			rewards: [{
+				id: "62B92CCFA64E6F09"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "legendary_monsters:locate_cloudy_temple"
+				criterion: ""
+				id: "0EDCC622F44B4344"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "survivalplus:textures/gui/livro/mobs/legendary_monsters/cloud_golem.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "0CBAFB2922D7389D"
+			rewards: [{
+				id: "6774DE5290BA97BC"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tags: ["chefe"]
+			tasks: [{
+				advancement: "legendary_monsters:defeat_cloud_golem"
+				criterion: ""
+				id: "287AF6E8B048B1B6"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 18.0d
+		}
+		{
+			dependencies: ["0CBAFB2922D7389D"]
 			icon: {
 				id: "legendary_monsters:wand_of_clouds"
 			}
@@ -1878,7 +2088,7 @@
 				type: "item"
 			}]
 			x: 3.0d
-			y: 17.75d
+			y: 18.0d
 		}
 		{
 			icon: {
@@ -1900,7 +2110,7 @@
 				type: "item"
 			}]
 			x: 1.5d
-			y: 19.75d
+			y: 20.0d
 		}
 		{
 			icon: {
@@ -1922,7 +2132,7 @@
 				type: "item"
 			}]
 			x: 4.5d
-			y: 19.75d
+			y: 20.0d
 		}
 		{
 			icon: {
@@ -1940,7 +2150,7 @@
 				type: "item"
 			}]
 			x: 1.5d
-			y: 21.25d
+			y: 21.5d
 		}
 		{
 			dependencies: [
@@ -1965,7 +2175,7 @@
 				type: "item"
 			}]
 			x: 4.5d
-			y: 21.25d
+			y: 21.5d
 		}
 	]
 }

@@ -7,7 +7,6 @@ export default {
   title: 'Create: latão e trens',
   subtitle: 'Automação, ferrovias e logística',
   icon: 'create:brass_ingot',
-  fundo: { texture: 'create:block/brass_casing', alpha: 34 },
   autofocus: 'intro',
   layout: { dx: 0.6 },
   quests: [

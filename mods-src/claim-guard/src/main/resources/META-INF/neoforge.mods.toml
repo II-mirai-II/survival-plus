@@ -1,0 +1,34 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT License"
+
+[[mods]]
+modId = "claimguard"
+version = "${version}"
+displayName = "Claim Guard"
+authors = "Mirai"
+description = "Impede que dragões e outros monstros do Ice and Fire quebrem blocos dentro de um terreno do Open Parties and Claims. Só servidor."
+
+[[mixins]]
+config = "claimguard.mixins.json"
+
+[[dependencies.claimguard]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.claimguard]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.claimguard]]
+modId = "openpartiesandclaims"
+type = "required"
+versionRange = "[0.34,)"
+ordering = "AFTER"
+side = "BOTH"

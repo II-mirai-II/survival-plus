@@ -6,15 +6,16 @@ export default (ctx) =>
   portalChapter(ctx, {
     key: 'portal_end',
     group: 'jornada',
+    cena: 'end',
     dim: 'minecraft:the_end',
     title: 'Portal do End',
-    subtitle: 'O Nether e os chefes difíceis que abrem o End',
+    subtitle: 'Os sete mais fortes do mundo',
     icon: 'minecraft:end_portal_frame',
     introTitle: 'O portal do End também está trancado',
     intro: [
       'Achar a Fortaleza (stronghold) e encher o portal com Olhos do Ender não basta: o &6Dynamic Portals&r só deixa entrar no End depois dos requisitos desta página.',
       '',
-      'Desta vez a lista mistura o Nether (blazes, esqueletos wither, ghasts, piglin bárbaro) com os chefes mais duros do Overworld e do Nether, mais o Wither e o Warden.',
+      'São sete, os mais fortes do Overworld e do Nether: o Wither e seis chefes de covil. Vá na ordem que quiser, mas saiba que o &6Wither Robô-Mecânico&r (o Harbinger) só liga com a Estrela do Nether, que vem do Wither.',
       '',
       'Acompanhe tudo no painel do Dynamic Portals com &e[P]&r &b[Radial › Portais]&r. Com party, cada chefe derrotado conta para todos.',
       '',

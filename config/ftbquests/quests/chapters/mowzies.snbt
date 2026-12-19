@@ -1,5 +1,5 @@
 {
-	autofocus_id: "34313C299CE27EF8"
+	autofocus_id: "6E783656BFDCD0F0"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "mowzies"
@@ -183,7 +183,7 @@
 		{
 			alpha: 45
 			color: 11053240
-			height: 1.95d
+			height: 2.2d
 			id: "4D692963F0C97E41"
 			image: "survivalplus:textures/gui/livro/moldura.png"
 			order: -6
@@ -202,7 +202,7 @@
 			rotation: 0.0d
 			width: 9.3896d
 			x: 1.12d
-			y: 1.46d
+			y: 1.36d
 		}
 		{
 			alpha: 230
@@ -214,12 +214,12 @@
 			rotation: 0.0d
 			width: 9.3896d
 			x: 1.12d
-			y: 3.04d
+			y: 3.14d
 		}
 		{
 			alpha: 230
 			color: 11053240
-			height: 1.95d
+			height: 2.2d
 			id: "7D4D21226723CFAC"
 			image: "survivalplus:textures/gui/livro/linha.png"
 			order: -5
@@ -231,7 +231,7 @@
 		{
 			alpha: 230
 			color: 11053240
-			height: 1.95d
+			height: 2.2d
 			id: "3EF874A440425899"
 			image: "survivalplus:textures/gui/livro/linha.png"
 			order: -5
@@ -249,7 +249,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: -2.76d
-			y: 1.56d
+			y: 1.46d
 		}
 		{
 			color: 11053240
@@ -260,7 +260,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: 4.99d
-			y: 1.56d
+			y: 1.46d
 		}
 		{
 			color: 11053240
@@ -271,7 +271,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: -2.76d
-			y: 2.94d
+			y: 3.04d
 		}
 		{
 			color: 11053240
@@ -282,7 +282,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: 4.99d
-			y: 2.94d
+			y: 3.04d
 		}
 		{
 			alpha: 235
@@ -1223,34 +1223,6 @@
 			x: 1.5d
 			y: 0.0d
 		}
-		{
-			id: "44C05913E134C727"
-			linked_quest: "0FF58DEB69393223"
-			size: 0.8d
-			x: 0.0d
-			y: 2.25d
-		}
-		{
-			id: "4189CA30FA38EF20"
-			linked_quest: "566BCD6951E0D2EF"
-			size: 1.25d
-			x: 1.5d
-			y: 2.25d
-		}
-		{
-			id: "5740681A265D303B"
-			linked_quest: "5A78CE06B2C1B8D7"
-			size: 0.8d
-			x: 0.0d
-			y: 4.5d
-		}
-		{
-			id: "2045EE45FA003AD1"
-			linked_quest: "73B0878A80C1F072"
-			size: 1.25d
-			x: 1.5d
-			y: 4.5d
-		}
 	]
 	quests: [
 		{
@@ -1292,7 +1264,55 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["566BCD6951E0D2EF"]
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "229CC61FC6B7B920"
+			optional: true
+			rewards: [{
+				id: "1330397DA2FA2E9C"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "021EA50489A3092F"
+				structure: "mowziesmobs:wrought_chamber"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: 2.25d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "survivalplus:textures/gui/livro/mobs/mowziesmobs/ferrous_wroughtnaut.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "2286FC55AC1FD488"
+			rewards: [{
+				id: "79B42A768E727E1A"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tags: ["chefe"]
+			tasks: [{
+				advancement: "mowziesmobs:kill_ferrous_wroughtnaut"
+				criterion: ""
+				id: "2E0587197A7120D3"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 2.25d
+		}
+		{
+			dependencies: ["2286FC55AC1FD488"]
 			icon: {
 				id: "mowziesmobs:wrought_axe"
 			}
@@ -1311,7 +1331,51 @@
 			y: 2.25d
 		}
 		{
-			dependencies: ["73B0878A80C1F072"]
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "264324B6056FE29D"
+			optional: true
+			rewards: [{
+				id: "282DDDA9056A06BC"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "14289D9E6412C564"
+				structure: "mowziesmobs:umvuthana_grove"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			icon: {
+				id: "mowziesmobs:umvuthi_spawn_egg"
+			}
+			id: "6E783656BFDCD0F0"
+			rewards: [{
+				id: "07D5438F5A96D5DD"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tags: ["chefe"]
+			tasks: [{
+				advancement: "mowziesmobs:kill_umvuthi"
+				criterion: ""
+				id: "00C13C64D25BBBE2"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6E783656BFDCD0F0"]
 			icon: {
 				id: "mowziesmobs:sol_visage"
 			}

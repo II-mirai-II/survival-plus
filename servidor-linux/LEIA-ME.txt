@@ -73,7 +73,7 @@ Modpack: atualiza SOZINHO pelo GitHub
 Memoria: 10 GB em servidor/user_jvm_args.txt (-Xms10G / -Xmx10G). A maquina tem 15,5 GB; nao passe de 10-11 GB.
 
 Energia e horarios (automatico, arquivo energia/horarios.conf)
-  Online:  seg-sex 16:00-03:00 | sab-dom 14:00-03:00
+  Online:  todos os dias, das 09:00 as 03:30
   5 min antes de fechar: avisa no chat; fecha o mundo salvando e SUSPENDE a maquina (~2-5 W)
   3 min antes de abrir: a placa-mae acorda sozinha (RTC); o mundo reabre e a CPU volta ao normal
   Mudar horarios: edite ~/survival/energia/horarios.conf e rode
@@ -217,6 +217,15 @@ Portais trancados (Dynamic Portals 3.1, config servidor/config/dynamicportals-co
     dp debug reset all <jogador>            zera o DP do jogador (tira as tags; missoes ja completas ficam;
                                             para desfazer missoes, use ftbquests change_progress)
   Mudou a lista de chefes no toml? Ela vem do pack: mude no repositorio e rode o build, que refaz as missoes.
+  CUIDADO: acrescentar um chefe na lista depois que uma party abriu o portal TRANCA o portal de novo para ela.
+
+Criaturas e spawn (desde o pack 1.8.0)
+  Datapack do pack: servidor/global_packs/required_data/survival-plus/ (o atualizar-pack.sh regrava). Tem o
+  limite de Afogados. Outros datapacks na pasta required_data/ ficam como estao.
+  Proibir uma criatura de vez: Bad Mobs, servidor/config/badmobs-common.toml (allowNormalSpawning = false) e
+  reiniciar. O arquivo e do servidor: o pack nao mexe nele.
+  Ice and Fire: servidor/config/iceandfire/iaf-common.json vem do pack (mude no repositorio). As estruturas dele
+  so nascem em terreno novo, alem do que ja foi pre-gerado (2.000 blocos do centro).
 
 Sistema
   Ubuntu Server 24.04 LTS. Atualizar: sudo apt update && sudo apt full-upgrade (reinicie se pedir)

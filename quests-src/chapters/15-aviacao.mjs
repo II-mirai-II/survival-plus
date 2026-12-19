@@ -7,7 +7,6 @@ export default {
   title: 'Aviação',
   subtitle: 'Immersive Aircraft',
   icon: 'immersive_aircraft:biplane',
-  fundo: { texture: 'minecraft:block/light_blue_concrete_powder', alpha: 30 },
   autofocus: 'intro',
   quests: [
     quest('intro', {

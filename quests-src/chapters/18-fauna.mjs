@@ -7,7 +7,6 @@ export default {
   title: 'Fauna',
   subtitle: 'Animais e monstros de cada bioma',
   icon: 'naturalist:butterfly',
-  fundo: { texture: 'minecraft:block/moss_block', alpha: 32 },
   autofocus: 'intro',
   quests: [
     quest('intro', {

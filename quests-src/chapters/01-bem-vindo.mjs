@@ -7,8 +7,8 @@ export default {
   title: 'Bem-vindo ao Survival Plus',
   subtitle: 'Comece por aqui',
   icon: 'ftbquests:book',
-  fundo: { texture: 'minecraft:block/bookshelf', alpha: 28 },
-  autofocus: 'livro',
+  autofocus: 'mapa',
+  centrar: true, // é o capítulo que abre com o livro
   quests: [
     quest('livro', {
       title: 'O livro de missões',
@@ -39,9 +39,9 @@ export default {
       icon: 'minecraft:clock',
       deps: ['livro'],
       desc: [
-        'O servidor fica ligado de &esegunda a sexta das 16h às 3h&r e &esábado e domingo das 14h às 3h&r. Fora disso a máquina dorme e o jogo não conecta.',
+        'O servidor fica ligado &etodos os dias, das 9h às 3h30 da madrugada&r. Fora disso a máquina dorme e o jogo não conecta.',
         '',
-        'O chat do jogo aparece no Discord do grupo, com a cabeça da sua skin, e o canal de status mostra se o servidor está aberto.',
+        'O chat do jogo aparece no Discord do grupo, com a cabeça da sua skin, e o canal de status mostra se o servidor está aberto. Segure &e[Tab]&r para ver quem está jogando, com o ping e a dimensão de cada um.',
         '',
         'O mundo tem cópia de segurança de hora em hora enquanto há gente online. Mesmo assim, nada de destruir o que é dos outros.'
       ],
@@ -150,6 +150,23 @@ export default {
       rewards: [xp(50)]
     }),
 
+    quest('terrenos', {
+      title: 'Proteja sua base',
+      subtitle: 'Open Parties and Claims',
+      icon: 'minecraft:oak_fence_gate',
+      deps: ['mapa'],
+      desc: [
+        'Marque os chunks da sua casa e só você e a sua equipe do FTB mexem neles. Ninguém de fora abre baú, quebra ou põe bloco; explosão, fogo e até &cdragão&r também não quebram nada ali.',
+        '',
+        '&7-&r No mapa-múndi (&e[M]&r &b[Radial › Mapa]&r), clique com o &ebotão direito&r num chunk para protegê-lo, ou arraste com ele para marcar vários;',
+        "&7-&r &e[']&r (apóstrofo) abre o menu de terrenos, com os limites e o que os outros podem fazer no seu.",
+        '',
+        'Cada jogador protege até 500 chunks. Um monstro ainda entra e ataca você: a proteção é dos blocos.'
+      ],
+      tasks: [check()],
+      rewards: [xp(50)]
+    }),
+
     quest('waystones', {
       title: 'Viagem rápida',
       subtitle: 'Obeliscos (Waystones)',
@@ -206,7 +223,9 @@ export default {
       desc: [
         '&e[K]&r liga e desliga o shader. Se o jogo ficar pesado numa luta, desligar o shader é o jeito mais rápido de ganhar FPS.',
         '',
-        'No Mirai Launcher, a tela de gráficos tem níveis prontos para cada tipo de PC.',
+        'No Mirai Launcher, a tela de gráficos tem níveis prontos para cada tipo de PC. O shader do pack é o &6Complementary&r; se você escolher outro, ele fica.',
+        '',
+        'Tocha na mão ilumina o caminho, e o som ecoa nas cavernas. &e[F3]&r mostra FPS e coordenadas, em português.',
         '',
         'Segure &e[C]&r para dar zoom.'
       ],
@@ -267,13 +286,13 @@ export default {
       title: 'Pronto para começar',
       icon: 'minecraft:oak_sapling',
       kind: 'marco',
-      deps: ['servidor', 'soul_debt', 'party', 'jade', 'waystones', 'ping', 'graficos', 'legenda'],
+      deps: ['servidor', 'soul_debt', 'party', 'jade', 'waystones', 'terrenos', 'ping', 'graficos', 'legenda'],
       desc: [
         'Você já conhece o básico. O livro tem cinco grupos de capítulos:',
         '',
         '&aInício&r: este capítulo e a &6Qualidade de vida&r (mochila, mineração em veio, construção rápida).',
         '&6Jornada&r: a espinha do pack, do primeiro dia no Overworld até depois do End, com os chefes que abrem cada portal. Comece pela &6Era do Overworld&r.',
-        '&cAventura&r: um capítulo por mod de chefes e exploração (Cataclysm, Mowzie\'s, Legendary Monsters, Bosses\'Rise, oceanos, estruturas, fauna, ilagers).',
+        '&cAventura&r: um capítulo por mod de chefes e exploração (Cataclysm, Mowzie\'s, Legendary Monsters, Bosses\'Rise, Ice and Fire, oceanos, estruturas, fauna, ilagers).',
         '&dCasa&r: cozinha, armazenamento e decoração.',
         '&bTecnologia&r: Create e seus addons, aviação e o Ad Astra, até outros planetas.',
         '',

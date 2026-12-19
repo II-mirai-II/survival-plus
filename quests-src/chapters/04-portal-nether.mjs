@@ -6,9 +6,10 @@ export default (ctx) =>
   portalChapter(ctx, {
     key: 'portal_nether',
     group: 'jornada',
+    cena: 'nether',
     dim: 'minecraft:the_nether',
     title: 'Portal do Nether',
-    subtitle: 'Os chefes do Overworld que abrem o Nether',
+    subtitle: 'Cinco chefes do Overworld abrem o Nether',
     icon: 'minecraft:obsidian',
     introTitle: 'O portal está apagado',
     intro: [

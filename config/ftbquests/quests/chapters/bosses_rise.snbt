@@ -1,5 +1,5 @@
 {
-	autofocus_id: "594E11A0E19D1FC1"
+	autofocus_id: "3DEB987F820611C2"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "bosses_rise"
@@ -12,7 +12,7 @@
 		{
 			alpha: 45
 			color: 8377599
-			height: 1.95d
+			height: 2.2d
 			id: "5A5F27F921335B6A"
 			image: "survivalplus:textures/gui/livro/moldura.png"
 			order: -6
@@ -31,7 +31,7 @@
 			rotation: 0.0d
 			width: 9.8282d
 			x: 1.12d
-			y: -0.79d
+			y: -0.89d
 		}
 		{
 			alpha: 230
@@ -43,12 +43,12 @@
 			rotation: 0.0d
 			width: 9.8282d
 			x: 1.12d
-			y: 0.79d
+			y: 0.89d
 		}
 		{
 			alpha: 230
 			color: 8377599
-			height: 1.95d
+			height: 2.2d
 			id: "788D5298427952F1"
 			image: "survivalplus:textures/gui/livro/linha.png"
 			order: -5
@@ -60,7 +60,7 @@
 		{
 			alpha: 230
 			color: 8377599
-			height: 1.95d
+			height: 2.2d
 			id: "4192E3783EA505D6"
 			image: "survivalplus:textures/gui/livro/linha.png"
 			order: -5
@@ -78,7 +78,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: -2.94d
-			y: -0.69d
+			y: -0.79d
 		}
 		{
 			color: 8377599
@@ -89,7 +89,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: 5.19d
-			y: -0.69d
+			y: -0.79d
 		}
 		{
 			color: 8377599
@@ -100,7 +100,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: -2.94d
-			y: 0.69d
+			y: 0.79d
 		}
 		{
 			color: 8377599
@@ -111,7 +111,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: 5.19d
-			y: 0.69d
+			y: 0.79d
 		}
 		{
 			alpha: 235
@@ -525,14 +525,14 @@
 		{
 			alpha: 45
 			color: 4175272
-			height: 2.2d
+			height: 1.95d
 			id: "45705963B7F4AE30"
 			image: "survivalplus:textures/gui/livro/moldura.png"
 			order: -6
 			rotation: 0.0d
 			width: 9.8282d
 			x: 1.12d
-			y: 7.0d
+			y: 6.75d
 		}
 		{
 			alpha: 230
@@ -544,7 +544,7 @@
 			rotation: 0.0d
 			width: 9.8282d
 			x: 1.12d
-			y: 6.11d
+			y: 5.96d
 		}
 		{
 			alpha: 230
@@ -556,31 +556,31 @@
 			rotation: 0.0d
 			width: 9.8282d
 			x: 1.12d
-			y: 7.89d
+			y: 7.54d
 		}
 		{
 			alpha: 230
 			color: 4175272
-			height: 2.2d
+			height: 1.95d
 			id: "52F311DE5A8833D3"
 			image: "survivalplus:textures/gui/livro/linha.png"
 			order: -5
 			rotation: 0.0d
 			width: 0.1167d
 			x: -3.04d
-			y: 7.0d
+			y: 6.75d
 		}
 		{
 			alpha: 230
 			color: 4175272
-			height: 2.2d
+			height: 1.95d
 			id: "4FFB6FE8C3553ECE"
 			image: "survivalplus:textures/gui/livro/linha.png"
 			order: -5
 			rotation: 0.0d
 			width: 0.1167d
 			x: 5.29d
-			y: 7.0d
+			y: 6.75d
 		}
 		{
 			color: 4175272
@@ -591,7 +591,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: -2.94d
-			y: 6.21d
+			y: 6.06d
 		}
 		{
 			color: 4175272
@@ -602,7 +602,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: 5.19d
-			y: 6.21d
+			y: 6.06d
 		}
 		{
 			color: 4175272
@@ -613,7 +613,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: -2.94d
-			y: 7.79d
+			y: 7.44d
 		}
 		{
 			color: 4175272
@@ -624,7 +624,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: 5.19d
-			y: 7.79d
+			y: 7.44d
 		}
 		{
 			alpha: 235
@@ -636,7 +636,7 @@
 			rotation: 0.0d
 			width: 2.3865d
 			x: -1.82d
-			y: 7.0d
+			y: 6.75d
 		}
 		{
 			color: 4175272
@@ -647,7 +647,7 @@
 			rotation: 0.0d
 			width: 2.3865d
 			x: -1.82d
-			y: 6.75d
+			y: 6.5d
 		}
 		{
 			color: 4175272
@@ -658,7 +658,7 @@
 			rotation: 0.0d
 			width: 2.3865d
 			x: -1.82d
-			y: 7.25d
+			y: 7.0d
 		}
 		{
 			color: 4175272
@@ -669,7 +669,7 @@
 			rotation: 0.0d
 			width: 0.07d
 			x: -2.81d
-			y: 7.0d
+			y: 6.75d
 		}
 		{
 			color: 4175272
@@ -680,7 +680,7 @@
 			rotation: 0.0d
 			width: 0.07d
 			x: -0.82d
-			y: 7.0d
+			y: 6.75d
 		}
 		{
 			height: 0.3267d
@@ -691,7 +691,7 @@
 			text_on_image: 1b
 			width: 1.8032d
 			x: -1.82d
-			y: 7.0d
+			y: 6.75d
 		}
 		{
 			alpha: 45
@@ -703,7 +703,7 @@
 			rotation: 0.0d
 			width: 9.8282d
 			x: 1.12d
-			y: 9.5d
+			y: 9.0d
 		}
 		{
 			alpha: 230
@@ -715,7 +715,7 @@
 			rotation: 0.0d
 			width: 9.8282d
 			x: 1.12d
-			y: 8.61d
+			y: 8.11d
 		}
 		{
 			alpha: 230
@@ -727,7 +727,7 @@
 			rotation: 0.0d
 			width: 9.8282d
 			x: 1.12d
-			y: 10.39d
+			y: 9.89d
 		}
 		{
 			alpha: 230
@@ -739,7 +739,7 @@
 			rotation: 0.0d
 			width: 0.1167d
 			x: -3.04d
-			y: 9.5d
+			y: 9.0d
 		}
 		{
 			alpha: 230
@@ -751,7 +751,7 @@
 			rotation: 0.0d
 			width: 0.1167d
 			x: 5.29d
-			y: 9.5d
+			y: 9.0d
 		}
 		{
 			color: 14263361
@@ -762,7 +762,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: -2.94d
-			y: 8.71d
+			y: 8.21d
 		}
 		{
 			color: 14263361
@@ -773,7 +773,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: 5.19d
-			y: 8.71d
+			y: 8.21d
 		}
 		{
 			color: 14263361
@@ -784,7 +784,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: -2.94d
-			y: 10.29d
+			y: 9.79d
 		}
 		{
 			color: 14263361
@@ -795,7 +795,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: 5.19d
-			y: 10.29d
+			y: 9.79d
 		}
 		{
 			alpha: 235
@@ -807,7 +807,7 @@
 			rotation: 0.0d
 			width: 2.3865d
 			x: -1.82d
-			y: 9.5d
+			y: 9.0d
 		}
 		{
 			color: 14263361
@@ -818,7 +818,7 @@
 			rotation: 0.0d
 			width: 2.3865d
 			x: -1.82d
-			y: 9.25d
+			y: 8.75d
 		}
 		{
 			color: 14263361
@@ -829,7 +829,7 @@
 			rotation: 0.0d
 			width: 2.3865d
 			x: -1.82d
-			y: 9.75d
+			y: 9.25d
 		}
 		{
 			color: 14263361
@@ -840,7 +840,7 @@
 			rotation: 0.0d
 			width: 0.07d
 			x: -2.81d
-			y: 9.5d
+			y: 9.0d
 		}
 		{
 			color: 14263361
@@ -851,7 +851,7 @@
 			rotation: 0.0d
 			width: 0.07d
 			x: -0.82d
-			y: 9.5d
+			y: 9.0d
 		}
 		{
 			height: 0.3267d
@@ -862,7 +862,7 @@
 			text_on_image: 1b
 			width: 1.4896d
 			x: -1.82d
-			y: 9.5d
+			y: 9.0d
 		}
 		{
 			alpha: 45
@@ -874,7 +874,7 @@
 			rotation: 0.0d
 			width: 9.8282d
 			x: 1.12d
-			y: 12.0d
+			y: 11.5d
 		}
 		{
 			alpha: 230
@@ -886,7 +886,7 @@
 			rotation: 0.0d
 			width: 9.8282d
 			x: 1.12d
-			y: 11.11d
+			y: 10.61d
 		}
 		{
 			alpha: 230
@@ -898,7 +898,7 @@
 			rotation: 0.0d
 			width: 9.8282d
 			x: 1.12d
-			y: 12.89d
+			y: 12.39d
 		}
 		{
 			alpha: 230
@@ -910,7 +910,7 @@
 			rotation: 0.0d
 			width: 0.1167d
 			x: -3.04d
-			y: 12.0d
+			y: 11.5d
 		}
 		{
 			alpha: 230
@@ -922,7 +922,7 @@
 			rotation: 0.0d
 			width: 0.1167d
 			x: 5.29d
-			y: 12.0d
+			y: 11.5d
 		}
 		{
 			color: 15251546
@@ -933,7 +933,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: -2.94d
-			y: 11.21d
+			y: 10.71d
 		}
 		{
 			color: 15251546
@@ -944,7 +944,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: 5.19d
-			y: 11.21d
+			y: 10.71d
 		}
 		{
 			color: 15251546
@@ -955,7 +955,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: -2.94d
-			y: 12.79d
+			y: 12.29d
 		}
 		{
 			color: 15251546
@@ -966,7 +966,7 @@
 			rotation: 0.0d
 			width: 0.35d
 			x: 5.19d
-			y: 12.79d
+			y: 12.29d
 		}
 		{
 			alpha: 235
@@ -978,7 +978,7 @@
 			rotation: 0.0d
 			width: 2.3865d
 			x: -1.82d
-			y: 12.0d
+			y: 11.5d
 		}
 		{
 			color: 15251546
@@ -989,7 +989,7 @@
 			rotation: 0.0d
 			width: 2.3865d
 			x: -1.82d
-			y: 11.75d
+			y: 11.25d
 		}
 		{
 			color: 15251546
@@ -1000,7 +1000,7 @@
 			rotation: 0.0d
 			width: 2.3865d
 			x: -1.82d
-			y: 12.25d
+			y: 11.75d
 		}
 		{
 			color: 15251546
@@ -1011,7 +1011,7 @@
 			rotation: 0.0d
 			width: 0.07d
 			x: -2.81d
-			y: 12.0d
+			y: 11.5d
 		}
 		{
 			color: 15251546
@@ -1022,7 +1022,7 @@
 			rotation: 0.0d
 			width: 0.07d
 			x: -0.82d
-			y: 12.0d
+			y: 11.5d
 		}
 		{
 			height: 0.3267d
@@ -1033,25 +1033,11 @@
 			text_on_image: 1b
 			width: 1.6464d
 			x: -1.82d
-			y: 12.0d
+			y: 11.5d
 		}
 	]
 	order_index: 6
 	quest_links: [
-		{
-			id: "5D1823530D164202"
-			linked_quest: "01255F235E89FE16"
-			size: 0.8d
-			x: 0.0d
-			y: 0.0d
-		}
-		{
-			id: "38ED06B191027D38"
-			linked_quest: "5CEDCDBF76423B6B"
-			size: 1.25d
-			x: 3.0d
-			y: 0.0d
-		}
 		{
 			id: "461F1F5CA56D4203"
 			linked_quest: "2A27249DC0285CE8"
@@ -1067,53 +1053,25 @@
 			y: 2.25d
 		}
 		{
-			id: "208B6DE8BCFB96FA"
-			linked_quest: "258064041CF2D752"
-			size: 0.8d
-			x: 0.0d
-			y: 4.5d
-		}
-		{
-			id: "14EA83EFE8AF7BA3"
-			linked_quest: "45929CEF949C99E2"
-			size: 1.5d
-			x: 3.0d
-			y: 4.5d
-		}
-		{
 			id: "1D8C3B51B979CC21"
 			linked_quest: "279D394A61118313"
 			size: 0.8d
 			x: 0.0d
-			y: 7.0d
+			y: 6.75d
 		}
 		{
 			id: "6C27003AD6FD83AF"
 			linked_quest: "3A6330BFA877741C"
-			size: 1.5d
+			size: 1.25d
 			x: 3.0d
-			y: 7.0d
-		}
-		{
-			id: "41753EDAFB2CB495"
-			linked_quest: "12E9074C84FA4161"
-			size: 0.8d
-			x: 0.0d
-			y: 9.5d
-		}
-		{
-			id: "79F95DF16B966FD3"
-			linked_quest: "32A35DC6F348280A"
-			size: 1.5d
-			x: 3.0d
-			y: 9.5d
+			y: 6.75d
 		}
 		{
 			id: "63807F859613C603"
 			linked_quest: "053475D06E354C44"
 			size: 1.25d
 			x: 4.5d
-			y: 12.0d
+			y: 11.5d
 		}
 	]
 	quests: [
@@ -1138,7 +1096,55 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["5CEDCDBF76423B6B"]
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "5AD85B9D7B32F809"
+			optional: true
+			rewards: [{
+				id: "2E7252357C16E93F"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "67BB344E783D7396"
+				structure: "block_factorys_bosses:yeti_hideout"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "survivalplus:textures/gui/livro/mobs/block_factorys_bosses/yeti.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "741BB1E278D84941"
+			rewards: [{
+				id: "3D88BEA467BCD261"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tags: ["chefe"]
+			tasks: [{
+				advancement: "block_factorys_bosses:kill_yeti"
+				criterion: ""
+				id: "775AD0FC4DA5A84F"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["741BB1E278D84941"]
 			icon: {
 				id: "block_factorys_bosses:ice_gauntlet"
 			}
@@ -1177,6 +1183,28 @@
 		}
 		{
 			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "21E07BA1CD4CC50F"
+			optional: true
+			rewards: [{
+				id: "10D06ED09657B3BD"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "61A47A862AC89A3A"
+				structure: "block_factorys_bosses:underworld_arena"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			icon: {
 				id: "block_factorys_bosses:underworld_arena_key"
 			}
 			id: "3DEB987F820611C2"
@@ -1194,7 +1222,33 @@
 			y: 4.5d
 		}
 		{
-			dependencies: ["45929CEF949C99E2"]
+			icon: {
+				components: {
+					"ftbquests:icon": "survivalplus:textures/gui/livro/mobs/block_factorys_bosses/underworld_knight.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "4172A10DC303EA95"
+			rewards: [{
+				id: "238AE7E48654A93E"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tags: ["chefe"]
+			tasks: [{
+				advancement: "block_factorys_bosses:kill_underworld_knight"
+				criterion: ""
+				id: "6F5FE6C40B876B87"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["4172A10DC303EA95"]
 			icon: {
 				id: "block_factorys_bosses:knight_sword"
 			}
@@ -1229,10 +1283,58 @@
 				type: "item"
 			}]
 			x: 4.5d
-			y: 7.0d
+			y: 6.75d
 		}
 		{
-			dependencies: ["32A35DC6F348280A"]
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "5A39BB6A688284C5"
+			optional: true
+			rewards: [{
+				id: "4208D189D3B74AC8"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "4E118C6623BB7E05"
+				structure: "block_factorys_bosses:dragon_tower"
+				type: "structure"
+			}]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "survivalplus:textures/gui/livro/mobs/block_factorys_bosses/infernal_dragon.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.45d
+			id: "25E38F91B4EE85D3"
+			rewards: [{
+				id: "5EE53AEB1D782D48"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tags: ["chefe"]
+			tasks: [{
+				advancement: "block_factorys_bosses:kill_dragon"
+				criterion: ""
+				id: "4CD3A39A11497D59"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["25E38F91B4EE85D3"]
 			icon: {
 				id: "block_factorys_bosses:dragon_bones_chestplate"
 			}
@@ -1248,7 +1350,7 @@
 				type: "item"
 			}]
 			x: 4.5d
-			y: 9.5d
+			y: 9.0d
 		}
 		{
 			icon: {
@@ -1271,7 +1373,7 @@
 				type: "advancement"
 			}]
 			x: 1.5d
-			y: 12.0d
+			y: 11.5d
 		}
 		{
 			icon: {
@@ -1323,7 +1425,7 @@
 				}
 			]
 			x: 3.0d
-			y: 12.0d
+			y: 11.5d
 		}
 	]
 }

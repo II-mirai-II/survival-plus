@@ -1,6 +1,6 @@
 {
   "name": "Survival Plus",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "minCurseForgeDownloads": 1000000,
@@ -49,6 +49,9 @@
       "xaeros-minimap",
       "xaeros-world-map",
       "chat-heads",
+      "better-ping-display",
+      "betterf3",
+      "certain-questing-additions",
       "shulkerboxtooltip",
       "what-are-they-up-to",
       "enchantment-descriptions",
@@ -194,8 +197,11 @@
       "krypton-fnp",
       "log-begone",
       "globalpacks",
+      "bad-mobs",
+      "dimension-viewer",
       "too-fast",
-      "get-it-together-drops"
+      "get-it-together-drops",
+      "open-parties-and-claims"
     ]
   },
   "clientNotes": "Só para o launcher (vai no mirai-pack.json). resourcePacks: texture packs ligados por padrão, na ordem (o último fica por cima); o launcher liga cada um uma vez só e respeita quem desligar. graphics: o que cada faixa de PC usa (o launcher detecta a placa de vídeo, a RAM e o processador). shader = slug do shader no pack, profile = perfil do próprio shader (shaders.properties), enabled:false = shader escolhido mas desligado, renderDistance = só na primeira instalação.",
@@ -400,7 +406,10 @@
     "responsiveshields": "ambos",
     "c2me-neoforge": "servidor",
     "watermedia": "ambos",
-    "watermedia-binaries": "cliente"
+    "watermedia-binaries": "cliente",
+    "open-parties-and-claims": "ambos",
+    "bad-mobs": "servidor",
+    "dimension-viewer": "servidor"
   },
   "configSidesNotes": "Lado dos arquivos de config/. Sem regra aqui: nome com client (ex.: x-client.toml, xaero/minimap/client.cfg) vai só para os jogadores; o resto vai para os dois lados, inclusive os *-server.toml, para o mundo single-player usar o mesmo ajuste. Use * para um trecho do nome e ** para pastas.",
   "configSides": {
@@ -414,12 +423,13 @@
     "servidor": [
       "config/neoforge-server.toml",
       "config/structure_layout_optimizer.jsonc",
+      "config/dimensionviewer-common.toml",
       "config/immersive_optimization.json"
     ]
   },
   "resetOptionsInNotes": "Versão em que o options.txt do pack substitui o de todos os jogadores (teclas, vídeo e som voltam ao padrão do pack). Vale só para essa versão: nas seguintes o options.txt volta a ser só da primeira instalação.",
   "resetOptionsIn": "1.2.0",
-  "managedConfigsNotes": "Configs que o pack sempre regrava ao atualizar (os outros só entram na primeira instalação, para não apagar ajustes do jogador). O build mantém nome e versão do bcc-common.toml iguais aos deste arquivo. Dynamic Portals e os perfis de servidor do Xaero são regras do servidor: precisam chegar também ao servidor já instalado. O Watermedia (config/watermedia.toml: lista de sites das telas, qualidade e cache) e o WaterFrames (limites das telas) também são regras do servidor e valem para todos: a lista de sites é conferida por quem assiste. O livro de quests (config/ftbquests/quests/) é gerado pelo build a partir de quests-src/ e vale igual para todos.",
+  "managedConfigsNotes": "Configs que o pack sempre regrava ao atualizar (os outros só entram na primeira instalação, para não apagar ajustes do jogador). O build mantém nome e versão do bcc-common.toml iguais aos deste arquivo. Dynamic Portals e os perfis de servidor do Xaero são regras do servidor: precisam chegar também ao servidor já instalado. O Watermedia (config/watermedia.toml: lista de sites das telas, qualidade e cache) e o WaterFrames (limites das telas) também são regras do servidor e valem para todos: a lista de sites é conferida por quem assiste. O livro de quests (config/ftbquests/quests/) é gerado pelo build a partir de quests-src/ e vale igual para todos. Os terrenos do Open Parties and Claims (config/openpartiesandclaims-server.toml: parties do FTB Teams, limites e exceções) também são regra do servidor. O volume dos instrumentos (config/immersive_melodies.json) só existe no jogo de cada um: precisa chegar a quem já joga.",
   "managedConfigs": [
     "config/bcc-common.toml",
     "config/dynamicportals-common.toml",
@@ -428,6 +438,12 @@
     "config/walljump.json5",
     "config/waterframes-server.toml",
     "config/watermedia.toml",
+    "config/openpartiesandclaims-server.toml",
+    "config/immersive_melodies.json",
+    "config/iceandfire/iaf-common.json",
+    "config/carryon-common.toml",
+    "config/immersive_optimization.json",
+    "config/enhancedai/server.toml",
     "config/ftbquests/quests/**"
   ],
   "curseforgeManual": {},
@@ -444,6 +460,27 @@
       "curseforge": "ore-excavation",
       "match": "oreexcavation",
       "category": "qualidade de vida",
+      "side": "ambos"
+    },
+    {
+      "name": "Ice and Fire CE",
+      "curseforge": "iceandfire-ce",
+      "match": "iceandfirece",
+      "category": "chefes e criaturas",
+      "side": "ambos"
+    },
+    {
+      "name": "Uranus",
+      "curseforge": "uranus",
+      "match": "uranus",
+      "category": "chefes e criaturas",
+      "side": "ambos"
+    },
+    {
+      "name": "Jupiter",
+      "curseforge": "jupiter",
+      "match": "jupiter",
+      "category": "chefes e criaturas",
       "side": "ambos"
     },
     {
@@ -502,6 +539,14 @@
       "match": "dynamicportals",
       "category": "chefes e criaturas",
       "side": "ambos"
+    },
+    {
+      "name": "Claim Guard",
+      "local": true,
+      "own": true,
+      "match": "claimguard",
+      "category": "servidor",
+      "side": "servidor"
     },
     {
       "name": "Smooth Chunk Save",

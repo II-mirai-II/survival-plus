@@ -1,0 +1,31 @@
+{
+  "default": "survivalplus:livro_inicio",
+  "chapters": {
+    "3E11EEF0B4CDE9F4": "survivalplus:livro_inicio",
+    "4E99664049B70A0B": "survivalplus:livro_inicio",
+    "78CCC71791CA5F19": "survivalplus:livro_inicio",
+    "2F71FD5DD7F40503": "survivalplus:livro_jornada",
+    "7AD0D027D447F27C": "survivalplus:livro_nether",
+    "72D73408021DCBEC": "survivalplus:livro_nether",
+    "2501E4334BC67D9A": "survivalplus:livro_end",
+    "0B7B2D234C9C9148": "survivalplus:livro_end",
+    "73711328D501B5B8": "survivalplus:livro_end",
+    "15A570954132AE9F": "survivalplus:livro_casa",
+    "62ADE4B6DD4D394C": "survivalplus:livro_casa",
+    "77E1EB5A2651715D": "survivalplus:livro_casa",
+    "4F72E72B760CB007": "survivalplus:livro_tecnologia",
+    "710C49988012338B": "survivalplus:livro_tecnologia",
+    "38076BC78504DC17": "survivalplus:livro_tecnologia",
+    "36CC567812074EBF": "survivalplus:livro_tecnologia",
+    "66790FB73B074206": "survivalplus:livro_espaco",
+    "2402945C65E6B2DB": "survivalplus:livro_oceano",
+    "6F770746C55E521F": "survivalplus:livro_aventura",
+    "03D64649B21C7865": "survivalplus:livro_aventura",
+    "483CCD9C163DDD24": "survivalplus:livro_aventura",
+    "7D5706EF86437C33": "survivalplus:livro_aventura",
+    "5F91D7073C8DA86A": "survivalplus:livro_aventura",
+    "0391EF3E883F713D": "survivalplus:livro_aventura",
+    "653E24B4E89FFA87": "survivalplus:livro_aventura",
+    "1C6790DD9DD94C19": "survivalplus:livro_gelo_fogo"
+  }
+}

@@ -1,5 +1,5 @@
 {
-	autofocus_id: "5CA383809577415A"
+	autofocus_id: "015448D1CD89A091"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "ilagers"
@@ -526,12 +526,6 @@
 	order_index: 7
 	quest_links: [
 		{
-			id: "00BA828E122FDC4A"
-			linked_quest: "378757E4DB9AF497"
-			x: 1.5d
-			y: 0.0d
-		}
-		{
 			id: "295170DB5A23C6E9"
 			linked_quest: "54E9BEAA9BCDF684"
 			size: 0.8d
@@ -584,6 +578,25 @@
 				type: "advancement"
 			}]
 			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:crossbow"
+			}
+			id: "7299B81F59705A24"
+			rewards: [{
+				id: "79E98563B4282C41"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "minecraft:pillager"
+				id: "4214BCFED23B3516"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.5d
 			y: 0.0d
 		}
 		{

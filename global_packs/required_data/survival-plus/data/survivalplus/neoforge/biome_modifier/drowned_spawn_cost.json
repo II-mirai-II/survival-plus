@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_spawn_costs",
+  "biomes": {
+    "type": "neoforge:and",
+    "values": [
+      "#minecraft:is_overworld",
+      { "type": "neoforge:not", "value": ["minecraft:deep_ocean", "minecraft:deep_cold_ocean"] }
+    ]
+  },
+  "entity_types": "minecraft:drowned",
+  "spawn_cost": { "energy_budget": 0.12, "charge": 1.0 }
+}

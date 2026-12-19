@@ -7,6 +7,7 @@
  *
  *   node tools/test-client.mjs                          abre no menu principal
  *   node tools/test-client.mjs --join=localhost:25599   entra direto no servidor (rode test-server.mjs --stay antes)
+ *   node tools/test-client.mjs --world="Novo mundo"     entra direto num mundo local da instância
  *   node tools/test-client.mjs --fresh                  apaga config/ e options.txt da instância (= primeira instalação)
  *   opções: --name=MiraiTeste  --mem=6144  --size=1600x900  --install-only
  *
@@ -273,6 +274,7 @@ const vars = {
 const jvm = [`-Xmx${MEM}M`, `-Xms${Math.min(1024, MEM)}M`, ...(login ? [login.agent] : []), ...expand(parent.arguments.jvm, vars), ...expand(child.arguments.jvm, vars)]
 const game = [...expand(parent.arguments.game, vars), ...expand(child.arguments.game, vars), '--width', WIDTH, '--height', HEIGHT]
 if (JOIN) game.push('--quickPlayMultiplayer', JOIN)
+else if (arg('world', null)) game.push('--quickPlaySingleplayer', arg('world', null))
 const leftover = [...jvm, ...game].filter((a) => /\$\{\w+\}/.test(a))
 if (leftover.length) console.log(`Aviso: argumentos sem valor: ${leftover.join(' ')}`)
 

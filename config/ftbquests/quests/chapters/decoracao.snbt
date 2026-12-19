@@ -8,74 +8,7 @@
 		id: "handcrafted:oak_chair"
 	}
 	id: "77E1EB5A2651715D"
-	images: [
-		{
-			alpha: 9
-			height: 3.5d
-			id: "132E80F7794B05B3"
-			image: "minecraft:block/bricks"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -3.0d
-			y: -0.75d
-		}
-		{
-			alpha: 21
-			height: 3.5d
-			id: "61E2B454DC8ED64B"
-			image: "minecraft:block/bricks"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -3.0d
-			y: 2.25d
-		}
-		{
-			alpha: 9
-			height: 3.5d
-			id: "7794096EFF44BC95"
-			image: "minecraft:block/bricks"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -3.0d
-			y: 5.25d
-		}
-		{
-			alpha: 9
-			height: 3.5d
-			id: "123B86D6273B6C14"
-			image: "minecraft:block/bricks"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 0.0d
-			y: -0.75d
-		}
-		{
-			alpha: 21
-			height: 3.5d
-			id: "11811E6C98002604"
-			image: "minecraft:block/bricks"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 0.0d
-			y: 2.25d
-		}
-		{
-			alpha: 9
-			height: 3.5d
-			id: "05BF9435909E3101"
-			image: "minecraft:block/bricks"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 0.0d
-			y: 5.25d
-		}
-	]
+	images: [ ]
 	order_index: 2
 	quest_links: [ ]
 	quests: [

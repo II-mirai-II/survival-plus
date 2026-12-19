@@ -1,5 +1,5 @@
 {
-	autofocus_id: "47E4F667958B632B"
+	autofocus_id: "5FD4D34F2210AF7D"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "cozinha"
@@ -8,184 +8,7 @@
 		id: "farmersdelight:cooking_pot"
 	}
 	id: "15A570954132AE9F"
-	images: [
-		{
-			alpha: 10
-			height: 3.5d
-			id: "3C7686C6FCD6055C"
-			image: "minecraft:block/oak_planks"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -4.12d
-			y: 0.75d
-		}
-		{
-			alpha: 10
-			height: 3.5d
-			id: "74EC610376BA9DA3"
-			image: "minecraft:block/oak_planks"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -4.12d
-			y: 3.75d
-		}
-		{
-			alpha: 9
-			height: 3.5d
-			id: "27A6D8AFB9D0080A"
-			image: "minecraft:block/oak_planks"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -1.12d
-			y: -2.25d
-		}
-		{
-			alpha: 25
-			height: 3.5d
-			id: "43BDB0583BEB87D3"
-			image: "minecraft:block/oak_planks"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -1.12d
-			y: 0.75d
-		}
-		{
-			alpha: 25
-			height: 3.5d
-			id: "1728367B2C1B81C5"
-			image: "minecraft:block/oak_planks"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -1.12d
-			y: 3.75d
-		}
-		{
-			alpha: 9
-			height: 3.5d
-			id: "274CD2E759B85820"
-			image: "minecraft:block/oak_planks"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -1.12d
-			y: 6.75d
-		}
-		{
-			alpha: 14
-			height: 3.5d
-			id: "4E18C293E3D4E5F7"
-			image: "minecraft:block/oak_planks"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 1.88d
-			y: -2.25d
-		}
-		{
-			alpha: 30
-			height: 3.5d
-			id: "64CAC431E9A83C02"
-			image: "minecraft:block/oak_planks"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 1.88d
-			y: 0.75d
-		}
-		{
-			alpha: 30
-			height: 3.5d
-			id: "6913E9FE854E8595"
-			image: "minecraft:block/oak_planks"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 1.88d
-			y: 3.75d
-		}
-		{
-			alpha: 14
-			height: 3.5d
-			id: "24D8EBD0E5CFA432"
-			image: "minecraft:block/oak_planks"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 1.88d
-			y: 6.75d
-		}
-		{
-			alpha: 9
-			height: 3.5d
-			id: "6305FC6B97350F26"
-			image: "minecraft:block/oak_planks"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 4.88d
-			y: -2.25d
-		}
-		{
-			alpha: 25
-			height: 3.5d
-			id: "3E3E1FFD714D49C4"
-			image: "minecraft:block/oak_planks"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 4.88d
-			y: 0.75d
-		}
-		{
-			alpha: 25
-			height: 3.5d
-			id: "62C370B53A431CC5"
-			image: "minecraft:block/oak_planks"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 4.88d
-			y: 3.75d
-		}
-		{
-			alpha: 9
-			height: 3.5d
-			id: "5F798993E013D44D"
-			image: "minecraft:block/oak_planks"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 4.88d
-			y: 6.75d
-		}
-		{
-			alpha: 10
-			height: 3.5d
-			id: "1FDE1589E29EEB26"
-			image: "minecraft:block/oak_planks"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 7.88d
-			y: 0.75d
-		}
-		{
-			alpha: 10
-			height: 3.5d
-			id: "4D91DF719CEBDCCA"
-			image: "minecraft:block/oak_planks"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 7.88d
-			y: 3.75d
-		}
-	]
+	images: [ ]
 	order_index: 0
 	quest_links: [
 		{
@@ -193,7 +16,7 @@
 			linked_quest: "344F6593FD95B459"
 			size: 0.8d
 			x: 0.0d
-			y: 6.75d
+			y: 3.75d
 		}
 		{
 			id: "3F9C38529FC52A85"
@@ -222,7 +45,7 @@
 				type: "checkmark"
 			}]
 			x: -3.0d
-			y: 2.25d
+			y: 0.0d
 		}
 		{
 			icon: {
@@ -524,7 +347,7 @@
 				type: "item"
 			}]
 			x: 4.5d
-			y: 0.75d
+			y: -3.75d
 		}
 		{
 			dependencies: [
@@ -550,7 +373,7 @@
 				type: "item"
 			}]
 			x: 4.5d
-			y: 2.25d
+			y: -5.25d
 		}
 		{
 			dependencies: [
@@ -576,7 +399,7 @@
 				type: "item"
 			}]
 			x: 2.25d
-			y: 5.25d
+			y: -3.75d
 		}
 		{
 			dependencies: [
@@ -602,7 +425,7 @@
 				type: "item"
 			}]
 			x: 2.25d
-			y: 6.75d
+			y: 5.25d
 		}
 	]
 }

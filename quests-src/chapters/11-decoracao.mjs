@@ -7,7 +7,6 @@ export default {
   title: 'Decoração e música',
   subtitle: 'Uma base com cara de casa',
   icon: 'handcrafted:oak_chair',
-  fundo: { texture: 'minecraft:block/bricks', alpha: 28 },
   autofocus: 'intro',
   quests: [
     quest('intro', {

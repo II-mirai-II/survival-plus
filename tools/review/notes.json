@@ -31,6 +31,16 @@
     "xaeros-world-map": "Mapa-múndi em tela cheia, par do minimapa.",
     "chat-heads": "Cabeça do jogador ao lado das mensagens do chat.",
     "shulkerboxtooltip": "Ver o conteúdo de uma shulker sem abrir.",
+    "open-parties-and-claims": "Terrenos protegidos (claims) e forceload, marcados no mapa do Xaero; protege também contra as máquinas do Create.",
+    "better-ping-display": "Mostra o ping em número na lista de jogadores (Tab). Só cliente.",
+    "betterf3": "F3 organizado em blocos coloridos, já em português. Só cliente.",
+    "certain-questing-additions": "Fundos animados e retratos 3D no livro de missões. Só cliente: derruba um servidor dedicado.",
+    "bad-mobs": "Desliga o spawn de mobs escolhidos. Vai com tudo liberado, pronto para o dia em que for preciso.",
+    "dimension-viewer": "Mostra na lista de jogadores em que dimensão cada um está. Só servidor.",
+    "iceandfire-ce": "Dragões, criaturas míticas, covis e aço de dragão (Community Edition). Dá requisitos aos dois portais.",
+    "claimguard": "Mod do grupo: monstros do Ice and Fire não quebram blocos dentro de terreno protegido. Só servidor.",
+    "uranus": "Biblioteca do Ice and Fire CE.",
+    "jupiter": "Biblioteca de configuração do Ice and Fire CE.",
     "waystones": "Teleporte entre pedras. Facilita muito as viagens; tira um pouco do vanilla.",
     "natures-compass": "Bússola que acha biomas.",
     "explorers-compass": "Bússola que acha estruturas. Combina com os chefes e estruturas do YUNG.",
@@ -324,6 +334,7 @@
   ],
   "sides": {
     "create": "O Modrinth marca o cliente como opcional, mas o Create tem blocos e itens: o jogador precisa dele.",
+    "open-parties-and-claims": "O Modrinth marca o cliente como opcional. Sem ele no jogador não há tela de claims, nem claims no mapa do Xaero, nem a tecla do menu.",
     "jade": "No servidor, manda ao jogador o conteúdo de fornalhas, baús e o estado dos mobs.",
     "jei": "No servidor, libera o botão [+] para montar a receita e o modo de dar itens para admins.",
     "shulkerboxtooltip": "No servidor, libera a prévia do baú do Ender e atualiza o conteúdo das shulkers em outros baús.",
@@ -339,6 +350,8 @@
     "lithostitched": "O Modrinth marca como só servidor, mas o Hybrid Aquatic o exige nos dois lados no neoforge.mods.toml: sem ele o jogo do jogador não abre.",
     "responsiveshields": "O Modrinth marca só servidor, mas o mixin em LivingEntity.isBlocking roda nos dois lados: no jogador, deixa o mundo single-player sem o atraso do escudo e mantém a previsão do bloqueio igual à do servidor (a config é de servidor e chega ao jogador ao entrar).",
     "watermedia": "O Modrinth marca só cliente, mas o WaterFrames 3 o exige nos dois lados (neoforge.mods.toml, side BOTH): sem ele o servidor não abre.",
-    "watermedia-binaries": "O Modrinth marca os dois lados, mas o Watermedia só o exige no cliente (neoforge.mods.toml, side CLIENT). São 153 MB que o servidor não usa."
+    "watermedia-binaries": "O Modrinth marca os dois lados, mas o Watermedia só o exige no cliente (neoforge.mods.toml, side CLIENT). São 153 MB que o servidor não usa.",
+    "bad-mobs": "Decide o spawn, que é do servidor: o jogador não precisa dele.",
+    "dimension-viewer": "O servidor manda o texto da lista de jogadores pronto: quem entra não precisa do mod."
   }
 }

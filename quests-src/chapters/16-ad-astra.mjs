@@ -4,10 +4,10 @@ import { adv, check, give, item, levels, link, quest, structure, xp, image } fro
 export default {
   key: 'ad_astra',
   group: 'tecnologia',
+  cena: 'espaco',
   title: 'Ad Astra',
   subtitle: 'Foguetes, trajes e planetas',
   icon: 'ad_astra:tier_1_rocket',
-  fundo: { texture: 'minecraft:textures/entity/end_portal.png', alpha: 90 },
   // cada planeta aparece atrás da missão de chegar nele (texturas do céu do Ad Astra)
   images: [
     image('ad_astra:textures/environment/moon.png', { near: 'lua', w: 1.5, h: 1.5, alpha: 150 }),

@@ -1,25 +1,14 @@
 import { adv, check, item, levels, link, quest, structure, xp } from '../../tools/lib/quests/dsl.mjs'
-import { boss, bossKey, dpFind } from '../lib/refs.mjs'
+import { chefes } from '../lib/refs.mjs'
 import { faixa } from '../lib/faixas.mjs'
 
-// Mowzie's Mobs. Os três chefes do Portal do Nether (Frostmaw, Wroughtnaut, Umvuthi) entram por link; o resto do
-// mod (o Escultor, as criaturas menores e o equipamento) mora aqui. Uma faixa por lugar do mundo.
+// Mowzie's Mobs. O chefe que o DP pede (Frostmaw) entra por link; o resto do mod (Wroughtnaut, Umvuthi, o Escultor,
+// as criaturas menores e o equipamento) mora aqui. Uma faixa por lugar do mundo.
 const G = 1.5
 const at = (col, row) => ({ x: col * G, y: row * G })
 
 export default (ctx) => {
-  const chefe = (target, key, title, task, pos, desc) =>
-    boss(
-      ctx,
-      target,
-      quest(key, { title, icon: `${target}_spawn_egg`, kind: 'chefe', ...pos, desc, tasks: [task], rewards: [levels(10)] }),
-      { ...pos }
-    )
-  const covil = (target, pos) => {
-    const f = dpFind(ctx, target)
-    return f ? [link(f, pos)] : []
-  }
-  const k = (target, local) => bossKey(ctx, target, local)
+  const { chefe, covil, k } = chefes(ctx)
 
   return {
     key: 'mowzies',
@@ -47,7 +36,7 @@ export default (ctx) => {
         desc: [
           'Criaturas com animação caprichada e lutas de padrão: observe o golpe, desvie, ataque na brecha.',
           '',
-          'Três chefes do Mowzie\'s estão no &6Portal do Nether&r (Frostmaw, Wroughtnaut e Umvuthi) e aparecem aqui por link. O resto é opcional: o desafio do Escultor, a bênção do Sol e as criaturas menores, cada uma com um item útil.',
+          'O &6Frostmaw&r tranca o &6Portal do Nether&r e aparece aqui por link. O resto é por curiosidade: o Wroughtnaut, o Umvuthi, o desafio do Escultor, a bênção do Sol e as criaturas menores, cada uma com um item útil.',
           '',
           'Todos os itens do mod explicam o uso na dica do inventário.'
         ],
@@ -120,7 +109,7 @@ export default (ctx) => {
           '',
           'Com uma máscara na cabeça, dá para entrar no bosque disfarçado. Lá em cima, o Umvuthi aceita uma oferenda em troca da &6Bênção do Sol&r: de mão vazia, você chama raios de sol, empurra inimigos e dispara um feixe.',
           '',
-          'Faça isso &cantes&r de derrotá-lo: o Portal do Nether pede o Umvuthi morto.'
+          'Faça isso &cantes&r de derrotá-lo.'
         ],
         tasks: [adv('mowziesmobs:suns_blessing')],
         rewards: [levels(5)]

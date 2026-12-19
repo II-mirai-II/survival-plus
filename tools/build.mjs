@@ -317,7 +317,7 @@ async function curseforgeDownloads(mods) {
 
 /* ------------------------------------------------------------------ Arquivos locais */
 
-const LOCAL_DIRS = ['mods', 'config', 'defaultconfigs', 'kubejs', 'resourcepacks', 'shaderpacks']
+const LOCAL_DIRS = ['mods', 'config', 'defaultconfigs', 'global_packs', 'kubejs', 'resourcepacks', 'shaderpacks']
 const LOCAL_ROOT_FILES = ['options.txt', 'servers.dat']
 /** Glob simples: ** atravessa pastas, * fica dentro de um nome. */
 const globRe = (g) => new RegExp('^' + g.split('**').map((p) => p.split('*').map((s) => s.replace(/[.+?^${}()|[\]\\]/g, '\\$&')).join('[^/]*')).join('.*') + '$')
@@ -337,7 +337,10 @@ function configSide(path) {
 /** Lado de um arquivo local. Jars de mods/ seguem o "side" da entrada em "manual" (padrão: ambos). */
 function localSide(path) {
   if (/^(resourcepacks|shaderpacks)\//.test(path) || LOCAL_ROOT_FILES.includes(path)) return 'cliente'
-  if (path.startsWith('defaultconfigs/')) return 'servidor'
+  // o FTB Library copia daqui para local/ quando o arquivo ainda não existe: configs de cliente do livro de missões
+  if (path.startsWith('defaultconfigs/certain_questing_additions/')) return 'cliente'
+  // global_packs/: o datapack do pack (GlobalPacks). Mundo e spawn são decididos no servidor.
+  if (path.startsWith('defaultconfigs/') || path.startsWith('global_packs/')) return 'servidor'
   if (path.startsWith('config/')) return configSide(path)
   if (path.startsWith('mods/')) {
     const entry = (cfg.manual ?? []).find((x) => path.toLowerCase().includes(x.match.toLowerCase()))

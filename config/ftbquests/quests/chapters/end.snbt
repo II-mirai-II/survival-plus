@@ -1,5 +1,5 @@
 {
-	autofocus_id: "631ECBAD2D3A9A3B"
+	autofocus_id: "73BEA8418674D3E4"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "end"
@@ -8,239 +8,7 @@
 		id: "minecraft:end_stone"
 	}
 	id: "0B7B2D234C9C9148"
-	images: [
-		{
-			alpha: 6
-			height: 3.5d
-			id: "414D9EF86D536055"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -1.12d
-			y: 1.13d
-		}
-		{
-			alpha: 11
-			height: 3.5d
-			id: "78C633F612A1E947"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -1.12d
-			y: 4.13d
-		}
-		{
-			alpha: 6
-			height: 3.5d
-			id: "060A87A69F6330A2"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -1.12d
-			y: 7.13d
-		}
-		{
-			alpha: 6
-			height: 3.5d
-			id: "35F75C926E6379D8"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 1.88d
-			y: -1.87d
-		}
-		{
-			alpha: 20
-			height: 3.5d
-			id: "7CE23A404CFC5D71"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 1.88d
-			y: 1.13d
-		}
-		{
-			alpha: 25
-			height: 3.5d
-			id: "452271FC40392049"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 1.88d
-			y: 4.13d
-		}
-		{
-			alpha: 20
-			height: 3.5d
-			id: "0E8A46ABF63E11A8"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 1.88d
-			y: 7.13d
-		}
-		{
-			alpha: 6
-			height: 3.5d
-			id: "685C55CC74158B08"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 1.88d
-			y: 10.13d
-		}
-		{
-			alpha: 11
-			height: 3.5d
-			id: "0E266FC1D9D7C740"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 4.88d
-			y: -1.87d
-		}
-		{
-			alpha: 25
-			height: 3.5d
-			id: "1C3D080789B00E8E"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 4.88d
-			y: 1.13d
-		}
-		{
-			alpha: 30
-			height: 3.5d
-			id: "3B49A4C39A14AD67"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 4.88d
-			y: 4.13d
-		}
-		{
-			alpha: 25
-			height: 3.5d
-			id: "280201CB6F5499C2"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 4.88d
-			y: 7.13d
-		}
-		{
-			alpha: 11
-			height: 3.5d
-			id: "2AB9F00B5B24643B"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 4.88d
-			y: 10.13d
-		}
-		{
-			alpha: 6
-			height: 3.5d
-			id: "48D57CBC7C945392"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 7.88d
-			y: -1.87d
-		}
-		{
-			alpha: 20
-			height: 3.5d
-			id: "4A466FBFDF03491F"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 7.88d
-			y: 1.13d
-		}
-		{
-			alpha: 25
-			height: 3.5d
-			id: "57DF2992BAEA741D"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 7.88d
-			y: 4.13d
-		}
-		{
-			alpha: 20
-			height: 3.5d
-			id: "55DF61F5121A9763"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 7.88d
-			y: 7.13d
-		}
-		{
-			alpha: 6
-			height: 3.5d
-			id: "4F06ABCA4EAB74E0"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 7.88d
-			y: 10.13d
-		}
-		{
-			alpha: 6
-			height: 3.5d
-			id: "5B9A1D4A95C603A9"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 10.88d
-			y: 1.13d
-		}
-		{
-			alpha: 11
-			height: 3.5d
-			id: "5EFC3B3506E04D2D"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 10.88d
-			y: 4.13d
-		}
-		{
-			alpha: 6
-			height: 3.5d
-			id: "31FF246FADEEAADF"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 10.88d
-			y: 7.13d
-		}
-	]
+	images: [ ]
 	order_index: 4
 	quest_links: [ ]
 	quests: [
@@ -476,8 +244,12 @@
 		{
 			dependencies: ["221BC813E46EBF78"]
 			icon: {
-				id: "cataclysm:ender_guardian_spawn_egg"
+				components: {
+					"ftbquests:icon": "survivalplus:textures/gui/livro/mobs/cataclysm/ender_guardian.png"
+				}
+				id: "ftbquests:custom_icon"
 			}
+			icon_scale: 1.45d
 			id: "6338890ED616A691"
 			optional: true
 			rewards: [{
@@ -486,7 +258,7 @@
 				xp_levels: 15
 			}]
 			shape: "diamond"
-			size: 1.25d
+			size: 1.5d
 			tags: [
 				"chefe"
 				"opcional"

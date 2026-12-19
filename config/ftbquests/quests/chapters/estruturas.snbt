@@ -1,5 +1,5 @@
 {
-	autofocus_id: "0487B1D88A0E103D"
+	autofocus_id: "6DEB1185A7749590"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "estruturas"
@@ -706,13 +706,6 @@
 			id: "3D0D98D9A4693DC7"
 			linked_quest: "0F0F187B858647CB"
 			x: 1.5d
-			y: 0.0d
-		}
-		{
-			id: "3AB1D5257A153866"
-			linked_quest: "61A095D8702E7C42"
-			size: 0.8d
-			x: 6.0d
 			y: 0.0d
 		}
 		{

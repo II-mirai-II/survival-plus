@@ -7,7 +7,6 @@ export default {
   title: 'Era do Overworld',
   subtitle: 'Do primeiro dia ao primeiro portal',
   icon: 'minecraft:grass_block',
-  fundo: { texture: 'minecraft:block/grass_block_top', color: '#7CBD6B', alpha: 34 },
   autofocus: 'primeiro_dia',
   quests: [
     quest('primeiro_dia', {

@@ -1,6 +1,6 @@
 # Survival Plus
 
-Modpack de **Minecraft Java 1.21.1 com NeoForge**, feito para o servidor do grupo de mesmo nome: survival no modo difícil, com engenharia, exploração, chefes e viagem espacial. São 171 mods escolhidos (mais 43 dependências): 151 vão para os jogadores e 163 para o servidor. A lista completa, com versões, está em [MODS.md](MODS.md); o que o pack muda nas configs, e por quê, está em [CONFIGS.md](CONFIGS.md).
+Modpack de **Minecraft Java 1.21.1 com NeoForge**, feito para o servidor do grupo de mesmo nome: survival no modo difícil, com engenharia, exploração, chefes e viagem espacial. São 185 mods escolhidos (mais 42 dependências): 161 vão para os jogadores e 173 para o servidor. A lista completa, com versões, está em [MODS.md](MODS.md); o que o pack muda nas configs, e por quê, está em [CONFIGS.md](CONFIGS.md).
 
 Este repositório também guarda a configuração do servidor dedicado (`servidor-linux/`), que se atualiza sozinho a partir daqui.
 
@@ -16,13 +16,13 @@ O launcher e o pack são projetos separados. O pack decide o conteúdo, as confi
 |---|---|
 | **Engenharia** | Create 6 com Central Kitchen, Connected, Enchantment Industry e Crafts & Additions (eletricidade); Iron Furnaces |
 | **Espaço e veículos** | Ad Astra (Lua, Marte, Vênus, Mercúrio e Glacio) e Immersive Aircraft |
-| **Chefes e criaturas** | L_Ender's Cataclysm, Mowzie's Mobs, Bosses'Rise, Legendary Monsters, Mutant Monsters, Illager Invasion, Deeper and Darker; Enhanced AI, Guard Villagers, Naturalist, Hybrid Aquatic |
-| **Progressão** | Livro de missões (FTB Quests, tecla L): guia do primeiro dia ao fim de jogo, com os chefes de cada portal. Dynamic Portals: o Nether e o End começam trancados e abrem conforme os chefes caem (tecla P). Soul Debt, mod do grupo: morrer não derruba os itens, mas o jogador perde 1 de 2 pilhas sorteadas, à escolha dele |
+| **Chefes e criaturas** | L_Ender's Cataclysm, Mowzie's Mobs, Bosses'Rise, Legendary Monsters, Ice and Fire (dragões), Mutant Monsters, Illager Invasion, Deeper and Darker; Enhanced AI, Guard Villagers, Naturalist, Hybrid Aquatic |
+| **Progressão** | Livro de missões (FTB Quests, tecla L): guia do primeiro dia ao fim de jogo, com os chefes de cada portal, retratos 3D e fundos animados. Dynamic Portals: o Nether e o End começam trancados e abrem conforme os chefes caem (tecla P). Soul Debt, mod do grupo: morrer não derruba os itens, mas o jogador perde 1 de 2 pilhas sorteadas, à escolha dele |
 | **Mundo** | Tectonic, 12 mods YUNG's, Towns and Towers, Villages&Pillages, Tidal Towns, Luki's Crazy Chambers, estruturas do Moog no Nether e no End |
 | **Culinária** | Farmer's Delight com Ocean's, My Nether's e Ender's Delight |
 | **Armazenamento** | Sophisticated Backpacks, Storage Drawers, Tom's Simple Storage (rede e terminal sem fio) |
 | **Qualidade de vida** | Waystones, Carry On, Effortless Building, Ore Excavation, RightClickHarvest, Easy Anvils, Easy Magic, Elytra Slot, Wall-Jump e outros |
-| **Interface** | JEI, Jade, Xaero's Minimap e World Map, Ping Wheel, Chat Heads, Inventory Sorter; jogo completo no controle (Controlify, com os botões do resource pack **Mirai Controles**) |
+| **Interface** | JEI, Jade, Xaero's Minimap e World Map, Ping Wheel, Chat Heads, F3 organizado (BetterF3), Tab com ping em número e a dimensão de cada um, Inventory Sorter; jogo completo no controle (Controlify, com os botões do resource pack **Mirai Controles**) |
 | **Visual e som** | Iris com Complementary Reimagined, Sodium Dynamic Lights, 3D Skin Layers, Not Enough Animations, Sound Physics Remastered e texture packs |
 | **Decoração** | Handcrafted, Immersive Paintings, WaterFrames (imagens e vídeos em telas) |
 | **Voz** | Simple Voice Chat, por proximidade |
@@ -51,6 +51,7 @@ Pronto: os jogadores recebem a versão nova na próxima vez que abrirem o launch
 | `servers.dat` | Lista de Multijogador com o servidor do grupo (só na primeira instalação) | Raramente |
 | `servidor-linux/` | Cópia da configuração do servidor dedicado do grupo (não vai para os jogadores) | Sim, junto com o servidor |
 | `config/`, `defaultconfigs/` | Configs distribuídas, só os arquivos que o pack muda (o que e por quê: [CONFIGS.md](CONFIGS.md)) | Sim |
+| `global_packs/` | Datapack do pack: spawn e estruturas que não têm config (só o servidor usa) | Sim |
 | `mods/` | Só para jars que **não existem no Modrinth** (`node tools/cf-fetch.mjs` baixa do CurseForge) | Não (script) |
 | `resourcepacks-src/` | Resource packs do próprio grupo, em texto (hoje: **Mirai Controles**, os botões do controle, e **Mirai Livro**, o visual do livro de missões). O build gera `resourcepacks/<Nome>.zip`, que entra em `client.resourcePacks` pelo caminho | **Sim** |
 | `resourcepacks/` | Os zips gerados a partir de `resourcepacks-src/` | Não (gerado) |
@@ -144,7 +145,7 @@ O Ubuntu do grupo (`192.168.18.189` na rede de casa, `100.96.77.4` no Tailscale)
 - `survival-pack.timer` roda `scripts/atualizar-pack.sh` a cada 10 minutos: com commit novo no GitHub que muda o `mirai-server.json`, baixa os jars (`--baixar`), avisa no chat e reinicia; os outros commits só são registrados. Antes de abrir o mundo, `scripts/iniciar.sh` sincroniza (`git` + `server-pack.mjs`) e instala o NeoForge se a versão mudou. O mundo e o `server.properties` nunca são tocados.
 - Uma versão que falhou não reinicia o servidor de novo (histórico em `journalctl -t survival-pack`).
 - Serviços: `survival-minecraft`, `survival-sessao`, `survival-pack`, `survival-dia`/`survival-noite` (horários), `survival-acordar`, `survival-vigia`, `survival-wol`, `survival-backup`.
-- Horários (`energia/horarios.conf`): segunda a sexta das 16h às 3h, sábado e domingo das 14h às 3h. Fora disso a máquina dorme e acorda sozinha pelo RTC; o Wake-on-LAN acorda antes, se preciso.
+- Horários (`energia/horarios.conf`): todos os dias, das 9h às 3h30. Fora disso a máquina dorme e acorda sozinha pelo RTC; o Wake-on-LAN acorda antes, se preciso.
 - Entrada só por whitelist, pela rede do Tailscale. Liberar, tirar e banir jogadores: [servidor-linux/COMO-LIBERAR-JOGADOR.md](servidor-linux/COMO-LIBERAR-JOGADOR.md).
 - Discord: o Simple Discord Link manda chat, mortes e liga/desliga por webhook, com a cabeça da skin de cada jogador. O `discord-status.py` renomeia o canal de status (online, offline, manutenção) com o bot do próprio Simple Discord Link. Os segredos (URL do webhook e token) ficam só no servidor, nunca neste repositório.
 
@@ -189,6 +190,7 @@ A base é o padrão do jogo e de cada mod. O pack só muda o que colide e tira a
 | H | Habilidade do capacete (Cataclysm, Legendary Monsters) |
 | L | Livro de missões (FTB Quests). As conquistas do vanilla ficam sem tecla, no menu de pausa |
 | P | Hub do Dynamic Portals: o que falta para liberar o Nether e o End |
+| ' (apóstrofo) | Menu de terrenos (Open Parties and Claims): proteger o chunk onde você está, ver limites e ajustar o que os outros podem fazer no seu terreno. No mapa (M), clique com o botão direito ou arraste com ele para marcar vários chunks |
 | Shift no ar, encostado na parede | Agarrar a parede e pular de novo (Wall Jump): escala paredes e cercas |
 | J | Habilidade do peitoral (Cataclysm, Legendary Monsters, voo do traje do Ad Astra, boost da Soul Elytra) |
 | X | Habilidade das botas (Cataclysm, Legendary Monsters) |
@@ -204,4 +206,4 @@ A base é o padrão do jogo e de cada mod. O pack só muda o que colide e tira a
 | K | Ligar e desligar os shaders (Iris) |
 | Ctrl (no avião) | Boost do Immersive Aircraft |
 
-Sem tecla: interações sociais (o `P` ficou com o Dynamic Portals, cujo padrão `H` batia com o capacete), recarregar shaders e escolher shader (fica em *Vídeo › Shaders*), menu do Just Zoom, aumentar o minimapa, configurações do Xaero e waypoint instantâneo, salvar ou carregar a barra do criativo, o "ordenar" da mochila (o clique do meio fica só com o Inventory Sorter), alternar upgrades da mochila, rastros e asas do Placebo, as teclas do Jade no teclado numérico (o Shift para detalhes continua), e no voice: falar, mutar, desligar, grupos e esconder ícones (o padrão de mutar era o M do mapa, de desligar o N do waypoint, de grupos o G do Effortless e de esconder ícones o H do capacete; tudo isso está no menu do voice).
+Sem tecla: interações sociais (o `P` ficou com o Dynamic Portals, cujo padrão `H` batia com o capacete), recarregar shaders e escolher shader (fica em *Vídeo › Shaders*), menu do Just Zoom, aumentar o minimapa, configurações do Xaero e waypoint instantâneo, salvar ou carregar a barra do criativo, o "ordenar" da mochila (o clique do meio fica só com o Inventory Sorter), alternar upgrades da mochila, rastros e asas do Placebo, as teclas do Jade no teclado numérico (o Shift para detalhes continua), a tela de party do Open Parties and Claims (padrão G, do Effortless; as parties do pack são as do FTB Teams), e no voice: falar, mutar, desligar, grupos e esconder ícones (o padrão de mutar era o M do mapa, de desligar o N do waypoint, de grupos o G do Effortless e de esconder ícones o H do capacete; tudo isso está no menu do voice).

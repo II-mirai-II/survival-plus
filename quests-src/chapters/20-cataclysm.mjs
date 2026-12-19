@@ -1,26 +1,14 @@
 import { adv, check, item, kill, levels, link, quest, xp } from '../../tools/lib/quests/dsl.mjs'
-import { boss, bossKey, dpFind } from '../lib/refs.mjs'
+import { chefes } from '../lib/refs.mjs'
 import { faixa } from '../lib/faixas.mjs'
 
-// L_Ender's Cataclysm. Achar e invocar cada chefe já está nos capítulos de portal (aqui por link); este capítulo é o
-// "depois": o saque de cada covil e o que ele vira. Uma faixa por covil: encontrar | chefe | saque | equipamento.
+// L_Ender's Cataclysm. Os chefes que o DP pede entram por link; os outros têm a missão aqui. Mais o saque de cada
+// covil e o que ele vira. Uma faixa por covil: encontrar | chefe | saque | equipamento.
 const G = 1.5
 const at = (col, row) => ({ x: col * G, y: row * G })
 
 export default (ctx) => {
-  // chefe: link para a missão do DP ou, se ele saiu da config, uma missão própria no mesmo lugar
-  const chefe = (target, key, title, task, pos, desc) =>
-    boss(
-      ctx,
-      target,
-      quest(key, { title, icon: `${target}_spawn_egg`, kind: 'chefe', ...pos, desc, tasks: [task], rewards: [levels(15)] }),
-      { ...pos }
-    )
-  const covil = (target, pos) => {
-    const f = dpFind(ctx, target)
-    return f ? [link(f, pos)] : []
-  }
-  const k = (target, local) => bossKey(ctx, target, local)
+  const { chefe, covil, k } = chefes(ctx, { nivel: 15 })
 
   return {
     key: 'cataclysm',
@@ -31,10 +19,10 @@ export default (ctx) => {
     autofocus: 'intro',
     images: [
       ...faixa('Prisão do Gelo', { color: '#7FD4FF', rows: [0, 1], cols: [0, 6], hover: 'Planícies nevadas. Aptrgangr nos andares e ruínas em volta; Maledictus no Túmulo Amaldiçoado, no fundo.' }),
-      ...faixa('Pirâmide', { color: '#E8C170', rows: [2, 3], cols: [0, 6], hover: 'A Pirâmide Amaldiçoada, no deserto. Kobolediator nos andares de baixo; o Remanescente Ancestral na câmara do fundo.' }),
+      ...faixa('Pirâmide', { color: '#E8C170', rows: [2, 3], cols: [0, 6], hover: 'A Pirâmide Amaldiçoada, no deserto. O Cobóleto Gladiador nos andares de baixo; o Fóssil Ancestral na câmara do fundo.' }),
       ...faixa('Arena do Fogo', { color: '#FF7043', rows: [4], cols: [0, 6], hover: 'Ermos do Nether. Ignis vem com Cinzas Flamejantes no Altar de Fogo.' }),
       ...faixa('Forja das Almas', { color: '#C0563A', rows: [5], cols: [0, 6], hover: 'No Nether. A Monstruosidade de Netherita acorda quando você chega perto.' }),
-      ...faixa('Fábrica Ancestral', { color: '#A8A8B8', rows: [6, 7], cols: [0, 6], hover: 'Subsolo do Overworld. O Harbinger liga com uma Estrela do Nether.' }),
+      ...faixa('Fábrica Ancestral', { color: '#A8A8B8', rows: [6, 7], cols: [0, 6], hover: 'Subsolo do Overworld. O Wither Robô-Mecânico (Harbinger) liga com uma Estrela do Nether.' }),
       ...faixa('Cidade Abissal', { color: '#3FB5A8', rows: [8], cols: [0, 6], hover: 'Fundo dos oceanos profundos. O Leviatã vem com um Sacrifício Abissal no Altar do Abismo.' }),
       ...faixa('Acrópole', { color: '#6FA8DC', rows: [9], cols: [0, 6], hover: 'Cidade submersa nos oceanos quentes, onde mora a Scylla.' }),
       ...faixa('Cidadela (End)', { color: '#B48CFF', rows: [10], cols: [0, 6], hover: 'Ruínas nas terras altas do End, com o Guardião Ender.' })
@@ -49,7 +37,7 @@ export default (ctx) => {
         desc: [
           'O mod de chefes mais pesado do pack: oito chefes com covil próprio, e cada um deixa um saque que vira arma ou armadura única.',
           '',
-          'Os chefes que o Dynamic Portals pede aparecem aqui por link: é a mesma missão do capítulo do portal, com o caminho até o covil e como invocar. Este capítulo cuida do depois.',
+          'Cinco deles trancam os portais (Cobóleto Gladiador, Monstruosidade de Netherita, Ignis, Fóssil Ancestral e Wither Robô-Mecânico) e aparecem aqui por link. Os outros são desafio por conta própria: ninguém obriga, mas o saque compensa.',
           '',
           '&6Achar os covis:&r cada um tem um &6Olho&r do Cataclysm (receita com Olho do Ender, veja no JEI) que, jogado, voa na direção dele.',
           '',
@@ -132,16 +120,16 @@ export default (ctx) => {
         rewards: [levels(3)]
       }),
 
-      /* Pirâmide Amaldiçoada: Kobolediator e Remanescente Ancestral */
+      /* Pirâmide Amaldiçoada: Cobóleto Gladiador (Kobolediator) e Fóssil Ancestral (Ancient Remnant) */
       ...covil('cataclysm:kobolediator', at(0, 2)),
-      chefe('cataclysm:kobolediator', 'kobolediator', 'Kobolediator', kill('cataclysm:kobolediator'), at(1, 2), [
+      chefe('cataclysm:kobolediator', 'kobolediator', 'Cobóleto Gladiador', kill('cataclysm:kobolediator'), at(1, 2), [
         'O gladiador dos cobóletos, nos andares de baixo da Pirâmide Amaldiçoada (deserto).'
       ]),
       quest('metal_ancestral', {
         title: 'Metal Ancestral',
         icon: 'cataclysm:ancient_metal_ingot',
         ...at(2, 2),
-        desc: ['Os cobóletos e o Kobolediator deixam cair pepitas e lingotes de &6Metal Ancestral&r.'],
+        desc: ['Os cobóletos e o gladiador deles deixam cair pepitas e lingotes de &6Metal Ancestral&r.'],
         tasks: [item('cataclysm:ancient_metal_ingot')],
         rewards: [xp(200)]
       }),
@@ -155,7 +143,7 @@ export default (ctx) => {
         tasks: [item('cataclysm:ancient_spear')],
         rewards: [xp(200)]
       }),
-      chefe('cataclysm:ancient_remnant', 'remanescente', 'Remanescente Ancestral', adv('cataclysm:kill_remnant'), at(1, 3), [
+      chefe('cataclysm:ancient_remnant', 'remanescente', 'Fóssil Ancestral', adv('cataclysm:kill_remnant'), at(1, 3), [
         'Dorme no fundo da Pirâmide Amaldiçoada. Escave com o pincel a areia suspeita da câmara dele.'
       ]),
       quest('tempestade', {
@@ -164,7 +152,7 @@ export default (ctx) => {
         deps: [k('cataclysm:ancient_remnant', 'remanescente')],
         ...at(2, 3),
         desc: [
-          'O Remanescente deixa cair a &6Tempestade de Areia na Garrafa&r: o botão direito invoca duas tempestades que giram à sua volta.',
+          'O Fóssil Ancestral deixa cair a &6Tempestade de Areia na Garrafa&r: o botão direito invoca duas tempestades que giram à sua volta.',
           '',
           'Na Bigorna de Fusão, com o Arco Amaldiçoado, ela vira a Fúria do Deserto.'
         ],
@@ -252,7 +240,7 @@ export default (ctx) => {
 
       /* Fábrica Ancestral: Harbinger e a Bigorna de Fusão */
       ...covil('cataclysm:the_harbinger', at(0, 6)),
-      chefe('cataclysm:the_harbinger', 'harbinger', 'Harbinger', adv('cataclysm:kill_harbinger'), at(2, 6), [
+      chefe('cataclysm:the_harbinger', 'harbinger', 'Wither Robô-Mecânico', adv('cataclysm:kill_harbinger'), at(2, 6), [
         'Desligado no fundo da Fábrica Ancestral. Uma Estrela do Nether o liga.'
       ]),
       quest('witherita', {
@@ -260,7 +248,7 @@ export default (ctx) => {
         icon: 'cataclysm:witherite_ingot',
         deps: [k('cataclysm:the_harbinger', 'harbinger')],
         ...at(3, 6),
-        desc: ['O Harbinger deixa cair um &6Bloco de Witherita&r. Desmonte-o em lingotes na bancada.'],
+        desc: ['O Wither Robô-Mecânico deixa cair um &6Bloco de Witherita&r. Desmonte-o em lingotes na bancada.'],
         tasks: [item('cataclysm:witherite_ingot')],
         rewards: [levels(3)]
       }),

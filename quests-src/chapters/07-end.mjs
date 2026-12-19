@@ -4,10 +4,10 @@ import { adv, check, dim, give, item, levels, quest, xp } from '../../tools/lib/
 export default {
   key: 'end',
   group: 'jornada',
+  cena: 'end',
   title: 'Era do End',
   subtitle: 'O Dragão, as cidades e os élitros',
   icon: 'minecraft:end_stone',
-  fundo: { texture: 'minecraft:block/end_stone', alpha: 30 },
   autofocus: 'chegada',
   quests: [
     quest('chegada', {

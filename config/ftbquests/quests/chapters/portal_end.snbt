@@ -1,5 +1,5 @@
 {
-	autofocus_id: "6FFBC96017B7A65D"
+	autofocus_id: "35CA3F853DFB9B2A"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "portal_end"
@@ -10,336 +10,6 @@
 	id: "2501E4334BC67D9A"
 	images: [
 		{
-			alpha: 7
-			height: 3.5d
-			id: "02EA5888EB412C98"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -7.5d
-			y: 4.75d
-		}
-		{
-			alpha: 9
-			height: 3.5d
-			id: "501BE4B8D806A6D9"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -7.5d
-			y: 7.75d
-		}
-		{
-			alpha: 7
-			height: 3.5d
-			id: "0D0D2C570BC40FA4"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -7.5d
-			y: 10.75d
-		}
-		{
-			alpha: 13
-			height: 3.5d
-			id: "7CEE6DDD3229A26D"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -4.5d
-			y: 1.75d
-		}
-		{
-			alpha: 20
-			height: 3.5d
-			id: "3EC477E1CE166184"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -4.5d
-			y: 4.75d
-		}
-		{
-			alpha: 23
-			height: 3.5d
-			id: "51A3E4070345D16E"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -4.5d
-			y: 7.75d
-		}
-		{
-			alpha: 20
-			height: 3.5d
-			id: "3093C9A5153A3C9E"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -4.5d
-			y: 10.75d
-		}
-		{
-			alpha: 13
-			height: 3.5d
-			id: "35B99705EB024180"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -4.5d
-			y: 13.75d
-		}
-		{
-			alpha: 7
-			height: 3.5d
-			id: "6AD928E783455323"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -1.5d
-			y: -1.25d
-		}
-		{
-			alpha: 19
-			height: 3.5d
-			id: "50266AA7A928CAC0"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -1.5d
-			y: 1.75d
-		}
-		{
-			alpha: 27
-			height: 3.5d
-			id: "2198BC6A1121E15D"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -1.5d
-			y: 4.75d
-		}
-		{
-			alpha: 29
-			height: 3.5d
-			id: "7288FA0E34120643"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -1.5d
-			y: 7.75d
-		}
-		{
-			alpha: 27
-			height: 3.5d
-			id: "5AB19FA85804913A"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -1.5d
-			y: 10.75d
-		}
-		{
-			alpha: 19
-			height: 3.5d
-			id: "35D973FC703FC0A1"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -1.5d
-			y: 13.75d
-		}
-		{
-			alpha: 7
-			height: 3.5d
-			id: "213C021638983A0D"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -1.5d
-			y: 16.75d
-		}
-		{
-			alpha: 7
-			height: 3.5d
-			id: "37A4AF39102635D7"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 1.5d
-			y: -1.25d
-		}
-		{
-			alpha: 19
-			height: 3.5d
-			id: "2DE33C1C72A1D322"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 1.5d
-			y: 1.75d
-		}
-		{
-			alpha: 27
-			height: 3.5d
-			id: "48685847B9CC830E"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 1.5d
-			y: 4.75d
-		}
-		{
-			alpha: 29
-			height: 3.5d
-			id: "4315671691B2EB2B"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 1.5d
-			y: 7.75d
-		}
-		{
-			alpha: 27
-			height: 3.5d
-			id: "03BFD1C45DEE0256"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 1.5d
-			y: 10.75d
-		}
-		{
-			alpha: 19
-			height: 3.5d
-			id: "5011B6C2A1EC84FA"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 1.5d
-			y: 13.75d
-		}
-		{
-			alpha: 7
-			height: 3.5d
-			id: "41D82609FB3BE00C"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 1.5d
-			y: 16.75d
-		}
-		{
-			alpha: 13
-			height: 3.5d
-			id: "737ED094FBEE5D57"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 4.5d
-			y: 1.75d
-		}
-		{
-			alpha: 20
-			height: 3.5d
-			id: "542CD834568B2ABA"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 4.5d
-			y: 4.75d
-		}
-		{
-			alpha: 23
-			height: 3.5d
-			id: "6DABDE99CB892880"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 4.5d
-			y: 7.75d
-		}
-		{
-			alpha: 20
-			height: 3.5d
-			id: "653E009761E7B933"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 4.5d
-			y: 10.75d
-		}
-		{
-			alpha: 13
-			height: 3.5d
-			id: "3F6238C4CFACB8EC"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 4.5d
-			y: 13.75d
-		}
-		{
-			alpha: 7
-			height: 3.5d
-			id: "20B321E1BEDEE96D"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 7.5d
-			y: 4.75d
-		}
-		{
-			alpha: 9
-			height: 3.5d
-			id: "5767DB0C4A9F2844"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 7.5d
-			y: 7.75d
-		}
-		{
-			alpha: 7
-			height: 3.5d
-			id: "13095E481A14F451"
-			image: "minecraft:block/end_stone"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 7.5d
-			y: 10.75d
-		}
-		{
 			alpha: 230
 			dependency: "35CA3F853DFB9B2A"
 			height: 3.5d
@@ -348,7 +18,7 @@
 			rotation: 0.0d
 			width: 3.5d
 			x: 0.0d
-			y: 8.75d
+			y: 0.0d
 		}
 		{
 			height: 1.1667d
@@ -357,7 +27,7 @@
 			rotation: 0.0d
 			width: 1.1667d
 			x: -2.0d
-			y: 7.75d
+			y: -1.0d
 		}
 		{
 			height: 1.1667d
@@ -366,7 +36,7 @@
 			rotation: 0.0d
 			width: 1.1667d
 			x: -2.0d
-			y: 8.75d
+			y: 0.0d
 		}
 		{
 			height: 1.1667d
@@ -375,7 +45,7 @@
 			rotation: 0.0d
 			width: 1.1667d
 			x: -2.0d
-			y: 9.75d
+			y: 1.0d
 		}
 		{
 			height: 1.1667d
@@ -384,7 +54,7 @@
 			rotation: 0.0d
 			width: 1.1667d
 			x: -1.0d
-			y: 6.75d
+			y: -2.0d
 		}
 		{
 			height: 1.1667d
@@ -393,7 +63,7 @@
 			rotation: 0.0d
 			width: 1.1667d
 			x: -1.0d
-			y: 10.75d
+			y: 2.0d
 		}
 		{
 			height: 1.1667d
@@ -402,7 +72,7 @@
 			rotation: 0.0d
 			width: 1.1667d
 			x: 0.0d
-			y: 6.75d
+			y: -2.0d
 		}
 		{
 			height: 1.1667d
@@ -411,7 +81,7 @@
 			rotation: 0.0d
 			width: 1.1667d
 			x: 0.0d
-			y: 10.75d
+			y: 2.0d
 		}
 		{
 			height: 1.1667d
@@ -420,7 +90,7 @@
 			rotation: 0.0d
 			width: 1.1667d
 			x: 1.0d
-			y: 6.75d
+			y: -2.0d
 		}
 		{
 			height: 1.1667d
@@ -429,7 +99,7 @@
 			rotation: 0.0d
 			width: 1.1667d
 			x: 1.0d
-			y: 10.75d
+			y: 2.0d
 		}
 		{
 			height: 1.1667d
@@ -438,7 +108,7 @@
 			rotation: 0.0d
 			width: 1.1667d
 			x: 2.0d
-			y: 7.75d
+			y: -1.0d
 		}
 		{
 			height: 1.1667d
@@ -447,7 +117,7 @@
 			rotation: 0.0d
 			width: 1.1667d
 			x: 2.0d
-			y: 8.75d
+			y: 0.0d
 		}
 		{
 			height: 1.1667d
@@ -456,7 +126,7 @@
 			rotation: 0.0d
 			width: 1.1667d
 			x: 2.0d
-			y: 9.75d
+			y: 1.0d
 		}
 		{
 			dependency: "35CA3F853DFB9B2A"
@@ -467,7 +137,7 @@
 			rotation: 0.0d
 			width: 1.1667d
 			x: -2.0d
-			y: 7.75d
+			y: -1.0d
 		}
 		{
 			dependency: "35CA3F853DFB9B2A"
@@ -478,7 +148,7 @@
 			rotation: 0.0d
 			width: 1.1667d
 			x: -2.0d
-			y: 8.75d
+			y: 0.0d
 		}
 		{
 			dependency: "35CA3F853DFB9B2A"
@@ -489,7 +159,7 @@
 			rotation: 0.0d
 			width: 1.1667d
 			x: -2.0d
-			y: 9.75d
+			y: 1.0d
 		}
 		{
 			dependency: "35CA3F853DFB9B2A"
@@ -500,7 +170,7 @@
 			rotation: 0.0d
 			width: 1.1667d
 			x: -1.0d
-			y: 6.75d
+			y: -2.0d
 		}
 		{
 			dependency: "35CA3F853DFB9B2A"
@@ -511,7 +181,7 @@
 			rotation: 0.0d
 			width: 1.1667d
 			x: -1.0d
-			y: 10.75d
+			y: 2.0d
 		}
 		{
 			dependency: "35CA3F853DFB9B2A"
@@ -522,7 +192,7 @@
 			rotation: 0.0d
 			width: 1.1667d
 			x: 0.0d
-			y: 6.75d
+			y: -2.0d
 		}
 		{
 			dependency: "35CA3F853DFB9B2A"
@@ -533,7 +203,7 @@
 			rotation: 0.0d
 			width: 1.1667d
 			x: 0.0d
-			y: 10.75d
+			y: 2.0d
 		}
 		{
 			dependency: "35CA3F853DFB9B2A"
@@ -544,7 +214,7 @@
 			rotation: 0.0d
 			width: 1.1667d
 			x: 1.0d
-			y: 6.75d
+			y: -2.0d
 		}
 		{
 			dependency: "35CA3F853DFB9B2A"
@@ -555,7 +225,7 @@
 			rotation: 0.0d
 			width: 1.1667d
 			x: 1.0d
-			y: 10.75d
+			y: 2.0d
 		}
 		{
 			dependency: "35CA3F853DFB9B2A"
@@ -566,7 +236,7 @@
 			rotation: 0.0d
 			width: 1.1667d
 			x: 2.0d
-			y: 7.75d
+			y: -1.0d
 		}
 		{
 			dependency: "35CA3F853DFB9B2A"
@@ -577,7 +247,7 @@
 			rotation: 0.0d
 			width: 1.1667d
 			x: 2.0d
-			y: 8.75d
+			y: 0.0d
 		}
 		{
 			dependency: "35CA3F853DFB9B2A"
@@ -588,7 +258,1176 @@
 			rotation: 0.0d
 			width: 1.1667d
 			x: 2.0d
-			y: 9.75d
+			y: 1.0d
+		}
+		{
+			alpha: 210
+			color: 15757370
+			height: 1.2833d
+			id: "5148075B63876A8D"
+			image: "survivalplus:textures/gui/livro/pedestal.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.9667d
+			x: 0.0d
+			y: -4.9d
+		}
+		{
+			click_action: "open_quest:05A299077849B90E"
+			height: 3.85d
+			id: "4756F1B400F8EA32"
+			image: "survivalplus:textures/gui/livro/mobs/minecraft/wither.png"
+			order: 2
+			rotation: 0.0d
+			width: 3.85d
+			x: 0.0d
+			y: -6.45d
+		}
+		{
+			alpha: 235
+			click_action: "open_quest:05A299077849B90E"
+			color: 15757370
+			height: 0.63d
+			id: "37443F7309CA408C"
+			image: "survivalplus:textures/gui/livro/placa.png"
+			order: 3
+			rotation: 0.0d
+			width: 1.6389d
+			x: -1.8d
+			y: -4.1d
+		}
+		{
+			color: 15757370
+			height: 0.07d
+			id: "025CD194EBC4B830"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.6389d
+			x: -1.8d
+			y: -4.34d
+		}
+		{
+			color: 15757370
+			height: 0.07d
+			id: "3486C942705D9D90"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.6389d
+			x: -1.8d
+			y: -3.86d
+		}
+		{
+			color: 15757370
+			height: 0.63d
+			id: "5A0434B95BFF0024"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -2.47d
+			y: -4.1d
+		}
+		{
+			color: 15757370
+			height: 0.63d
+			id: "0CB5108BE9C39727"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -1.13d
+			y: -4.1d
+		}
+		{
+			click_action: "open_quest:05A299077849B90E"
+			height: 0.3033d
+			id: "20B66D2C80E67423"
+			image: "survivalplus:textures/gui/livro/vazio.png"
+			order: 6
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 1.0556d
+			x: -1.8d
+			y: -4.1d
+		}
+		{
+			alpha: 235
+			click_action: "open_quest:05A299077849B90E"
+			color: 6280042
+			dependency: "05A299077849B90E"
+			height: 0.5833d
+			id: "2A41759044C1CC47"
+			image: "survivalplus:textures/gui/livro/placa.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.1541d
+			x: -1.8d
+			y: -3.5d
+		}
+		{
+			color: 6280042
+			dependency: "05A299077849B90E"
+			height: 0.07d
+			id: "2C8DE31AFAA5C209"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.1541d
+			x: -1.8d
+			y: -3.72d
+		}
+		{
+			color: 6280042
+			dependency: "05A299077849B90E"
+			height: 0.07d
+			id: "147288D2123174DA"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.1541d
+			x: -1.8d
+			y: -3.28d
+		}
+		{
+			color: 6280042
+			dependency: "05A299077849B90E"
+			height: 0.5833d
+			id: "20A9B8B239BDE551"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -2.69d
+			y: -3.5d
+		}
+		{
+			color: 6280042
+			dependency: "05A299077849B90E"
+			height: 0.5833d
+			id: "4F6773F120A6C5DA"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -0.91d
+			y: -3.5d
+		}
+		{
+			click_action: "open_quest:05A299077849B90E"
+			dependency: "05A299077849B90E"
+			height: 0.2567d
+			id: "45B50AD426B80175"
+			image: "survivalplus:textures/gui/livro/vazio.png"
+			order: 6
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 1.5708d
+			x: -1.8d
+			y: -3.5d
+		}
+		{
+			alpha: 210
+			color: 15757370
+			height: 1.2833d
+			id: "67B601B93E52CA53"
+			image: "survivalplus:textures/gui/livro/pedestal.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.9667d
+			x: -12.0d
+			y: -2.4d
+		}
+		{
+			click_action: "open_quest:12341735182F5E34"
+			height: 4.6667d
+			id: "0284FC2DFFC130A3"
+			image: "survivalplus:textures/gui/livro/mobs/cataclysm/netherite_monstrosity.png"
+			order: 2
+			rotation: 0.0d
+			width: 4.6667d
+			x: -12.0d
+			y: -4.3d
+		}
+		{
+			alpha: 235
+			click_action: "open_quest:12341735182F5E34"
+			color: 15757370
+			height: 0.63d
+			id: "5E876BBDDAA5C8A3"
+			image: "survivalplus:textures/gui/livro/placa.png"
+			order: 3
+			rotation: 0.0d
+			width: 5.7885d
+			x: -12.0d
+			y: -0.45d
+		}
+		{
+			color: 15757370
+			height: 0.07d
+			id: "62BA05CBEA1A392E"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 5.7885d
+			x: -12.0d
+			y: -0.69d
+		}
+		{
+			color: 15757370
+			height: 0.07d
+			id: "6CBB70C95AE3B62C"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 5.7885d
+			x: -12.0d
+			y: -0.21d
+		}
+		{
+			color: 15757370
+			height: 0.63d
+			id: "35CEF33E360BB098"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -14.45d
+			y: -0.45d
+		}
+		{
+			color: 15757370
+			height: 0.63d
+			id: "6E476BCE2E6D6DEC"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -9.55d
+			y: -0.45d
+		}
+		{
+			click_action: "open_quest:12341735182F5E34"
+			height: 0.3033d
+			id: "0167D1491F7438CD"
+			image: "survivalplus:textures/gui/livro/vazio.png"
+			order: 6
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 5.2052d
+			x: -12.0d
+			y: -0.45d
+		}
+		{
+			alpha: 235
+			click_action: "open_quest:12341735182F5E34"
+			color: 6280042
+			dependency: "12341735182F5E34"
+			height: 0.5833d
+			id: "26AE1A7932998D78"
+			image: "survivalplus:textures/gui/livro/placa.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.1541d
+			x: -13.7d
+			y: -1.5d
+		}
+		{
+			color: 6280042
+			dependency: "12341735182F5E34"
+			height: 0.07d
+			id: "5CB71636D673327A"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.1541d
+			x: -13.7d
+			y: -1.72d
+		}
+		{
+			color: 6280042
+			dependency: "12341735182F5E34"
+			height: 0.07d
+			id: "3B3FEA1DAE0D865C"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.1541d
+			x: -13.7d
+			y: -1.28d
+		}
+		{
+			color: 6280042
+			dependency: "12341735182F5E34"
+			height: 0.5833d
+			id: "678F083BFCA7D0A3"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -14.59d
+			y: -1.5d
+		}
+		{
+			color: 6280042
+			dependency: "12341735182F5E34"
+			height: 0.5833d
+			id: "7C2F34B7924DE13E"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -12.81d
+			y: -1.5d
+		}
+		{
+			click_action: "open_quest:12341735182F5E34"
+			dependency: "12341735182F5E34"
+			height: 0.2567d
+			id: "0767690BD84EE108"
+			image: "survivalplus:textures/gui/livro/vazio.png"
+			order: 6
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 1.5708d
+			x: -13.7d
+			y: -1.5d
+		}
+		{
+			alpha: 210
+			color: 15757370
+			height: 1.2833d
+			id: "12E620FB9F836E04"
+			image: "survivalplus:textures/gui/livro/pedestal.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.9667d
+			x: -6.75d
+			y: -2.4d
+		}
+		{
+			click_action: "open_quest:6BA06914CDC2BC04"
+			height: 4.6667d
+			id: "6C765C2E1DCEAC12"
+			image: "survivalplus:textures/gui/livro/mobs/cataclysm/ignis.png"
+			order: 2
+			rotation: 0.0d
+			width: 4.6667d
+			x: -6.75d
+			y: -4.3d
+		}
+		{
+			alpha: 235
+			click_action: "open_quest:6BA06914CDC2BC04"
+			color: 15757370
+			height: 0.63d
+			id: "4934D9B68F258E10"
+			image: "survivalplus:textures/gui/livro/placa.png"
+			order: 3
+			rotation: 0.0d
+			width: 1.4205d
+			x: -6.75d
+			y: -0.45d
+		}
+		{
+			color: 15757370
+			height: 0.07d
+			id: "0A1FD97365793615"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.4205d
+			x: -6.75d
+			y: -0.69d
+		}
+		{
+			color: 15757370
+			height: 0.07d
+			id: "3F3394B9B187DDBB"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 1.4205d
+			x: -6.75d
+			y: -0.21d
+		}
+		{
+			color: 15757370
+			height: 0.63d
+			id: "693F09E22CFD80E1"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -7.33d
+			y: -0.45d
+		}
+		{
+			color: 15757370
+			height: 0.63d
+			id: "5A064F4D88892C7D"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -6.17d
+			y: -0.45d
+		}
+		{
+			click_action: "open_quest:6BA06914CDC2BC04"
+			height: 0.3033d
+			id: "6C428025200C4D78"
+			image: "survivalplus:textures/gui/livro/vazio.png"
+			order: 6
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.8372d
+			x: -6.75d
+			y: -0.45d
+		}
+		{
+			alpha: 235
+			click_action: "open_quest:6BA06914CDC2BC04"
+			color: 6280042
+			dependency: "6BA06914CDC2BC04"
+			height: 0.5833d
+			id: "7F3C148038FD8A83"
+			image: "survivalplus:textures/gui/livro/placa.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.1541d
+			x: -8.45d
+			y: -1.5d
+		}
+		{
+			color: 6280042
+			dependency: "6BA06914CDC2BC04"
+			height: 0.07d
+			id: "50C3D0124D91B1B0"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.1541d
+			x: -8.45d
+			y: -1.72d
+		}
+		{
+			color: 6280042
+			dependency: "6BA06914CDC2BC04"
+			height: 0.07d
+			id: "51F98EAB8C91F291"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.1541d
+			x: -8.45d
+			y: -1.28d
+		}
+		{
+			color: 6280042
+			dependency: "6BA06914CDC2BC04"
+			height: 0.5833d
+			id: "6DB616FD9F1BB14C"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -9.34d
+			y: -1.5d
+		}
+		{
+			color: 6280042
+			dependency: "6BA06914CDC2BC04"
+			height: 0.5833d
+			id: "04EB24D0C82A62F1"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -7.56d
+			y: -1.5d
+		}
+		{
+			click_action: "open_quest:6BA06914CDC2BC04"
+			dependency: "6BA06914CDC2BC04"
+			height: 0.2567d
+			id: "55ED7029AEC62FF0"
+			image: "survivalplus:textures/gui/livro/vazio.png"
+			order: 6
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 1.5708d
+			x: -8.45d
+			y: -1.5d
+		}
+		{
+			alpha: 210
+			color: 5219296
+			height: 1.2833d
+			id: "5F3FDA700528C706"
+			image: "survivalplus:textures/gui/livro/pedestal.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.9667d
+			x: 6.75d
+			y: -2.4d
+		}
+		{
+			click_action: "open_quest:3A6330BFA877741C"
+			height: 3.85d
+			id: "079B505738D41E5F"
+			image: "survivalplus:textures/gui/livro/mobs/block_factorys_bosses/kraken.png"
+			order: 2
+			rotation: 0.0d
+			width: 3.85d
+			x: 6.75d
+			y: -3.95d
+		}
+		{
+			alpha: 235
+			click_action: "open_quest:3A6330BFA877741C"
+			color: 5219296
+			height: 0.63d
+			id: "75C337A42D5B31E6"
+			image: "survivalplus:textures/gui/livro/placa.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.2577d
+			x: 6.75d
+			y: -0.45d
+		}
+		{
+			color: 5219296
+			height: 0.07d
+			id: "4E8D93467F97B275"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.2577d
+			x: 6.75d
+			y: -0.69d
+		}
+		{
+			color: 5219296
+			height: 0.07d
+			id: "04F126B17925F199"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.2577d
+			x: 6.75d
+			y: -0.21d
+		}
+		{
+			color: 5219296
+			height: 0.63d
+			id: "3B33100EE9BEA557"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: 5.81d
+			y: -0.45d
+		}
+		{
+			color: 5219296
+			height: 0.63d
+			id: "3C32A1E4C57042F2"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: 7.69d
+			y: -0.45d
+		}
+		{
+			click_action: "open_quest:3A6330BFA877741C"
+			height: 0.3033d
+			id: "182F78CEDEC75DDD"
+			image: "survivalplus:textures/gui/livro/vazio.png"
+			order: 6
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 1.6744d
+			x: 6.75d
+			y: -0.45d
+		}
+		{
+			alpha: 235
+			click_action: "open_quest:3A6330BFA877741C"
+			color: 6280042
+			dependency: "3A6330BFA877741C"
+			height: 0.5833d
+			id: "2C58A8EA2114594C"
+			image: "survivalplus:textures/gui/livro/placa.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.1541d
+			x: 5.05d
+			y: -1.5d
+		}
+		{
+			color: 6280042
+			dependency: "3A6330BFA877741C"
+			height: 0.07d
+			id: "61C72AAF583B76E3"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.1541d
+			x: 5.05d
+			y: -1.72d
+		}
+		{
+			color: 6280042
+			dependency: "3A6330BFA877741C"
+			height: 0.07d
+			id: "469B1CBE6CDC0A87"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.1541d
+			x: 5.05d
+			y: -1.28d
+		}
+		{
+			color: 6280042
+			dependency: "3A6330BFA877741C"
+			height: 0.5833d
+			id: "1614F3F41C16B238"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: 4.16d
+			y: -1.5d
+		}
+		{
+			color: 6280042
+			dependency: "3A6330BFA877741C"
+			height: 0.5833d
+			id: "3FBAA2F4FC614D77"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: 5.94d
+			y: -1.5d
+		}
+		{
+			click_action: "open_quest:3A6330BFA877741C"
+			dependency: "3A6330BFA877741C"
+			height: 0.2567d
+			id: "33A8042C77BE7C9C"
+			image: "survivalplus:textures/gui/livro/vazio.png"
+			order: 6
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 1.5708d
+			x: 5.05d
+			y: -1.5d
+		}
+		{
+			alpha: 210
+			color: 14725194
+			height: 1.2833d
+			id: "7DB835E70CFB8193"
+			image: "survivalplus:textures/gui/livro/pedestal.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.9667d
+			x: 12.0d
+			y: -2.4d
+		}
+		{
+			click_action: "open_quest:1B06CE2194821AE6"
+			height: 4.6667d
+			id: "415B796F3508A232"
+			image: "survivalplus:textures/gui/livro/mobs/cataclysm/ancient_remnant.png"
+			order: 2
+			rotation: 0.0d
+			width: 4.6667d
+			x: 12.0d
+			y: -4.3d
+		}
+		{
+			alpha: 235
+			click_action: "open_quest:1B06CE2194821AE6"
+			color: 14725194
+			height: 0.63d
+			id: "084436855745DE83"
+			image: "survivalplus:textures/gui/livro/placa.png"
+			order: 3
+			rotation: 0.0d
+			width: 3.5317d
+			x: 12.0d
+			y: -0.45d
+		}
+		{
+			color: 14725194
+			height: 0.07d
+			id: "48C59A92CE6B9BE2"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 3.5317d
+			x: 12.0d
+			y: -0.69d
+		}
+		{
+			color: 14725194
+			height: 0.07d
+			id: "7BCD4F9D21461FEE"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 3.5317d
+			x: 12.0d
+			y: -0.21d
+		}
+		{
+			color: 14725194
+			height: 0.63d
+			id: "1CBCA83C28567EAA"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: 10.52d
+			y: -0.45d
+		}
+		{
+			color: 14725194
+			height: 0.63d
+			id: "59C04B84B2952A66"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: 13.48d
+			y: -0.45d
+		}
+		{
+			click_action: "open_quest:1B06CE2194821AE6"
+			height: 0.3033d
+			id: "05A2CB6D0A84399E"
+			image: "survivalplus:textures/gui/livro/vazio.png"
+			order: 6
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 2.9484d
+			x: 12.0d
+			y: -0.45d
+		}
+		{
+			alpha: 235
+			click_action: "open_quest:1B06CE2194821AE6"
+			color: 6280042
+			dependency: "1B06CE2194821AE6"
+			height: 0.5833d
+			id: "003B550E5D732D4F"
+			image: "survivalplus:textures/gui/livro/placa.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.1541d
+			x: 10.3d
+			y: -1.5d
+		}
+		{
+			color: 6280042
+			dependency: "1B06CE2194821AE6"
+			height: 0.07d
+			id: "4C53E07627BA0A1C"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.1541d
+			x: 10.3d
+			y: -1.72d
+		}
+		{
+			color: 6280042
+			dependency: "1B06CE2194821AE6"
+			height: 0.07d
+			id: "21E8CF96A2A63693"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.1541d
+			x: 10.3d
+			y: -1.28d
+		}
+		{
+			color: 6280042
+			dependency: "1B06CE2194821AE6"
+			height: 0.5833d
+			id: "55513D05B554EA79"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: 9.41d
+			y: -1.5d
+		}
+		{
+			color: 6280042
+			dependency: "1B06CE2194821AE6"
+			height: 0.5833d
+			id: "1D88148A612EFD8E"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: 11.19d
+			y: -1.5d
+		}
+		{
+			click_action: "open_quest:1B06CE2194821AE6"
+			dependency: "1B06CE2194821AE6"
+			height: 0.2567d
+			id: "3F4AACBB0453266A"
+			image: "survivalplus:textures/gui/livro/vazio.png"
+			order: 6
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 1.5708d
+			x: 10.3d
+			y: -1.5d
+		}
+		{
+			alpha: 210
+			color: 8112987
+			height: 1.2833d
+			id: "454BA283EB58EE40"
+			image: "survivalplus:textures/gui/livro/pedestal.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.9667d
+			x: -6.75d
+			y: 3.6d
+		}
+		{
+			click_action: "open_quest:7702C2BFB6B9DD1E"
+			height: 4.6667d
+			id: "0397D65D525852DD"
+			image: "survivalplus:textures/gui/livro/mobs/cataclysm/the_harbinger.png"
+			order: 2
+			rotation: 0.0d
+			width: 4.6667d
+			x: -6.75d
+			y: 1.7d
+		}
+		{
+			alpha: 235
+			click_action: "open_quest:7702C2BFB6B9DD1E"
+			color: 8112987
+			height: 0.63d
+			id: "7A0F241E9A8B2CD2"
+			image: "survivalplus:textures/gui/livro/placa.png"
+			order: 3
+			rotation: 0.0d
+			width: 4.4781d
+			x: -6.75d
+			y: 5.55d
+		}
+		{
+			color: 8112987
+			height: 0.07d
+			id: "3FA57D50F0EFD3CE"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 4.4781d
+			x: -6.75d
+			y: 5.31d
+		}
+		{
+			color: 8112987
+			height: 0.07d
+			id: "750928861A9376CE"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 4.4781d
+			x: -6.75d
+			y: 5.79d
+		}
+		{
+			color: 8112987
+			height: 0.63d
+			id: "2D16DCFA2493669E"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -8.64d
+			y: 5.55d
+		}
+		{
+			color: 8112987
+			height: 0.63d
+			id: "12AEF03F21892CBE"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -4.86d
+			y: 5.55d
+		}
+		{
+			click_action: "open_quest:7702C2BFB6B9DD1E"
+			height: 0.3033d
+			id: "5D724975AC08EB35"
+			image: "survivalplus:textures/gui/livro/vazio.png"
+			order: 6
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 3.8948d
+			x: -6.75d
+			y: 5.55d
+		}
+		{
+			alpha: 235
+			click_action: "open_quest:7702C2BFB6B9DD1E"
+			color: 6280042
+			dependency: "7702C2BFB6B9DD1E"
+			height: 0.5833d
+			id: "481180A9329584ED"
+			image: "survivalplus:textures/gui/livro/placa.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.1541d
+			x: -8.45d
+			y: 4.5d
+		}
+		{
+			color: 6280042
+			dependency: "7702C2BFB6B9DD1E"
+			height: 0.07d
+			id: "125E0A1D1613930B"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.1541d
+			x: -8.45d
+			y: 4.28d
+		}
+		{
+			color: 6280042
+			dependency: "7702C2BFB6B9DD1E"
+			height: 0.07d
+			id: "1C90924421E2310D"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.1541d
+			x: -8.45d
+			y: 4.72d
+		}
+		{
+			color: 6280042
+			dependency: "7702C2BFB6B9DD1E"
+			height: 0.5833d
+			id: "5B4298A1F5857987"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -9.34d
+			y: 4.5d
+		}
+		{
+			color: 6280042
+			dependency: "7702C2BFB6B9DD1E"
+			height: 0.5833d
+			id: "47FBB7672BEC3A25"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: -7.56d
+			y: 4.5d
+		}
+		{
+			click_action: "open_quest:7702C2BFB6B9DD1E"
+			dependency: "7702C2BFB6B9DD1E"
+			height: 0.2567d
+			id: "17B3D59ADADF7229"
+			image: "survivalplus:textures/gui/livro/vazio.png"
+			order: 6
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 1.5708d
+			x: -8.45d
+			y: 4.5d
+		}
+		{
+			alpha: 210
+			color: 8112987
+			height: 1.2833d
+			id: "1C88FEACF75F84E0"
+			image: "survivalplus:textures/gui/livro/pedestal.png"
+			order: 1
+			rotation: 0.0d
+			width: 3.9667d
+			x: 6.75d
+			y: 3.6d
+		}
+		{
+			click_action: "open_quest:4A03D16D5341D27D"
+			height: 4.6667d
+			id: "10BB3D828A4FEF79"
+			image: "survivalplus:textures/gui/livro/mobs/legendary_monsters/posessed_paladin.png"
+			order: 2
+			rotation: 0.0d
+			width: 4.6667d
+			x: 6.75d
+			y: 1.7d
+		}
+		{
+			alpha: 235
+			click_action: "open_quest:4A03D16D5341D27D"
+			color: 8112987
+			height: 0.63d
+			id: "585C3F67F1A27741"
+			image: "survivalplus:textures/gui/livro/placa.png"
+			order: 3
+			rotation: 0.0d
+			width: 3.8229d
+			x: 6.75d
+			y: 5.55d
+		}
+		{
+			color: 8112987
+			height: 0.07d
+			id: "234FE43330C5B7E3"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 3.8229d
+			x: 6.75d
+			y: 5.31d
+		}
+		{
+			color: 8112987
+			height: 0.07d
+			id: "0363EC94ECF8B411"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 3.8229d
+			x: 6.75d
+			y: 5.79d
+		}
+		{
+			color: 8112987
+			height: 0.63d
+			id: "454EC8AF5E5F286C"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: 5.14d
+			y: 5.55d
+		}
+		{
+			color: 8112987
+			height: 0.63d
+			id: "7DD6CBE682886E6B"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: 8.36d
+			y: 5.55d
+		}
+		{
+			click_action: "open_quest:4A03D16D5341D27D"
+			height: 0.3033d
+			id: "0C8F5825659B1427"
+			image: "survivalplus:textures/gui/livro/vazio.png"
+			order: 6
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 3.2396d
+			x: 6.75d
+			y: 5.55d
+		}
+		{
+			alpha: 235
+			click_action: "open_quest:4A03D16D5341D27D"
+			color: 6280042
+			dependency: "4A03D16D5341D27D"
+			height: 0.5833d
+			id: "63066B7004F58979"
+			image: "survivalplus:textures/gui/livro/placa.png"
+			order: 3
+			rotation: 0.0d
+			width: 2.1541d
+			x: 5.05d
+			y: 4.5d
+		}
+		{
+			color: 6280042
+			dependency: "4A03D16D5341D27D"
+			height: 0.07d
+			id: "347F87DD50F52451"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.1541d
+			x: 5.05d
+			y: 4.28d
+		}
+		{
+			color: 6280042
+			dependency: "4A03D16D5341D27D"
+			height: 0.07d
+			id: "40EE6AB0F0201940"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.1541d
+			x: 5.05d
+			y: 4.72d
+		}
+		{
+			color: 6280042
+			dependency: "4A03D16D5341D27D"
+			height: 0.5833d
+			id: "2F9D25963FE71C16"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: 4.16d
+			y: 4.5d
+		}
+		{
+			color: 6280042
+			dependency: "4A03D16D5341D27D"
+			height: 0.5833d
+			id: "45100412A0302518"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: 5.94d
+			y: 4.5d
+		}
+		{
+			click_action: "open_quest:4A03D16D5341D27D"
+			dependency: "4A03D16D5341D27D"
+			height: 0.2567d
+			id: "20F57D5152668D6B"
+			image: "survivalplus:textures/gui/livro/vazio.png"
+			order: 6
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 1.5708d
+			x: 5.05d
+			y: 4.5d
 		}
 	]
 	order_index: 3
@@ -611,358 +1450,8 @@
 				id: "5F3D4FB78BA70D27"
 				type: "checkmark"
 			}]
-			x: 0.0d
-			y: 0.0d
-		}
-		{
-			icon: {
-				id: "explorerscompass:explorerscompass"
-			}
-			id: "68214CBB571CEE14"
-			optional: true
-			rewards: [{
-				id: "3FDE25CDF99178C0"
-				type: "xp"
-				xp: 50
-			}]
-			shape: "circle"
-			size: 0.8d
-			tags: ["opcional"]
-			tasks: [{
-				advancement: "cataclysm:find_ancient_factory"
-				criterion: ""
-				id: "324344991FC887BE"
-				type: "advancement"
-			}]
-			x: -6.25d
-			y: 2.0d
-		}
-		{
-			icon: {
-				id: "cataclysm:the_harbinger_spawn_egg"
-			}
-			id: "7702C2BFB6B9DD1E"
-			rewards: [{
-				id: "72B15AE4EA4ECACF"
-				type: "xp_levels"
-				xp_levels: 15
-			}]
-			shape: "diamond"
-			size: 1.5d
-			tags: ["chefe"]
-			tasks: [{
-				id: "1216E2D0E44F27B0"
-				stage: "dp.minecraft.the_end.kill.cataclysm.the_harbinger"
-				type: "gamestage"
-			}]
-			x: -4.25d
-			y: 2.0d
-		}
-		{
-			icon: {
-				id: "explorerscompass:explorerscompass"
-			}
-			id: "12E9074C84FA4161"
-			optional: true
-			rewards: [{
-				id: "37338858749B1F2E"
-				type: "xp"
-				xp: 50
-			}]
-			shape: "circle"
-			size: 0.8d
-			tags: ["opcional"]
-			tasks: [{
-				id: "1C15B19AB2AF222B"
-				structure: "block_factorys_bosses:dragon_tower"
-				type: "structure"
-			}]
-			x: -6.25d
-			y: 3.5d
-		}
-		{
-			icon: {
-				id: "block_factorys_bosses:infernal_dragon_spawn_egg"
-			}
-			id: "32A35DC6F348280A"
-			rewards: [{
-				id: "26587ADDF0205F74"
-				type: "xp_levels"
-				xp_levels: 15
-			}]
-			shape: "diamond"
-			size: 1.5d
-			tags: ["chefe"]
-			tasks: [{
-				id: "11FAFC60999CE045"
-				stage: "dp.minecraft.the_end.kill.block_factorys_bosses.infernal_dragon"
-				type: "gamestage"
-			}]
-			x: -4.25d
-			y: 3.5d
-		}
-		{
-			icon: {
-				id: "explorerscompass:explorerscompass"
-			}
-			id: "0A4D689010ED6F67"
-			optional: true
-			rewards: [{
-				id: "60AB360459B87B41"
-				type: "xp"
-				xp: 50
-			}]
-			shape: "circle"
-			size: 0.8d
-			tags: ["opcional"]
-			tasks: [{
-				advancement: "legendary_monsters:locate_abandoned_crypt"
-				criterion: ""
-				id: "146E17EA73CA7435"
-				type: "advancement"
-			}]
-			x: -6.25d
-			y: 5.0d
-		}
-		{
-			icon: {
-				id: "legendary_monsters:posessed_paladin_spawn_egg"
-			}
-			id: "4A03D16D5341D27D"
-			rewards: [{
-				id: "2CAB20A2FB37ED29"
-				type: "xp_levels"
-				xp_levels: 15
-			}]
-			shape: "diamond"
-			size: 1.5d
-			tags: ["chefe"]
-			tasks: [{
-				id: "77A0A48CB03B66C3"
-				stage: "dp.minecraft.the_end.kill.legendary_monsters.posessed_paladin"
-				type: "gamestage"
-			}]
-			x: -4.25d
-			y: 5.0d
-		}
-		{
-			icon: {
-				id: "explorerscompass:explorerscompass"
-			}
-			id: "0F12982DB7CDDE71"
-			optional: true
-			rewards: [{
-				id: "545A9AAC423181C1"
-				type: "xp"
-				xp: 50
-			}]
-			shape: "circle"
-			size: 0.8d
-			tags: ["opcional"]
-			tasks: [{
-				advancement: "cataclysm:find_cursed_pyramid"
-				criterion: ""
-				id: "2D51F56FC9829403"
-				type: "advancement"
-			}]
-			x: -6.25d
-			y: 6.5d
-		}
-		{
-			icon: {
-				id: "cataclysm:ancient_remnant_spawn_egg"
-			}
-			id: "1B06CE2194821AE6"
-			rewards: [{
-				id: "20076004AE6FD175"
-				type: "xp_levels"
-				xp_levels: 15
-			}]
-			shape: "diamond"
-			size: 1.5d
-			tags: ["chefe"]
-			tasks: [{
-				id: "23017F5597BB3344"
-				stage: "dp.minecraft.the_end.kill.cataclysm.ancient_remnant"
-				type: "gamestage"
-			}]
-			x: -4.25d
-			y: 6.5d
-		}
-		{
-			icon: {
-				id: "explorerscompass:explorerscompass"
-			}
-			id: "7A0E0B571A0C470B"
-			optional: true
-			rewards: [{
-				id: "24EBCB848E61F3CE"
-				type: "xp"
-				xp: 50
-			}]
-			shape: "circle"
-			size: 0.8d
-			tags: ["opcional"]
-			tasks: [{
-				advancement: "cataclysm:find_frosted_prison"
-				criterion: ""
-				id: "639624CEB4766103"
-				type: "advancement"
-			}]
-			x: -6.25d
-			y: 8.0d
-		}
-		{
-			icon: {
-				id: "cataclysm:maledictus_spawn_egg"
-			}
-			id: "3DB122C3D3656D4D"
-			rewards: [{
-				id: "57FFB4C9FE21723F"
-				type: "xp_levels"
-				xp_levels: 15
-			}]
-			shape: "diamond"
-			size: 1.5d
-			tags: ["chefe"]
-			tasks: [{
-				id: "3416C88234A1B180"
-				stage: "dp.minecraft.the_end.kill.cataclysm.maledictus"
-				type: "gamestage"
-			}]
-			x: -4.25d
-			y: 8.0d
-		}
-		{
-			icon: {
-				id: "explorerscompass:explorerscompass"
-			}
-			id: "5EBCDA263C6513B6"
-			optional: true
-			rewards: [{
-				id: "5DD2A8B4D90157B0"
-				type: "xp"
-				xp: 50
-			}]
-			shape: "circle"
-			size: 0.8d
-			tags: ["opcional"]
-			tasks: [{
-				advancement: "legendary_monsters:locate_cloudy_temple"
-				criterion: ""
-				id: "79381F8BCB7E58CC"
-				type: "advancement"
-			}]
-			x: -6.25d
-			y: 9.5d
-		}
-		{
-			icon: {
-				id: "legendary_monsters:cloud_golem_spawn_egg"
-			}
-			id: "6849D03D4AF97E72"
-			rewards: [{
-				id: "1E5043110856CBE5"
-				type: "xp_levels"
-				xp_levels: 15
-			}]
-			shape: "diamond"
-			size: 1.5d
-			tags: ["chefe"]
-			tasks: [{
-				id: "049FC533028BA5EB"
-				stage: "dp.minecraft.the_end.kill.legendary_monsters.cloud_golem"
-				type: "gamestage"
-			}]
-			x: -4.25d
-			y: 9.5d
-		}
-		{
-			icon: {
-				id: "explorerscompass:explorerscompass"
-			}
-			id: "3067384E72A70AFD"
-			optional: true
-			rewards: [{
-				id: "7EBBF8EFE4CBFEDC"
-				type: "xp"
-				xp: 50
-			}]
-			shape: "circle"
-			size: 0.8d
-			tags: ["opcional"]
-			tasks: [{
-				advancement: "cataclysm:find_sunken_city"
-				criterion: ""
-				id: "4923EA07B6D5616B"
-				type: "advancement"
-			}]
-			x: -6.25d
-			y: 11.0d
-		}
-		{
-			icon: {
-				id: "cataclysm:the_leviathan_spawn_egg"
-			}
-			id: "198D86DFD85FE611"
-			rewards: [{
-				id: "3506BB6FF016B3B0"
-				type: "xp_levels"
-				xp_levels: 15
-			}]
-			shape: "diamond"
-			size: 1.5d
-			tags: ["chefe"]
-			tasks: [{
-				id: "6DDB504B9887786A"
-				stage: "dp.minecraft.the_end.kill.cataclysm.the_leviathan"
-				type: "gamestage"
-			}]
-			x: -4.25d
-			y: 11.0d
-		}
-		{
-			icon: {
-				id: "explorerscompass:explorerscompass"
-			}
-			id: "279D394A61118313"
-			optional: true
-			rewards: [{
-				id: "21C1F192BE1A146A"
-				type: "xp"
-				xp: 50
-			}]
-			shape: "circle"
-			size: 0.8d
-			tags: ["opcional"]
-			tasks: [{
-				id: "7F81AD6185AD3F59"
-				structure: "block_factorys_bosses:kraken_ship"
-				type: "structure"
-			}]
-			x: -6.25d
-			y: 12.5d
-		}
-		{
-			icon: {
-				id: "block_factorys_bosses:kraken_spawn_egg"
-			}
-			id: "3A6330BFA877741C"
-			rewards: [{
-				id: "0D789541F920ED2D"
-				type: "xp_levels"
-				xp_levels: 15
-			}]
-			shape: "diamond"
-			size: 1.5d
-			tags: ["chefe"]
-			tasks: [{
-				id: "2BFD628AE56EF78C"
-				stage: "dp.minecraft.the_end.kill.block_factorys_bosses.kraken"
-				type: "gamestage"
-			}]
-			x: -4.25d
-			y: 12.5d
+			x: -12.0d
+			y: -6.25d
 		}
 		{
 			icon: {
@@ -975,222 +1464,15 @@
 				xp_levels: 15
 			}]
 			shape: "diamond"
-			size: 1.5d
+			size: 1.25d
 			tags: ["chefe"]
 			tasks: [{
 				id: "7339C68C5CE51303"
 				stage: "dp.minecraft.the_end.kill.minecraft.wither"
 				type: "gamestage"
 			}]
-			x: -4.25d
-			y: 14.0d
-		}
-		{
-			icon: {
-				id: "explorerscompass:explorerscompass"
-			}
-			id: "6678AE518BDBBDFC"
-			optional: true
-			rewards: [{
-				id: "16A12346E6D09190"
-				type: "xp"
-				xp: 50
-			}]
-			shape: "circle"
-			size: 0.8d
-			tags: ["opcional"]
-			tasks: [{
-				advancement: "deeperdarker:main/find_ancient_city"
-				criterion: ""
-				id: "3E7FCE31DEBB61B2"
-				type: "advancement"
-			}]
-			x: -6.25d
-			y: 15.5d
-		}
-		{
-			icon: {
-				id: "minecraft:echo_shard"
-			}
-			id: "6FC5DE18EAA5405F"
-			rewards: [{
-				id: "60C9D112BD298D6B"
-				type: "xp_levels"
-				xp_levels: 15
-			}]
-			shape: "diamond"
-			size: 1.5d
-			tags: ["chefe"]
-			tasks: [{
-				id: "1E6CBA1E35A3D4AB"
-				stage: "dp.minecraft.the_end.kill.minecraft.warden"
-				type: "gamestage"
-			}]
-			x: -4.25d
-			y: 15.5d
-		}
-		{
-			icon: {
-				id: "explorerscompass:explorerscompass"
-			}
-			id: "490C2997E5964BFE"
-			optional: true
-			rewards: [{
-				id: "3BFFF66497E0C3E7"
-				type: "xp"
-				xp: 50
-			}]
-			shape: "circle"
-			size: 0.8d
-			tags: ["opcional"]
-			tasks: [{
-				id: "5F9E30BFDE0DC928"
-				structure: "betterfortresses:fortress"
-				type: "structure"
-			}]
-			x: 6.25d
-			y: 2.0d
-		}
-		{
-			icon: {
-				id: "minecraft:blaze_rod"
-			}
-			id: "3F88CE1D5913F091"
-			rewards: [{
-				id: "2A73D6C7D385FB9B"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "056A33AA4D2E4C12"
-				stage: "dp.minecraft.the_end.kill.minecraft.blaze"
-				type: "gamestage"
-			}]
-			x: 4.25d
-			y: 2.0d
-		}
-		{
-			icon: {
-				id: "minecraft:wither_skeleton_skull"
-			}
-			id: "42B8C31FCE9A02BC"
-			rewards: [{
-				id: "6B3EC9B7599B1716"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "2247C7E926F5449F"
-				stage: "dp.minecraft.the_end.kill.minecraft.wither_skeleton"
-				type: "gamestage"
-			}]
-			x: 4.25d
-			y: 3.5d
-		}
-		{
-			icon: {
-				id: "minecraft:ghast_tear"
-			}
-			id: "66D4E93ABD22A753"
-			rewards: [{
-				id: "4D82B87454EA7834"
-				type: "xp"
-				xp: 100
-			}]
-			tasks: [{
-				id: "4E33946967F789EF"
-				stage: "dp.minecraft.the_end.kill.minecraft.ghast"
-				type: "gamestage"
-			}]
-			x: 4.25d
-			y: 5.0d
-		}
-		{
-			icon: {
-				id: "explorerscompass:explorerscompass"
-			}
-			id: "6AAA884F9D447F47"
-			optional: true
-			rewards: [{
-				id: "4B7952D78EEC582E"
-				type: "xp"
-				xp: 50
-			}]
-			shape: "circle"
-			size: 0.8d
-			tags: ["opcional"]
-			tasks: [{
-				id: "6C3C626033D57935"
-				structure: "minecraft:bastion_remnant"
-				type: "structure"
-			}]
-			x: 6.25d
-			y: 6.5d
-		}
-		{
-			icon: {
-				id: "minecraft:golden_axe"
-			}
-			id: "34A1E08F063D054D"
-			rewards: [{
-				id: "717733DD9BFC3BAE"
-				type: "xp_levels"
-				xp_levels: 5
-			}]
-			shape: "diamond"
-			size: 1.25d
-			tags: ["chefe"]
-			tasks: [{
-				id: "4B21D81728496D9C"
-				stage: "dp.minecraft.the_end.kill.minecraft.piglin_brute"
-				type: "gamestage"
-			}]
-			x: 4.25d
-			y: 6.5d
-		}
-		{
-			icon: {
-				id: "explorerscompass:explorerscompass"
-			}
-			id: "2EB1737C648D56C8"
-			optional: true
-			rewards: [{
-				id: "35E28FF61D21DC97"
-				type: "xp"
-				xp: 50
-			}]
-			shape: "circle"
-			size: 0.8d
-			tags: ["opcional"]
-			tasks: [{
-				advancement: "cataclysm:find_burning_arena"
-				criterion: ""
-				id: "66F888C5CC466D50"
-				type: "advancement"
-			}]
-			x: 6.25d
-			y: 8.0d
-		}
-		{
-			icon: {
-				id: "cataclysm:ignis_spawn_egg"
-			}
-			id: "6BA06914CDC2BC04"
-			rewards: [{
-				id: "73927C97B5AAA252"
-				type: "xp_levels"
-				xp_levels: 15
-			}]
-			shape: "diamond"
-			size: 1.5d
-			tags: ["chefe"]
-			tasks: [{
-				id: "5FF0275D73F4A9DA"
-				stage: "dp.minecraft.the_end.kill.cataclysm.ignis"
-				type: "gamestage"
-			}]
-			x: 4.25d
-			y: 8.0d
+			x: 0.0d
+			y: -4.0d
 		}
 		{
 			icon: {
@@ -1212,12 +1494,12 @@
 				id: "21C9352A403235DA"
 				type: "advancement"
 			}]
-			x: 6.25d
-			y: 9.5d
+			x: -10.5d
+			y: -1.5d
 		}
 		{
 			icon: {
-				id: "cataclysm:netherite_monstrosity_spawn_egg"
+				id: "cataclysm:monstrous_horn"
 			}
 			id: "12341735182F5E34"
 			rewards: [{
@@ -1226,24 +1508,24 @@
 				xp_levels: 15
 			}]
 			shape: "diamond"
-			size: 1.5d
+			size: 1.25d
 			tags: ["chefe"]
 			tasks: [{
 				id: "4D5D7B5A65B51A92"
 				stage: "dp.minecraft.the_end.kill.cataclysm.netherite_monstrosity"
 				type: "gamestage"
 			}]
-			x: 4.25d
-			y: 9.5d
+			x: -12.0d
+			y: -1.5d
 		}
 		{
 			icon: {
 				id: "explorerscompass:explorerscompass"
 			}
-			id: "258064041CF2D752"
+			id: "2EB1737C648D56C8"
 			optional: true
 			rewards: [{
-				id: "1F31F3CABF681118"
+				id: "35E28FF61D21DC97"
 				type: "xp"
 				xp: 50
 			}]
@@ -1251,42 +1533,86 @@
 			size: 0.8d
 			tags: ["opcional"]
 			tasks: [{
-				id: "6D750AA63558A2E0"
-				structure: "block_factorys_bosses:underworld_arena"
+				advancement: "cataclysm:find_burning_arena"
+				criterion: ""
+				id: "66F888C5CC466D50"
+				type: "advancement"
+			}]
+			x: -5.25d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "cataclysm:ignitium_ingot"
+			}
+			id: "6BA06914CDC2BC04"
+			rewards: [{
+				id: "73927C97B5AAA252"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tags: ["chefe"]
+			tasks: [{
+				id: "5FF0275D73F4A9DA"
+				stage: "dp.minecraft.the_end.kill.cataclysm.ignis"
+				type: "gamestage"
+			}]
+			x: -6.75d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "279D394A61118313"
+			optional: true
+			rewards: [{
+				id: "21C1F192BE1A146A"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "7F81AD6185AD3F59"
+				structure: "block_factorys_bosses:kraken_ship"
 				type: "structure"
 			}]
-			x: 6.25d
-			y: 11.0d
+			x: 8.25d
+			y: -1.5d
 		}
 		{
 			icon: {
-				id: "block_factorys_bosses:underworld_knight_spawn_egg"
+				id: "block_factorys_bosses:kraken_tooth"
 			}
-			id: "45929CEF949C99E2"
+			id: "3A6330BFA877741C"
 			rewards: [{
-				id: "05D4074C5EA71466"
+				id: "0D789541F920ED2D"
 				type: "xp_levels"
 				xp_levels: 15
 			}]
 			shape: "diamond"
-			size: 1.5d
+			size: 1.25d
 			tags: ["chefe"]
 			tasks: [{
-				id: "1CA474293259A1F1"
-				stage: "dp.minecraft.the_end.kill.block_factorys_bosses.underworld_knight"
+				id: "2BFD628AE56EF78C"
+				stage: "dp.minecraft.the_end.kill.block_factorys_bosses.kraken"
 				type: "gamestage"
 			}]
-			x: 4.25d
-			y: 11.0d
+			x: 6.75d
+			y: -1.5d
 		}
 		{
 			icon: {
 				id: "explorerscompass:explorerscompass"
 			}
-			id: "4859DCAF90F7A30E"
+			id: "0F12982DB7CDDE71"
 			optional: true
 			rewards: [{
-				id: "480DB7AE77060967"
+				id: "545A9AAC423181C1"
 				type: "xp"
 				xp: 50
 			}]
@@ -1294,43 +1620,43 @@
 			size: 0.8d
 			tags: ["opcional"]
 			tasks: [{
-				advancement: "legendary_monsters:locate_lava_eater"
+				advancement: "cataclysm:find_cursed_pyramid"
 				criterion: ""
-				id: "58F4BE3BFEA83854"
+				id: "2D51F56FC9829403"
 				type: "advancement"
 			}]
-			x: 6.25d
-			y: 12.5d
+			x: 13.5d
+			y: -1.5d
 		}
 		{
 			icon: {
-				id: "legendary_monsters:lava_eater_spawn_egg"
+				id: "cataclysm:remnant_skull"
 			}
-			id: "74A56B78004CBE1F"
+			id: "1B06CE2194821AE6"
 			rewards: [{
-				id: "5A76EFEA1F4E6CBF"
+				id: "20076004AE6FD175"
 				type: "xp_levels"
 				xp_levels: 15
 			}]
 			shape: "diamond"
-			size: 1.5d
+			size: 1.25d
 			tags: ["chefe"]
 			tasks: [{
-				id: "27D49CCAD2C53E1C"
-				stage: "dp.minecraft.the_end.kill.legendary_monsters.lava_eater"
+				id: "23017F5597BB3344"
+				stage: "dp.minecraft.the_end.kill.cataclysm.ancient_remnant"
 				type: "gamestage"
 			}]
-			x: 4.25d
-			y: 12.5d
+			x: 12.0d
+			y: -1.5d
 		}
 		{
 			icon: {
 				id: "explorerscompass:explorerscompass"
 			}
-			id: "2D4446EDEF7AB389"
+			id: "68214CBB571CEE14"
 			optional: true
 			rewards: [{
-				id: "3F847F191E033E50"
+				id: "3FDE25CDF99178C0"
 				type: "xp"
 				xp: 50
 			}]
@@ -1338,56 +1664,88 @@
 			size: 0.8d
 			tags: ["opcional"]
 			tasks: [{
-				advancement: "legendary_monsters:locate_soul_fortress_remains"
+				advancement: "cataclysm:find_ancient_factory"
 				criterion: ""
-				id: "22522A768C45F435"
+				id: "324344991FC887BE"
 				type: "advancement"
 			}]
-			x: 6.25d
-			y: 14.0d
+			x: -5.25d
+			y: 4.5d
 		}
 		{
 			icon: {
-				id: "legendary_monsters:withered_horn"
+				id: "cataclysm:witherite_block"
 			}
-			id: "563994722D6283ED"
+			id: "7702C2BFB6B9DD1E"
 			rewards: [{
-				id: "261E2BB767476814"
+				id: "72B15AE4EA4ECACF"
 				type: "xp_levels"
 				xp_levels: 15
 			}]
 			shape: "diamond"
-			size: 1.5d
+			size: 1.25d
 			tags: ["chefe"]
 			tasks: [{
-				id: "04799B1F19156D7C"
-				stage: "dp.minecraft.the_end.kill.legendary_monsters.withered_abomination"
+				id: "1216E2D0E44F27B0"
+				stage: "dp.minecraft.the_end.kill.cataclysm.the_harbinger"
 				type: "gamestage"
 			}]
-			x: 4.25d
-			y: 14.0d
+			x: -6.75d
+			y: 4.5d
+		}
+		{
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "0A4D689010ED6F67"
+			optional: true
+			rewards: [{
+				id: "60AB360459B87B41"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				advancement: "legendary_monsters:locate_abandoned_crypt"
+				criterion: ""
+				id: "146E17EA73CA7435"
+				type: "advancement"
+			}]
+			x: 8.25d
+			y: 4.5d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:soul_great_sword"
+			}
+			id: "4A03D16D5341D27D"
+			rewards: [{
+				id: "2CAB20A2FB37ED29"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tags: ["chefe"]
+			tasks: [{
+				id: "77A0A48CB03B66C3"
+				stage: "dp.minecraft.the_end.kill.legendary_monsters.posessed_paladin"
+				type: "gamestage"
+			}]
+			x: 6.75d
+			y: 4.5d
 		}
 		{
 			dependencies: [
-				"7702C2BFB6B9DD1E"
-				"32A35DC6F348280A"
-				"4A03D16D5341D27D"
-				"1B06CE2194821AE6"
-				"3DB122C3D3656D4D"
-				"6849D03D4AF97E72"
-				"198D86DFD85FE611"
-				"3A6330BFA877741C"
 				"05A299077849B90E"
-				"6FC5DE18EAA5405F"
-				"3F88CE1D5913F091"
-				"42B8C31FCE9A02BC"
-				"66D4E93ABD22A753"
-				"34A1E08F063D054D"
-				"6BA06914CDC2BC04"
 				"12341735182F5E34"
-				"45929CEF949C99E2"
-				"74A56B78004CBE1F"
-				"563994722D6283ED"
+				"6BA06914CDC2BC04"
+				"3A6330BFA877741C"
+				"1B06CE2194821AE6"
+				"7702C2BFB6B9DD1E"
+				"4A03D16D5341D27D"
 			]
 			icon: {
 				id: "minecraft:end_portal_frame"
@@ -1418,7 +1776,7 @@
 				type: "gamestage"
 			}]
 			x: 0.0d
-			y: 8.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["35CA3F853DFB9B2A"]
@@ -1450,7 +1808,7 @@
 				type: "dimension"
 			}]
 			x: 0.0d
-			y: 12.5d
+			y: 4.0d
 		}
 	]
 }

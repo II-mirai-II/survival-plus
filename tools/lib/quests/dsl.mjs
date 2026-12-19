@@ -57,9 +57,21 @@ export function image(texture, opts = {}) {
 }
 
 /**
+ * Retrato 3D de uma criatura (vai em `images`): textura quadrada e animada (APNG), filmada no jogo e guardada em
+ * resourcepacks-src/Mirai Livro, pasta livro/mobs. Quem não tem o Certain Questing Additions vê o primeiro quadro.
+ * id: 'mod:criatura'. opts: as de image(), com `size` no lugar de w e h. Criatura sem retrato: erro no build.
+ */
+export const MOBS = 'survivalplus:textures/gui/livro/mobs'
+export const mobTexture = (id) => `${MOBS}/${id.replace(':', '/')}.png`
+export function mob(id, { size = 2, ...opts } = {}) {
+  return { texture: mobTexture(id), w: size, h: size, ...opts }
+}
+
+/**
  * Plaquinha com texto (vai em `images`). A largura sai do texto, para a letra ficar do mesmo tamanho em todas.
  * opts: x, y (centro; com near, deslocamento a partir da quest ou link `near`), color ('#RRGGBB': borda e tom),
- *       quest (clicar abre), hover, key, th (altura do texto em casas; padrão 0,28).
+ *       quest (clicar abre), hover, key, th (altura do texto em casas; padrão 0,28), after (quest: só aparece
+ *       depois que ela estiver completa).
  */
 export function placa(text, opts = {}) {
   return { placa: { text, ...opts } }

@@ -305,9 +305,9 @@
 	#Replaces the drowned swim up goal with a better one, allowing them to leap out of the water. Only entity types in the enhancedai:drowned/change_swim_up tag are affected by this feature.
 	"Enable Better drowned swim up" = true
 	#Makes drowned able to attack during daytime instead of standing still. Only entity types in the enhancedai:drowned/attack_during_day tag are affected by this feature.
-	"Enable Drowned attack during day" = true
+	"Enable Drowned attack during day" = false
 	#Makes drowned immune to sunlight for a couple of seconds before starting to burn. Only entity types in the enhancedai:drowned/sun_resistant tag are affected by this feature.
-	"Enable Sun resistant drowned" = true
+	"Enable Sun resistant drowned" = false
 
 	#Makes drowned immune to sunlight for a couple of seconds before starting to burn. Only entity types in the enhancedai:drowned/sun_resistant tag are affected by this feature.
 	[Drowned."Sun resistant drowned"]

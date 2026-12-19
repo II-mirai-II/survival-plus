@@ -4,6 +4,7 @@
  * Entrada: quests-src/pack.mjs (configurações e grupos) e quests-src/chapters/*.mjs (um capítulo por arquivo, na
  * ordem do nome). Saída: config/ftbquests/quests/ (data.snbt, chapter_groups.snbt, chapters/*.snbt e
  * lang/pt_br.snbt), que ninguém edita à mão: cada build regrava a pasta inteira e apaga o que sobrou.
+ * Também grava, no texture pack Mirai Livro, quais capítulos usam cada fundo animado (ver writeScenes).
  *
  * IDs: saem de sha1 da chave (capítulo, quest, tarefa, recompensa), então são os mesmos a cada build. O progresso
  * dos jogadores (world/ftbquests/ no servidor) fica preso a eles: mudar a chave de uma quest publicada zera o
@@ -20,6 +21,7 @@ import { pathToFileURL } from 'node:url'
 import { addJar, addLangJson, addResourceFiles, emptyRegistry, nameOf, textureExists } from './quests/registry.mjs'
 import { byte, dbl, inline, lng, toSnbt } from './quests/snbt.mjs'
 import { vanillaJar, vanillaPtBr } from './quests/vanilla.mjs'
+import { mobTexture } from './quests/dsl.mjs'
 import { readDpRequirements } from './quests/dp.mjs'
 
 export const QUESTS_DIR = 'config/ftbquests/quests'
@@ -82,6 +84,45 @@ const SNAP = 0.75 // meia casa da grade de 1,5 dos capítulos desenhados à mão
 const round = (v) => Math.round(v * 100) / 100
 const snapUp = (v) => Math.ceil(v / SNAP - 1e-9) * SNAP
 const snap = (v) => Math.round(v / SNAP) * SNAP
+
+/**
+ * Desenho feito à mão, para o capítulo em que o automático embaralha as linhas:
+ * - pos: { chave: [x, y] } (chave da quest ou 'capitulo/quest' do link);
+ * - explorar: { y, quests: [...], x (padrão 0), nome } -> fileira das opcionais avulsas, dentro de uma moldura e sem as
+ *   linhas até a primeira quest (elas continuam dependendo dela).
+ */
+function posicionar(ch, errors) {
+  const nodes = new Map([...ch.quests, ...ch.links].map((q) => [q.key, q]))
+  const por = (key, x, y) => {
+    const q = nodes.get(key)
+    if (!q) errors.push(`${ch.file}: posição para "${key}", que não é quest nem link do capítulo.`)
+    else Object.assign(q, { x, y })
+    return q
+  }
+  for (const [key, [x, y]] of Object.entries(ch.pos ?? {})) por(key, x, y)
+  if (ch.explorar) {
+    const { quests, x = 0, y, nome = 'Para explorar', color = '#E8B85A' } = ch.explorar
+    quests.forEach((key, i) => {
+      const q = por(key, x + i * 1.5, y)
+      if (q && !q.link) q.hideDeps = true
+    })
+    const area = { x: [x - 0.5, x + (quests.length - 1) * 1.5 + 0.5], y: [y - 0.5, y + 0.5] }
+    ch.images = [...(ch.images ?? []), { moldura: { nome, color, area, rotulo: 'topo', key: 'explorar' } }]
+  }
+}
+
+/**
+ * `centrar: true`: leva o meio do capítulo para o ponto (0, 0). É para o primeiro capítulo do livro: ao abrir, o FTB
+ * mostra esse ponto e ignora o autofocus.
+ */
+function centrar(ch) {
+  const nodes = [...ch.quests, ...ch.links]
+  for (const k of ['x', 'y']) {
+    const vs = nodes.map((n) => n[k])
+    const meio = snap((Math.min(...vs) + Math.max(...vs)) / 2)
+    for (const n of nodes) n[k] = round(n[k] - meio)
+  }
+}
 
 /**
  * Colunas pela profundidade das dependências dentro do capítulo; em cada coluna, cada quest tenta ficar na altura
@@ -235,7 +276,8 @@ const LONG_DESC = 800 // caracteres: acima disso a descrição ganha uma segunda
 
 /**
  * Descrição pronta para o FTB: '---' sozinho na linha vira quebra de página; sem '---', a descrição longa quebra
- * na linha em branco mais perto do meio. A abertura do capítulo (kind intro) ganha o ícone grande no topo, quando o
+ * na linha em branco mais perto do meio. A missão com retrato 3D ganha o retrato no topo; a abertura do
+ * capítulo (kind intro), o ícone grande, quando o
  * item tem textura própria (textures/item).
  */
 function descLines(q, reg) {
@@ -259,6 +301,8 @@ function descLines(q, reg) {
     }
     if (best >= 0) lines = [...lines.slice(0, best), PAGE, ...lines.slice(best + 1)]
   }
+  const retrato = portrait(q.icon, reg)?.components?.['ftbquests:icon']
+  if (retrato) lines = [`{image:${retrato} width:80 height:80 align:center}`, '', ...lines]
   const icon = iconItemId(q.icon)
   if (q.kind === 'intro' && icon && reg) {
     const [ns, path] = icon.split(':')
@@ -281,41 +325,15 @@ function iconOf(icon) {
 const iconItemId = (icon) => (typeof icon === 'string' ? icon : icon?.id)
 
 /**
- * Fundo temático do capítulo (opção `fundo`): a textura em ladrilhos de `tile` casas sobre a área das quests, com o
- * alpha caindo do centro para as bordas (vinheta). Imagem por ladrilho porque o FTB grava só o caminho da textura e
- * perderia um tile_size. As linhas de dependência ficam por baixo das imagens: alpha baixo.
- * fundo: { texture, tile = 3, alpha = 36, color, margin = 1.5 }
+ * Ovo de invocação como ícone vira o retrato 3D da criatura, quando ele existe no Mirai Livro. O ícone é o item
+ * custom_icon do FTB apontando para a textura: passa pelo servidor dedicado, que não conhece ícones de entidade.
  */
-function backdrop(ch, errors, decor = []) {
-  const f = ch.fundo
-  if (!f) return []
-  for (const k of Object.keys(f)) if (!['texture', 'tile', 'alpha', 'color', 'margin'].includes(k)) errors.push(`${ch.file}: fundo com opção desconhecida "${k}".`)
-  const nodes = [...(ch.quests ?? []), ...(ch.links ?? [])].filter((q) => q.x !== undefined && q.y !== undefined)
-  if (!nodes.length) return []
-  const { tile = 3, alpha = 36, margin = 1.5 } = f
-  // a área das quests e das imagens de posição fixa (molduras, plaquinhas), com folga
-  const pts = [...nodes.map((q) => [q.x, q.y]), ...decor.filter((im) => im.near === undefined).flatMap((im) => [[im.x - (im.w ?? 1) / 2, im.y - (im.h ?? 1) / 2], [im.x + (im.w ?? 1) / 2, im.y + (im.h ?? 1) / 2]])]
-  const x0 = Math.min(...pts.map((p) => p[0])) - margin
-  const x1 = Math.max(...pts.map((p) => p[0])) + margin
-  const y0 = Math.min(...pts.map((p) => p[1])) - margin
-  const y1 = Math.max(...pts.map((p) => p[1])) + margin
-  const cx = (x0 + x1) / 2
-  const cy = (y0 + y1) / 2
-  const nx = Math.max(1, Math.ceil((x1 - x0) / tile))
-  const ny = Math.max(1, Math.ceil((y1 - y0) / tile))
-  const out = []
-  for (let i = 0; i < nx; i++) {
-    for (let j = 0; j < ny; j++) {
-      const x = cx + (i - (nx - 1) / 2) * tile
-      const y = cy + (j - (ny - 1) / 2) * tile
-      // distância elíptica ao centro: 0 no meio, 1 na borda da área
-      const d = Math.hypot((x - cx) / ((nx * tile) / 2), (y - cy) / ((ny * tile) / 2))
-      const a = Math.round(alpha * Math.max(0, 1 - d * d))
-      if (a < 4) continue
-      out.push({ texture: f.texture, key: `fundo_${i}_${j}`, x, y, w: tile, h: tile, alpha: a, color: f.color, order: -10 })
-    }
-  }
-  return out
+const RETRATO_MIN = 1.5
+const RETRATO_ESCALA = 1.45
+function portrait(icon, reg) {
+  const m = /^([a-z0-9_.-]+:[a-z0-9_./-]+)_spawn_egg$/.exec(iconItemId(icon) ?? '')
+  const tex = m && mobTexture(m[1])
+  return tex && reg?.textures.has(tex) ? { id: 'ftbquests:custom_icon', components: { 'ftbquests:icon': tex } } : icon
 }
 
 /* ------------------------------------------------------------------ molduras e plaquinhas */
@@ -392,7 +410,7 @@ function placaImgs(key, { x, y, text, color, th = PLACA_TH, w, order = 3, quest,
 const placaW = (text, th = PLACA_TH) => textW(text, th) + 0.5
 
 const MOLDURA_KEYS = ['nome', 'color', 'hover', 'area', 'rotulo', 'alinhar', 'pad', 'alpha', 'key']
-const PLACA_KEYS = ['text', 'x', 'y', 'near', 'color', 'quest', 'hover', 'key', 'th']
+const PLACA_KEYS = ['text', 'x', 'y', 'near', 'color', 'quest', 'hover', 'key', 'th', 'after']
 
 /**
  * Resolve as entradas especiais de `images` depois do layout (devolve a lista de imagens comuns):
@@ -463,7 +481,7 @@ function decorations(ch, errors) {
         else ((x = q.x + x), (y = q.y + y))
       }
       const pl = placaImgs(p.key ?? `placa_${p.text}`, { ...p, x, y })
-      out.push(...pl.images)
+      out.push(...(p.after ? pl.images.map((im) => ({ ...im, after: p.after })) : pl.images))
       placed.push({ x, y, x0: x - pl.w / 2, x1: x + pl.w / 2, y0: y - pl.h / 2, y1: y + pl.h / 2 })
       continue
     }
@@ -581,8 +599,10 @@ export function compileQuests({ pack, chapters }, reg) {
       // papel visual antes do layout: o tamanho entra no espaçamento
       if (q.kind && !KINDS[q.kind]) errors.push(`${where}: quest "${q.key}" com kind "${q.kind}" desconhecido (${Object.keys(KINDS).join(', ')}).`)
       const v = visualOf(q)
+      // criatura em miniatura não se reconhece: o retrato 3D pede uma missão maior
+      const size = portrait(q.icon, reg) !== q.icon ? Math.max(v.size ?? 1, RETRATO_MIN) : v.size
       q.shape = v.shape
-      q.size = v.size === 1 ? undefined : v.size
+      q.size = size === 1 ? undefined : size
       q.tags = v.tags
     }
   }
@@ -632,6 +652,7 @@ export function compileQuests({ pack, chapters }, reg) {
   for (const key of questIndex.keys()) visit(key, [])
 
   /* capítulos */
+  const scenes = new Map() // id do capítulo -> cena (fundo animado)
   const orderInGroup = new Map()
   let nQuests = 0
   let nTasks = 0
@@ -642,10 +663,16 @@ export function compileQuests({ pack, chapters }, reg) {
     orderInGroup.set(ch.group, order + 1)
     text(`chapter.${ch.id}.title`, ch.title)
     text(`chapter.${ch.id}.chapter_subtitle`, splitLines(ch.subtitle))
-    if (ch.icon) checkId(`${where}: ícone do capítulo`, 'item', reg?.items, iconItemId(ch.icon))
+    if (ch.icon) checkId(`${where}: ícone do capítulo`, 'item', reg?.items, iconItemId(portrait(ch.icon, reg)))
     if (!ch.title) warnings.push(`${where}: capítulo sem título.`)
 
+    const scene = ch.cena ?? g?.cena
+    if (scene) scenes.set(ch.id, scene)
+    if (ch.fundo) errors.push(`${where}: "fundo" não existe mais; o fundo do capítulo é a cena animada ("cena").`)
+
+    posicionar(ch, errors)
     layout(ch)
+    if (ch.centrar) centrar(ch)
     const decor = decorations(ch, errors) // molduras podem descer quests: antes de gravar as posições
     const quests = []
     for (const q of ch.quests ?? []) {
@@ -655,7 +682,7 @@ export function compileQuests({ pack, chapters }, reg) {
       text(`quest.${q.id}.quest_subtitle`, q.subtitle)
       text(`quest.${q.id}.quest_desc`, descLines(q, reg))
       for (const k of Object.keys(q)) if (!QUEST_KEYS.has(k)) errors.push(`${qw}: opção desconhecida "${k}".`)
-      if (q.icon) checkId(`${qw}, ícone`, 'item', reg?.items, iconItemId(q.icon))
+      if (q.icon) checkId(`${qw}, ícone`, 'item', reg?.items, iconItemId(portrait(q.icon, reg)))
       if (!q.tasks.length) errors.push(`${qw}: sem tarefas (o FTB a daria como completa de cara).`)
 
       const tasks = q.tasks.map((t, i) => {
@@ -734,7 +761,9 @@ export function compileQuests({ pack, chapters }, reg) {
       quests.push({
         dependencies: deps.length ? deps : undefined,
         hide_dependency_lines: q.hideDeps ? true : undefined,
-        icon: iconOf(q.icon),
+        icon: iconOf(portrait(q.icon, reg)),
+        // o quadro do retrato tem sobra dos lados; crescendo, o bicho enche a forma
+        icon_scale: portrait(q.icon, reg) !== q.icon ? dbl(RETRATO_ESCALA) : undefined,
         id: q.id,
         invisible: q.invisible ? true : undefined,
         min_required_dependencies: q.minDeps,
@@ -762,7 +791,7 @@ export function compileQuests({ pack, chapters }, reg) {
     }
 
     /* imagens: mesmo formato do ChapterImage.writeData do FTB (padrões omitidos, o id entra junto) */
-    const images = [...backdrop(ch, errors, decor), ...decor].map((im, i) => {
+    const images = decor.map((im, i) => {
       const iw = `${where}: imagem ${i + 1} (${im.texture})`
       for (const k of Object.keys(im)) if (!['texture', 'x', 'y', 'w', 'h', 'rotation', 'color', 'alpha', 'order', 'hover', 'text', 'align', 'shadow', 'quest', 'after', 'near', 'key'].includes(k)) errors.push(`${iw}: opção desconhecida "${k}".`)
       if (typeof im.texture !== 'string' || (reg && !textureExists(reg, im.texture))) errors.push(`${iw}: textura que não existe no pack.`)
@@ -820,7 +849,7 @@ export function compileQuests({ pack, chapters }, reg) {
       }
     })
 
-    const autofocus = ch.autofocus ? questIndex.get(`${ch.key}/${ch.autofocus}`)?.id : undefined
+    const autofocus = ch.autofocus ? centerFrom(ch, questIndex.get(`${ch.key}/${ch.autofocus}`)?.quest) : undefined
     if (ch.autofocus && !autofocus) errors.push(`${where}: autofocus "${ch.autofocus}" não é uma quest do capítulo.`)
     files.set(
       `chapters/${ch.key}.snbt`,
@@ -830,7 +859,7 @@ export function compileQuests({ pack, chapters }, reg) {
         default_quest_shape: ch.shape ?? '',
         filename: ch.key,
         group: g?.id ?? '',
-        icon: iconOf(ch.icon),
+        icon: iconOf(portrait(ch.icon, reg)),
         id: ch.id,
         images,
         order_index: order,
@@ -888,7 +917,7 @@ export function compileQuests({ pack, chapters }, reg) {
   files.set('chapter_groups.snbt', toSnbt({ chapter_groups: [...groups.values()].map((g) => inline({ id: g.id })) }))
   files.set(`lang/${LOCALE}.snbt`, toSnbt(lang))
 
-  return { files, errors, warnings, stats: { groups: groups.size, chapters: chapters.length, quests: nQuests, tasks: nTasks } }
+  return { files, scenes, errors, warnings, stats: { groups: groups.size, chapters: chapters.length, quests: nQuests, tasks: nTasks } }
 }
 
 /* ------------------------------------------------------------------ gravação */
@@ -927,6 +956,73 @@ function writeTree(dir, files) {
 }
 
 /**
+ * Onde o capítulo abre. O FTB põe a missão do autofocus no meio da tela; com a abertura no canto, metade da tela sairia
+ * vazia. O centro vai para a missão (ou link) mais perto do meio do capítulo, sem que a de `autofocus` saia da tela.
+ * 12 × 6 casas para cada lado cabem numa janela de 1920 × 1080 com a interface no tamanho 2 (o padrão do pack).
+ */
+function centerFrom(ch, start) {
+  if (!start) return undefined
+  const nodes = [...ch.quests.filter((q) => !q.secret && !q.invisible), ...ch.links]
+  const clamp = (v, a, b) => Math.min(Math.max(v, a), b)
+  const middle = (k, half) => {
+    const vs = nodes.map((n) => n[k])
+    const [lo, hi] = [Math.min(...vs), Math.max(...vs)]
+    // capítulo maior que a tela: o meio da primeira tela, e não o do capítulo
+    const m = hi - lo > 2 * half ? lo + half + 1 : (lo + hi) / 2
+    return clamp(m, start[k] - half + 1, start[k] + half - 1)
+  }
+  const [x, y] = [middle('x', 14.5), middle('y', 7.5)]
+  const far = (n) => Math.hypot(n.x - x, n.y - y)
+  return nodes.reduce((a, b) => (far(b) < far(a) - 1e-6 ? b : a), start).id
+}
+
+/* ------------------------------------------------------------------ fundos animados */
+
+const BOOK_PACK = 'resourcepacks-src/Mirai Livro/assets'
+const SHADERS = `${BOOK_PACK}/survivalplus/shaders/core`
+
+/**
+ * Liga cada capítulo à sua cena, para o Certain Questing Additions (o mod lê chapter_shaders.json do texture pack).
+ * Cena = resourcepacks-src/Mirai Livro/assets/survivalplus/shaders/core/livro_<cena>.fsh, escrita à mão; o .json de
+ * cada uma (uniforms, igual para todas) e o mapa saem daqui. Sem o mod, o livro usa o fundo do tema.
+ */
+function writeScenes(root, scenes, fallback, errors) {
+  const dir = join(root, SHADERS)
+  const have = existsSync(dir) ? readdirSync(dir).filter((f) => /^livro_.+\.fsh$/.test(f)).map((f) => f.slice(6, -4)) : []
+  for (const s of new Set([...scenes.values(), fallback])) if (!have.includes(s)) errors.push(`Quests: cena "${s}" não existe (${SHADERS}/livro_${s}.fsh).`)
+  const mat = { type: 'matrix4x4', count: 16, values: [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1] }
+  const write = (path, data) => {
+    const full = join(root, path)
+    const text = JSON.stringify(data, null, 2) + '\n'
+    if (existsSync(full) && readFileSync(full, 'utf8') === text) return
+    mkdirSync(dirname(full), { recursive: true })
+    writeFileSync(full, text)
+  }
+  for (const s of have) {
+    write(`${SHADERS}/livro_${s}.json`, {
+      blend: { func: 'add', srcrgb: 'one', dstrgb: 'zero' },
+      vertex: 'minecraft:position_tex',
+      fragment: `survivalplus:livro_${s}`,
+      samplers: [],
+      attributes: ['Position', 'UV0'],
+      uniforms: [
+        { name: 'ModelViewMat', ...mat },
+        { name: 'ProjMat', ...mat },
+        { name: 'size', type: 'float', count: 2, values: [1920, 1080] },
+        { name: 'scrollOffset', type: 'float', count: 2, values: [0, 0] },
+        { name: 'scrollSize', type: 'float', count: 2, values: [0, 0] },
+        { name: 'time', type: 'float', count: 1, values: [0] },
+        { name: 'zoom', type: 'float', count: 1, values: [16] }
+      ]
+    })
+  }
+  write(`${BOOK_PACK}/certain_questing_additions/chapter_shaders.json`, {
+    default: `survivalplus:livro_${fallback}`,
+    chapters: Object.fromEntries([...scenes].map(([id, s]) => [id, `survivalplus:livro_${s}`]))
+  })
+}
+
+/**
  * Gera config/ftbquests/quests/ a partir de quests-src/.
  * opts: mc (versão do Minecraft), jars (Buffers dos mods; null pula a validação de ids), errors, warnings.
  */
@@ -945,6 +1041,7 @@ export async function buildQuests(root, { mc, jars, errors, warnings }) {
     console.log(`Quests: ${out.errors.length} erro(s); ${QUESTS_DIR}/ não foi tocada.`)
     return out
   }
+  writeScenes(root, out.scenes, source.pack.cena, errors)
   const changed = writeTree(join(root, QUESTS_DIR), out.files)
   const s = out.stats
   console.log(`Quests: ${s.groups} grupos, ${s.chapters} capítulos, ${s.quests} quests, ${s.tasks} tarefas${changed ? ` (${changed} arquivo(s) de ${QUESTS_DIR}/ atualizado(s))` : ''}.`)

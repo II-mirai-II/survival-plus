@@ -1,14 +1,32 @@
-import { adv, dim, give, item, levels, quest, structure, xp } from '../../tools/lib/quests/dsl.mjs'
+import { adv, dim, give, item, kill, levels, quest, structure, xp } from '../../tools/lib/quests/dsl.mjs'
 
 // Depois do portal: fortaleza, bastião, netherita, Wither e o caminho até a Fortaleza do End.
 export default {
   key: 'nether',
   group: 'jornada',
+  cena: 'nether',
   title: 'Era do Nether',
   subtitle: 'Fortalezas, netherita e o caminho para o End',
   icon: 'minecraft:netherrack',
-  fundo: { texture: 'minecraft:block/nether_bricks', alpha: 40 },
   autofocus: 'chegada',
+  pos: {
+    chegada: [0, 0.75],
+    fortaleza: [2.25, -1.5],
+    vara_blaze: [4.5, -2.25],
+    pocoes: [6.75, -3.75],
+    olho_ender: [6.75, -2.25],
+    stronghold: [9, -2.25],
+    cranio: [4.5, -0.75],
+    wither: [6.75, -0.75],
+    sinalizador: [9, -0.75],
+    cacada: [4.5, 0.75],
+    piglins: [2.25, 0],
+    bastiao: [2.25, 1.5],
+    barbaro: [4.5, 2.25],
+    detritos: [2.25, 3],
+    netherita: [4.5, 3.75]
+  },
+  explorar: { y: 6, quests: ['ghasts', 'mns', 'calabouco_nether', 'strider'] },
   quests: [
     quest('chegada', {
       title: 'Bem-vindo ao Nether',
@@ -28,7 +46,7 @@ export default {
       icon: 'minecraft:nether_bricks',
       deps: ['chegada'],
       desc: [
-        'As fortalezas foram refeitas: maiores, com salas novas, mais baús e mais perigo. É nelas que vivem os &6blazes&r e os &6esqueletos wither&r que o Portal do End pede.',
+        'As fortalezas foram refeitas: maiores, com salas novas, mais baús e mais perigo. É nelas que vivem os &6blazes&r e os &6esqueletos wither&r, que dão os crânios para invocar o Wither.',
         '',
         'A Bússola do Explorador funciona no Nether: procure a fortaleza na lista.'
       ],
@@ -75,7 +93,7 @@ export default {
       desc: [
         'Quatro blocos de areia (ou terra) das almas em T e os três crânios em cima. Ele explode ao nascer e destrói blocos: invoque longe de tudo, de preferência no subsolo.',
         '',
-        'Derrotá-lo conta para o Portal do End e dá a &6Estrela do Nether&r, que faz o sinalizador e acorda o Harbinger do Cataclysm.'
+        'Derrotá-lo conta para o Portal do End e dá a &6Estrela do Nether&r, que faz o sinalizador e liga o Wither Robô-Mecânico (o Harbinger) do Cataclysm.'
       ],
       tasks: [adv('minecraft:nether/summon_wither')],
       rewards: [levels(5)]
@@ -107,11 +125,38 @@ export default {
       icon: 'minecraft:gilded_blackstone',
       deps: ['chegada'],
       desc: [
-        'Castelos dos piglins, cheios de ouro e de piglins bárbaros, que não se acalmam com ouro. Um deles está na lista do Portal do End.',
+        'Castelos dos piglins, cheios de ouro e de piglins bárbaros, que não se acalmam com ouro.',
         '',
         'Os baús dos bastiões são o melhor lugar para achar o Modelo de Melhoria de Netherita.'
       ],
       tasks: [adv('minecraft:nether/find_bastion')],
+      rewards: [levels(3)]
+    }),
+    quest('cacada', {
+      title: 'Caçada na fortaleza',
+      icon: 'minecraft:blaze_spawn_egg',
+      optional: true,
+      deps: ['fortaleza'],
+      desc: ['Por curiosidade (nenhum portal pede): 10 blazes e 10 esqueletos wither. Resistência ao fogo resolve metade, e leite tira o efeito Wither.'],
+      tasks: [kill('minecraft:blaze', 10), kill('minecraft:wither_skeleton', 10)],
+      rewards: [levels(5)]
+    }),
+    quest('ghasts', {
+      title: 'Devolver ao remetente',
+      icon: 'minecraft:ghast_tear',
+      optional: true,
+      deps: ['chegada'],
+      desc: ['Rebata a bola de fogo do ghast com um golpe ou uma flecha. Três ghasts derrotados fecham a missão.'],
+      tasks: [kill('minecraft:ghast', 3)],
+      rewards: [levels(3)]
+    }),
+    quest('barbaro', {
+      title: 'Piglin bárbaro',
+      icon: 'minecraft:golden_axe',
+      optional: true,
+      deps: ['bastiao'],
+      desc: ['Guarda os bastiões. Ouro não o acalma, e ele não renasce: lute com calma, um de cada vez.'],
+      tasks: [kill('minecraft:piglin_brute')],
       rewards: [levels(3)]
     }),
     quest('detritos', {

@@ -7,9 +7,11 @@
 	chapter.0B7B2D234C9C9148.title: "Era do End"
 	chapter.15A570954132AE9F.chapter_subtitle: ["Farmer's Delight e os pratos de cada dimensão"]
 	chapter.15A570954132AE9F.title: "Cozinha"
+	chapter.1C6790DD9DD94C19.chapter_subtitle: ["Dragões de fogo, gelo e raio, e as feras dos mitos"]
+	chapter.1C6790DD9DD94C19.title: "Ice and Fire"
 	chapter.2402945C65E6B2DB.chapter_subtitle: ["Mergulho, tubarões e os chefes do mar"]
 	chapter.2402945C65E6B2DB.title: "Oceanos"
-	chapter.2501E4334BC67D9A.chapter_subtitle: ["O Nether e os chefes difíceis que abrem o End"]
+	chapter.2501E4334BC67D9A.chapter_subtitle: ["Os sete mais fortes do mundo"]
 	chapter.2501E4334BC67D9A.title: "Portal do End"
 	chapter.2F71FD5DD7F40503.chapter_subtitle: ["Do primeiro dia ao primeiro portal"]
 	chapter.2F71FD5DD7F40503.title: "Era do Overworld"
@@ -45,7 +47,7 @@
 	chapter.77E1EB5A2651715D.title: "Decoração e música"
 	chapter.78CCC71791CA5F19.chapter_subtitle: ["Os atalhos que fazem falta no vanilla"]
 	chapter.78CCC71791CA5F19.title: "Qualidade de vida"
-	chapter.7AD0D027D447F27C.chapter_subtitle: ["Os chefes do Overworld que abrem o Nether"]
+	chapter.7AD0D027D447F27C.chapter_subtitle: ["Cinco chefes do Overworld abrem o Nether"]
 	chapter.7AD0D027D447F27C.title: "Portal do Nether"
 	chapter.7D5706EF86437C33.chapter_subtitle: ["O Escultor, o Sol e as criaturas do mundo"]
 	chapter.7D5706EF86437C33.title: "Mowzie's Mobs"
@@ -56,56 +58,94 @@
 	chapter_group.72B71F1E746CCE4D.title: "&bTecnologia"
 	file.0000000000000001.title: "Survival Plus"
 	image.00C18A467DF263FB.title: "Sirok"
+	image.0167D1491F7438CD.title: "Monstruosidade de Netherita"
 	image.01D6D71F5A914CFE.title: "Nether"
+	image.0284FC2DFFC130A3.title: "Monstruosidade de Netherita, A Demolidora do Nether"
 	image.037731A98CE8DEC9.title: "Helvar"
+	image.0397D65D525852DD.title: "Wither Robô-Mecânico, A Máquina das Cavernas"
 	image.03F88D255ED7A857.title: "Cozinha, armazenamento e decoração: para fazer a qualquer hora."
 	image.051CFCD9807BE2E5.title: "Além do End"
 	image.051F235A91D0076B.title: "Legendary"
+	image.05A1B07505119E4E.title: "Cada um tem um truque. Nenhum portal pede estes: é desafio por conta própria."
+	image.05A2CB6D0A84399E.title: "Fóssil Ancestral"
+	image.06957C372D897673.title: "Derrotado"
+	image.0767690BD84EE108.title: "Derrotado"
+	image.079B505738D41E5F.title: "Nerakyss, The Kraken"
 	image.086C0259C982295E.title: "Ashlord"
+	image.0C8F5825659B1427.title: "Paladino Possuído"
 	image.0E2DFB0D634B1B04.title: "Qualidade de vida"
 	image.0E95FADCC124C4BC.title: "Os desafios do Bosses'Rise."
 	image.0EE7422AB7C49B29.title: "Nether"
 	image.0F7B1AEC3BAA6986.title: "Fundo dos oceanos profundos. O Leviatã vem com um Sacrifício Abissal no Altar do Abismo."
 	image.0FF3EE2F03D1B33E.title: "Overworld"
+	image.10BB3D828A4FEF79.title: "Paladino Possuído"
 	image.124B9DE6ED45D255.title: "Aventura"
 	image.12BB6184150DCA0D.title: "Forja das Almas"
 	image.13757034F0C07F18.title: "Energia e magia"
+	image.17B3D59ADADF7229.title: "Derrotado"
+	image.182F78CEDEC75DDD.title: "Nerakyss"
 	image.19F42B29E039A014.title: "Uma arena subterrânea dos Ermos do Nether e dos Vales das Almas."
 	image.1AF9013AEC64BE15.title: "Mutant Monsters."
 	image.1B702109F4B30E63.title: "Bem-vindo"
 	image.1E18E12B83797E33.title: "Costa"
+	image.1E4AE09FF2C500C8.title: "Para explorar"
 	image.1EE85D10680DAF13.title: "Create"
+	image.1F6DA04F0EB7FCC3.title: "Derrotado"
 	image.1F9E51AEBEC9B5F8.title: "Subsolo"
+	image.20B66D2C80E67423.title: "Wither"
+	image.20F57D5152668D6B.title: "Derrotado"
 	image.226055937B2D2E40.title: "Picos"
 	image.228B7A2CC607CFD4.title: "Estruturas"
 	image.229974CB686A08E9.title: "Neve"
 	image.23378D86B37958DE.title: "Cripta"
 	image.24300E484A881AF4.title: "Cidades do End e as estruturas do Moog's End."
+	image.248F24FD8E8AC9A1.title: "Cobóleto Gladiador"
 	image.25F4615FE2437E5C.title: "Armazenamento"
 	image.263F1DDFC55F78F5.title: "O Ninho do Verme, nos desertos."
+	image.263FDAD133F3E4AF.title: "Aço dracônico, o metal mais forte do mod."
+	image.264F35D2801871C7.title: "Frostmaw"
 	image.265A2EC6BC74BCAE.title: "Vilas"
+	image.277A7615DCEA8549.title: "Derrotado"
 	image.29A3250FE82C0056.title: "Vilas, guardas e ataques."
+	image.2D3BADF03C6CF2C5.title: "Frostmaw"
 	image.2DF349FFF2B07321.title: "Cidadela (End)"
+	image.30F7E63AB76E5CF4.title: "Companheiros"
+	image.31DE795DC5CA814B.title: "Ice and Fire"
 	image.331BD0287637E40F.title: "Mar"
+	image.33833FFA83C8297C.title: "Colosso do Musgo"
+	image.33A8042C77BE7C9C.title: "Derrotado"
 	image.3519616245E0F771.title: "No alto da Torre do Dragão, em planícies, selvas, pântanos e savanas."
+	image.35D0C41B5225DD98.title: "Monstros"
 	image.36F42C84AF46801B.title: "Fortalezas, bastiões e as estruturas do Moog's Nether."
+	image.374033F025BE518B.title: "Sirok, The Sandworm"
+	image.38DBCD123539698C.title: "Para explorar"
+	image.3AE2C75D9BBC0880.title: "Dragão de Fogo\\nDesertos, planícies, selvas e mesas."
 	image.3C8610362FA0C74C.title: "Skor"
 	image.3CECA2AD2BC4B91E.title: "Cozinha"
 	image.3DFEAAE84FDDF758.title: "Mutantes"
+	image.3E9F3FA651C220A1.title: "Guardião-Mestre"
+	image.3F4AACBB0453266A.title: "Derrotado"
 	image.3FA5A50D19E7D262.title: "Jornada"
 	image.400E9E0603A0E16B.title: "Selva"
+	image.41353400DF14EB6D.title: "Forja"
+	image.415B796F3508A232.title: "Fóssil Ancestral, O dinossauro Egípcio"
 	image.41FF19C34E8EE5AB.title: "Latão e trens"
+	image.433DA6D6A9494F09.title: "Dragão de Raio\\nPântanos, selvas, savanas e mesas."
+	image.434EC6BDB62D0A93.title: "Preparo"
 	image.436C94F2DB93A716.title: "A espinha do livro: do primeiro dia até depois do End, com os dois portais trancados no caminho."
-	image.43FFDBA4DD814221.title: "A Pirâmide Amaldiçoada, no deserto. Kobolediator nos andares de baixo; o Remanescente Ancestral na câmara do fundo."
+	image.43FFDBA4DD814221.title: "A Pirâmide Amaldiçoada, no deserto. O Cobóleto Gladiador nos andares de baixo; o Fóssil Ancestral na câmara do fundo."
 	image.4463AB8B860A9194.title: "Cidade Abissal"
 	image.44B29E8119BCCB96.title: "Ermos do Nether e Vales das Almas."
 	image.44EFD024C3F9E49E.title: "End"
 	image.45705963B7F4AE30.title: "Perto do Navio do Kraken, nos oceanos profundos."
 	image.4583245512873994.title: "Costas rochosas: a Naga ataca à noite, de longe e mergulhando."
 	image.45B4C0B4E6781E47.title: "No Nether. A Monstruosidade de Netherita acorda quando você chega perto."
+	image.45B50AD426B80175.title: "Derrotado"
+	image.45EA4382211F6D2E.title: "Guardião-Mestre"
 	image.464C6EF2ECF094CF.title: "Bosses'Rise"
 	image.464DC2B74D24848C.title: "Florestas escuras e taigas."
 	image.4680AC8D5F4F73FF.title: "Cidade submersa nos oceanos quentes, onde mora a Scylla."
+	image.4756F1B400F8EA32.title: "Wither"
 	image.4A6D263997544EA3.title: "Picos e prados das montanhas."
 	image.4B1ECAED4EB60975.title: "O Bosque Umvuthana, nas savanas: os guerreiros mascarados e, no alto, o Umvuthi."
 	image.4BAE747108984346.title: "Overworld"
@@ -114,13 +154,18 @@
 	image.50CA6D5BB7B796A4.title: "Nerakyss"
 	image.5135DFD54F5674B3.title: "Mowzie's"
 	image.51524E062D98ED5E.title: "Ilagers"
+	image.534C9F4741D65F82.title: "Derrotado"
 	image.54A4DDAFDC63AA49.title: "Planícies nevadas. Aptrgangr nos andares e ruínas em volta; Maledictus no Túmulo Amaldiçoado, no fundo."
+	image.55ED7029AEC62FF0.title: "Derrotado"
 	image.55ED9A62BB749FDE.title: "A Cripta Abandonada: um reino desmoronado no subsolo de florestas e planícies."
 	image.570308BE3FCB827F.title: "Cidades e vilas do fundo do mar."
 	image.583931D06471D166.title: "Templo Nebuloso"
+	image.5A2DBEE517B0C50B.title: "Criação"
 	image.5A5F27F921335B6A.title: "O Esconderijo do Yeti, nas planícies nevadas."
 	image.5A8ADEB53F8CAFF8.title: "No meio das selvas."
+	image.5B1D301CDDBEB9DA.title: "Sirok"
 	image.5BF513371E95DC3F.title: "Um capítulo por mod de chefes e exploração. Comece quando a Jornada chegar perto."
+	image.5D724975AC08EB35.title: "Wither Robô-Mecânico"
 	image.5D99B166534FCC97.title: "A Pirâmide Arruinada, nos desertos."
 	image.5EDA8A57184D6F52.title: "Desafios"
 	image.5F424DC5E6C512C0.title: "Oceanos"
@@ -129,26 +174,36 @@
 	image.60ECFA7B350F7177.title: "Planícies nevadas, taigas nevadas e picos de gelo."
 	image.626E38C25792CDA5.title: "Decoração"
 	image.62B84BE28395D10D.title: "End"
+	image.62FDF2BD81CD7304.title: "Cobóleto Gladiador"
 	image.63D9B3B4273C1EB2.title: "Nether"
 	image.64BA7E691D477BF8.title: "O mosteiro de pedra no alto dos picos: a casa do Escultor, com Bluffs nos corredores."
 	image.667F356E86ABAD4A.title: "Portal do Nether"
-	image.67AD27DE36CE61AD.title: "Subsolo do Overworld. O Harbinger liga com uma Estrela do Nether."
+	image.67AD27DE36CE61AD.title: "Subsolo do Overworld. O Wither Robô-Mecânico (Harbinger) liga com uma Estrela do Nether."
+	image.67B2CCEC8B48ACD4.title: "Derrotado"
+	image.69365BF7F232758F.title: "Criaturas que dá para domar."
 	image.69CEC5FA4E270C1A.title: "Cataclysm"
+	image.6A4D9F68256B7BD7.title: "Para explorar"
+	image.6C428025200C4D78.title: "Ignis"
+	image.6C765C2E1DCEAC12.title: "Ignis, o Campeão do Nether"
 	image.6D3D550972A00912.title: "Aviação"
 	image.6D3D78E3547E475A.title: "Prisão do Gelo"
 	image.6DD4CCB44B8B6557.title: "Savana"
+	image.6EF66D1D2EE78FCE.title: "Os três elementos e o que fazer com o que eles deixam."
 	image.6FE021556706DFCA.title: "End"
 	image.6FEDC5DF2DB95C57.title: "Fábrica Ancestral"
 	image.703FBE104255BB3C.title: "Pirâmide"
 	image.7063BEDE1971C702.title: "Ad Astra"
 	image.722AC49B79B469F9.title: "Forte Ancestral"
+	image.72F8883FB18FEF99.title: "O que levar na mochila antes de sair atrás de fera."
 	image.72F8995B674B6E49.title: "À noite"
 	image.738D9CC1FFE467F9.title: "Tecnologia"
+	image.7401742C98BC4419.title: "Do ovo ao dragão montado."
 	image.747720F553AA1D79.title: "Ilagers"
 	image.75556886F739D5CE.title: "Portal do End"
 	image.75A651192CD88554.title: "Ruínas nas terras altas do End, com o Guardião Ender."
 	image.760BD324965BA912.title: "Cavernas e florestas à noite."
 	image.772038ADE457297D.title: "Nas selvas."
+	image.78D4F3B57150573F.title: "Dragões"
 	image.78F28B02F2067AAF.title: "Vilas, minas, templos e masmorras do Overworld."
 	image.791DA0A5664ED739.title: "Fauna"
 	image.79FCFD7562C7FDCE.title: "Ermos do Nether. Ignis vem com Cinzas Flamejantes no Altar de Fogo."
@@ -157,7 +212,9 @@
 	image.7B6EBB2C56F8A26A.title: "Biomas nevados: o Frostmaw dorme encolhido, parecendo um monte de neve."
 	image.7BB5A68602FBF799.title: "Ilhas do End."
 	image.7D4DAAA9EAD22678.title: "Pirâmide"
+	image.7E07D38891AA73FE.title: "Dragão de Gelo\\nPlanícies nevadas, taigas e picos."
 	image.7E7B49B0FD583A8D.title: "Templo Gélido"
+	image.7EC1639F1B0FAAB6.title: "Colosso do Musgo"
 	image.7F4142E7D84883F7.title: "Templo Musgoso"
 	quest.0008DF03C281A85E.quest_desc: [
 		"Capacete, traje, calças e botas espaciais, todos de aço. O traje guarda oxigênio, e o &6Carregador de Oxigênio&r (com energia e água) o enche."
@@ -168,6 +225,8 @@
 	quest.000EFCD90771E562.quest_desc: ["Na tela de troca de um aldeão que ainda não negociou com ninguém, &e[C]&r sorteia outras ofertas. Repita até aparecer o livro encantado que você quer."]
 	quest.000EFCD90771E562.quest_subtitle: "Trade Cycling"
 	quest.000EFCD90771E562.title: "Trocas melhores"
+	quest.0016F2B90428DDFE.quest_desc: ["Três &6Manuscritos&r (dos baús das estruturas do mod) viram o &6Bestiário&r: o livro que explica cada criatura, com desenho e tudo."]
+	quest.0016F2B90428DDFE.title: "Bestiário"
 	quest.0041A1636296637C.quest_desc: [
 		"O minério mais raro do jogo, entre Y=8 e Y=22 no Nether. Aguenta explosões: camas e TNT são um jeito clássico de achar."
 		""
@@ -188,12 +247,6 @@
 		"O ovo é seu para chocar."
 	]
 	quest.0108CD59340600F0.title: "Esqueletossauro"
-	quest.01255F235E89FE16.quest_desc: [
-		"Vive no Esconderijo do Yeti, nas planícies nevadas."
-		""
-		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
-	]
-	quest.01255F235E89FE16.title: "Encontre o esconderijo do Yeti"
 	quest.015448D1CD89A091.quest_desc: ["O Feiticeiro e os baús da cabana deixam &6Pó Incomum&r."]
 	quest.015448D1CD89A091.title: "Cabana do Feiticeiro"
 	quest.01818EEB3986A051.quest_desc: ["Suba a bordo de um Mega Navio e saqueie o baú do tesouro."]
@@ -207,6 +260,15 @@
 	quest.0295ED55E272849C.title: "Cidade submersa"
 	quest.029CCAC3ADD5C51F.quest_desc: ["A Abominação deixa &6Ossos&r e &6Chifres Decompostos&r. Com um bloco de ouro, viram a &6Foice Decomposta&r (segure o botão direito para avançar ferindo quem estiver no caminho); sozinhos, a &6Caixa Torácica Decomposta&r, um peitoral que protege do efeito wither e o devolve a quem ataca você."]
 	quest.029CCAC3ADD5C51F.title: "Foice Decomposta"
+	quest.02EB7F473AD337D2.quest_desc: [
+		"Quem guarda ovos são as fêmeas adultas, que dormem nas cavernas. Cada elemento choca de um jeito, em uns 3 dias:"
+		"&6Fogo:&r o ovo em cima de um fogo que não apaga (netherrack)."
+		"&bGelo:&r o ovo dentro d'água. Ela congela em volta."
+		"&dRaio:&r o ovo a céu aberto, na chuva."
+		""
+		"Fique por perto quando chocar: o filhote é de quem estiver ali."
+	]
+	quest.02EB7F473AD337D2.title: "Ovo de dragão"
 	quest.02F531A60FF05F1A.quest_desc: ["A guardiã alta das ruínas do coro."]
 	quest.02F531A60FF05F1A.title: "Sentinela do Coro"
 	quest.02FB71B4EB8A5C32.quest_desc: ["Cobre em madeira descascada vira &6Revestimento de Cobre&r, à prova d'água: a base das máquinas de fluidos."]
@@ -223,6 +285,22 @@
 		"O &6latão&r é a receita aquecida mais importante, e o calor forte vem do &6Queimador de Blaze&r: próximo capítulo."
 	]
 	quest.0327170CC6B7F551.title: "Batedeira Mecânica"
+	quest.032BACB6E3C7DA3A.quest_desc: [
+		"{image:survivalplus:textures/gui/livro/mobs/legendary_monsters/frostbitten_golem.png width:80 height:80 align:center}"
+		""
+		"Guarda o Templo Gélido, em planícies nevadas, taigas nevadas e picos de gelo."
+		""
+		"&7Dica:&r Leve comida boa e ataque nas pausas entre os golpes."
+	]
+	quest.032BACB6E3C7DA3A.title: "Golem Gélido"
+	quest.0396AC1D614F0A50.quest_desc: [
+		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/fire_dragon.png width:80 height:80 align:center}"
+		""
+		"Os mais novos pousam em ninhos de terra queimada, a céu aberto, em desertos, planícies, selvas e mesas. Os antigos dormem em cavernas, no subsolo dos mesmos biomas, sobre uma montanha de ouro. Qualquer idade vale."
+		""
+		"&7Dica:&r Resistência ao fogo, arco e armadura boa. Ele destrói o terreno em volta: lute longe da base. O capítulo &6Ice and Fire&r ensina a se preparar."
+	]
+	quest.0396AC1D614F0A50.title: "Dragão de Fogo"
 	quest.03D6068DFE42437F.quest_desc: ["Derrote um tubarão. Eles atacam quem está na água: não mergulhe sem armadura."]
 	quest.03D6068DFE42437F.title: "Vamos precisar de um barco maior"
 	quest.03F9ACE3A4720F14.quest_desc: [
@@ -241,6 +319,14 @@
 		"As quests com seta moram em outros capítulos; aqui elas aparecem para você ver o mapa inteiro."
 	]
 	quest.0487B1D88A0E103D.title: "O que há por aí"
+	quest.049A1DA7961A1342.quest_desc: [
+		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/sea_serpent.png width:80 height:80 align:center}"
+		""
+		"A dona do alto-mar, e &6muito rara&r por aqui: quase ninguém vai cruzar com uma. Quando ela saltar, acerte no ar."
+		""
+		"As escamas fazem a &6armadura da Maré&r, e as presas, o tridente."
+	]
+	quest.049A1DA7961A1342.title: "Serpente Marinha"
 	quest.04AB738BF38BC034.quest_desc: [
 		"Na mesa de ferraria: peça de netherita + lingote de ignítio + &6Molde de Ignítio&r (molde de netherita com pó de blaze e tijolos do Nether)."
 		""
@@ -255,7 +341,11 @@
 		"Experiência líquida também vaza de cano quebrado."
 	]
 	quest.04D1BEC4663C422C.title: "Uma \"experiência\" de banho"
-	quest.053475D06E354C44.quest_desc: ["Derrote os cinco chefes do Bosses'Rise: Skor, Sirok, Nerakyss, Helvar e Ashlord."]
+	quest.053475D06E354C44.quest_desc: [
+		"{image:survivalplus:textures/gui/livro/mobs/block_factorys_bosses/infernal_dragon.png width:80 height:80 align:center}"
+		""
+		"Derrote os cinco chefes do Bosses'Rise: Skor, Sirok, Nerakyss, Helvar e Ashlord."
+	]
 	quest.053475D06E354C44.quest_subtitle: "Bosses'Rise"
 	quest.053475D06E354C44.title: "Sem amarras"
 	quest.054155DAFEFF47F8.quest_desc: [
@@ -316,6 +406,14 @@
 	quest.06FA115E7D67D518.title: "Solo rico"
 	quest.071D242973D5DB44.quest_desc: ["O Invocador deixa a &6Essência Primordial&r, o coração da Mesa de Imbuir."]
 	quest.071D242973D5DB44.title: "Essência Primordial"
+	quest.076110D87E7032FB.quest_desc: [
+		"Uma tumba de pedra escura nos biomas nevados, onde o Pavor espera."
+		""
+		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
+		""
+		"&7As estruturas do Ice and Fire só existem em terreno novo: no nosso mundo, a mais de 2.000 blocos do centro.&r"
+	]
+	quest.076110D87E7032FB.title: "Encontre o Mausoléu"
 	quest.07716FF50FF29FD7.quest_desc: [
 		"Ao morrer, &ao inventário não cai no chão&r: você renasce com tudo."
 		""
@@ -325,8 +423,14 @@
 	]
 	quest.07716FF50FF29FD7.quest_subtitle: "Soul Debt: a dívida da alma"
 	quest.07716FF50FF29FD7.title: "Morrer aqui custa caro"
+	quest.0785F7C5A6E2D829.quest_desc: [
+		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/hippocampus.png width:80 height:80 align:center}"
+		""
+		"O cavalo do mar. Dê &6alga&r para domar e ponha uma sela: não há nada mais rápido na água. As &6Escamas Brilhantes&r que ele deixa fazem poção de respiração aquática."
+	]
+	quest.0785F7C5A6E2D829.title: "Hipocampo"
 	quest.088929E8366E5557.quest_desc: [
-		"O Remanescente deixa cair a &6Tempestade de Areia na Garrafa&r: o botão direito invoca duas tempestades que giram à sua volta."
+		"O Fóssil Ancestral deixa cair a &6Tempestade de Areia na Garrafa&r: o botão direito invoca duas tempestades que giram à sua volta."
 		""
 		"Na Bigorna de Fusão, com o Arco Amaldiçoado, ela vira a Fúria do Deserto."
 	]
@@ -362,6 +466,14 @@
 		"Quando você (ou alguém da sua party do Dynamic Portals) derrotar, esta missão se completa sozinha."
 	]
 	quest.0A977AD83ED905CD.title: "Derrote: Sirok, The Sandworm"
+	quest.0AB3C261CBA2932B.quest_desc: [
+		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/hydra.png width:80 height:80 align:center}"
+		""
+		"Corte uma cabeça e nascem duas. O remédio é &6fogo&r: com a hidra em chamas, o pescoço não cresce de novo. Ela só morre quando sobra uma cabeça."
+		""
+		"Deixa a presa (flecha que suga vida) e o &6Coração de Hidra&r, que regenera quem o carrega na barra quando está ferido."
+	]
+	quest.0AB3C261CBA2932B.title: "Hidra"
 	quest.0AB7AD0998AB7E6A.quest_desc: [
 		"{image:minecraft:textures/item/spyglass.png width:32 height:32 align:center}"
 		""
@@ -393,6 +505,8 @@
 		"O próximo capítulo, &6Era do End&r, explica a luta e o que vem depois."
 	]
 	quest.0B7A494446EF0E6A.title: "Entre no End"
+	quest.0BCC0C2DB10E1032.quest_desc: ["Espada de osso + &6sangue de dragão&r. O de fogo queima, o de gelo congela, o de raio eletrocuta."]
+	quest.0BCC0C2DB10E1032.title: "Espada batizada"
 	quest.0BD06AEB43FE6246.quest_desc: ["O &6Moedor&r mói o que cai nele: trigo vira farinha, flores viram corante, cascalho vira sílex, osso vira farinha de osso. Para dobrar minério, o caminho são as &6Rodas de Moer&r, no próximo capítulo."]
 	quest.0BD06AEB43FE6246.title: "Moedor"
 	quest.0BD7D947F581336D.quest_desc: [
@@ -416,6 +530,14 @@
 		"&6Ceraunus:&r arremesse a âncora; agachado, ondas em leque."
 	]
 	quest.0CA7F37CCF117F1F.title: "Armas da tempestade"
+	quest.0CBAFB2922D7389D.quest_desc: [
+		"{image:survivalplus:textures/gui/livro/mobs/legendary_monsters/cloud_golem.png width:80 height:80 align:center}"
+		""
+		"Guarda o Templo Nebuloso, nos picos e prados das montanhas."
+		""
+		"&7Dica:&r Ele lança raios. Leve blocos para não cair da montanha e Queda Suave nas botas."
+	]
+	quest.0CBAFB2922D7389D.title: "Cumulonimbus, o Golem das Nuvens"
 	quest.0CC2A0CD13AF4928.quest_desc: [
 		"Uma &6Gaveta&r guarda muitos itens de um tipo só e mostra o item e a quantidade na frente. Clique com o item para guardar; clique duas vezes rápido para guardar todos os iguais do inventário. Bater nela tira os itens de volta."
 		""
@@ -449,16 +571,24 @@
 	quest.0D1CE8929EAC08AD.title: "Facilidades do pack"
 	quest.0D31053F9005B90A.quest_desc: ["O esqueleto de uma baleia no fundo do mar, cheio de vida em volta."]
 	quest.0D31053F9005B90A.title: "Carcaça de baleia"
+	quest.0DA6AC8799344D4A.quest_desc: [
+		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/stymphalian_bird.png width:80 height:80 align:center}"
+		""
+		"Bandos de bronze nos pântanos, que atiram as próprias penas. Leve escudo."
+		""
+		"As penas viram a &6Flecha de Estínfalo&r, que voa reto, sem cair."
+	]
+	quest.0DA6AC8799344D4A.title: "Pássaros de Estínfalo"
 	quest.0DCBF72196ACA111.quest_desc: [
 		"Os guerreiros Umvuthana deixam cair máscaras: cada uma dá um efeito (velocidade, pressa, resistência, salto, força ou vida extra)."
 		""
 		"Com uma máscara na cabeça, dá para entrar no bosque disfarçado. Lá em cima, o Umvuthi aceita uma oferenda em troca da &6Bênção do Sol&r: de mão vazia, você chama raios de sol, empurra inimigos e dispara um feixe."
 		""
-		"Faça isso &cantes&r de derrotá-lo: o Portal do Nether pede o Umvuthi morto."
+		"Faça isso &cantes&r de derrotá-lo."
 	]
 	quest.0DCBF72196ACA111.title: "A bênção do Sol"
 	quest.0DE03970EAD023E0.quest_desc: [
-		"Derrote todos os chefes do mar: Karkinos, Fera das Conchas, Guardião Ancião, Kraken, Leviatã e Scylla."
+		"Derrote todos os chefes do mar: Karkinos, Fera das Conchas, Guardião-Mestre, Kraken, Leviatã e Scylla."
 		""
 		"Marque quando todos estiverem derrotados. Para comemorar, um &6Conduíte&r dá respiração e visão debaixo d'água em volta dele."
 	]
@@ -505,12 +635,6 @@
 	quest.0F8D7256FC78669E.title: "O que é isso?"
 	quest.0FE479736E86E044.quest_desc: ["As &6Cavernas Sulfúricas&r têm &6Enxofre&r. Ele faz a &6Carga de Profundidade&r, que explode debaixo d'água."]
 	quest.0FE479736E86E044.title: "Cavernas de enxofre"
-	quest.0FF58DEB69393223.quest_desc: [
-		"Fica parado numa câmara de pedra subterrânea do Overworld, com uma grade na entrada."
-		""
-		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
-	]
-	quest.0FF58DEB69393223.title: "Encontre a Câmara do Wroughtnaut"
 	quest.103C70FE5DA42F84.quest_desc: [
 		"O golpe congela o alvo. Agachado, segure e solte o botão direito para uma onda de espinhos de gelo; pule segurando o botão direito para um salto que esmaga o chão."
 		""
@@ -536,7 +660,7 @@
 	]
 	quest.10CFD405A6A58E6E.title: "Refeição completa"
 	quest.10FEC2B4565D67AE.quest_desc: [
-		"Derrote todos os chefes do Cataclysm: Ignis, Leviatã, Remanescente Ancestral, Harbinger, Monstruosidade de Netherita, Guardião Ender, Maledictus e Scylla."
+		"Derrote todos os chefes do Cataclysm: Ignis, Leviatã, Fóssil Ancestral, Wither Robô-Mecânico (Harbinger), Monstruosidade de Netherita, Guardião Ender, Maledictus e Scylla."
 		""
 		"Vale a conquista do próprio mod: chefes derrotados antes contam."
 	]
@@ -544,7 +668,9 @@
 	quest.11634120014B4293.quest_desc: [
 		"&e[K]&r liga e desliga o shader. Se o jogo ficar pesado numa luta, desligar o shader é o jeito mais rápido de ganhar FPS."
 		""
-		"No Mirai Launcher, a tela de gráficos tem níveis prontos para cada tipo de PC."
+		"No Mirai Launcher, a tela de gráficos tem níveis prontos para cada tipo de PC. O shader do pack é o &6Complementary&r; se você escolher outro, ele fica."
+		""
+		"Tocha na mão ilumina o caminho, e o som ecoa nas cavernas. &e[F3]&r mostra FPS e coordenadas, em português."
 		""
 		"Segure &e[C]&r para dar zoom."
 	]
@@ -576,12 +702,6 @@
 	]
 	quest.12B85864A6D0D49A.quest_subtitle: "Controlify"
 	quest.12B85864A6D0D49A.title: "Prefere controle?"
-	quest.12E9074C84FA4161.quest_desc: [
-		"Ashlord mora no alto da Torre do Dragão, em planícies, selvas, pântanos e savanas."
-		""
-		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
-	]
-	quest.12E9074C84FA4161.title: "Encontre a Torre do Dragão"
 	quest.131F7A1162D1968D.quest_desc: [
 		"Clique com o &6Terminal sem Fio&r num terminal para ligá-los. Depois, &e[Y]&r abre o estoque de qualquer lugar dentro do alcance."
 		""
@@ -617,6 +737,14 @@
 		"A pele também faz a &6Mandíbula Flamejante&r: botão direito empurra quem está perto e faz você cuspir fogo."
 	]
 	quest.145177D733764AC7.title: "Botas Flamejantes"
+	quest.1470E9F44C7602F8.quest_desc: [
+		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/gorgon.png width:80 height:80 align:center}"
+		""
+		"Olhar nos olhos dela é morrer na hora, &cpetrificado&r. Entre com a &6Venda&r."
+		""
+		"A cabeça que ela deixa faz o mesmo com os outros: segure o botão direito e o alvo vira pedra. Só funciona uma vez."
+	]
+	quest.1470E9F44C7602F8.title: "Cabeça de Górgona"
 	quest.150D39201AC8F883.quest_desc: [
 		"Há três em cada Monumento Oceânico, nos oceanos profundos."
 		""
@@ -637,6 +765,8 @@
 		"Daqui em diante: a fortaleza (blazes e esqueletos wither), os piglins e seus bastiões, a netherita, o Wither e, no fim, o caminho até a Fortaleza do End."
 	]
 	quest.16390C4C97D169EE.title: "Bem-vindo ao Nether"
+	quest.164DD67A0AAEE4A2.quest_desc: ["Um manuscrito e duas tábuas. Ponha o Bestiário no atril e gaste manuscritos para abrir páginas novas."]
+	quest.164DD67A0AAEE4A2.title: "Atril de Bestiário"
 	quest.16766B1C9CEFA36A.quest_desc: ["Os Golens Ender da Cidadela Arruinada deixam cair o &6Núcleo do Vazio&r: o botão direito faz runas do vazio brotarem do chão. Ele também entra em fusões."]
 	quest.16766B1C9CEFA36A.title: "Núcleo do Vazio"
 	quest.168595CCF9621B13.quest_desc: ["Tocha não acende debaixo d'água; o &6Bastão Luminoso&r, sim. Leve uma pilha para o fundo."]
@@ -647,10 +777,26 @@
 	quest.16A5A9430F624F5E.title: "Um pequeno passo"
 	quest.16D658E37409C083.quest_desc: ["Dê um olho de aranha fermentado a um porco e jogue Elemento X nele."]
 	quest.16D658E37409C083.title: "Porco-Aranha"
+	quest.17713226F3A81E41.quest_desc: [
+		"O corpo fica no chão. Clique nele com o &6botão direito&r várias vezes: saem escamas, ossos, carne e, no fim, o crânio e o coração."
+		""
+		"&6Antes de esvaziar,&r use garrafas de vidro no corpo para tirar o &csangue&r. Ele entra nas armas e no aço dracônico."
+	]
+	quest.17713226F3A81E41.title: "O que sobra de um dragão"
 	quest.17C1E8D0AA46B1DD.quest_desc: ["Pouse em &6Mercúrio&r, o planeta mais perto do Sol."]
 	quest.17C1E8D0AA46B1DD.title: "Bronzeado e tanto"
 	quest.17CEB15EADB5C61C.quest_desc: ["Um esqueleto de dinossauro gigante vive num ninho de ossos no Nether."]
 	quest.17CEB15EADB5C61C.title: "Ninho do Esqueletossauro"
+	quest.18348CF762D59693.quest_desc: ["Tijolos de pedra com escamas de dragão. Use sempre o mesmo elemento na forja inteira: a forja de fogo só aceita sopro de fogo."]
+	quest.18348CF762D59693.title: "Tijolo de Forja"
+	quest.186D7312CA53B899.quest_desc: [
+		"{image:survivalplus:textures/gui/livro/mobs/cataclysm/aptrgangr.png width:80 height:80 align:center}"
+		""
+		"Minichefe dos draugr: anda pelos andares da Prisão do Gelo e pelas ruínas abandonadas em volta dela, nas planícies nevadas."
+		""
+		"&7Dica:&r Ele bate forte e a prisão está cheia de draugr: limpe o caminho antes e não lute cercado."
+	]
+	quest.186D7312CA53B899.title: "Aptrgangr"
 	quest.187AA4C64139FBAE.quest_desc: [
 		"{image:ftbquests:textures/item/book.png width:32 height:32 align:center}"
 		""
@@ -671,7 +817,7 @@
 	quest.187AA4C64139FBAE.quest_subtitle: "Seu guia pelos mods do pack"
 	quest.187AA4C64139FBAE.title: "O livro de missões"
 	quest.18845D210892627E.quest_desc: [
-		"Castelos dos piglins, cheios de ouro e de piglins bárbaros, que não se acalmam com ouro. Um deles está na lista do Portal do End."
+		"Castelos dos piglins, cheios de ouro e de piglins bárbaros, que não se acalmam com ouro."
 		""
 		"Os baús dos bastiões são o melhor lugar para achar o Modelo de Melhoria de Netherita."
 	]
@@ -687,21 +833,25 @@
 		""
 		"As missões de &7\"Encontre...\"&r são opcionais: servem para mostrar onde cada chefe mora."
 	]
-	quest.18CC66EB8098B42E.quest_subtitle: "13 requisitos do Dynamic Portals"
+	quest.18CC66EB8098B42E.quest_subtitle: "5 requisitos do Dynamic Portals"
 	quest.18CC66EB8098B42E.title: "O portal está apagado"
 	quest.1906E5A0B1B10A7D.quest_desc: ["O &6Distribuidor de Oxigênio&r enche um ambiente fechado de ar: uma base na Lua onde dá para tirar o capacete. O &6Normalizador de Gravidade&r acerta a gravidade."]
 	quest.1906E5A0B1B10A7D.title: "Respire fundo"
 	quest.193F6FE743C26DB2.quest_desc: ["Encontre todos os marcos do Moog's End: o Pátio de Enderkeep, a Cidadela Fantasma, o Arco Místico, um Mega Navio, Enderskog (o bosque mais raro do End), o Starlight Voyager e o Jardim Mítico."]
 	quest.193F6FE743C26DB2.title: "De ponta a ponta"
-	quest.198D86DFD85FE611.quest_desc: [
-		"A luta é na Cidade Abissal, no fundo dos oceanos profundos: ponha um Sacrifício Abissal no Altar do Abismo."
+	quest.19A7F9DFF92FE0A9.quest_desc: ["Rebata a bola de fogo do ghast com um golpe ou uma flecha. Três ghasts derrotados fecham a missão."]
+	quest.19A7F9DFF92FE0A9.title: "Devolver ao remetente"
+	quest.1A5602B291568620.quest_desc: [
+		"{image:survivalplus:textures/gui/livro/mobs/cataclysm/maledictus.png width:80 height:80 align:center}"
 		""
-		"&7Dica:&r Respiração aquática, Proteção e Agilidade Aquática são obrigatórias. Tridente com Lealdade rende muito."
+		"O cavaleiro espectral desperta no Túmulo Amaldiçoado, no andar mais fundo da Prisão do Gelo."
 		""
-		"Quando você (ou alguém da sua party do Dynamic Portals) derrotar, esta missão se completa sozinha."
+		"&7Dica:&r Leve escudo, poções de cura e Proteção na armadura."
 	]
-	quest.198D86DFD85FE611.title: "Derrote: Leviatã, O Terror do Oceano"
+	quest.1A5602B291568620.title: "Maledictus"
 	quest.1AC93AD23671641F.quest_desc: [
+		"{image:survivalplus:textures/gui/livro/mobs/cataclysm/scylla.png width:80 height:80 align:center}"
+		""
 		"Mora na &6Acrópole&r, uma cidade submersa nos oceanos quentes (o &6Olho da Tempestade&r aponta o caminho). Ficou fora do Dynamic Portals por estar longe demais do spawn."
 		""
 		"É a luta mais difícil do Cataclysm: respiração aquática, Agilidade Aquática e tridente."
@@ -716,6 +866,14 @@
 		"Quando você (ou alguém da sua party do Dynamic Portals) derrotar, esta missão se completa sozinha."
 	]
 	quest.1B06CE2194821AE6.title: "Derrote: Fóssil Ancestral, O dinossauro Egípcio"
+	quest.1BB8D51130FF25A8.quest_desc: [
+		"{image:survivalplus:textures/gui/livro/mobs/legendary_monsters/dune_sentinel.png width:80 height:80 align:center}"
+		""
+		"Desperta na Pirâmide Arruinada, nos desertos."
+		""
+		"&7Dica:&r É uma máquina de guerra resistente: leve a melhor arma que tiver e golpes críticos."
+	]
+	quest.1BB8D51130FF25A8.title: "Sentinela das Dunas"
 	quest.1C1DFCD0880E3910.quest_desc: [
 		"Entregue a Vara de Bluff ao Escultor e comece o teste: ele ergue uma coluna de pedra e você precisa chegar ao topo antes do tempo acabar. Cair pode matar."
 		""
@@ -731,7 +889,7 @@
 	quest.1CE4B96336D4B4DA.quest_desc: ["Atira flechas poderosas e bate forte de perto. Quando morre, desmonta em ossos que viram armadura."]
 	quest.1CE4B96336D4B4DA.title: "Esqueleto Mutante"
 	quest.1D1B94DA42B2F567.quest_desc: [
-		"As fortalezas foram refeitas: maiores, com salas novas, mais baús e mais perigo. É nelas que vivem os &6blazes&r e os &6esqueletos wither&r que o Portal do End pede."
+		"As fortalezas foram refeitas: maiores, com salas novas, mais baús e mais perigo. É nelas que vivem os &6blazes&r e os &6esqueletos wither&r, que dão os crânios para invocar o Wither."
 		""
 		"A Bússola do Explorador funciona no Nether: procure a fortaleza na lista."
 	]
@@ -742,6 +900,12 @@
 	quest.1D58673C981AE0DF.quest_desc: ["Maior, com quebra-cabeças e armadilhas. Olhe onde pisa."]
 	quest.1D58673C981AE0DF.quest_subtitle: "YUNG's Better Jungle Temples"
 	quest.1D58673C981AE0DF.title: "Templo da Selva"
+	quest.1D58EE4EA0E1879C.quest_desc: [
+		"Guarda o Templo Gélido, em planícies nevadas, taigas nevadas e picos de gelo."
+		""
+		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
+	]
+	quest.1D58EE4EA0E1879C.title: "Encontre o Templo Gélido"
 	quest.1DBB76E036BCD0E8.quest_desc: [
 		"A Sentinela do Coro deixa o &6Cristal do Coro&r; as Criaturas do Coro das ruínas, a &6Fruta do Coro Infectada&r."
 		""
@@ -763,12 +927,6 @@
 	quest.1E3CDC9C0AB983EA.title: "O marciano"
 	quest.1F3C951CE0469941.quest_desc: ["O &6Alto-forno Etriônico&r, ligado na energia, liga ferro e carvão em &6Lingote de Aço&r. Aço é o metal do primeiro foguete e do primeiro traje."]
 	quest.1F3C951CE0469941.title: "Aço"
-	quest.1F95276A59EA8066.quest_desc: [
-		"Desperta na Pirâmide Arruinada, nos desertos."
-		""
-		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
-	]
-	quest.1F95276A59EA8066.title: "Encontre a Pirâmide Arruinada"
 	quest.1F990BC80E111722.quest_desc: ["Coloque o &6Composto orgânico&r no chão. Com o tempo ele vira &6Solo rico&r; perto de água, luz e cogumelos, vira mais rápido."]
 	quest.1F990BC80E111722.title: "Composto orgânico"
 	quest.1FD3A0B72718F58E.quest_desc: ["Com o braço na mão, clique nas origens e nos destinos antes de colocá-lo. Ele pega de baús, esteiras e máquinas e entrega onde você mandou."]
@@ -781,6 +939,13 @@
 		"As metades de lâmina do Cavaleiro Assombrado fazem a &6Espada do Cavaleiro&r; as do Guarda Assombrado, a &6Alabarda Dourada&r."
 	]
 	quest.20EB94643E3B5387.title: "Cavaleiros assombrados"
+	quest.21278AD85F053E00.quest_desc: [
+		"Minichefe dos draugr: anda pelos andares da Prisão do Gelo e pelas ruínas abandonadas em volta dela, nas planícies nevadas."
+		""
+		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
+		"Atalho: o &6Olho da Maldição&r do Cataclysm, quando jogado, voa na direção dela."
+	]
+	quest.21278AD85F053E00.title: "Encontre a Prisão do Gelo"
 	quest.212FAADD71B86287.quest_desc: [
 		"O &6Chifre de Cobre&r chama seu cavalo: &eShift + usar&r (&bagachado + [LT]&r) no cavalo para vinculá-lo, depois &eusar&r &b[LT]&r em qualquer lugar para chamá-lo."
 		""
@@ -788,9 +953,19 @@
 	]
 	quest.212FAADD71B86287.quest_subtitle: "Horseman, Followers Teleport Too"
 	quest.212FAADD71B86287.title: "Seu cavalo, sempre por perto"
+	quest.213513F0DDC485E9.quest_desc: ["A serpente emplumada das selvas. Derrube-a com flechas, suba nas costas dela e aguente firme até ela se acalmar."]
+	quest.213513F0DDC485E9.title: "Anfíptero"
 	quest.213EA52F70790390.quest_desc: ["Uma torre sem gravidade nas ilhas de fora, com o &6Shulker Mímico&r no topo."]
 	quest.213EA52F70790390.quest_subtitle: "Legendary Monsters"
 	quest.213EA52F70790390.title: "Torre de Shulker"
+	quest.217FF1DD3AF74A98.quest_desc: ["Só aparece nos cemitérios, à noite, e atravessa paredes. Espada de Prata."]
+	quest.217FF1DD3AF74A98.title: "Fantasma"
+	quest.21E07BA1CD4CC50F.quest_desc: [
+		"Helvar espera numa arena subterrânea dos Ermos do Nether e dos Vales das Almas."
+		""
+		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
+	]
+	quest.21E07BA1CD4CC50F.title: "Encontre a Arena do Submundo"
 	quest.221BC813E46EBF78.quest_desc: [
 		"Ruínas nas terras altas do End, com o &6Guardião Ender&r, um dos chefes do Cataclysm. O &6Olho do Vazio&r do Cataclysm aponta a cidadela."
 		""
@@ -804,6 +979,20 @@
 		"Quanto mais velas, mais força. Funciona em qualquer lugar, sem água."
 	]
 	quest.222C83CD4C244344.title: "Moinho de vento"
+	quest.2286FC55AC1FD488.quest_desc: [
+		"{image:survivalplus:textures/gui/livro/mobs/mowziesmobs/ferrous_wroughtnaut.png width:80 height:80 align:center}"
+		""
+		"Fica parado numa câmara de pedra subterrânea do Overworld, com uma grade na entrada."
+		""
+		"&7Dica:&r A armadura dele só cede pelas costas. Desvie quando ele erguer o machado: depois do golpe ele fica preso e vulnerável."
+	]
+	quest.2286FC55AC1FD488.title: "Wroughtnaut Ferroso"
+	quest.229CC61FC6B7B920.quest_desc: [
+		"Fica parado numa câmara de pedra subterrânea do Overworld, com uma grade na entrada."
+		""
+		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
+	]
+	quest.229CC61FC6B7B920.title: "Encontre a Câmara do Wroughtnaut"
 	quest.22AC4FF0C4ACDD2F.quest_desc: [
 		"Quadros, TVs e projetores que mostram uma imagem ou vídeo da internet: clique, cole o link e ajuste o tamanho. O &6Controle Remoto&r liga, pausa e muda o volume de longe."
 		""
@@ -848,21 +1037,33 @@
 	]
 	quest.2419DA6025273473.title: "Grottol"
 	quest.24290F5F30D5E1B1.quest_desc: [
-		"Derrote o &6Guardião Ancião&r com a faca na mão: ele deixa um pedaço inteiro, que a Tábua de corte divide em nove fatias."
+		"Derrote o &6Guardião-Mestre&r com a faca na mão: ele deixa um pedaço inteiro, que a Tábua de corte divide em nove fatias."
 		""
 		"Ele é um dos requisitos do &6Portal do Nether&r: dá para resolver os dois de uma vez."
 	]
 	quest.24290F5F30D5E1B1.quest_subtitle: "Ocean's Delight"
 	quest.24290F5F30D5E1B1.title: "Um peixe grande"
-	quest.258064041CF2D752.quest_desc: [
-		"Helvar espera numa arena subterrânea dos Ermos do Nether e dos Vales das Almas."
-		""
-		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
-	]
-	quest.258064041CF2D752.title: "Encontre a Arena do Submundo"
+	quest.24B2704A28116486.quest_desc: ["Espada de Osso de Dragão + &6Lingote Fantasmagórico&r (dos baús do cemitério). Cada golpe solta uma lâmina espectral."]
+	quest.24B2704A28116486.title: "Lâmina Fantasmagórica"
+	quest.25043877BC9FC38F.quest_desc: ["Três Presas de Serpente Marinha, escamas, um diamante e um Osso de Dragão. Arremesse-o para completar."]
+	quest.25043877BC9FC38F.title: "Tridente da Maré"
 	quest.25AEF5D2A87D3896.quest_desc: ["Pise numa das arenas do Nether: a pequena, a grande ou a do dragão."]
 	quest.25AEF5D2A87D3896.quest_subtitle: "Moog's Nether Structures"
 	quest.25AEF5D2A87D3896.title: "Arena do Nether"
+	quest.25E38F91B4EE85D3.quest_desc: [
+		"{image:survivalplus:textures/gui/livro/mobs/block_factorys_bosses/infernal_dragon.png width:80 height:80 align:center}"
+		""
+		"Ashlord mora no alto da Torre do Dragão, em planícies, selvas, pântanos e savanas."
+		""
+		"&7Dica:&r Ele cospe fogo do alto: resistência ao fogo, arco e muitas flechas."
+	]
+	quest.25E38F91B4EE85D3.title: "Ashlord, o Dragão Infernal"
+	quest.264324B6056FE29D.quest_desc: [
+		"O pássaro do sol mora no alto do Bosque Umvuthana, nas savanas, cercado pelos guerreiros mascarados."
+		""
+		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
+	]
+	quest.264324B6056FE29D.title: "Encontre um Bosque Umvuthana"
 	quest.26C85238DB79D18C.quest_desc: ["Encontre a Acrópole, nos oceanos quentes."]
 	quest.26C85238DB79D18C.title: "Acrópole"
 	quest.2703CA27A4945EF5.quest_desc: [
@@ -872,13 +1073,29 @@
 	]
 	quest.2703CA27A4945EF5.title: "A flor com dentes"
 	quest.270A4D4896DCCC6D.quest_desc: [
-		"O servidor fica ligado de &esegunda a sexta das 16h às 3h&r e &esábado e domingo das 14h às 3h&r. Fora disso a máquina dorme e o jogo não conecta."
+		"O servidor fica ligado &etodos os dias, das 9h às 3h30 da madrugada&r. Fora disso a máquina dorme e o jogo não conecta."
 		""
-		"O chat do jogo aparece no Discord do grupo, com a cabeça da sua skin, e o canal de status mostra se o servidor está aberto."
+		"O chat do jogo aparece no Discord do grupo, com a cabeça da sua skin, e o canal de status mostra se o servidor está aberto. Segure &e[Tab]&r para ver quem está jogando, com o ping e a dimensão de cada um."
 		""
 		"O mundo tem cópia de segurança de hora em hora enquanto há gente online. Mesmo assim, nada de destruir o que é dos outros."
 	]
 	quest.270A4D4896DCCC6D.title: "Regras da casa"
+	quest.270B9F303CEF9A94.quest_desc: [
+		"Um templo em ruínas nas praias, cheio de estátuas que já foram aventureiros."
+		""
+		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
+		""
+		"&7As estruturas do Ice and Fire só existem em terreno novo: no nosso mundo, a mais de 2.000 blocos do centro.&r"
+	]
+	quest.270B9F303CEF9A94.title: "Encontre o Templo da Górgona"
+	quest.273BE29DE1138191.quest_desc: [
+		"Mora em cavernas à beira-mar, nas praias, guardando o rebanho de ovelhas dele. De vez em quando um ciclope anda solto pelas planícies."
+		""
+		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
+		""
+		"&7As estruturas do Ice and Fire só existem em terreno novo: no nosso mundo, a mais de 2.000 blocos do centro.&r"
+	]
+	quest.273BE29DE1138191.title: "Encontre a caverna do Ciclope"
 	quest.2749C7E11EA329B9.quest_desc: ["Carapaça do Warden, fragmento de eco e membranas de phantom. É o que transforma netherita em equipamento do Defensor, na mesa de ferraria."]
 	quest.2749C7E11EA329B9.title: "Fragmento de eco reforçado"
 	quest.279D394A61118313.quest_desc: [
@@ -898,10 +1115,14 @@
 	quest.280DE0FBCFC6FAB2.title: "Fornalhas melhores"
 	quest.284261CB3428D073.quest_desc: ["O &6Cururu&r pega pacotes de uma corrente que corre por cima e entrega no endereço. Linhas de corrente levam pacotes pela base inteira."]
 	quest.284261CB3428D073.title: "Cururu Entregador"
+	quest.2865DC0F4F7DD4C1.quest_desc: ["As escamas fazem armadura da cor do dragão. O conjunto protege do sopro."]
+	quest.2865DC0F4F7DD4C1.title: "Vestir as escamas"
 	quest.287FB19A3A0CD231.quest_desc: ["Quartzo do Nether com redstone vira &6Quartzo Rosa&r. Polido com lixa, ele vai nos circuitos das máquinas de latão."]
 	quest.287FB19A3A0CD231.title: "Quartzo rosa"
 	quest.2887696BD263CD04.quest_desc: ["Com comida dentro da mochila, o &6Módulo de Alimentação&r come por você quando a fome aperta. Combina com os pratos do capítulo &6Cozinha&r."]
 	quest.2887696BD263CD04.title: "Módulo de Alimentação"
+	quest.295828917D648CE7.quest_desc: ["Um casal adulto do mesmo elemento. Dê a &6Mistura de Lírio&r (tigela, vara de blaze e lírios do elemento deles) ao macho e depois à fêmea: ela faz um ninho e põe um ovo."]
+	quest.295828917D648CE7.title: "Aumentar a família"
 	quest.2963142E1F5724B8.quest_desc: ["Clique com a liga em madeira descascada: vira &6Revestimento de Andesito&r, a carcaça das máquinas básicas (caixa de transmissão, ventilador, prensa)."]
 	quest.2963142E1F5724B8.title: "Revestimento de Andesito"
 	quest.29B21E4E3DF75486.quest_desc: ["Derrote um &6Bluff&r e pegue a &6Vara de Bluff&r: é o pagamento para o desafio do Escultor (e conserta os itens do Geomante)."]
@@ -936,12 +1157,16 @@
 	]
 	quest.2AE9AA1068137565.quest_subtitle: "Ping Wheel"
 	quest.2AE9AA1068137565.title: "Olha ali!"
+	quest.2B30C48969ECA736.quest_desc: ["Qualquer arma ou ferramenta de aço dracônico. Você caçou, criou e forjou: o capítulo é seu."]
+	quest.2B30C48969ECA736.title: "Forjado por dragão"
 	quest.2B39FDC42403A914.quest_desc: [
 		"Cristal da Natureza, musgo, tijolos de pedra talhados e um bloco de ferro."
 		""
 		"&e[J]&r solta nuvens de veneno à sua volta, que ferem os monstros e curam você."
 	]
 	quest.2B39FDC42403A914.title: "Peitoral Musgoso"
+	quest.2B5854A44739A1AE.quest_desc: ["Dois Ossos de Dragão e um ferro. Faz os dragões domados em volta pousarem."]
+	quest.2B5854A44739A1AE.title: "Flauta de osso"
 	quest.2C25F96D6343FA78.quest_desc: ["Os anzóis vão na outra mão enquanto você pesca: um pesca mais rápido de dia, outro à noite, outro aumenta a chance de tesouro."]
 	quest.2C25F96D6343FA78.title: "Anzóis"
 	quest.2CA5E4949BC6202D.quest_desc: [
@@ -969,14 +1194,20 @@
 	quest.2CB4C9CFBEBFB97B.title: "Empacotadora"
 	quest.2D04361B07B9C9C5.quest_desc: ["O Ignis deixa cair &6Lingotes de Ignítio&r."]
 	quest.2D04361B07B9C9C5.title: "Ignítio"
-	quest.2D4446EDEF7AB389.quest_desc: [
-		"Guarda as Ruínas da Fortaleza da Alma, nos Vales das Almas e Ermos do Nether."
+	quest.2D3D9312D90919E1.quest_desc: [
+		"Oito tijolos em volta de um &6Coração de Dragão&r."
+		""
+		"A forja é um cubo de 3 × 3 × 3: o núcleo no centro, Blocos de Ossos de Dragão nos oito cantos, uma &6Abertura&r no meio de um dos lados e tijolos no resto."
+	]
+	quest.2D3D9312D90919E1.title: "Núcleo da Forja"
+	quest.2D5BA5EF6D2552BF.quest_desc: ["O &6Ventilador&r empurra (ou puxa) entidades e itens. Na frente dele, um bloco muda o vento: água lava, fogo defuma, lava derrete, fogo de alma assombra."]
+	quest.2D5BA5EF6D2552BF.title: "Ventilador Revestido"
+	quest.2D9604D4AF1F43D5.quest_desc: [
+		"Vive no Ninho do Devora-Lava, nos Ermos do Nether."
 		""
 		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
 	]
-	quest.2D4446EDEF7AB389.title: "Encontre as Ruínas da Fortaleza da Alma"
-	quest.2D5BA5EF6D2552BF.quest_desc: ["O &6Ventilador&r empurra (ou puxa) entidades e itens. Na frente dele, um bloco muda o vento: água lava, fogo defuma, lava derrete, fogo de alma assombra."]
-	quest.2D5BA5EF6D2552BF.title: "Ventilador Revestido"
+	quest.2D9604D4AF1F43D5.title: "Encontre o Ninho do Devora-Lava"
 	quest.2E60DE4CC752AF66.quest_desc: ["O monstro do fim mora na &6Estação Espacial&r, nas ilhas de fora do End."]
 	quest.2E60DE4CC752AF66.quest_subtitle: "Legendary Monsters"
 	quest.2E60DE4CC752AF66.title: "O Obliterador"
@@ -1011,6 +1242,12 @@
 	quest.2F34EB86541712A2.title: "Energia limpa"
 	quest.2F7275CE9724A59F.quest_desc: ["Jogue um favo de mel para um urso. Eles ficam nas florestas, e um urso bravo machuca muito: não chegue perto dos filhotes."]
 	quest.2F7275CE9724A59F.title: "Ursos gostam de mel"
+	quest.2F7AE472B1B4BD51.quest_desc: [
+		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/cockatrice.png width:80 height:80 align:center}"
+		""
+		"A cocatrice das savanas fere só de olhar. Encare-a de volta, sem desviar, até ela ceder: ela vira sua. Se não quiser o duelo, use a Venda."
+	]
+	quest.2F7AE472B1B4BD51.title: "Duelo de olhares"
 	quest.2FDA7282CA066EE1.quest_desc: [
 		"Dorme encolhido em biomas gelados do Overworld, parecendo um monte de neve com pelo branco."
 		""
@@ -1027,13 +1264,6 @@
 		"Segure o botão direito &b[LT]&r para soltar um redemoinho de gelo. Ele recarrega no inventário."
 	]
 	quest.302B5C13A29EF338.title: "Cristal de Gelo"
-	quest.3067384E72A70AFD.quest_desc: [
-		"A luta é na Cidade Abissal, no fundo dos oceanos profundos: ponha um Sacrifício Abissal no Altar do Abismo."
-		""
-		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
-		"Atalho: o &6Olho do Abismo&r do Cataclysm, quando jogado, voa na direção dela."
-	]
-	quest.3067384E72A70AFD.title: "Encontre a Cidade Abissal"
 	quest.312E277DF0FA0108.quest_desc: [
 		"Há três em cada Monumento Oceânico, nos oceanos profundos."
 		""
@@ -1058,14 +1288,6 @@
 	quest.3218618D34008A5A.title: "Forja Infernal"
 	quest.3234570DB91ADF2A.quest_desc: ["O &6Painel de Estoque&r, com um \"funcionário\" (qualquer criatura presa ao lado), mostra tudo o que as empacotadoras ligadas guardam. Peça, e os pacotes saem."]
 	quest.3234570DB91ADF2A.title: "Olha o pedido!"
-	quest.32A35DC6F348280A.quest_desc: [
-		"Ashlord mora no alto da Torre do Dragão, em planícies, selvas, pântanos e savanas."
-		""
-		"&7Dica:&r Ele cospe fogo do alto: resistência ao fogo, arco e muitas flechas."
-		""
-		"Quando você (ou alguém da sua party do Dynamic Portals) derrotar, esta missão se completa sozinha."
-	]
-	quest.32A35DC6F348280A.title: "Derrote: Ashlord, The Infernal Dragon"
 	quest.32CA43AE5DBA43D8.quest_desc: [
 		"O Golem Gélido deixa a &6Runa Congelada&r e &6Fragmentos de Gelo Primitivo&r."
 		""
@@ -1076,6 +1298,8 @@
 	quest.32FECBB19E2EACB7.title: "Interestelar"
 	quest.33088A72CF6F24CD.quest_desc: ["Com a concha enorme da Fera, construa o &6Argonauta&r: um barco com nadadeiras, baú, barril e fornalha a bordo."]
 	quest.33088A72CF6F24CD.title: "Argonauta"
+	quest.333CD41E636BD686.quest_desc: ["Um ovo que passou do ponto. Jogado, pode sair dele um filhote de cocatrice."]
+	quest.333CD41E636BD686.title: "Ovo Podre"
 	quest.334AE0C229C6E551.quest_desc: ["Depois da primeira morte do Dragão, um ovo aparece em cima do portal. Ele se teletransporta se você bater nele: empurre com um pistão ou quebre o bloco de baixo com uma tocha no chão."]
 	quest.334AE0C229C6E551.title: "O ovo do dragão"
 	quest.33C8AF09B405010C.quest_desc: [
@@ -1094,7 +1318,7 @@
 		""
 		"Criaturas com animação caprichada e lutas de padrão: observe o golpe, desvie, ataque na brecha."
 		""
-		"Três chefes do Mowzie's estão no &6Portal do Nether&r (Frostmaw, Wroughtnaut e Umvuthi) e aparecem aqui por link. O resto é opcional: o desafio do Escultor, a bênção do Sol e as criaturas menores, cada uma com um item útil."
+		"O &6Frostmaw&r tranca o &6Portal do Nether&r e aparece aqui por link. O resto é por curiosidade: o Wroughtnaut, o Umvuthi, o desafio do Escultor, a bênção do Sol e as criaturas menores, cada uma com um item útil."
 		""
 		"Todos os itens do mod explicam o uso na dica do inventário."
 	]
@@ -1108,28 +1332,12 @@
 	]
 	quest.344F6593FD95B459.quest_subtitle: "Farmer's Delight"
 	quest.344F6593FD95B459.title: "Comida de verdade"
-	quest.3469B1E6F4EF7DEA.quest_desc: [
-		"Minichefe dos draugr: anda pelos andares da Prisão do Gelo e pelas ruínas abandonadas em volta dela, nas planícies nevadas."
-		""
-		"&7Dica:&r Ele bate forte e a prisão está cheia de draugr: limpe o caminho antes e não lute cercado."
-		""
-		"Quando você (ou alguém da sua party do Dynamic Portals) derrotar, esta missão se completa sozinha."
-	]
-	quest.3469B1E6F4EF7DEA.title: "Derrote: Aptrgangr"
 	quest.347E345DDD286F2C.quest_desc: [
 		"Na mesa de ferraria: Modelo de Melhoria de Netherita + equipamento de diamante + lingote de netherita. O encantamento continua."
 		""
 		"Duplique o modelo com 7 diamantes e um bloco de netherrack antes de gastar o único que tiver."
 	]
 	quest.347E345DDD286F2C.title: "Netherita"
-	quest.34A1E08F063D054D.quest_desc: [
-		"Guarda os Bastiões em Ruínas."
-		""
-		"&7Dica:&r Ao contrário dos piglins comuns, armadura de ouro não o acalma. Ele não renasce: lute com calma."
-		""
-		"Quando você (ou alguém da sua party do Dynamic Portals) derrotar, esta missão se completa sozinha."
-	]
-	quest.34A1E08F063D054D.title: "Derrote: Piglin Bárbaro"
 	quest.34C63E6BCDA01DDD.quest_desc: [
 		"No Nether, a faca tira &6Lombo de Hoglin&r dos hoglins e fatias dos striders. Lá também nasce a &6Pimenta-bala&r, e o &6Composto de Leteos&r faz o papel do composto orgânico."
 		""
@@ -1156,14 +1364,8 @@
 	quest.36566A9A816F7570.title: "Rede de captura"
 	quest.36ED8F46CD4456D0.quest_desc: ["O &6Peso de Mergulho&r faz afundar rápido. É também a peça que leva à roupa de mergulho."]
 	quest.36ED8F46CD4456D0.title: "Peso de mergulho"
-	quest.378757E4DB9AF497.quest_desc: [
-		"Ficam nos Postos Avançados e andam em patrulhas pelo mundo."
-		""
-		"&7Dica:&r O capitão (com o estandarte) deixa cair a Garrafa Sinistra. Bebê-la perto de uma vila começa uma invasão: só faça isso se quiser a briga."
-		""
-		"O Dynamic Portals conta as mortes da party inteira. Quando o total chegar a 5, esta missão se completa sozinha."
-	]
-	quest.378757E4DB9AF497.title: "Derrote 5 × Saqueador"
+	quest.3700FCD8AE5BD888.quest_desc: ["O truque de Ulisses: vestido com o &6Disfarce de Ovelha&r e andando agachado, o Ciclope acha que você é do rebanho."]
+	quest.3700FCD8AE5BD888.title: "Ninguém é meu nome"
 	quest.37A34230661C1A07.quest_desc: ["Você viu o pior que este pack tem a oferecer e voltou para contar. Mande print no Discord!"]
 	quest.37A34230661C1A07.title: "Lenda do Survival Plus"
 	quest.37AB2500AD3674D5.quest_desc: [
@@ -1184,6 +1386,8 @@
 	quest.38CCD626F95E7F88.title: "Escudo"
 	quest.396B204072FEE670.quest_desc: ["O Ilusionista cria cópias de si mesmo. Ele e os baús da torre deixam &6Pó Ilusionário&r."]
 	quest.396B204072FEE670.title: "Torre do Ilusionista"
+	quest.39B34D92B2711754.quest_desc: ["Lingote de ferro + sangue do mesmo elemento dentro da forja. Deixe o seu dragão de frente para a Abertura: ele sopra nela sozinho e o metal fica pronto."]
+	quest.39B34D92B2711754.title: "Aço Dracônico"
 	quest.39EE66D3E66916F2.quest_desc: [
 		"A ferramenta mais importante para achar os chefes. Clique com o botão direito &b[LT]&r, escolha uma estrutura da lista (de qualquer mod) e a agulha aponta para a mais próxima."
 		""
@@ -1225,8 +1429,8 @@
 		""
 		"O mod de chefes mais pesado do pack: oito chefes com covil próprio, e cada um deixa um saque que vira arma ou armadura única."
 		""
-		"Os chefes que o Dynamic Portals pede aparecem aqui por link: é a mesma missão do capítulo do portal, com o caminho até o covil e como invocar. Este capítulo cuida do depois."
-		""
+		"Cinco deles trancam os portais (Cobóleto Gladiador, Monstruosidade de Netherita, Ignis, Fóssil Ancestral e Wither Robô-Mecânico) e aparecem aqui por link. Os outros são desafio por conta própria: ninguém obriga, mas o saque compensa."
+		"{@pagebreak}"
 		"&6Achar os covis:&r cada um tem um &6Olho&r do Cataclysm (receita com Olho do Ender, veja no JEI) que, jogado, voa na direção dele."
 		""
 		"&6Armaduras:&r &e[H]&r usa a habilidade do capacete, &e[J]&r a do peitoral e &e[X]&r a das botas. No controle, a do capacete está no &b[Radial]&r; as outras se ligam em &eOpções > Controlify > Controles&r."
@@ -1236,6 +1440,14 @@
 	quest.3BB97B4130FB2828.title: "O Cataclysm"
 	quest.3BC22C8C9DC67B51.quest_desc: ["O &6Molde de Melhoria de Mergulho&r aparece em baús e caixotes do mar. Com ele, a roupa fica reforçada (mais proteção) ou luminosa (brilha no escuro do fundo)."]
 	quest.3BC22C8C9DC67B51.title: "Mais fundo"
+	quest.3BC5BE1B1C011CB8.quest_desc: [
+		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/ice_dragon.png width:80 height:80 align:center}"
+		""
+		"Planícies nevadas, taigas e picos. O sopro congela você num bloco de gelo. Ele nada, então água não é abrigo."
+		""
+		"&7As estruturas do Ice and Fire só existem em terreno novo: no nosso mundo, a mais de 2.000 blocos do centro.&r"
+	]
+	quest.3BC5BE1B1C011CB8.title: "Dragão de Gelo"
 	quest.3CCC448CDF7332F9.quest_desc: ["Arremessa blocos, teleporta e cria clones. Não olhe para ele à toa."]
 	quest.3CCC448CDF7332F9.title: "Enderman Mutante"
 	quest.3D121F0452F0B6EB.quest_desc: ["Um labirinto subterrâneo dos ilagers, com baús de mapa no caminho."]
@@ -1252,14 +1464,6 @@
 		"O &6Forjador Blaze&r (queimador + bigorna) junta itens e aplica templates."
 	]
 	quest.3D46D669B14531EE.title: "Encantador Blaze"
-	quest.3DB122C3D3656D4D.quest_desc: [
-		"O cavaleiro espectral desperta no Túmulo Amaldiçoado, no andar mais fundo da Prisão do Gelo."
-		""
-		"&7Dica:&r Leve escudo, poções de cura e Proteção na armadura."
-		""
-		"Quando você (ou alguém da sua party do Dynamic Portals) derrotar, esta missão se completa sozinha."
-	]
-	quest.3DB122C3D3656D4D.title: "Derrote: Maledictus, O Cavaleiro Espectral Amaldiçoado"
 	quest.3DEB987F820611C2.quest_desc: ["A Arena do Submundo tem spawners de desafio, como os das Câmaras de Teste. Vencendo as ondas de esqueletos de alma e cavaleiros wither, eles dão a &6Chave da Arena do Submundo&r e &6Chaves do Teste Antigo&r, que abrem os cofres da arena."]
 	quest.3DEB987F820611C2.title: "Chave da Arena"
 	quest.3E40D541DBB48E79.quest_desc: [
@@ -1272,14 +1476,10 @@
 	quest.3E6C12D51A301E01.title: "Compressor"
 	quest.3E832166DA698214.quest_desc: ["Uma grade de &6Fabricadores&r monta receitas de qualquer tamanho, inclusive as grandes do Create e dos addons."]
 	quest.3E832166DA698214.title: "Fabricador Mecânico"
-	quest.3EC7EAE08F679336.quest_desc: [
-		"Guarda o Templo Gélido, em planícies nevadas, taigas nevadas e picos de gelo."
-		""
-		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
-	]
-	quest.3EC7EAE08F679336.title: "Encontre o Templo Gélido"
 	quest.3F2A44B43872100C.quest_desc: ["Alguns pratos são grandes demais para uma pessoa: coloque-os na mesa e sirva cada porção numa tigela. Bom para quando a party se reúne antes de uma expedição."]
 	quest.3F2A44B43872100C.title: "Banquete"
+	quest.3F4BB95D839BA3F7.quest_desc: ["Minério fundo, na altura do ouro. A &6Espada de Prata&r machuca mais os mortos-vivos e é a certa contra fantasmas."]
+	quest.3F4BB95D839BA3F7.title: "Prata"
 	quest.3F5CDDD75A34FD0D.quest_desc: [
 		"Os &6Obeliscos&r aparecem nas vilas e também podem ser fabricados. Clique com o botão direito num obelisco para ativá-lo; depois, de qualquer obelisco você viaja para os que já ativou."
 		""
@@ -1289,26 +1489,36 @@
 	]
 	quest.3F5CDDD75A34FD0D.quest_subtitle: "Obeliscos (Waystones)"
 	quest.3F5CDDD75A34FD0D.title: "Viagem rápida"
-	quest.3F88CE1D5913F091.quest_desc: [
-		"Nascem nos geradores das Fortalezas do Nether."
-		""
-		"&7Dica:&r Poção de resistência ao fogo resolve metade da luta. As varas de blaze servem para poções e para os Olhos do Ender."
-		""
-		"O Dynamic Portals conta as mortes da party inteira. Quando o total chegar a 10, esta missão se completa sozinha."
-	]
-	quest.3F88CE1D5913F091.title: "Derrote 10 × Blaze"
 	quest.3FE3388B079D2029.quest_desc: [
 		"Ashlord deixa &6Ossos de Dragão&r (peitoral, calças e botas) e o &6Crânio de Ashlord&r, que vai na cabeça."
 		""
 		"O conjunto completo dá resistência ao fogo e outros bônus de combate."
 	]
 	quest.3FE3388B079D2029.title: "Armadura de Ossos de Dragão"
+	quest.4053ADE373732051.quest_desc: [
+		"Uma toca rasa nos pântanos, com crânios na entrada."
+		""
+		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
+		""
+		"&7As estruturas do Ice and Fire só existem em terreno novo: no nosso mundo, a mais de 2.000 blocos do centro.&r"
+	]
+	quest.4053ADE373732051.title: "Encontre a caverna da Hidra"
 	quest.406D877D07874A35.quest_desc: [
 		"O &6Traje a Jato&r (calorita sobre o traje de netherita) voa. &e[J]&r liga e desliga o voo."
 		""
 		"No controle, a tecla começa sem botão: ligue em &eOpções > Controlify > Controles&r."
 	]
 	quest.406D877D07874A35.title: "Homem-foguete"
+	quest.411156F33B6383BF.quest_desc: [
+		"Marque os chunks da sua casa e só você e a sua equipe do FTB mexem neles. Ninguém de fora abre baú, quebra ou põe bloco; explosão, fogo e até &cdragão&r também não quebram nada ali."
+		""
+		"&7-&r No mapa-múndi (&e[M]&r &b[Radial › Mapa]&r), clique com o &ebotão direito&r num chunk para protegê-lo, ou arraste com ele para marcar vários;"
+		"&7-&r &e[']&r (apóstrofo) abre o menu de terrenos, com os limites e o que os outros podem fazer no seu."
+		""
+		"Cada jogador protege até 500 chunks. Um monstro ainda entra e ataca você: a proteção é dos blocos."
+	]
+	quest.411156F33B6383BF.quest_subtitle: "Open Parties and Claims"
+	quest.411156F33B6383BF.title: "Proteja sua base"
 	quest.4115966854A8305D.quest_desc: [
 		"Com a faca na mão, lulas deixam &6Tentáculos&r, e guardiões deixam o corpo inteiro, que a Tábua corta em cauda. Baiacu cortado vira fatias de &6Fugu&r."
 		""
@@ -1325,12 +1535,27 @@
 		"&6Arco Amaldiçoado:&r dispara três flechas fantasmas."
 	]
 	quest.413445B08D1AE490.title: "O arsenal do Maledictus"
+	quest.4172A10DC303EA95.quest_desc: [
+		"{image:survivalplus:textures/gui/livro/mobs/block_factorys_bosses/underworld_knight.png width:80 height:80 align:center}"
+		""
+		"Helvar espera numa arena subterrânea dos Ermos do Nether e dos Vales das Almas."
+		""
+		"&7Dica:&r Use a &eesquiva (Z)&r do Bosses'Rise contra as investidas."
+	]
+	quest.4172A10DC303EA95.title: "Helvar, o Cavaleiro do Submundo"
 	quest.417D79DC96153241.quest_desc: [
 		"Coloque um ingrediente na &6Tábua de corte&r e clique nela com a ferramenta certa: faca para comida, machado para madeira, picareta para pedra."
 		""
 		"É assim que carne vira fatia, peixe vira filé e repolho vira folhas."
 	]
 	quest.417D79DC96153241.title: "Tábua de corte"
+	quest.41B8FFDDC7D7D05D.quest_desc: [
+		"A luta é na Cidade Abissal, no fundo dos oceanos profundos: ponha um Sacrifício Abissal no Altar do Abismo."
+		""
+		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
+		"Atalho: o &6Olho do Abismo&r do Cataclysm, quando jogado, voa na direção dela."
+	]
+	quest.41B8FFDDC7D7D05D.title: "Encontre a Cidade Abissal"
 	quest.41E1EF633885CB70.quest_desc: ["Os Clawdians, caranguejos gigantes da Acrópole, deixam cair Garras de Quitina e &6Lágrimas&r."]
 	quest.41E1EF633885CB70.title: "Caranguejo da Acrópole"
 	quest.422082DAA8ECE841.quest_desc: ["O &6Congelador Criogênico&r faz &6Combustível Criogênico&r a partir de gelo: rende três vezes mais que o combustível comum."]
@@ -1346,14 +1571,8 @@
 		"&6Botas:&r menos dano de queda, e &e[X]&r dá um passo para trás."
 	]
 	quest.42A7DF56EC3BA741.title: "Armadura de Maldímio"
-	quest.42B8C31FCE9A02BC.quest_desc: [
-		"Patrulham as Fortalezas do Nether."
-		""
-		"&7Dica:&r Guarde os crânios que caírem: três deles invocam o Wither. Pilhagem (Looting) aumenta a chance."
-		""
-		"O Dynamic Portals conta as mortes da party inteira. Quando o total chegar a 10, esta missão se completa sozinha."
-	]
-	quest.42B8C31FCE9A02BC.title: "Derrote 10 × Esqueleto-Wither"
+	quest.434C360225DC8B1C.quest_desc: ["A pedra azul dos biomas nevados."]
+	quest.434C360225DC8B1C.title: "Safira"
 	quest.438F97F1BDB31DE0.quest_desc: [
 		"Os templos do deserto viraram tumbas com armadilhas e salas escondidas. No fundo, o Faraó guarda o tesouro."
 		""
@@ -1361,8 +1580,12 @@
 	]
 	quest.438F97F1BDB31DE0.quest_subtitle: "YUNG's Better Desert Temples"
 	quest.438F97F1BDB31DE0.title: "Uma tumba antiga"
+	quest.43951FAF0D0A8F97.quest_desc: ["Quatro peças (cabeça, pescoço, corpo e cauda), do cobre ao aço dracônico, feitas de blocos de metal. Ponha pelo inventário do dragão."]
+	quest.43951FAF0D0A8F97.title: "Armadura de dragão"
 	quest.439B9B09FE952546.quest_desc: ["O maior de todos: um cargueiro blindado com dois motores e vagas para armas. Lugar para a party inteira."]
 	quest.439B9B09FE952546.title: "Navio de guerra"
+	quest.43A9D5663850E385.quest_desc: ["Um crânio de dragão na ponta de gravetos. Botão direito no seu dragão: ficar, seguir ou passear."]
+	quest.43A9D5663850E385.title: "Cajado de Comando"
 	quest.43D0182F14C8C54B.quest_desc: [
 		"O Nether e o End começam &ctrancados&r. O portal só acende depois que você (ou sua party) derrota uma lista de chefes."
 		""
@@ -1372,6 +1595,14 @@
 	]
 	quest.43D0182F14C8C54B.quest_subtitle: "Dynamic Portals"
 	quest.43D0182F14C8C54B.title: "Portais trancados"
+	quest.441825FE06B2C7C8.quest_desc: [
+		"{image:survivalplus:textures/gui/livro/mobs/legendary_monsters/lava_eater.png width:80 height:80 align:center}"
+		""
+		"Vive no Ninho do Devora-Lava, nos Ermos do Nether."
+		""
+		"&7Dica:&r Resistência ao fogo é obrigatória. Atraia-o para longe da lava."
+	]
+	quest.441825FE06B2C7C8.title: "Devora-Lava"
 	quest.4424BE24F6B74729.quest_desc: [
 		"O Warden deixa cair o &6Coração das profundezas&r. Ele é a chave da dimensão escondida debaixo da Cidade Ancestral."
 		""
@@ -1399,20 +1630,22 @@
 	]
 	quest.4480DB4CA799CB7D.quest_subtitle: "Duas parties diferentes"
 	quest.4480DB4CA799CB7D.title: "Jogar em grupo"
+	quest.44D48921766227DB.quest_desc: ["Um &6Frasco&r (vidro e tábuas) prende uma fada, que produz &6Pó de Fada&r com o tempo. O pó entra na &6Ambrosia&r."]
+	quest.44D48921766227DB.title: "Fada no frasco"
 	quest.454A317489943ED0.quest_desc: [
 		"Escudo de ignítio. Agachado, segure e solte o &b[LT]&r para investir: quem estiver na frente leva dano, e quem bater numa parede fica atordoado."
 		""
 		"O ignítio também faz o &6Incinerador&r (espada de netherita: segure 3 segundos e solte um golpe de fogo) e a &6Luva Flamejante&r."
 	]
 	quest.454A317489943ED0.title: "Escudo das Chamas"
-	quest.45929CEF949C99E2.quest_desc: [
-		"Helvar espera numa arena subterrânea dos Ermos do Nether e dos Vales das Almas."
+	quest.45CB9D78E4DE6D97.quest_desc: [
+		"{image:survivalplus:textures/gui/livro/mobs/legendary_monsters/withered_abomination.png width:80 height:80 align:center}"
 		""
-		"&7Dica:&r Use a &eesquiva (Z)&r do Bosses'Rise contra as investidas."
+		"Guarda as Ruínas da Fortaleza da Alma, nos Vales das Almas e Ermos do Nether."
 		""
-		"Quando você (ou alguém da sua party do Dynamic Portals) derrotar, esta missão se completa sozinha."
+		"&7Dica:&r Ele aplica Wither: leve leite e poções de cura."
 	]
-	quest.45929CEF949C99E2.title: "Derrote: Helvar, the Underworld Knight"
+	quest.45CB9D78E4DE6D97.title: "Abominação Decomposta"
 	quest.4645B32715953344.quest_desc: ["A &6Mó Mecânica&r tira os encantamentos dos itens que passam por ela e devolve experiência líquida. Destino certo para o equipamento encantado ruim que sai dos baús."]
 	quest.4645B32715953344.title: "Mó Mecânica"
 	quest.46EF0C58DDD4024C.quest_desc: ["Afogados de tridente deixam a arma de vez em quando. Com &6Canalização&r, chama raios na tempestade; com &6Correnteza&r, você voa na chuva."]
@@ -1464,12 +1697,6 @@
 		"Não sabe de onde vem um ingrediente? Passe o mouse em cima e aperte &e[R]&r (receita) ou &e[U]&r (usos) no JEI."
 	]
 	quest.47E4F667958B632B.title: "Comer bem"
-	quest.4859DCAF90F7A30E.quest_desc: [
-		"Vive no Ninho do Devora-Lava, nos Ermos do Nether."
-		""
-		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
-	]
-	quest.4859DCAF90F7A30E.title: "Encontre o Ninho do Devora-Lava"
 	quest.48676F350980DA14.quest_desc: ["Segure o botão direito para cuspir veneno."]
 	quest.48676F350980DA14.title: "Manopla de Sirok"
 	quest.488DD1358C9C1ABC.quest_desc: ["O terminal com bancada: monte receitas puxando os ingredientes direto do estoque. Com o JEI aberto, o botão &6+&r da receita preenche a bancada sozinho."]
@@ -1479,12 +1706,6 @@
 	quest.489C915AC3D8EA1E.title: "Vilas de todo canto"
 	quest.48A618C48DBDA48B.quest_desc: ["Guarde a sua experiência na &6Escotilha&r como fluido, num tanque, e tire de volta quando quiser."]
 	quest.48A618C48DBDA48B.title: "Escotilha de Experiência"
-	quest.490C2997E5964BFE.quest_desc: [
-		"Nascem nos geradores das Fortalezas do Nether."
-		""
-		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
-	]
-	quest.490C2997E5964BFE.title: "Encontre uma Fortaleza do Nether"
 	quest.49133C16CE89D81D.quest_desc: [
 		"O Nether ganhou arenas, mansões nos fungos, torres, ossadas gigantes e espiras penduradas no teto das cavernas."
 		""
@@ -1509,8 +1730,19 @@
 	]
 	quest.4957A6C1AB995008.quest_subtitle: "Guard Villagers"
 	quest.4957A6C1AB995008.title: "Aliste um guarda"
+	quest.4985D68C14AE02FF.quest_desc: [
+		"Com o dragão crescido, agache e clique com o botão direito nele para subir."
+		""
+		"&6Pular&r decola e sobe, &e[X]&r desce, &e[R]&r solta o sopro, &e[V]&r morde e &e[F7]&r troca a câmera. Estas teclas só valem montado."
+		""
+		"O sopro do seu dragão também &cdestrói blocos&r. Terreno protegido (tecla &e[']&r) não é atingido; o resto da casa é."
+	]
+	quest.4985D68C14AE02FF.quest_subtitle: "A partir da terceira fase"
+	quest.4985D68C14AE02FF.title: "Montar no dragão"
 	quest.49896308CA249BB4.quest_desc: ["Pouse em &6Vênus&r, com o traje de netherita. A chuva é ácida e o calor é extremo. O minério de &6calorita&r de lá leva ao último foguete."]
 	quest.49896308CA249BB4.title: "Venusiano"
+	quest.49BC7B4C74F63504.quest_desc: ["Sangue de dragão, pérola do Ender, diamante e esmeralda. Botão direito liga o cristal ao seu dragão; depois, um clique o traz até você, desde que os dois estejam na mesma dimensão."]
+	quest.49BC7B4C74F63504.title: "Cristal de Invocação"
 	quest.49C439A7C21DBD03.quest_desc: ["Além da sala de monstros, há a catacumba de esqueletos, o ninho de aranhas e o calabouço de zumbis, maiores e com mais saque. Visite os quatro."]
 	quest.49C439A7C21DBD03.quest_subtitle: "YUNG's Better Dungeons"
 	quest.49C439A7C21DBD03.title: "Todos os calabouços"
@@ -1520,6 +1752,8 @@
 		"Para fazer latão é preciso calor forte, e calor forte vem de um &6Blaze&r preso no Queimador. Por isso este capítulo começa no &6Nether&r."
 	]
 	quest.49CB7463964E51C8.title: "A Idade do Latão"
+	quest.49F8C32CD4CCB555.quest_desc: ["Guarda os bastiões. Ouro não o acalma, e ele não renasce: lute com calma, um de cada vez."]
+	quest.49F8C32CD4CCB555.title: "Piglin bárbaro"
 	quest.4A03D16D5341D27D.quest_desc: [
 		"Fica na arena da Cripta Abandonada, um reino desmoronado no subsolo de florestas e planícies."
 		""
@@ -1592,7 +1826,7 @@
 	quest.4E39075A9E37BAF6.title: "Ferramentas de coral"
 	quest.4E431DB4428F5BDD.quest_desc: ["Encoste o &6Terminal&r no conector ou num cabo: ele mostra tudo o que está guardado, com busca por nome. Clique num item para tirar."]
 	quest.4E431DB4428F5BDD.title: "Terminal de Armazenamento"
-	quest.4E4CB825686DFE47.quest_desc: ["Os cobóletos e o Kobolediator deixam cair pepitas e lingotes de &6Metal Ancestral&r."]
+	quest.4E4CB825686DFE47.quest_desc: ["Os cobóletos e o gladiador deles deixam cair pepitas e lingotes de &6Metal Ancestral&r."]
 	quest.4E4CB825686DFE47.title: "Metal Ancestral"
 	quest.4E7D8E9063AB8C7D.quest_desc: ["Ruínas tomadas pelo coro, guardadas pela &6Sentinela do Coro&r. A Máscara do Coro protege da infecção das criaturas do coro."]
 	quest.4E7D8E9063AB8C7D.quest_subtitle: "Legendary Monsters"
@@ -1616,6 +1850,14 @@
 	quest.514B5EB370AD0325.title: "Acelerado"
 	quest.517F361078FBD532.quest_desc: ["Visite todos os biomas do Otherside e derrote uma criatura de cada tipo de sculk."]
 	quest.517F361078FBD532.title: "Ecolocalização"
+	quest.5192B5C67EF746FB.quest_desc: [
+		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/lightning_dragon.png width:80 height:80 align:center}"
+		""
+		"Pântanos, selvas, savanas e mesas. O sopro é um raio contínuo: fique atrás de alguma coisa sólida e ataque quando ele parar."
+		""
+		"&7As estruturas do Ice and Fire só existem em terreno novo: no nosso mundo, a mais de 2.000 blocos do centro.&r"
+	]
+	quest.5192B5C67EF746FB.title: "Dragão de Raio"
 	quest.51EE511209562499.quest_desc: ["Pó Ilusionário + Pó Incomum + ametista + diamante."]
 	quest.51EE511209562499.title: "Gema Sagrada"
 	quest.52527CE5352CD0CA.quest_desc: ["As vilas têm guardas que lutam contra monstros e ilagers. Para ganhar mais um, dê uma espada a um aldeão desempregado (sem bloco de profissão)."]
@@ -1650,6 +1892,8 @@
 	quest.539341EA7EFB08FC.title: "Entre no Nether"
 	quest.53954AE82E51563B.quest_desc: ["Jogue Elemento X num golem de neve: ele vira um aliado mutante que arremessa blocos de gelo."]
 	quest.53954AE82E51563B.title: "Golem de Neve Mutante"
+	quest.540F79F9C780DFAC.quest_desc: ["Duas tábuas. Quem usa não ouve o canto da &6Sereia&r, que puxa os marinheiros para a ilha dela."]
+	quest.540F79F9C780DFAC.title: "Protetores de Ouvido"
 	quest.548962E145C62422.quest_desc: ["O chefe da torre finge ser uma caixa de shulker até você chegar perto. O Capacete de Shulker do Legendary Monsters protege da levitação."]
 	quest.548962E145C62422.title: "Shulker Mímico"
 	quest.54C04F11E06A77EE.quest_desc: [
@@ -1664,12 +1908,6 @@
 	quest.54E9BEAA9BCDF684.title: "Forte Ilager"
 	quest.54ECADB9076617C6.quest_desc: ["A Chapa de Platina é material de acabamento de armadura (mesa de ferraria): além da cor, dá um efeito extra, como agilidade, resistência, leveza ou percepção."]
 	quest.54ECADB9076617C6.title: "Acabamento de platina"
-	quest.5536BE098195E9E5.quest_desc: [
-		"Guarda o Forte Ancestral, em florestas escuras e taigas."
-		""
-		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
-	]
-	quest.5536BE098195E9E5.title: "Encontre o Forte Ancestral"
 	quest.5568DE8F544B8E76.quest_desc: ["A &6Bomba Mecânica&r empurra fluidos pelos canos, na direção da seta. Use a chave num cano para ver o que corre nele."]
 	quest.5568DE8F544B8E76.title: "Canos e bomba"
 	quest.5573DFE89275D9D2.quest_desc: [
@@ -1686,22 +1924,6 @@
 	quest.5602A6DF8E90002E.title: "Impressora"
 	quest.5625E612DA700500.quest_desc: ["O dirigível com baús: leva bastante carga. Bom para mudar de base ou trazer o saque de uma expedição."]
 	quest.5625E612DA700500.title: "Aeróstato de carga"
-	quest.563994722D6283ED.quest_desc: [
-		"Guarda as Ruínas da Fortaleza da Alma, nos Vales das Almas e Ermos do Nether."
-		""
-		"&7Dica:&r Ele aplica Wither: leve leite e poções de cura."
-		""
-		"Quando você (ou alguém da sua party do Dynamic Portals) derrotar, esta missão se completa sozinha."
-	]
-	quest.563994722D6283ED.title: "Derrote: Abominação Decomposta"
-	quest.566BCD6951E0D2EF.quest_desc: [
-		"Fica parado numa câmara de pedra subterrânea do Overworld, com uma grade na entrada."
-		""
-		"&7Dica:&r A armadura dele só cede pelas costas. Desvie quando ele erguer o machado: depois do golpe ele fica preso e vulnerável."
-		""
-		"Quando você (ou alguém da sua party do Dynamic Portals) derrotar, esta missão se completa sozinha."
-	]
-	quest.566BCD6951E0D2EF.title: "Derrote: Ferrous Wroughtnaut"
 	quest.57247D81D854E0A6.quest_desc: [
 		"Os módulos vão nas vagas do lado direito da mochila. O &6Ímã&r puxa os itens do chão para dentro dela, e o &6Módulo de Coleta&r (o de antes) pega o que você passa por cima."
 		""
@@ -1733,6 +1955,12 @@
 		"Leve armadura boa, comida e blocos para fazer pontes. Bússola comum não funciona lá dentro: marque o portal com um waypoint (&e[N]&r, ou &b[X]&r no mapa-múndi) antes de sair andando."
 	]
 	quest.58C6C97ABC5CAE77.title: "Portal do Nether liberado"
+	quest.58F6E24AE15634D0.quest_desc: [
+		"Guarda as Ruínas da Fortaleza da Alma, nos Vales das Almas e Ermos do Nether."
+		""
+		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
+	]
+	quest.58F6E24AE15634D0.title: "Encontre as Ruínas da Fortaleza da Alma"
 	quest.592820C8F43BEF25.quest_desc: [
 		"Na Estação Espacial, o Olho Ambulante, a Sentinela Flamejante, os Guardas e Guerreiros Flamejantes e o Acusador da Aniquilação protegem o caminho até o Obliterador. Eles deixam &6Gemas de Enderítio&r: nove fazem uma barra."
 		""
@@ -1742,7 +1970,7 @@
 	quest.594E11A0E19D1FC1.quest_desc: [
 		"{image:block_factorys_bosses:textures/item/knight_sword.png width:32 height:32 align:center}"
 		""
-		"Cinco chefes, cada um no seu covil, e cada um deixa uma arma ou armadura. Todos estão nos portais do Dynamic Portals: aqui eles aparecem por link."
+		"Cinco chefes, cada um no seu covil, e cada um deixa uma arma ou armadura. &6Sirok&r tranca o portal do Nether, e &6Nerakyss&r, o do End; Skor, Helvar e Ashlord são desafio por conta própria."
 		""
 		"&6Esquiva:&r &e[Z]&r faz um rolamento rápido para escapar dos golpes. No controle, ligue em &eOpções > Controlify > Controles&r."
 		""
@@ -1760,12 +1988,12 @@
 	]
 	quest.5A1531996BA3343B.quest_subtitle: "MmmMmmMmmMmm"
 	quest.5A1531996BA3343B.title: "Boneco de treino"
-	quest.5A78CE06B2C1B8D7.quest_desc: [
-		"O pássaro do sol mora no alto do Bosque Umvuthana, nas savanas, cercado pelos guerreiros mascarados."
+	quest.5A39BB6A688284C5.quest_desc: [
+		"Ashlord mora no alto da Torre do Dragão, em planícies, selvas, pântanos e savanas."
 		""
 		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
 	]
-	quest.5A78CE06B2C1B8D7.title: "Encontre um Bosque Umvuthana"
+	quest.5A39BB6A688284C5.title: "Encontre a Torre do Dragão"
 	quest.5A836E3D86948D11.quest_desc: [
 		"&dUm segredo do mod.&r Você achou a pista:"
 		""
@@ -1783,27 +2011,38 @@
 	quest.5AB031CA654E6873.quest_desc: ["Vilas no meio do oceano, com aldeões. Um bom ponto de apoio para explorar o mar."]
 	quest.5AB031CA654E6873.quest_subtitle: "Tidal Towns"
 	quest.5AB031CA654E6873.title: "Vila do mar"
-	quest.5B2F95FFA6EBC5D5.quest_desc: [
-		"Minichefe dos draugr: anda pelos andares da Prisão do Gelo e pelas ruínas abandonadas em volta dela, nas planícies nevadas."
+	quest.5AD85B9D7B32F809.quest_desc: [
+		"Vive no Esconderijo do Yeti, nas planícies nevadas."
 		""
 		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
-		"Atalho: o &6Olho da Maldição&r do Cataclysm, quando jogado, voa na direção dela."
 	]
-	quest.5B2F95FFA6EBC5D5.title: "Encontre a Prisão do Gelo"
+	quest.5AD85B9D7B32F809.title: "Encontre o esconderijo do Yeti"
 	quest.5B682C3E7870EF17.quest_desc: [
 		"&dUm segredo do mod.&r Você achou a pista:"
 		""
 		"O Grottol muda o que deixa cair conforme a picareta. Uma com Fortuna..."
 	]
 	quest.5B682C3E7870EF17.title: "O dobro ou nada!"
-	quest.5C2337CD143DD8CD.quest_desc: ["Junte uma garra de cada tipo de caranguejo e faça o &6Anzol Sinistro&r. Ele não pesca peixe: ele chama o &6Karkinos&r."]
-	quest.5C2337CD143DD8CD.title: "Anzol Sinistro"
+	quest.5C2337CD143DD8CD.quest_desc: [
+		"Junte uma garra de cada um dos nove caranguejos e faça o &6Gancho Sinistro&r. Ele não pesca peixe: ele chama o &6Karkinos&r."
+		""
+		"&6Onde estão os caranguejos:&r"
+		"&7-&r praias de areia: de Coco, Fantasma e Dungeness;"
+		"&7-&r praias de pedra: Aratu-Vermelho;"
+		"&7-&r mangues e pântanos: Chora-maré e Flor;"
+		"&7-&r selvas e rios tropicais: Vampiro;"
+		"&7-&r mares frios e temperados: Caranguejo-Aranha;"
+		"&7-&r fossas dos oceanos frios e gelados: Yeti."
+		""
+		"&7Dica:&r às vezes a pesca traz um &6Crab Pot&r. Ponha no chão e quebre com machado: dentro vêm garras de qualquer tipo."
+	]
+	quest.5C2337CD143DD8CD.title: "Gancho Sinistro"
 	quest.5C264AE727C27F12.quest_desc: [
 		"{image:minecraft:textures/item/heart_of_the_sea.png width:32 height:32 align:center}"
 		""
 		"O &6Hybrid Aquatic&r enche o mar de vida: mais de cem peixes, caranguejos, águas-vivas, lulas gigantes e &ctubarões que caçam você&r. Águas-vivas queimam, e no fundo do mar a luz acaba."
 		""
-		"Este capítulo prepara o mergulho e leva até os chefes do mar, inclusive os que o &6Dynamic Portals&r pede para abrir os portais."
+		"Este capítulo prepara o mergulho e leva até os chefes do mar, inclusive os dois que o &6Dynamic Portals&r pede: o Guardião-Mestre (Nether) e o Kraken (End)."
 		""
 		"Olhe para uma criatura e o &6Jade&r mostra o nome dela; no JEI, &e[U]&r num item mostra para que ele serve."
 	]
@@ -1816,14 +2055,6 @@
 		"O &6Mutant Monsters&r cria versões gigantes dos monstros comuns. Eles aparecem raramente onde os monstros comuns aparecem, e cada um deixa um item único."
 	]
 	quest.5CA383809577415A.title: "Inimigos de sempre, mais fortes"
-	quest.5CEDCDBF76423B6B.quest_desc: [
-		"Vive no Esconderijo do Yeti, nas planícies nevadas."
-		""
-		"&7Dica:&r Use a &eesquiva (Z)&r do Bosses'Rise para escapar dos ataques em área."
-		""
-		"Quando você (ou alguém da sua party do Dynamic Portals) derrotar, esta missão se completa sozinha."
-	]
-	quest.5CEDCDBF76423B6B.title: "Derrote: Skor, The Yeti"
 	quest.5CF0C50D707CF880.quest_desc: ["Com a armadura completa de Esqueleto Mutante, derrote outro Esqueleto Mutante usando besta."]
 	quest.5CF0C50D707CF880.title: "Osso duro de roer"
 	quest.5D1CED75B6499CD1.quest_desc: ["Clique em dois eixos com a &6Esteira&r para ligá-los. Ela carrega itens (e você) e leva força de um eixo ao outro. Máquinas em cima da esteira processam o que passa."]
@@ -1833,17 +2064,23 @@
 		""
 		"&aInício&r: este capítulo e a &6Qualidade de vida&r (mochila, mineração em veio, construção rápida)."
 		"&6Jornada&r: a espinha do pack, do primeiro dia no Overworld até depois do End, com os chefes que abrem cada portal. Comece pela &6Era do Overworld&r."
-		"&cAventura&r: um capítulo por mod de chefes e exploração (Cataclysm, Mowzie's, Legendary Monsters, Bosses'Rise, oceanos, estruturas, fauna, ilagers)."
+		"&cAventura&r: um capítulo por mod de chefes e exploração (Cataclysm, Mowzie's, Legendary Monsters, Bosses'Rise, Ice and Fire, oceanos, estruturas, fauna, ilagers)."
 		"&dCasa&r: cozinha, armazenamento e decoração."
 		"&bTecnologia&r: Create e seus addons, aviação e o Ad Astra, até outros planetas."
 		""
 		"Os capítulos conversam entre si: uma missão com seta é um atalho para a mesma missão em outro capítulo."
 	]
 	quest.5D7B9C0849A9AF4D.title: "Pronto para começar"
+	quest.5D976CAA55A6EDE7.quest_desc: [
+		"Desperta na Pirâmide Arruinada, nos desertos."
+		""
+		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
+	]
+	quest.5D976CAA55A6EDE7.title: "Encontre a Pirâmide Arruinada"
 	quest.5DC4B4765D1571BC.quest_desc: [
 		"Quatro blocos de areia (ou terra) das almas em T e os três crânios em cima. Ele explode ao nascer e destrói blocos: invoque longe de tudo, de preferência no subsolo."
 		""
-		"Derrotá-lo conta para o Portal do End e dá a &6Estrela do Nether&r, que faz o sinalizador e acorda o Harbinger do Cataclysm."
+		"Derrotá-lo conta para o Portal do End e dá a &6Estrela do Nether&r, que faz o sinalizador e liga o Wither Robô-Mecânico (o Harbinger) do Cataclysm."
 	]
 	quest.5DC4B4765D1571BC.title: "Invocar o Wither"
 	quest.5E476C5E6FB7D34B.quest_desc: [
@@ -1874,12 +2111,6 @@
 	]
 	quest.5E8DB98E96FE5256.quest_subtitle: "Inventory Sorter, Mouse Tweaks, TrashSlot, Stack Refill"
 	quest.5E8DB98E96FE5256.title: "Inventário em ordem"
-	quest.5EBCDA263C6513B6.quest_desc: [
-		"Guarda o Templo Nebuloso, nos picos e prados das montanhas."
-		""
-		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
-	]
-	quest.5EBCDA263C6513B6.title: "Encontre o Templo Nebuloso"
 	quest.5EF6DEFD77384D17.quest_desc: [
 		"O Wroughtnaut deixa cair o machado e o elmo dele. Nenhum dos dois quebra."
 		""
@@ -1908,6 +2139,8 @@
 	quest.6063F1FAD278B6D7.title: "Derrote: Cobóleto Gladiador"
 	quest.60D2AA8195435270.quest_desc: ["Sele um strider e guie com um fungo distorcido na vara: ele anda sobre a lava."]
 	quest.60D2AA8195435270.title: "Passeio na lava"
+	quest.60E788FBDE557C1C.quest_desc: ["Ossos de Dragão com cabo de &6Osso de Wither&r: melhor que diamante."]
+	quest.60E788FBDE557C1C.title: "Ferramenta de osso"
 	quest.613E18BD785DE2CC.quest_desc: [
 		"O Obliterador deixa o &6Fragmento de Portal&r. Na mesa de ferraria: peça de netherita + fragmento + Molde do Aniquilador."
 		""
@@ -1917,12 +2150,6 @@
 		"O fragmento também faz o Tesseract e o Divisor de Átomos."
 	]
 	quest.613E18BD785DE2CC.title: "Armadura do Aniquilador"
-	quest.61A095D8702E7C42.quest_desc: [
-		"Ficam nos Postos Avançados e andam em patrulhas pelo mundo."
-		""
-		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
-	]
-	quest.61A095D8702E7C42.title: "Encontre um Posto Avançado"
 	quest.61A8F5F42AD91B2B.quest_desc: ["Achado nos baús do Templo Ancestral. Ligue-o a um baú e, com &e[V]&r, abra esse baú de longe."]
 	quest.61A8F5F42AD91B2B.title: "Transmissor de sculk"
 	quest.62075F2C7B6A61EC.quest_desc: ["Encoste o &6Controlador&r numa parede de gavetas: clicar nele guarda o item na gaveta certa, e um funil ou cano ligado a ele abastece todas."]
@@ -1944,6 +2171,8 @@
 	]
 	quest.631ECBAD2D3A9A3B.title: "Bem-vindo ao End"
 	quest.6338890ED616A691.quest_desc: [
+		"{image:survivalplus:textures/gui/livro/mobs/cataclysm/ender_guardian.png width:80 height:80 align:center}"
+		""
 		"Um guardião blindado e resistente: escudo, armadura de netherita e poções de cura."
 		""
 		"Deixa cair a Manopla do Guardião Ender."
@@ -1951,6 +2180,12 @@
 	quest.6338890ED616A691.title: "O Guardião Ender"
 	quest.63A2986D62082208.quest_desc: ["Virada para cima, a &6Serra&r processa o que passa por ela: tora vira tábuas (mais que na bancada) e madeira vira peças. Virada para o lado, corta árvores."]
 	quest.63A2986D62082208.title: "Serra Mecânica"
+	quest.63A3EB57AC4495DA.quest_desc: [
+		"Guarda o Forte Ancestral, em florestas escuras e taigas."
+		""
+		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
+	]
+	quest.63A3EB57AC4495DA.title: "Encontre o Forte Ancestral"
 	quest.63CD1B195EA96F1D.quest_desc: [
 		"Estrela do Nether, vidro e obsidiana, em cima de uma pirâmide de blocos de minério (ferro, ouro, esmeralda, diamante ou netherita)."
 		""
@@ -1959,6 +2194,14 @@
 	quest.63CD1B195EA96F1D.title: "Sinalizador"
 	quest.63E5467D0E558110.quest_desc: ["Ache o baú do tesouro de um Mega Navio e saqueie-o."]
 	quest.63E5467D0E558110.title: "Tesouro do Mega Navio"
+	quest.64045696225E229A.quest_desc: [
+		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/cyclops.png width:80 height:80 align:center}"
+		""
+		"Mora em cavernas à beira-mar, nas praias, guardando o rebanho de ovelhas dele. De vez em quando um ciclope anda solto pelas planícies."
+		""
+		"&7Dica:&r Uma flecha no olho o deixa cego: ele perde você de vista e bate pior. Não deixe que ele o agarre, a mordida é fortíssima."
+	]
+	quest.64045696225E229A.title: "Ciclope"
 	quest.643EDB8A463F7B04.quest_desc: ["Uma poção que muta criaturas. O JEI mostra como preparar."]
 	quest.643EDB8A463F7B04.title: "Elemento X"
 	quest.6480E1D7553065D6.quest_desc: [
@@ -1967,6 +2210,14 @@
 		"O que acontece quando dois fluidos diferentes se encontram no mesmo cano?"
 	]
 	quest.6480E1D7553065D6.title: "Não cruze os fluxos!"
+	quest.64DA7E53FADF6CE3.quest_desc: [
+		"{image:survivalplus:textures/gui/livro/mobs/legendary_monsters/ancient_guardian.png width:80 height:80 align:center}"
+		""
+		"Guarda o Forte Ancestral, em florestas escuras e taigas."
+		""
+		"&7Dica:&r Ande de lado e ataque depois de cada golpe; não fique parado na frente dele."
+	]
+	quest.64DA7E53FADF6CE3.title: "Guardião Ancestral"
 	quest.652F65AB982FB863.quest_desc: ["Os calabouços do YUNG's também aparecem no Nether, pequenos e cheios de baús."]
 	quest.652F65AB982FB863.title: "Calabouço do Nether"
 	quest.6542743F2D7AAB83.quest_desc: [
@@ -1988,12 +2239,6 @@
 		"Atalho: o &6Olho do Deserto&r do Cataclysm, quando jogado, voa na direção dela."
 	]
 	quest.65E9CFC1731238D6.title: "Encontre a Pirâmide Amaldiçoada"
-	quest.6678AE518BDBBDFC.quest_desc: [
-		"Surge na Cidade Ancestral, no Abismo Profundo (bem abaixo do nível do mar), quando os guinchadores de sculk são ativados três vezes."
-		""
-		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
-	]
-	quest.6678AE518BDBBDFC.title: "Encontre uma Cidade Ancestral"
 	quest.66918E5A59C6B8E6.quest_desc: [
 		"O chefe dos ilagers mora no &6Forte Ilager&r, a maior estrutura do Illager Invasion. É um mago poderoso, cercado de outros ilagers: limpe o forte antes de chegar nele."
 		""
@@ -2011,14 +2256,6 @@
 	quest.66B9CD2E2AA2023E.title: "Mão de Enderalma"
 	quest.66CB4949A17B0073.quest_desc: ["A Arena do Dragão guarda um baú épico. Saqueie-o."]
 	quest.66CB4949A17B0073.title: "Tesouro do dragão"
-	quest.66D4E93ABD22A753.quest_desc: [
-		"Voam pelos Ermos do Nether e pelos Vales das Almas."
-		""
-		"&7Dica:&r Rebata a bola de fogo com um golpe ou uma flecha. Um arco com Força resolve de longe."
-		""
-		"O Dynamic Portals conta as mortes da party inteira. Quando o total chegar a 3, esta missão se completa sozinha."
-	]
-	quest.66D4E93ABD22A753.title: "Derrote 3 × Ghast"
 	quest.67AC62ECF13D3948.quest_desc: [
 		"&dUm segredo do mod.&r Você achou a pista:"
 		""
@@ -2048,50 +2285,50 @@
 		"Atalho: o &6Olho Mecânico&r do Cataclysm, quando jogado, voa na direção dela."
 	]
 	quest.68214CBB571CEE14.title: "Encontre a Fábrica Ancestral"
-	quest.6849D03D4AF97E72.quest_desc: [
-		"Guarda o Templo Nebuloso, nos picos e prados das montanhas."
-		""
-		"&7Dica:&r Ele lança raios. Leve blocos para não cair da montanha e Queda Suave nas botas."
-		""
-		"Quando você (ou alguém da sua party do Dynamic Portals) derrotar, esta missão se completa sozinha."
-	]
-	quest.6849D03D4AF97E72.title: "Derrote: Cumulonimbus, o Golem das Nuvens"
 	quest.6873F8C6382F2772.quest_desc: [
 		"Água corrente sobre lava parada vira obsidiana, e só picareta de diamante a quebra."
 		""
 		"Para o portal: 10 obsidianas (14 com os cantos)."
 	]
 	quest.6873F8C6382F2772.title: "Obsidiana"
+	quest.68C97EC27D7A5A9F.quest_desc: [
+		"Ilhotas de pedra no meio do oceano. Se ouvir um canto, você está perto."
+		""
+		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
+		""
+		"&7As estruturas do Ice and Fire só existem em terreno novo: no nosso mundo, a mais de 2.000 blocos do centro.&r"
+	]
+	quest.68C97EC27D7A5A9F.title: "Encontre a ilha das Sereias"
+	quest.69060AD77C5EE843.quest_desc: ["Ossos e carne. Faz o dragão crescer na hora, sem esperar os dias. Carne comum também serve, só que aos poucos."]
+	quest.69060AD77C5EE843.title: "Refeição de Dragão"
+	quest.694FEF1C9A385602.quest_desc: [
+		"Guarda o Templo Nebuloso, nos picos e prados das montanhas."
+		""
+		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
+	]
+	quest.694FEF1C9A385602.title: "Encontre o Templo Nebuloso"
 	quest.6998D769DEF57015.quest_desc: ["O &6Módulo de Empilhamento&r multiplica o tamanho das pilhas dentro da mochila. Os níveis mais altos levam ouro, diamante e netherita."]
 	quest.6998D769DEF57015.title: "Pilhas maiores"
 	quest.69D9D99A07285072.quest_desc: ["Guarde pepitas, lingotes ou blocos e ela converte sozinha entre as três formas. Ótima para ferro, ouro e redstone."]
 	quest.69D9D99A07285072.title: "Gavetas Compactadoras"
-	quest.69DFD097A2AFB2A1.quest_desc: [
-		"Desperta na Pirâmide Arruinada, nos desertos."
-		""
-		"&7Dica:&r É uma máquina de guerra resistente: leve a melhor arma que tiver e golpes críticos."
-		""
-		"Quando você (ou alguém da sua party do Dynamic Portals) derrotar, esta missão se completa sozinha."
-	]
-	quest.69DFD097A2AFB2A1.title: "Derrote: Sentinela das Dunas"
 	quest.6A18AFA730300BF9.quest_desc: [
 		"Uma &6Estação&r no trilho, bogies (revestimento de trem nos trilhos), blocos colados em cima e os &6Controles de Trem&r: monte o trem pela estação e dirija."
 		""
 		"Trens ligam bases distantes sem gastar comida, levam carga e passam por portais do Nether."
 	]
 	quest.6A18AFA730300BF9.title: "Todos a bordo!"
-	quest.6AAA884F9D447F47.quest_desc: [
-		"Guarda os Bastiões em Ruínas."
-		""
-		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
-	]
-	quest.6AAA884F9D447F47.title: "Encontre um Bastião em Ruínas"
 	quest.6B4B513B9A644864.quest_desc: [
 		"O &6Alternador&r (montado no Fabricador Mecânico) gira com a rede do Create e gera &6energia elétrica (FE)&r. Ligue-o aos &6Conectores&r com o carretel de fio de cobre para levar a energia até as máquinas."
 		""
 		"FE é a energia comum dos mods: as máquinas do &6Ad Astra&r também aceitam."
 	]
 	quest.6B4B513B9A644864.title: "Alternador"
+	quest.6B75524AF15DC3D3.quest_desc: [
+		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/siren.png width:80 height:80 align:center}"
+		""
+		"O canto puxa você para o mar, e é lá que ela mostra os dentes. Vá de &6Protetores de Ouvido&r."
+	]
+	quest.6B75524AF15DC3D3.title: "Sereia"
 	quest.6B76975DB3A2C033.quest_desc: ["Choque um Creeper Minion do ovo. Ele é seu: o Rastreador (Pedaço de Creeper + ferro) ajusta a explosão dele e até o põe no seu ombro."]
 	quest.6B76975DB3A2C033.title: "Bombástico!"
 	quest.6B85BDA7D498B323.quest_desc: ["Bambu, hélices e motor: um helicóptero pequeno que sobe e desce no lugar. Ótimo para construir no alto e explorar montanhas."]
@@ -2109,13 +2346,19 @@
 	quest.6BAC239A0C005630.quest_desc: [
 		"Cada templo do Legendary Monsters tem um chefe, e cada chefe deixa um material que vira arma, escudo ou armadura."
 		""
-		"Os chefes que o Dynamic Portals pede aparecem por link, com o caminho até o templo. Os do End estão na &6Era do End&r e em &6Além do End&r."
+		"O &6Colosso do Musgo&r tranca o portal do Nether, e o &6Paladino Possuído&r, o do End: os dois aparecem por link. Os outros são desafio por conta própria. Os do End estão na &6Era do End&r e em &6Além do End&r."
 		""
 		"&6Achar os templos:&r cada um tem um &6Olho&r próprio (pérola do Ender + material do bioma; veja no JEI) que, jogado, voa na direção dele."
 		""
 		"&6Habilidades:&r &e[H]&r capacete do Aniquilador, &e[J]&r peitoral Musgoso, &e[X]&r botas Flamejantes. A dica de alguns itens fala em C ou R, que são as teclas originais do mod: no pack, valem H e J. No controle, ligue-as em &eOpções > Controlify > Controles&r."
 	]
 	quest.6BAC239A0C005630.title: "Monstros lendários"
+	quest.6C1DAE7479D528C9.quest_desc: [
+		"Nada por baixo da areia dos desertos e engole quem anda em cima. Ele adora &6TNT&r: deixe uma acesa no caminho."
+		""
+		"A quitina faz armadura, e um ovo dele choca um verme domado."
+	]
+	quest.6C1DAE7479D528C9.title: "Verme da Areia"
 	quest.6C98CFF329FF3EB7.quest_desc: [
 		"{image:create:textures/item/wrench.png width:32 height:32 align:center}"
 		""
@@ -2144,6 +2387,20 @@
 	quest.6E3CE6481D741F22.title: "Um mundo inteiro"
 	quest.6E47B2CC8C83AAEA.quest_desc: ["Uma armadura de diamante completa é o mínimo para os chefes do Portal do Nether."]
 	quest.6E47B2CC8C83AAEA.title: "Coberto de diamante"
+	quest.6E783656BFDCD0F0.quest_desc: [
+		"O pássaro do sol mora no alto do Bosque Umvuthana, nas savanas, cercado pelos guerreiros mascarados."
+		""
+		"&7Dica:&r Derrote os guardas antes, ou entre disfarçado com uma máscara Umvuthana na cabeça."
+	]
+	quest.6E783656BFDCD0F0.title: "Umvuthi, o Pássaro do Sol"
+	quest.6E786A74CC9AD81B.quest_desc: [
+		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/hippogryph.png width:80 height:80 align:center}"
+		""
+		"Metade águia, metade cavalo. Vive em colinas, picos, savanas e taigas."
+		""
+		"Jogue &6pés de coelho&r no chão perto dele até ele aceitar. Agachado + botão direito abre o inventário (sela, baú e armadura), e um graveto o manda ficar ou seguir. É a montaria voadora mais fácil de conseguir."
+	]
+	quest.6E786A74CC9AD81B.title: "Hipogrifo"
 	quest.6E8E63DE5E7C3224.quest_desc: ["O Zumbi Mutante deixa o &6Martelo do Hulk&r: botão direito no chão solta a mesma onda de choque dele."]
 	quest.6E8E63DE5E7C3224.title: "Martelo do Hulk"
 	quest.6E9A973F8574F5B4.quest_desc: [
@@ -2160,24 +2417,16 @@
 	quest.6ECD5728324AFE9F.title: "Diamantes!"
 	quest.6F09B1BE8EC5FDD0.quest_desc: ["Latão em madeira descascada: a carcaça das máquinas avançadas."]
 	quest.6F09B1BE8EC5FDD0.title: "Revestimento de Latão"
-	quest.6FC5DE18EAA5405F.quest_desc: [
-		"Surge na Cidade Ancestral, no Abismo Profundo (bem abaixo do nível do mar), quando os guinchadores de sculk são ativados três vezes."
-		""
-		"&7Dica:&r Ele é cego e acha você pelo som e pelo cheiro. Para o Dynamic Portals ele precisa morrer: prepare armadura de diamante ou netherita e arco."
-		""
-		"Quando você (ou alguém da sua party do Dynamic Portals) derrotar, esta missão se completa sozinha."
-	]
-	quest.6FC5DE18EAA5405F.title: "Derrote: Sentinela"
 	quest.6FFBC96017B7A65D.quest_desc: [
 		"Achar a Fortaleza (stronghold) e encher o portal com Olhos do Ender não basta: o &6Dynamic Portals&r só deixa entrar no End depois dos requisitos desta página."
 		""
-		"Desta vez a lista mistura o Nether (blazes, esqueletos wither, ghasts, piglin bárbaro) com os chefes mais duros do Overworld e do Nether, mais o Wither e o Warden."
+		"São sete, os mais fortes do Overworld e do Nether: o Wither e seis chefes de covil. Vá na ordem que quiser, mas saiba que o &6Wither Robô-Mecânico&r (o Harbinger) só liga com a Estrela do Nether, que vem do Wither."
 		""
 		"Acompanhe tudo no painel do Dynamic Portals com &e[P]&r &b[Radial › Portais]&r. Com party, cada chefe derrotado conta para todos."
 		""
 		"As missões de &7\"Encontre...\"&r são opcionais e mostram onde cada um mora."
 	]
-	quest.6FFBC96017B7A65D.quest_subtitle: "19 requisitos do Dynamic Portals"
+	quest.6FFBC96017B7A65D.quest_subtitle: "7 requisitos do Dynamic Portals"
 	quest.6FFBC96017B7A65D.title: "O portal do End também está trancado"
 	quest.704FA7F789F563BE.quest_desc: ["O &6Laminador&r transforma lingotes em hastes e chapas em fios. Os fios de cobre enrolados num carretel ligam os conectores."]
 	quest.704FA7F789F563BE.quest_subtitle: "Crafts and Additions"
@@ -2190,14 +2439,8 @@
 	quest.707721662846D031.title: "Arma de Assalto de Wither"
 	quest.707E60E171D7B868.quest_desc: ["Na Bigorna de Fusão: Peitoral de Ignítio + Élitro. Armadura e voo na mesma peça."]
 	quest.707E60E171D7B868.title: "Ignítio com asas"
-	quest.709945B6E86A944B.quest_desc: [
-		"Guarda o Templo Gélido, em planícies nevadas, taigas nevadas e picos de gelo."
-		""
-		"&7Dica:&r Leve comida boa e ataque nas pausas entre os golpes."
-		""
-		"Quando você (ou alguém da sua party do Dynamic Portals) derrotar, esta missão se completa sozinha."
-	]
-	quest.709945B6E86A944B.title: "Derrote: Golem Gélido"
+	quest.70A753D8916AC4FA.quest_desc: ["Por curiosidade (nenhum portal pede): 10 blazes e 10 esqueletos wither. Resistência ao fogo resolve metade, e leite tira o efeito Wither."]
+	quest.70A753D8916AC4FA.title: "Caçada na fortaleza"
 	quest.70FB57637CE6A2F9.quest_desc: [
 		"&dUm segredo do mod.&r Você achou a pista:"
 		""
@@ -2221,6 +2464,14 @@
 		"O cristal também faz o &6Martelo Musgoso&r (botão direito num bloco fere e envenena tudo em volta; também serve de picareta)."
 	]
 	quest.71727DD6AE8E2B01.title: "Totem do Musgo"
+	quest.7184CD4D79EE5508.quest_desc: [
+		"Os mais novos pousam em ninhos de terra queimada, a céu aberto, em desertos, planícies, selvas e mesas. Os antigos dormem em cavernas, no subsolo dos mesmos biomas, sobre uma montanha de ouro. Qualquer idade vale."
+		""
+		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
+		""
+		"&7As estruturas do Ice and Fire só existem em terreno novo: no nosso mundo, a mais de 2.000 blocos do centro.&r"
+	]
+	quest.7184CD4D79EE5508.title: "Encontre o ninho de um Dragão de Fogo"
 	quest.71AFA5DFE22024B5.quest_desc: ["Saqueadores, devastadores e inquisidores às vezes deixam cair &6Pedras Preciosas de Platina&r. Quatro fazem uma &6Chapa de Platina&r."]
 	quest.71AFA5DFE22024B5.title: "Platina"
 	quest.71B5474A2DB59A77.quest_desc: [
@@ -2251,10 +2502,20 @@
 		"&7-&r os aldeões fazendeiros replantam o que colhem."
 	]
 	quest.71E16921AA52D7B5.title: "Pequenos detalhes"
+	quest.71EB68DD68DB64AD.quest_desc: ["Guarda o seu dragão inteiro no bolso. Botão direito nele para recolher, no chão para soltar. É o jeito educado de visitar a casa dos outros."]
+	quest.71EB68DD68DB64AD.title: "Chifre de Dragão"
 	quest.720F121EB135E385.quest_desc: ["Os &6Upgrades de Armazenamento&r multiplicam a capacidade da gaveta. A &6Chave de Gaveta&r trava o tipo de item, para a gaveta continuar reservada mesmo vazia."]
 	quest.720F121EB135E385.title: "Gavetas maiores"
 	quest.726C51C6D8F2B35C.quest_desc: ["Corpo de blocos de calorita: o único que sai do sistema solar."]
 	quest.726C51C6D8F2B35C.title: "Foguete Nível 4"
+	quest.727690F83676C908.quest_desc: ["Asas de fada, diamante e vara de blaze. Dispara raios e gasta Pó de Fada como munição."]
+	quest.727690F83676C908.title: "Varinha de Fada"
+	quest.7299B81F59705A24.quest_desc: [
+		"Ficam nos Postos Avançados e andam em patrulhas pelo mundo."
+		""
+		"&7Dica:&r O capitão (com o estandarte) deixa cair a Garrafa Sinistra. Bebê-la perto de uma vila começa uma invasão: só faça isso se quiser a briga."
+	]
+	quest.7299B81F59705A24.title: "Saqueadores"
 	quest.733E986120EE3F60.quest_desc: ["O arroz só cresce numa poça de água rasa (um bloco de fundo). Ele é a base de vários pratos da Panela."]
 	quest.733E986120EE3F60.title: "Arroz"
 	quest.7356A3753AA06038.quest_desc: [
@@ -2263,19 +2524,27 @@
 		"A presa também faz a &6Adaga de Presa de Naga&r (veneno e dano dobrado pelas costas) e a poção de resistência ao veneno."
 	]
 	quest.7356A3753AA06038.title: "Zarabatana e dardos"
-	quest.73B0878A80C1F072.quest_desc: [
-		"O pássaro do sol mora no alto do Bosque Umvuthana, nas savanas, cercado pelos guerreiros mascarados."
-		""
-		"&7Dica:&r Derrote os guardas antes, ou entre disfarçado com uma máscara Umvuthana na cabeça."
-		""
-		"Quando você (ou alguém da sua party do Dynamic Portals) derrotar, esta missão se completa sozinha."
-	]
-	quest.73B0878A80C1F072.title: "Derrote: Umvuthi, the Sunbird"
 	quest.73BEA8418674D3E4.quest_desc: ["O End ganhou fortalezas, cidadelas fantasmas, arcos místicos, mega navios (alguns caídos) e o bosque raro de Enderskog. Encontre qualquer um."]
 	quest.73BEA8418674D3E4.quest_subtitle: "Moog's End Structures"
 	quest.73BEA8418674D3E4.title: "Mais estruturas no End"
+	quest.73D506E83F9D195B.quest_desc: [
+		"{image:survivalplus:textures/gui/livro/mobs/cataclysm/the_leviathan.png width:80 height:80 align:center}"
+		""
+		"A luta é na Cidade Abissal, no fundo dos oceanos profundos: ponha um Sacrifício Abissal no Altar do Abismo."
+		""
+		"&7Dica:&r Respiração aquática, Proteção e Agilidade Aquática são obrigatórias. Tridente com Lealdade rende muito."
+	]
+	quest.73D506E83F9D195B.title: "Leviatã"
 	quest.73FF3E09E400AE0C.quest_desc: ["A &6Frigideira&r cozinha em qualquer lugar perto de uma fonte de calor, e ainda serve de arma. Agachado, dá para colocá-la no chão como bloco."]
 	quest.73FF3E09E400AE0C.title: "Frigideira"
+	quest.741BB1E278D84941.quest_desc: [
+		"{image:survivalplus:textures/gui/livro/mobs/block_factorys_bosses/yeti.png width:80 height:80 align:center}"
+		""
+		"Vive no Esconderijo do Yeti, nas planícies nevadas."
+		""
+		"&7Dica:&r Use a &eesquiva (Z)&r do Bosses'Rise para escapar dos ataques em área."
+	]
+	quest.741BB1E278D84941.title: "Skor, o Yeti"
 	quest.744F39703F21EA0D.quest_desc: ["Mergulhe e veja o mar novo: recifes, águas fundas, rios e manguezais têm criaturas diferentes."]
 	quest.744F39703F21EA0D.quest_subtitle: "Hybrid Aquatic"
 	quest.744F39703F21EA0D.title: "Debaixo das ondas"
@@ -2283,14 +2552,6 @@
 	quest.7459F9D8A9AC4BFA.title: "Bica e dreno"
 	quest.746E348A33F4EAA2.quest_desc: ["Derrote cada um dos cinco sem levar um golpe sequer. A esquiva &e[Z]&r é sua melhor amiga."]
 	quest.746E348A33F4EAA2.title: "Intocável"
-	quest.74A56B78004CBE1F.quest_desc: [
-		"Vive no Ninho do Devora-Lava, nos Ermos do Nether."
-		""
-		"&7Dica:&r Resistência ao fogo é obrigatória. Atraia-o para longe da lava."
-		""
-		"Quando você (ou alguém da sua party do Dynamic Portals) derrotar, esta missão se completa sozinha."
-	]
-	quest.74A56B78004CBE1F.title: "Derrote: Devora-Lava"
 	quest.75179DBC9EC6081E.quest_desc: ["O &6Acumulador Modular&r guarda energia. Encoste vários para formar um banco maior."]
 	quest.75179DBC9EC6081E.title: "Acumulador"
 	quest.75B683A825E940DA.quest_desc: [
@@ -2302,14 +2563,14 @@
 	quest.75B683A825E940DA.title: "Construir rápido"
 	quest.763C79A86786549D.quest_desc: ["O Chamador de Fogo ataca com fogo mágico. Leve resistência ao fogo."]
 	quest.763C79A86786549D.title: "Cabana do Chamador de Fogo"
-	quest.76866E025CF03263.quest_desc: [
-		"Guarda o Forte Ancestral, em florestas escuras e taigas."
+	quest.7662A24AB8D3C002.quest_desc: [
+		"Casinhas de cogumelo em florestas escuras, floridas e de bétulas."
 		""
-		"&7Dica:&r Ande de lado e ataque depois de cada golpe; não fique parado na frente dele."
+		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
 		""
-		"Quando você (ou alguém da sua party do Dynamic Portals) derrotar, esta missão se completa sozinha."
+		"&7As estruturas do Ice and Fire só existem em terreno novo: no nosso mundo, a mais de 2.000 blocos do centro.&r"
 	]
-	quest.76866E025CF03263.title: "Derrote: Guardião Ancestral"
+	quest.7662A24AB8D3C002.title: "Encontre uma vila das fadas"
 	quest.769133EFF3CECFF3.quest_desc: [
 		"O &6Handcrafted&r tem cadeiras, mesas, sofás, bancos, camas, prateleiras, balcões e louça, em todas as madeiras. Dá para sentar nas cadeiras e nos sofás com o botão direito (&b[LT]&r)."
 		""
@@ -2335,17 +2596,12 @@
 	quest.777693B82CD2B2E8.title: "O Otherside"
 	quest.783958EEDF3303D9.quest_desc: ["Os Fantasmas Incendiados guardam a Arena do Fogo e deixam cair as &6Cinzas Flamejantes&r, que invocam o Ignis no Altar de Fogo."]
 	quest.783958EEDF3303D9.title: "Cinzas para o altar"
+	quest.786936505493ADB2.quest_desc: ["Ofereça &6bolo&r a uma fada: ela passa a seguir você e dá efeitos bons."]
+	quest.786936505493ADB2.title: "Uma fada amiga"
 	quest.7968E89746E45038.quest_desc: ["Com o Zumbi Mutante caído, acenda-o com isqueiro: é o jeito de ele não voltar."]
 	quest.7968E89746E45038.title: "Queime, zumbi, queime!"
-	quest.7978713FD2D0A371.quest_desc: ["O Harbinger deixa cair um &6Bloco de Witherita&r. Desmonte-o em lingotes na bancada."]
+	quest.7978713FD2D0A371.quest_desc: ["O Wither Robô-Mecânico deixa cair um &6Bloco de Witherita&r. Desmonte-o em lingotes na bancada."]
 	quest.7978713FD2D0A371.title: "Witherita"
-	quest.7A0E0B571A0C470B.quest_desc: [
-		"O cavaleiro espectral desperta no Túmulo Amaldiçoado, no andar mais fundo da Prisão do Gelo."
-		""
-		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
-		"Atalho: o &6Olho da Maldição&r do Cataclysm, quando jogado, voa na direção dela."
-	]
-	quest.7A0E0B571A0C470B.title: "Encontre a Prisão do Gelo"
 	quest.7A1E463BFCCE9AD5.quest_desc: [
 		"Capacete de mergulho + mochila-tanque cheia: você respira debaixo d'água enquanto houver ar. As botas de mergulho fazem afundar e andar no fundo."
 		""
@@ -2377,12 +2633,47 @@
 	quest.7BB2907B9FD479CF.title: "Varinha das Nuvens"
 	quest.7C0BF5435A5F1BAE.quest_desc: ["Minere e funda o &6desh&r da Lua. Ele faz o foguete nível 2, o rover e as máquinas de oxigênio."]
 	quest.7C0BF5435A5F1BAE.title: "Desh"
+	quest.7C280EDF13A13AA6.quest_desc: [
+		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/dread_lich.png width:80 height:80 align:center}"
+		""
+		"O mago morto do Mausoléu. Ele chama servos sem parar: passe por eles e vá direto nele."
+	]
+	quest.7C280EDF13A13AA6.title: "Lich do Pavor"
+	quest.7CA7021DD01F967A.quest_desc: [
+		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/troll.png width:80 height:80 align:center}"
+		""
+		"Florestas, montanhas e cavernas geladas, à noite. Flecha quase não fura o couro dele: lute de perto, ou segure até o amanhecer, porque o &6sol o transforma em pedra&r."
+		""
+		"O couro faz armadura contra projéteis."
+	]
+	quest.7CA7021DD01F967A.title: "Troll"
+	quest.7CB7ADB467E5B5DF.quest_desc: [
+		"{image:iceandfire:textures/item/dragon_skull_fire.png width:32 height:32 align:center}"
+		""
+		"Dragões de verdade: nascem pequenos, crescem por meses, guardam tesouro e &cqueimam tudo em volta&r quando brigam. Dá para caçá-los ou para criar o seu desde o ovo."
+		""
+		"Em volta deles vivem as feras dos mitos: hipogrifos, fadas, sereias, uma górgona, uma hidra. Cada uma tem um jeito certo de enfrentar, e este capítulo conta qual."
+		""
+		"&6Onde procurar:&r as estruturas do mod só aparecem em terreno novo. No nosso mundo, isso é &ea mais de 2.000 blocos do centro&r."
+		""
+		"&cAviso:&r não traga um dragão bravo atrás de você para perto das casas. Ele não escolhe alvo."
+	]
+	quest.7CB7ADB467E5B5DF.quest_subtitle: "Ice and Fire: Community Edition"
+	quest.7CB7ADB467E5B5DF.title: "Aqui há dragões"
 	quest.7CDC2E254B076A95.quest_desc: [
 		"Destilaria + verruga do Nether + garrafas de água = poção estranha, a base de quase tudo."
 		""
 		"As que mais salvam vidas aqui: resistência ao fogo, cura, força, respiração aquática e visão noturna. O &e[U]&r &b[X]&r do JEI num ingrediente mostra o que ele faz."
 	]
 	quest.7CDC2E254B076A95.title: "Alquimia"
+	quest.7CE79BE9CFB205FE.quest_desc: [
+		"Lápides e uma capela em ruínas. Existe em quase todo bioma de terra."
+		""
+		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
+		""
+		"&7As estruturas do Ice and Fire só existem em terreno novo: no nosso mundo, a mais de 2.000 blocos do centro.&r"
+	]
+	quest.7CE79BE9CFB205FE.title: "Encontre um cemitério"
 	quest.7D6C70A1FFE673F9.quest_desc: ["O &6Caranguejo Ermitão&r troca conchas: dê as certas a ele e ganhe a &6Concha Sinistra&r. Assoprada, ela chama a &6Fera das Conchas&r."]
 	quest.7D6C70A1FFE673F9.title: "Concha Sinistra"
 	quest.7DC4E501CACDE531.quest_desc: ["As Lanternas flutuam nas florestas à noite. A geleia delas, comida, dá visão noturna por um tempo."]
@@ -2421,44 +2712,28 @@
 		"Dois Implantadores, frente a frente. Eles se cumprimentam?"
 	]
 	quest.7F7C1C619AC15229.title: "Bate aqui, mano!"
-	task.04799B1F19156D7C.title: "Abominação Decomposta (Dynamic Portals)"
-	task.049FC533028BA5EB.title: "Cumulonimbus, o Golem das Nuvens (Dynamic Portals)"
-	task.056A33AA4D2E4C12.title: "10 × Blaze (Dynamic Portals)"
+	quest.7FFF40949855113E.quest_desc: ["Linha, couro, linha. Com ela nos olhos, o olhar da &6Górgona&r e o da &6Cocatrice&r não fazem efeito. Você também quase não enxerga: lute perto."]
+	quest.7FFF40949855113E.title: "Venda"
 	task.0E0767E40F8CB277.title: "Quadro de imagens (ou TV, ou projetor)"
-	task.11FAFC60999CE045.title: "Ashlord, The Infernal Dragon (Dynamic Portals)"
 	task.1216E2D0E44F27B0.title: "Wither Robô-Mecânico, A Máquina das Cavernas (Dynamic Portals)"
-	task.1CA474293259A1F1.title: "Helvar, the Underworld Knight (Dynamic Portals)"
-	task.1E6CBA1E35A3D4AB.title: "Sentinela (Dynamic Portals)"
 	task.2002242B3D7465A4.title: "Uma borboleta capturada"
-	task.2247C7E926F5449F.title: "10 × Esqueleto-Wither (Dynamic Portals)"
 	task.23017F5597BB3344.title: "Fóssil Ancestral, O dinossauro Egípcio (Dynamic Portals)"
-	task.27D49CCAD2C53E1C.title: "Devora-Lava (Dynamic Portals)"
+	task.28E200DAD1FF01DF.title: "Escamas de dragão (qualquer cor serve para a armadura)"
 	task.2BFD628AE56EF78C.title: "Nerakyss, The Kraken (Dynamic Portals)"
 	task.2C3248A45F883FC8.title: "Guardião-Mestre (Dynamic Portals)"
 	task.2C93617D3D28AAE1.title: "Portal liberado (Dynamic Portals)"
 	task.3332F6236D569FEF.title: "Uma cadeira (de carvalho)"
-	task.3416C88234A1B180.title: "Maledictus, O Cavaleiro Espectral Amaldiçoado (Dynamic Portals)"
 	task.3782FFD5DA281258.title: "Frostmaw (Dynamic Portals)"
-	task.3827CDA83AD2516D.title: "Sentinela das Dunas (Dynamic Portals)"
-	task.3CEF8AC8A156CE9C.title: "5 × Saqueador (Dynamic Portals)"
 	task.423F6C7DDC74FF09.title: "Anéis de lula (ou outro prato do mar)"
-	task.4B21D81728496D9C.title: "Piglin Bárbaro (Dynamic Portals)"
 	task.4D5D7B5A65B51A92.title: "Monstruosidade de Netherita, A Demolidora do Nether (Dynamic Portals)"
-	task.4E33946967F789EF.title: "3 × Ghast (Dynamic Portals)"
 	task.594FEE192B73C1E0.title: "Ensopado de Coro"
 	task.5BC90B1B8C132FB8.title: "Sirok, The Sandworm (Dynamic Portals)"
 	task.5D0EE84EFCC3DF0D.title: "Portal liberado (Dynamic Portals)"
 	task.5FF0275D73F4A9DA.title: "Ignis, o Campeão do Nether (Dynamic Portals)"
-	task.60AE9C81C7A09F24.title: "Golem Gélido (Dynamic Portals)"
 	task.62C7935A9C23EDCA.title: "Cobóleto Gladiador (Dynamic Portals)"
-	task.6DDB504B9887786A.title: "Leviatã, O Terror do Oceano (Dynamic Portals)"
 	task.70B154CA4FD5B925.title: "Colosso do Musgo (Dynamic Portals)"
-	task.7272AC9A57FFF85C.title: "Guardião Ancestral (Dynamic Portals)"
+	task.732C225D38813E14.title: "Mistura de Lírio (a do elemento do seu casal)"
 	task.7339C68C5CE51303.title: "Wither (Dynamic Portals)"
-	task.745D45E7B2505FF0.title: "Umvuthi, the Sunbird (Dynamic Portals)"
 	task.749DD7B911954300.title: "Um alaúde (ou outro instrumento)"
-	task.7670DBA7C993CBFC.title: "Aptrgangr (Dynamic Portals)"
 	task.77A0A48CB03B66C3.title: "Paladino Possuído (Dynamic Portals)"
-	task.7A92BC9DFD63E191.title: "Ferrous Wroughtnaut (Dynamic Portals)"
-	task.7E84676873A3DAF6.title: "Skor, The Yeti (Dynamic Portals)"
 }

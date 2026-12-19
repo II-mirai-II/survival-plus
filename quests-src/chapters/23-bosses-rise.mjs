@@ -1,26 +1,15 @@
 import { adv, check, item, levels, link, quest, xp } from '../../tools/lib/quests/dsl.mjs'
-import { boss, bossKey, dpFind } from '../lib/refs.mjs'
+import { chefes } from '../lib/refs.mjs'
 import { faixa } from '../lib/faixas.mjs'
 
-// Bosses'Rise (Block Factory's Bosses). Os cinco chefes estão nos portais (links); aqui fica o saque de cada um, as
+// Bosses'Rise (Block Factory's Bosses). Os chefes que o DP pede entram por link, os outros têm a missão aqui; mais o saque de cada um, as
 // chaves da Arena do Submundo e os desafios do próprio mod.
 const G = 1.5
 const at = (col, row) => ({ x: col * G, y: row * G })
 const NS = 'block_factorys_bosses'
 
 export default (ctx) => {
-  const chefe = (target, key, title, task, pos, desc) =>
-    boss(
-      ctx,
-      target,
-      quest(key, { title, icon: `${target}_spawn_egg`, kind: 'chefe', ...pos, desc, tasks: [task], rewards: [levels(10)] }),
-      { ...pos }
-    )
-  const covil = (target, pos) => {
-    const f = dpFind(ctx, target)
-    return f ? [link(f, pos)] : []
-  }
-  const k = (target, local) => bossKey(ctx, target, local)
+  const { chefe, covil, k } = chefes(ctx)
 
   return {
     key: 'bosses_rise',
@@ -45,7 +34,7 @@ export default (ctx) => {
         x: -2,
         y: -2,
         desc: [
-          'Cinco chefes, cada um no seu covil, e cada um deixa uma arma ou armadura. Todos estão nos portais do Dynamic Portals: aqui eles aparecem por link.',
+          'Cinco chefes, cada um no seu covil, e cada um deixa uma arma ou armadura. &6Sirok&r tranca o portal do Nether, e &6Nerakyss&r, o do End; Skor, Helvar e Ashlord são desafio por conta própria.',
           '',
           '&6Esquiva:&r &e[Z]&r faz um rolamento rápido para escapar dos golpes. No controle, ligue em &eOpções > Controlify > Controles&r.',
           '',

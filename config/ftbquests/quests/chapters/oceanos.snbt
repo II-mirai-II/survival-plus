@@ -1,5 +1,5 @@
 {
-	autofocus_id: "5C264AE727C27F12"
+	autofocus_id: "5C2337CD143DD8CD"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "oceanos"
@@ -10,301 +10,175 @@
 	id: "2402945C65E6B2DB"
 	images: [
 		{
-			alpha: 9
-			height: 3.5d
-			id: "159A2C5FBD921659"
-			image: "minecraft:block/prismarine"
-			order: -10
+			alpha: 45
+			color: 15251546
+			height: 1.9433d
+			id: "17C068600F6A3E27"
+			image: "survivalplus:textures/gui/livro/moldura.png"
+			order: -6
 			rotation: 0.0d
-			width: 3.5d
-			x: -3.0d
-			y: 1.13d
+			width: 10.25d
+			x: 3.75d
+			y: 8.06d
 		}
 		{
-			alpha: 12
-			height: 3.5d
-			id: "73B61AE42514001C"
-			image: "minecraft:block/prismarine"
-			order: -10
+			alpha: 230
+			color: 15251546
+			height: 0.1167d
+			id: "38A8BE257B951B3E"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
 			rotation: 0.0d
-			width: 3.5d
-			x: -3.0d
-			y: 4.13d
+			width: 10.25d
+			x: 3.75d
+			y: 7.28d
 		}
 		{
-			alpha: 9
-			height: 3.5d
-			id: "290709CB8E8247E5"
-			image: "minecraft:block/prismarine"
-			order: -10
+			alpha: 230
+			color: 15251546
+			height: 0.1167d
+			id: "2BDAA3A1E11B6C1A"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
 			rotation: 0.0d
-			width: 3.5d
-			x: -3.0d
-			y: 7.13d
+			width: 10.25d
+			x: 3.75d
+			y: 8.84d
 		}
 		{
-			alpha: 4
-			height: 3.5d
-			id: "7FAB1FB058A43C93"
-			image: "minecraft:block/prismarine"
-			order: -10
+			alpha: 230
+			color: 15251546
+			height: 1.9433d
+			id: "72F3852C9EB5001D"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
 			rotation: 0.0d
-			width: 3.5d
-			x: 0.0d
-			y: -4.87d
+			width: 0.1167d
+			x: -0.59d
+			y: 8.06d
 		}
 		{
-			alpha: 17
-			height: 3.5d
-			id: "50663F92653891BA"
-			image: "minecraft:block/prismarine"
-			order: -10
+			alpha: 230
+			color: 15251546
+			height: 1.9433d
+			id: "4CDE4E37A503F847"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
 			rotation: 0.0d
-			width: 3.5d
-			x: 0.0d
-			y: -1.87d
+			width: 0.1167d
+			x: 8.09d
+			y: 8.06d
 		}
 		{
-			alpha: 26
-			height: 3.5d
-			id: "41D6FC2E0D2C2EC9"
-			image: "minecraft:block/prismarine"
-			order: -10
+			color: 15251546
+			height: 0.35d
+			id: "31953D0F110F3004"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
 			rotation: 0.0d
-			width: 3.5d
-			x: 0.0d
-			y: 1.13d
+			width: 0.35d
+			x: -0.49d
+			y: 7.38d
 		}
 		{
-			alpha: 29
-			height: 3.5d
-			id: "7E5B34F466AA73F0"
-			image: "minecraft:block/prismarine"
-			order: -10
+			color: 15251546
+			height: 0.35d
+			id: "7042302E49B1BA8C"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
 			rotation: 0.0d
-			width: 3.5d
-			x: 0.0d
-			y: 4.13d
+			width: 0.35d
+			x: 7.99d
+			y: 7.38d
 		}
 		{
-			alpha: 26
-			height: 3.5d
-			id: "2F7BA8B8AFFC5508"
-			image: "minecraft:block/prismarine"
-			order: -10
+			color: 15251546
+			height: 0.35d
+			id: "45E4840F5CFD9774"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
 			rotation: 0.0d
-			width: 3.5d
-			x: 0.0d
-			y: 7.13d
+			width: 0.35d
+			x: -0.49d
+			y: 8.74d
 		}
 		{
-			alpha: 17
-			height: 3.5d
-			id: "7C09F3DD1A38A260"
-			image: "minecraft:block/prismarine"
-			order: -10
+			color: 15251546
+			height: 0.35d
+			id: "542D097E2A0E90AF"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
 			rotation: 0.0d
-			width: 3.5d
-			x: 0.0d
-			y: 10.13d
+			width: 0.35d
+			x: 7.99d
+			y: 8.74d
 		}
 		{
-			alpha: 4
-			height: 3.5d
-			id: "155D08BB62B80ED4"
-			image: "minecraft:block/prismarine"
-			order: -10
+			alpha: 235
+			color: 15251546
+			height: 0.6533d
+			id: "50A9B28767458F2F"
+			image: "survivalplus:textures/gui/livro/placa.png"
+			order: 3
 			rotation: 0.0d
-			width: 3.5d
-			x: 0.0d
-			y: 13.13d
+			width: 3.4057d
+			x: 1.17d
+			y: 7.23d
 		}
 		{
-			alpha: 9
-			height: 3.5d
-			id: "63DF64753CD54898"
-			image: "minecraft:block/prismarine"
-			order: -10
+			color: 15251546
+			height: 0.07d
+			id: "2ACB0726A1E9E14C"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
 			rotation: 0.0d
-			width: 3.5d
-			x: 3.0d
-			y: -4.87d
+			width: 3.4057d
+			x: 1.17d
+			y: 6.98d
 		}
 		{
-			alpha: 23
-			height: 3.5d
-			id: "6F6D0F87923403F9"
-			image: "minecraft:block/prismarine"
-			order: -10
+			color: 15251546
+			height: 0.07d
+			id: "73173D985DE57864"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
 			rotation: 0.0d
-			width: 3.5d
-			x: 3.0d
-			y: -1.87d
+			width: 3.4057d
+			x: 1.17d
+			y: 7.48d
 		}
 		{
-			alpha: 31
-			height: 3.5d
-			id: "1500429E160229C9"
-			image: "minecraft:block/prismarine"
-			order: -10
+			color: 15251546
+			height: 0.6533d
+			id: "37CD71A7D9AD1A18"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
 			rotation: 0.0d
-			width: 3.5d
-			x: 3.0d
-			y: 1.13d
+			width: 0.07d
+			x: -0.26d
+			y: 7.23d
 		}
 		{
-			alpha: 34
-			height: 3.5d
-			id: "034E1006FF5FC919"
-			image: "minecraft:block/prismarine"
-			order: -10
+			color: 15251546
+			height: 0.6533d
+			id: "0217E620064BAFA9"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
 			rotation: 0.0d
-			width: 3.5d
-			x: 3.0d
-			y: 4.13d
+			width: 0.07d
+			x: 2.6d
+			y: 7.23d
 		}
 		{
-			alpha: 31
-			height: 3.5d
-			id: "5004B206EA19434A"
-			image: "minecraft:block/prismarine"
-			order: -10
+			height: 0.3267d
+			id: "38DBCD123539698C"
+			image: "survivalplus:textures/gui/livro/vazio.png"
+			order: 6
 			rotation: 0.0d
-			width: 3.5d
-			x: 3.0d
-			y: 7.13d
-		}
-		{
-			alpha: 23
-			height: 3.5d
-			id: "748D47295FC8EF91"
-			image: "minecraft:block/prismarine"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 3.0d
-			y: 10.13d
-		}
-		{
-			alpha: 9
-			height: 3.5d
-			id: "7528469FEE9F83C5"
-			image: "minecraft:block/prismarine"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 3.0d
-			y: 13.13d
-		}
-		{
-			alpha: 4
-			height: 3.5d
-			id: "2510210C4E8B6B36"
-			image: "minecraft:block/prismarine"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 6.0d
-			y: -4.87d
-		}
-		{
-			alpha: 17
-			height: 3.5d
-			id: "183D12F41EF7EAA8"
-			image: "minecraft:block/prismarine"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 6.0d
-			y: -1.87d
-		}
-		{
-			alpha: 26
-			height: 3.5d
-			id: "15447E6F187486FE"
-			image: "minecraft:block/prismarine"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 6.0d
-			y: 1.13d
-		}
-		{
-			alpha: 29
-			height: 3.5d
-			id: "4F2DFA87B764AFBF"
-			image: "minecraft:block/prismarine"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 6.0d
-			y: 4.13d
-		}
-		{
-			alpha: 26
-			height: 3.5d
-			id: "0F7D9940466D2762"
-			image: "minecraft:block/prismarine"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 6.0d
-			y: 7.13d
-		}
-		{
-			alpha: 17
-			height: 3.5d
-			id: "4A248FDBBE17F079"
-			image: "minecraft:block/prismarine"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 6.0d
-			y: 10.13d
-		}
-		{
-			alpha: 4
-			height: 3.5d
-			id: "3CB7A20DB6F0B6F1"
-			image: "minecraft:block/prismarine"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 6.0d
-			y: 13.13d
-		}
-		{
-			alpha: 9
-			height: 3.5d
-			id: "6785A81742F2B55D"
-			image: "minecraft:block/prismarine"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 9.0d
-			y: 1.13d
-		}
-		{
-			alpha: 12
-			height: 3.5d
-			id: "4CC126216988EBD4"
-			image: "minecraft:block/prismarine"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 9.0d
-			y: 4.13d
-		}
-		{
-			alpha: 9
-			height: 3.5d
-			id: "20C66204BDDFE04A"
-			image: "minecraft:block/prismarine"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 9.0d
-			y: 7.13d
+			text_on_image: 1b
+			width: 2.8224d
+			x: 1.17d
+			y: 7.23d
 		}
 	]
 	order_index: 0
@@ -313,43 +187,43 @@
 			id: "17B017C0517BFBBB"
 			linked_quest: "7A1E463BFCCE9AD5"
 			size: 0.8d
-			x: 0.0d
-			y: 0.75d
+			x: 6.75d
+			y: -1.5d
 		}
 		{
 			id: "7C22D1CE9D2439E3"
 			linked_quest: "312E277DF0FA0108"
 			size: 1.25d
-			x: 6.75d
-			y: 1.5d
+			x: 9.0d
+			y: 0.0d
 		}
 		{
 			id: "4306919BA3F59CAF"
 			linked_quest: "3A6330BFA877741C"
-			size: 1.5d
-			x: 6.75d
-			y: 3.75d
+			size: 1.25d
+			x: 9.0d
+			y: 1.5d
 		}
 		{
-			id: "49FF3AD2C44C1219"
-			linked_quest: "198D86DFD85FE611"
+			id: "7F570C0B8FCFC24A"
+			linked_quest: "73D506E83F9D195B"
 			size: 1.5d
-			x: 6.75d
-			y: 6.0d
+			x: 9.0d
+			y: 5.25d
 		}
 		{
 			id: "38E8661EF0705454"
 			linked_quest: "1AC93AD23671641F"
-			size: 1.25d
-			x: 6.75d
-			y: 8.25d
+			size: 1.5d
+			x: 9.0d
+			y: 6.75d
 		}
 		{
 			id: "0948B1898FED1738"
 			linked_quest: "4115966854A8305D"
 			size: 0.8d
-			x: 0.0d
-			y: 2.25d
+			x: 7.5d
+			y: 8.25d
 		}
 	]
 	quests: [
@@ -371,7 +245,7 @@
 				type: "checkmark"
 			}]
 			x: -3.0d
-			y: 4.5d
+			y: 3.0d
 		}
 		{
 			icon: {
@@ -390,7 +264,7 @@
 				type: "advancement"
 			}]
 			x: 0.0d
-			y: -0.75d
+			y: 3.0d
 		}
 		{
 			dependencies: ["744F39703F21EA0D"]
@@ -410,7 +284,7 @@
 				type: "advancement"
 			}]
 			x: 2.25d
-			y: -3.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["36ED8F46CD4456D0"]
@@ -433,7 +307,7 @@
 				type: "advancement"
 			}]
 			x: 4.5d
-			y: -3.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["57DC2916DCFFEA2F"]
@@ -457,7 +331,7 @@
 				type: "advancement"
 			}]
 			x: 6.75d
-			y: 10.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["744F39703F21EA0D"]
@@ -477,7 +351,7 @@
 				type: "advancement"
 			}]
 			x: 2.25d
-			y: -2.25d
+			y: 1.5d
 		}
 		{
 			dependencies: ["168595CCF9621B13"]
@@ -501,7 +375,7 @@
 				type: "advancement"
 			}]
 			x: 4.5d
-			y: 4.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["744F39703F21EA0D"]
@@ -521,10 +395,11 @@
 				type: "advancement"
 			}]
 			x: 2.25d
-			y: -0.75d
+			y: 3.0d
 		}
 		{
 			dependencies: ["744F39703F21EA0D"]
+			hide_dependency_lines: true
 			icon: {
 				id: "hybrid_aquatic:pearl"
 			}
@@ -544,11 +419,12 @@
 				id: "16FDB10899A6FFCF"
 				type: "advancement"
 			}]
-			x: 2.25d
-			y: 3.75d
+			x: 0.0d
+			y: 8.25d
 		}
 		{
 			dependencies: ["744F39703F21EA0D"]
+			hide_dependency_lines: true
 			icon: {
 				id: "hybrid_aquatic:coral_pickaxe"
 			}
@@ -568,8 +444,8 @@
 				id: "2F083E7F36BB6C19"
 				type: "advancement"
 			}]
-			x: 2.25d
-			y: 5.25d
+			x: 1.5d
+			y: 8.25d
 		}
 		{
 			dependencies: ["744F39703F21EA0D"]
@@ -589,7 +465,7 @@
 				type: "advancement"
 			}]
 			x: 2.25d
-			y: 0.75d
+			y: 6.0d
 		}
 		{
 			dependencies: ["03D6068DFE42437F"]
@@ -633,7 +509,7 @@
 				type: "advancement"
 			}]
 			x: 4.5d
-			y: -0.75d
+			y: 3.0d
 		}
 		{
 			dependencies: ["5C2337CD143DD8CD"]
@@ -656,7 +532,7 @@
 				type: "advancement"
 			}]
 			x: 6.75d
-			y: -2.25d
+			y: 3.0d
 		}
 		{
 			dependencies: ["744F39703F21EA0D"]
@@ -676,7 +552,7 @@
 				type: "advancement"
 			}]
 			x: 2.25d
-			y: 2.25d
+			y: 4.5d
 		}
 		{
 			dependencies: ["7D6C70A1FFE673F9"]
@@ -699,7 +575,7 @@
 				type: "advancement"
 			}]
 			x: 4.5d
-			y: 2.25d
+			y: 4.5d
 		}
 		{
 			dependencies: ["712494914ACE27DB"]
@@ -723,10 +599,11 @@
 				type: "advancement"
 			}]
 			x: 6.75d
-			y: 12.0d
+			y: 5.25d
 		}
 		{
 			dependencies: ["744F39703F21EA0D"]
+			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:prismarine_bricks"
 			}
@@ -746,11 +623,12 @@
 				id: "52B29F0F33ECF9FF"
 				type: "advancement"
 			}]
-			x: 2.25d
-			y: 6.75d
+			x: 3.0d
+			y: 8.25d
 		}
 		{
 			dependencies: ["744F39703F21EA0D"]
+			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:oak_boat"
 			}
@@ -769,11 +647,12 @@
 				structure: "joshie:village_ocean"
 				type: "structure"
 			}]
-			x: 2.25d
+			x: 4.5d
 			y: 8.25d
 		}
 		{
 			dependencies: ["744F39703F21EA0D"]
+			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:bone_block"
 			}
@@ -792,8 +671,8 @@
 				structure: "hybrid_aquatic:whale_fall"
 				type: "structure"
 			}]
-			x: 2.25d
-			y: 9.75d
+			x: 6.0d
+			y: 8.25d
 		}
 		{
 			dependencies: [
@@ -801,7 +680,7 @@
 				"712494914ACE27DB"
 				"312E277DF0FA0108"
 				"3A6330BFA877741C"
-				"198D86DFD85FE611"
+				"73D506E83F9D195B"
 				"1AC93AD23671641F"
 			]
 			icon: {
@@ -824,8 +703,8 @@
 				id: "7C7446D4B48D22DA"
 				type: "checkmark"
 			}]
-			x: 9.0d
-			y: 3.0d
+			x: 11.25d
+			y: 3.75d
 		}
 	]
 }

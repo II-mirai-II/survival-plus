@@ -34,6 +34,7 @@
     "legendary_monsters": false,
     "block_factorys_bosses": false,
     "mutantmonsters": false,
+    "iceandfire": false,
     "immersive_aircraft": false,
     "ad_astra": false,
     "*": true

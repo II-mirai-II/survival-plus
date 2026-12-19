@@ -1,5 +1,5 @@
 {
-	autofocus_id: "187AA4C64139FBAE"
+	autofocus_id: "411156F33B6383BF"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "bem_vindo"
@@ -8,184 +8,7 @@
 		id: "ftbquests:book"
 	}
 	id: "3E11EEF0B4CDE9F4"
-	images: [
-		{
-			alpha: 8
-			height: 3.5d
-			id: "5C6324E671E22F3F"
-			image: "minecraft:block/bookshelf"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -1.12d
-			y: -3.0d
-		}
-		{
-			alpha: 12
-			height: 3.5d
-			id: "0A84A7818F5FAA76"
-			image: "minecraft:block/bookshelf"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -1.12d
-			y: 0.0d
-		}
-		{
-			alpha: 8
-			height: 3.5d
-			id: "19F293306E901157"
-			image: "minecraft:block/bookshelf"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -1.12d
-			y: 3.0d
-		}
-		{
-			alpha: 8
-			height: 3.5d
-			id: "3410BF3626D9492B"
-			image: "minecraft:block/bookshelf"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 1.88d
-			y: -6.0d
-		}
-		{
-			alpha: 22
-			height: 3.5d
-			id: "64012D29861A326D"
-			image: "minecraft:block/bookshelf"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 1.88d
-			y: -3.0d
-		}
-		{
-			alpha: 26
-			height: 3.5d
-			id: "75BD7FA0D02077E7"
-			image: "minecraft:block/bookshelf"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 1.88d
-			y: 0.0d
-		}
-		{
-			alpha: 22
-			height: 3.5d
-			id: "5EBC9C44EAA022CE"
-			image: "minecraft:block/bookshelf"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 1.88d
-			y: 3.0d
-		}
-		{
-			alpha: 8
-			height: 3.5d
-			id: "50DB29C79AEFB501"
-			image: "minecraft:block/bookshelf"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 1.88d
-			y: 6.0d
-		}
-		{
-			alpha: 8
-			height: 3.5d
-			id: "2DC6C056E88B9BC8"
-			image: "minecraft:block/bookshelf"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 4.88d
-			y: -6.0d
-		}
-		{
-			alpha: 22
-			height: 3.5d
-			id: "45A8893E380BD51E"
-			image: "minecraft:block/bookshelf"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 4.88d
-			y: -3.0d
-		}
-		{
-			alpha: 26
-			height: 3.5d
-			id: "69716354259CE84F"
-			image: "minecraft:block/bookshelf"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 4.88d
-			y: 0.0d
-		}
-		{
-			alpha: 22
-			height: 3.5d
-			id: "20151B5278555515"
-			image: "minecraft:block/bookshelf"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 4.88d
-			y: 3.0d
-		}
-		{
-			alpha: 8
-			height: 3.5d
-			id: "37A16F78A7EA6F6C"
-			image: "minecraft:block/bookshelf"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 4.88d
-			y: 6.0d
-		}
-		{
-			alpha: 8
-			height: 3.5d
-			id: "2462D506E21E0885"
-			image: "minecraft:block/bookshelf"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 7.88d
-			y: -3.0d
-		}
-		{
-			alpha: 12
-			height: 3.5d
-			id: "7AFE43CD3599DE08"
-			image: "minecraft:block/bookshelf"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 7.88d
-			y: 0.0d
-		}
-		{
-			alpha: 8
-			height: 3.5d
-			id: "4DE20E33711E2B08"
-			image: "minecraft:block/bookshelf"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 7.88d
-			y: 3.0d
-		}
-	]
+	images: [ ]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
@@ -217,7 +40,7 @@
 				id: "344BFBDB0C8CCBBD"
 				type: "checkmark"
 			}]
-			x: 0.0d
+			x: -3.75d
 			y: 0.0d
 		}
 		{
@@ -236,7 +59,7 @@
 				id: "1D71BDADD5A48180"
 				type: "checkmark"
 			}]
-			x: 2.25d
+			x: -1.5d
 			y: -5.25d
 		}
 		{
@@ -255,7 +78,7 @@
 				id: "210AF434AD121F79"
 				type: "checkmark"
 			}]
-			x: 2.25d
+			x: -1.5d
 			y: -3.75d
 		}
 		{
@@ -274,7 +97,7 @@
 				id: "525BD673464875DF"
 				type: "checkmark"
 			}]
-			x: 2.25d
+			x: -1.5d
 			y: -2.25d
 		}
 		{
@@ -293,8 +116,8 @@
 				id: "1431D02E42D35950"
 				type: "checkmark"
 			}]
-			x: 4.5d
-			y: -2.25d
+			x: 0.75d
+			y: -3.0d
 		}
 		{
 			dependencies: ["187AA4C64139FBAE"]
@@ -312,7 +135,7 @@
 				id: "4296A367EE4CFB03"
 				type: "checkmark"
 			}]
-			x: 2.25d
+			x: -1.5d
 			y: -0.75d
 		}
 		{
@@ -331,8 +154,8 @@
 				id: "628F18D4A982E873"
 				type: "checkmark"
 			}]
-			x: 4.5d
-			y: -0.75d
+			x: 0.75d
+			y: -1.5d
 		}
 		{
 			dependencies: ["187AA4C64139FBAE"]
@@ -350,8 +173,27 @@
 				id: "62F525410CB3E354"
 				type: "checkmark"
 			}]
-			x: 2.25d
+			x: -1.5d
 			y: 0.75d
+		}
+		{
+			dependencies: ["7DF4B17A7C932180"]
+			icon: {
+				id: "minecraft:oak_fence_gate"
+			}
+			id: "411156F33B6383BF"
+			rewards: [{
+				id: "54BA07D083671A82"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "59D7BE337CC03E10"
+				type: "checkmark"
+			}]
+			x: 0.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7DF4B17A7C932180"]
@@ -379,8 +221,8 @@
 				id: "7C5B66902873DB1F"
 				type: "checkmark"
 			}]
-			x: 4.5d
-			y: 0.75d
+			x: 0.75d
+			y: 1.5d
 		}
 		{
 			dependencies: ["187AA4C64139FBAE"]
@@ -398,7 +240,7 @@
 				id: "70D85CF0804180EA"
 				type: "checkmark"
 			}]
-			x: 2.25d
+			x: -1.5d
 			y: 2.25d
 		}
 		{
@@ -417,8 +259,8 @@
 				id: "66602C23EA6FF29C"
 				type: "checkmark"
 			}]
-			x: 4.5d
-			y: 2.25d
+			x: 0.75d
+			y: 3.0d
 		}
 		{
 			dependencies: ["187AA4C64139FBAE"]
@@ -436,7 +278,7 @@
 				id: "02475C3DF4AC15AA"
 				type: "checkmark"
 			}]
-			x: 2.25d
+			x: -1.5d
 			y: 3.75d
 		}
 		{
@@ -458,8 +300,8 @@
 				id: "6B9D679185C322E5"
 				type: "checkmark"
 			}]
-			x: 4.5d
-			y: 3.75d
+			x: 0.75d
+			y: 4.5d
 		}
 		{
 			dependencies: ["187AA4C64139FBAE"]
@@ -477,7 +319,7 @@
 				id: "64FB0E62DF2C5658"
 				type: "checkmark"
 			}]
-			x: 2.25d
+			x: -1.5d
 			y: 5.25d
 		}
 		{
@@ -487,6 +329,7 @@
 				"4480DB4CA799CB7D"
 				"0F8D7256FC78669E"
 				"3F5CDDD75A34FD0D"
+				"411156F33B6383BF"
 				"2AE9AA1068137565"
 				"11634120014B4293"
 				"2CA5E4949BC6202D"
@@ -518,7 +361,7 @@
 				id: "317C68492427784A"
 				type: "checkmark"
 			}]
-			x: 6.75d
+			x: 3.0d
 			y: 0.0d
 		}
 	]

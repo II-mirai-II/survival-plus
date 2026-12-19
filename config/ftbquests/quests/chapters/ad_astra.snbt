@@ -1,5 +1,5 @@
 {
-	autofocus_id: "4917EC328352D062"
+	autofocus_id: "59597BE6F8DFAE54"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "ad_astra"
@@ -10,383 +10,9 @@
 	id: "66790FB73B074206"
 	images: [
 		{
-			alpha: 12
-			height: 3.5d
-			id: "0CBDCCE9AA0FF252"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -4.12d
-			y: 0.38d
-		}
-		{
-			alpha: 34
-			height: 3.5d
-			id: "5F5154216271EB53"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: -1.12d
-			y: 0.38d
-		}
-		{
-			alpha: 13
-			height: 3.5d
-			id: "1EBF373B5D8DE67B"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 1.88d
-			y: -2.62d
-		}
-		{
-			alpha: 53
-			height: 3.5d
-			id: "0058EB3E6CDBB309"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 1.88d
-			y: 0.38d
-		}
-		{
-			alpha: 13
-			height: 3.5d
-			id: "7A47524DB82BEC5B"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 1.88d
-			y: 3.38d
-		}
-		{
-			alpha: 28
-			height: 3.5d
-			id: "02483625A6F657DF"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 4.88d
-			y: -2.62d
-		}
-		{
-			alpha: 68
-			height: 3.5d
-			id: "36CD329B0D242EC5"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 4.88d
-			y: 0.38d
-		}
-		{
-			alpha: 28
-			height: 3.5d
-			id: "50B1D354234E7B28"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 4.88d
-			y: 3.38d
-		}
-		{
-			alpha: 39
-			height: 3.5d
-			id: "7DCE1136E219759D"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 7.88d
-			y: -2.62d
-		}
-		{
-			alpha: 79
-			height: 3.5d
-			id: "634DDBD26EC2E2F6"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 7.88d
-			y: 0.38d
-		}
-		{
-			alpha: 39
-			height: 3.5d
-			id: "671CFAC5CA445F5D"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 7.88d
-			y: 3.38d
-		}
-		{
-			alpha: 46
-			height: 3.5d
-			id: "1D1172BE36E5D5D1"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 10.88d
-			y: -2.62d
-		}
-		{
-			alpha: 86
-			height: 3.5d
-			id: "18EE63DC2837F5AE"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 10.88d
-			y: 0.38d
-		}
-		{
-			alpha: 46
-			height: 3.5d
-			id: "5F95EC865C2BC1CF"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 10.88d
-			y: 3.38d
-		}
-		{
-			alpha: 50
-			height: 3.5d
-			id: "56ED0760AF326027"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 13.88d
-			y: -2.62d
-		}
-		{
-			alpha: 90
-			height: 3.5d
-			id: "3DC9737F92759AA9"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 13.88d
-			y: 0.38d
-		}
-		{
-			alpha: 50
-			height: 3.5d
-			id: "47391A1550851FC3"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 13.88d
-			y: 3.38d
-		}
-		{
-			alpha: 50
-			height: 3.5d
-			id: "2393BF0B89249BDC"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 16.88d
-			y: -2.62d
-		}
-		{
-			alpha: 90
-			height: 3.5d
-			id: "11F4FEF909E1B55F"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 16.88d
-			y: 0.38d
-		}
-		{
-			alpha: 50
-			height: 3.5d
-			id: "31527F9839ED6D5B"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 16.88d
-			y: 3.38d
-		}
-		{
-			alpha: 46
-			height: 3.5d
-			id: "2C11D67C3E4534C9"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 19.88d
-			y: -2.62d
-		}
-		{
-			alpha: 86
-			height: 3.5d
-			id: "15C4013458106566"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 19.88d
-			y: 0.38d
-		}
-		{
-			alpha: 46
-			height: 3.5d
-			id: "4C9AD1F71EA11DDF"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 19.88d
-			y: 3.38d
-		}
-		{
-			alpha: 39
-			height: 3.5d
-			id: "199A4AA99DD26B99"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 22.88d
-			y: -2.62d
-		}
-		{
-			alpha: 79
-			height: 3.5d
-			id: "4D5ACDC7DC0F3E26"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 22.88d
-			y: 0.38d
-		}
-		{
-			alpha: 39
-			height: 3.5d
-			id: "7B0AC109B7B3D40E"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 22.88d
-			y: 3.38d
-		}
-		{
-			alpha: 28
-			height: 3.5d
-			id: "7DAE7065C29B8175"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 25.88d
-			y: -2.62d
-		}
-		{
-			alpha: 68
-			height: 3.5d
-			id: "5C7274932FFFEECF"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 25.88d
-			y: 0.38d
-		}
-		{
-			alpha: 28
-			height: 3.5d
-			id: "6E59AC4562683D00"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 25.88d
-			y: 3.38d
-		}
-		{
-			alpha: 13
-			height: 3.5d
-			id: "58A974885F9613FC"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 28.88d
-			y: -2.62d
-		}
-		{
-			alpha: 53
-			height: 3.5d
-			id: "005A5FA9827A2372"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 28.88d
-			y: 0.38d
-		}
-		{
-			alpha: 13
-			height: 3.5d
-			id: "69374D6F5BEA8BEC"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 28.88d
-			y: 3.38d
-		}
-		{
-			alpha: 34
-			height: 3.5d
-			id: "18B9A5ABB1867E11"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 31.88d
-			y: 0.38d
-		}
-		{
-			alpha: 12
-			height: 3.5d
-			id: "0BF1804ED1786A51"
-			image: "minecraft:textures/entity/end_portal.png"
-			order: -10
-			rotation: 0.0d
-			width: 3.5d
-			x: 34.88d
-			y: 0.38d
-		}
-		{
 			alpha: 150
 			height: 1.75d
-			id: "5A248AFD69FCC42F"
+			id: "048FA49F04FACFDC"
 			image: "ad_astra:textures/environment/moon.png"
 			rotation: 0.0d
 			width: 1.75d
@@ -396,7 +22,7 @@
 		{
 			alpha: 150
 			height: 1.75d
-			id: "533C42FDDD01A8EE"
+			id: "7277FEB456E2780C"
 			image: "ad_astra:textures/environment/mars.png"
 			rotation: 0.0d
 			width: 1.75d
@@ -406,7 +32,7 @@
 		{
 			alpha: 150
 			height: 1.75d
-			id: "582AD49903C9189B"
+			id: "49172ADC9823D89C"
 			image: "ad_astra:textures/environment/venus.png"
 			rotation: 0.0d
 			width: 1.75d
@@ -416,7 +42,7 @@
 		{
 			alpha: 150
 			height: 1.75d
-			id: "60566357F7C1035A"
+			id: "0625A46D1C33C642"
 			image: "ad_astra:textures/environment/mercury.png"
 			rotation: 0.0d
 			width: 1.75d
@@ -426,7 +52,7 @@
 		{
 			alpha: 150
 			height: 1.75d
-			id: "77A08771CF917F0D"
+			id: "51E060F468A676F6"
 			image: "ad_astra:textures/environment/glacio.png"
 			rotation: 0.0d
 			width: 1.75d

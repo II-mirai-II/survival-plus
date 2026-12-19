@@ -22,7 +22,8 @@ const AVENTURA = [
   ['legendary/intro', 'Legendary'],
   ['bosses_rise/intro', "Bosses'Rise"],
   ['oceanos/intro', 'Oceanos'],
-  ['cataclysm/intro', 'Cataclysm']
+  ['cataclysm/intro', 'Cataclysm'],
+  ['ice_and_fire/intro', 'Ice and Fire']
 ].map(([t, n], i, all) => [t, n, Math.round((3.75 + (i * 19.75) / (all.length - 1)) * 100) / 100])
 const CASA = [
   ['cozinha/intro', 'Cozinha', 3.75],
