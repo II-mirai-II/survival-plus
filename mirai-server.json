@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "name": "Survival Plus",
-  "version": "1.8.2",
+  "version": "1.8.3",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
@@ -13,7 +13,7 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha1": "d829d92f41c8163fca61e11d639ae8c2cec800ea",
+      "sha1": "7b37b80f6feebc3179ffe51a4ec230e40ea1b41a",
       "size": 393
     },
     {
@@ -266,13 +266,13 @@
     },
     {
       "path": "config/xaero/minimap/server_profiles/default.cfg",
-      "sha1": "02193c08a3c08d2e8be1d825ab96013689e9687a",
-      "size": 109
+      "sha1": "8efdb5a6c4f4f41a36b531d54592321012491fb2",
+      "size": 75
     },
     {
       "path": "config/xaero/world-map/server_profiles/default.cfg",
-      "sha1": "c150a89f1321a6511e6683860d94a41d19bb6356",
-      "size": 101
+      "sha1": "8efdb5a6c4f4f41a36b531d54592321012491fb2",
+      "size": 75
     },
     {
       "path": "global_packs/required_data/survival-plus/data/iceandfire/advancement/iceandfire/root.json",

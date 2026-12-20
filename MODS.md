@@ -1,4 +1,4 @@
-# Survival Plus 1.8.2
+# Survival Plus 1.8.3
 
 Minecraft 1.21.1 · NeoForge 21.1.268 · 228 projetos (186 escolhidos + 42 dependências)
 
@@ -213,11 +213,11 @@ Lado: **ambos** (116) vai nos dois; **cliente** (54) só nos jogadores (visual, 
 
 | Projeto | Versão | Lado | Downloads CF |
 |---|---|---|---|
-| [L_Ender 's Cataclysm Reimagined](https://modrinth.com/resourcepack/cataclysm-reimagined) | v1.3.5 | cliente | 2,3 mi |
-| [(Bee's) Fancy Crops](https://modrinth.com/resourcepack/fancy-crops) | 1.3 | cliente | 19,0 mi |
-| [Fresh Waystones Texture](https://modrinth.com/resourcepack/fresh-waystones-texture) | 3.4 | cliente | 30,6 mi |
-| [Icon Xaero's](https://modrinth.com/resourcepack/icon-xaeros) | 1.23 | cliente | 24,0 mi |
-| [Low On Fire](https://modrinth.com/resourcepack/low-on-fire) | 26.3 | cliente | 20,5 mi |
+| [L_Ender 's Cataclysm Reimagined](https://modrinth.com/resourcepack/cataclysm-reimagined) | v1.3.5 | cliente | 2,4 mi |
+| [(Bee's) Fancy Crops](https://modrinth.com/resourcepack/fancy-crops) | 1.3 | cliente | 19,2 mi |
+| [Fresh Waystones Texture](https://modrinth.com/resourcepack/fresh-waystones-texture) | 3.4 | cliente | 30,8 mi |
+| [Icon Xaero's](https://modrinth.com/resourcepack/icon-xaeros) | 1.23 | cliente | 24,2 mi |
+| [Low On Fire](https://modrinth.com/resourcepack/low-on-fire) | 26.4 | cliente | 20,7 mi |
 | [Low Shield](https://modrinth.com/resourcepack/low-shield-pack) | 3.0.0 | cliente | ? |
 | [Simple Grass Flowers](https://modrinth.com/resourcepack/simple-grass-flowers) | 2.0.0 | cliente | 5,9 mi |
 | [Translations for Sodium](https://modrinth.com/resourcepack/translations-for-sodium) | v9.4.0 | cliente | 9,0 mi |
@@ -226,7 +226,7 @@ Lado: **ambos** (116) vai nos dois; **cliente** (54) só nos jogadores (visual, 
 
 | Projeto | Versão | Lado | Downloads CF |
 |---|---|---|---|
-| [Complementary Shaders - Reimagined](https://modrinth.com/shader/complementary-reimagined) | r5.10.1 | cliente | 189,3 mi |
+| [Complementary Shaders - Reimagined](https://modrinth.com/shader/complementary-reimagined) | r5.10.1 | cliente | 190,4 mi |
 
 ## Decoração (3)
 

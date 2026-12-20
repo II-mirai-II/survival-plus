@@ -581,6 +581,7 @@
       "url": "https://cdn.modrinth.com/data/joEfVgkn/versions/PV8oLZ1q/carryon-neoforge-1.21.1-2.2.6.13.jar",
       "sha1": "2ceb0d9284525b6cb2a214c88cf6511cab91f601",
       "size": 361486,
+      "latest": "2.2.7",
       "requiredBy": [],
       "side": "ambos",
       "curseforge": {
@@ -609,7 +610,7 @@
       "curseforge": {
         "slug": "cataclysm-reimagined",
         "title": "L_Ender 's Cataclysm Reimagined",
-        "downloads": 2336053
+        "downloads": 2389738
       }
     },
     {
@@ -812,7 +813,7 @@
       "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/dJmFvXIg/collective-1.21.1-8.92.jar",
       "sha1": "8090b525607fe31cbb5b8f850f0025f7223c0691",
       "size": 1704972,
-      "latest": "1.21.1-9.4-fabric+forge+neo",
+      "latest": "1.21.1-9.5-fabric+forge+neo",
       "requiredBy": [
         "followers-teleport-too",
         "stack-refill"
@@ -882,7 +883,7 @@
       "curseforge": {
         "slug": "complementary-reimagined",
         "title": "Complementary Shaders - Reimagined",
-        "downloads": 189321551
+        "downloads": 190417630
       }
     },
     {
@@ -1441,7 +1442,7 @@
       "url": "https://cdn.modrinth.com/data/TDdoftI1/versions/E9VLNOJ7/enhancedai-4.3.8.1.jar",
       "sha1": "cb9e971dea1ab5e01f2708a307c4c66abef07fba",
       "size": 1471861,
-      "latest": "4.3.9.0",
+      "latest": "4.3.9.1",
       "requiredBy": [],
       "side": "ambos",
       "curseforge": {
@@ -1538,7 +1539,7 @@
       "curseforge": {
         "slug": "fancy-crops",
         "title": "(Bee's) Fancy Crops",
-        "downloads": 19016828
+        "downloads": 19224767
       }
     },
     {
@@ -1678,7 +1679,7 @@
       "curseforge": {
         "slug": "fresh-waystones-texture",
         "title": "Fresh Waystones Texture",
-        "downloads": 30556780
+        "downloads": 30764086
       }
     },
     {
@@ -1951,7 +1952,7 @@
       "curseforge": {
         "slug": "icon-xaeros",
         "title": "Icon Xaero's",
-        "downloads": 24039197
+        "downloads": 24168184
       }
     },
     {
@@ -2621,7 +2622,7 @@
       "category": "texture packs",
       "explicit": true,
       "versionId": "yQdcUfnr",
-      "versionNumber": "26.3",
+      "versionNumber": "26.4",
       "versionType": "release",
       "published": "2026-06-19",
       "path": "resourcepacks/LowOnFire v26.2§8.zip",
@@ -2633,7 +2634,7 @@
       "curseforge": {
         "slug": "low-on-fire",
         "title": "Low On Fire",
-        "downloads": 20488083
+        "downloads": 20665175
       }
     },
     {
@@ -2719,7 +2720,7 @@
       "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/20M07wi0/mezz_config-1.21.1-neoforge-0.7.3-standalone.jar",
       "sha1": "8ea0f578e4554ac5283ad33accfe0eb145a4e910",
       "size": 347845,
-      "latest": "0.7.5",
+      "latest": "0.7.6",
       "requiredBy": [
         "jei"
       ],
@@ -2786,6 +2787,7 @@
       "url": "https://cdn.modrinth.com/data/nGUXvjTa/versions/heY9ASA2/MoogsNetherStructures-universal-1.21-3.2.1.jar",
       "sha1": "32c386788f921117cd5a5683248350ed78b0384b",
       "size": 5048648,
+      "latest": "3.2.2",
       "requiredBy": [],
       "side": "servidor",
       "curseforge": {
@@ -3288,6 +3290,7 @@
       "url": "https://cdn.modrinth.com/data/QQXAdCzh/versions/Zrh2Fmn9/Ping-Wheel-1.12.2-neoforge-1.21.1.jar",
       "sha1": "bfc416a7bc2edde6ff98672a7df43a3d9930a396",
       "size": 153528,
+      "latest": "1.13.0",
       "requiredBy": [],
       "side": "ambos",
       "curseforge": {
@@ -3677,7 +3680,7 @@
       "curseforge": {
         "slug": "simple-grass-flowers",
         "title": "Simple Grass Flowers",
-        "downloads": 5888351
+        "downloads": 5944296
       }
     },
     {
@@ -3881,7 +3884,7 @@
       "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/SK3rLYCp/sophisticatedcore-1.21.1-1.5.49.2524.jar",
       "sha1": "bfb645d12c0f498906beeba43227a92f8d4107ea",
       "size": 1882482,
-      "latest": "1.21.1-1.5.51.2541",
+      "latest": "1.21.1-1.5.52.2544",
       "requiredBy": [
         "sophisticated-backpacks"
       ],
@@ -4161,7 +4164,7 @@
       "curseforge": {
         "slug": "translations-for-sodium",
         "title": "Translations for Sodium",
-        "downloads": 8993104
+        "downloads": 9046969
       }
     },
     {
@@ -4272,6 +4275,7 @@
       "url": "https://cdn.modrinth.com/data/klXONLDA/versions/4wFzeVeV/villagesandpillages-neoforge-2.0.0%2Bmc1.21.1.jar",
       "sha1": "5093a1cdcf72cf188e4c8c899e9ae087a96b2a8f",
       "size": 154295,
+      "latest": "neoforge-2.0.1+mc1.21.1",
       "requiredBy": [],
       "side": "servidor",
       "curseforge": {
