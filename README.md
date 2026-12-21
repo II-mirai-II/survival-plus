@@ -34,6 +34,10 @@ O launcher e o pack são projetos separados. O pack decide o conteúdo, as confi
 1. Mude o que quiser (mods em `pack.config.json`, configs em `config/`, `options.txt`, teclas em `keybinds.json`).
 2. Aumente `version` em `pack.config.json` e rode `node tools/build.mjs`. Leia os ERROS e AVISOS.
 3. `git add -A && git commit -m "Survival Plus x.y.z" && git push`.
+4. Para quem joga sem o launcher (Prism e Modrinth App), numa cópia limpa do que foi publicado: `node tools/mrpack-export.mjs --check-urls`, que gera `.cache/modpack/Survival-Plus.mrpack`.
+5. Publique o arquivo num Release com o nome **sempre igual**, para o link fixo do Discord (`releases/latest/download/Survival-Plus.mrpack`) trazer a versão nova:
+   `gh release create vX.Y.Z .cache/modpack/Survival-Plus.mrpack -R II-mirai-II/survival-plus --target <commit> --title "Survival Plus X.Y.Z" --notes "..."`.
+   O tutorial dos jogadores fica em `divulgacao/tutorial-sem-launcher.md`.
 
 Pronto: os jogadores recebem a versão nova na próxima vez que abrirem o launcher, e o servidor dedicado a instala sozinho em até 10 minutos (avisa no chat e reinicia; com gente online, espera 5 minutos). Um commit que não muda o `mirai-server.json` (só docs, scripts ou arquivos dos jogadores) não reinicia o servidor. Veja [Servidor do grupo](#servidor-do-grupo-survival-plus).
 
@@ -164,6 +168,8 @@ O Ubuntu do grupo (`192.168.18.189` na rede de casa, `100.96.77.4` no Tailscale)
 3. Para desligar o servidor antes do prazo, crie o arquivo `.cache/stop-server`.
 
 Opções: `--fresh` (apaga `config/` e `options.txt` da instância, como numa primeira instalação), `--name=`, `--mem=` (MB), `--size=1600x900`, `--install-only`.
+
+Para testar o `.mrpack` como o Prism o instala: `node tools/mrpack-export.mjs --install=<pasta>` e depois `node tools/test-client.mjs --instance=<pasta> --join=localhost:25599 --quit-after=60` (abre a pasta como está, sem sincronizar com o pack).
 
 Depois da primeira abertura, `config/` tem as configs geradas. O `options.txt` só passa a listar **todas** as teclas registradas pelos mods quando o jogo salva as opções (abra e feche *Opções* no menu). É de lá que saem os padrões abaixo.
 

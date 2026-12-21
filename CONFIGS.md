@@ -203,6 +203,10 @@ Medido no servidor de teste com a seed do servidor, a até 160 blocos do jogador
 
 Na 1.9.0 o dono do servidor pediu 30% menos Afogados. Cortar o teto em 30% (0,42) tirou só uns 15% na cidade (29 a 32): por isso o teto da cidade foi a 0,3, que dá uns 35% a menos. Com 0,12 também no oceano profundo, a cidade ficava com 5 a 7 e deixava de ser uma dungeon. Nos rios os números são pequenos e variam muito de uma medida para outra. Os moradores fixos da cidade (com tridente, armadura de ouro e espada, esqueletos e guardiões) vêm com a construção e não entram nesta conta.
 
+### Erros conhecidos no log do servidor
+
+- `Couldn't parse element ... minecraft:chests/illager_mansion/library_chest` e `.../secret_room` (desde a 1.9.0): o DnT Ancient City Overhaul traz cópias das loot tables da Mansão Illager do Dungeons and Taverns completo, que citam um encantamento dele (`nova_structures:illagers_bane`) ausente no pack. Nenhuma estrutura do pack usa essas duas tabelas: as barracas da Cidade Ancestral usam só a `ancient_city_raid_chest`, que carrega normalmente. É só ruído.
+
 ### Ping no Tab
 
 O Better Ping Display só desenha o número que o servidor manda; quem mede é o servidor. No pack, a medida era lenta por duas razões:

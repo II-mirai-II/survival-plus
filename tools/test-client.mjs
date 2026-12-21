@@ -9,6 +9,8 @@
  *   node tools/test-client.mjs --join=localhost:25599   entra direto no servidor (rode test-server.mjs --stay antes)
  *   node tools/test-client.mjs --world="Novo mundo"     entra direto num mundo local da instância
  *   node tools/test-client.mjs --fresh                  apaga config/ e options.txt da instância (= primeira instalação)
+ *   node tools/test-client.mjs --instance=DIR           abre uma pasta já instalada (ex.: o .mrpack instalado por
+ *                                                       mrpack-export.mjs --install), sem sincronizar com o pack
  *   opções: --name=MiraiTeste  --mem=6144  --size=1600x900  --install-only
  *
  * Login offline: só entra em servidor com online-mode=false (o de teste é assim).
@@ -30,8 +32,9 @@ import { materialize, readManifest } from './lib/packfiles.mjs'
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const CACHE = join(ROOT, '.cache')
 const MC = join(CACHE, 'client', 'minecraft')
-const INST = join(CACHE, 'client', 'instance')
 const arg = (name, def) => process.argv.find((a) => a.startsWith(`--${name}=`))?.split('=').slice(1).join('=') ?? def
+const CUSTOM_INST = arg('instance', null)
+const INST = CUSTOM_INST ? resolve(CUSTOM_INST) : join(CACHE, 'client', 'instance')
 const has = (name) => process.argv.includes(`--${name}`)
 const NAME = arg('name', 'MiraiTeste')
 const MEM = Number(arg('mem', '6144'))
@@ -210,7 +213,8 @@ if (has('fresh')) {
   rmSync(join(INST, 'options.txt'), { force: true })
   console.log('Instância limpa (config/ e options.txt).')
 }
-const count = await materialize(ROOT, manifest, INST)
+// Pasta já instalada (--instance): abre como está, sem trocar mods nem configs.
+const count = CUSTOM_INST ? '(instância própria)' : await materialize(ROOT, manifest, INST)
 // Como o launcher: tira da incompatibleResourcePacks os packs compatíveis. O Minecraft, ao achar um pack
 // compatível nessa lista, só o remove dela e deixa de ligá-lo naquela abertura.
 {
