@@ -190,6 +190,7 @@
 			}
 			id: "16390C4C97D169EE"
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "1A164E622B9FD341"
 				type: "xp"
 				xp: 200
@@ -212,6 +213,7 @@
 			}
 			id: "1D1B94DA42B2F567"
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "19E783EF9B572F97"
 				type: "xp_levels"
 				xp_levels: 3
@@ -231,6 +233,7 @@
 			}
 			id: "627878B485E29787"
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "22CDB12FDF05F9CD"
 				type: "xp"
 				xp: 150
@@ -251,12 +254,14 @@
 			id: "7CDC2E254B076A95"
 			rewards: [
 				{
+					exclude_from_claim_all: true
 					id: "1C0AD70582DEE6F6"
 					type: "xp"
 					xp: 150
 				}
 				{
 					count: 8
+					exclude_from_claim_all: true
 					id: "63383E9A852740DB"
 					item: {
 						count: 1
@@ -281,6 +286,7 @@
 			}
 			id: "54C04F11E06A77EE"
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "412560E68830F148"
 				type: "xp"
 				xp: 150
@@ -300,6 +306,7 @@
 			}
 			id: "5DC4B4765D1571BC"
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "37D3850F7E98EBE0"
 				type: "xp_levels"
 				xp_levels: 5
@@ -324,6 +331,7 @@
 			id: "63CD1B195EA96F1D"
 			optional: true
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "71091DCBDFD4666F"
 				type: "xp_levels"
 				xp_levels: 5
@@ -347,6 +355,7 @@
 			}
 			id: "3E40D541DBB48E79"
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "730062F504AEDFB4"
 				type: "xp"
 				xp: 150
@@ -367,6 +376,7 @@
 			}
 			id: "18845D210892627E"
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "2403633777462E65"
 				type: "xp_levels"
 				xp_levels: 3
@@ -388,6 +398,7 @@
 			id: "70A753D8916AC4FA"
 			optional: true
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "26127A3FBAA82C1B"
 				type: "xp_levels"
 				xp_levels: 5
@@ -421,6 +432,7 @@
 			id: "19A7F9DFF92FE0A9"
 			optional: true
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "25A447CA6F2DEA6D"
 				type: "xp_levels"
 				xp_levels: 3
@@ -445,6 +457,7 @@
 			id: "49F8C32CD4CCB555"
 			optional: true
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "68D158A9EF0F9C1E"
 				type: "xp_levels"
 				xp_levels: 3
@@ -468,6 +481,7 @@
 			}
 			id: "0041A1636296637C"
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "2B373A42223E163B"
 				type: "xp_levels"
 				xp_levels: 3
@@ -488,6 +502,7 @@
 			}
 			id: "347E345DDD286F2C"
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "2BCD45F8E36D0C76"
 				type: "xp_levels"
 				xp_levels: 5
@@ -512,6 +527,7 @@
 			id: "49133C16CE89D81D"
 			optional: true
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "6259086A012F4E62"
 				type: "xp"
 				xp: 150
@@ -537,6 +553,7 @@
 			id: "652F65AB982FB863"
 			optional: true
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "35D786F85337E018"
 				type: "xp"
 				xp: 150
@@ -562,6 +579,7 @@
 			id: "60D2AA8195435270"
 			optional: true
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "199304F4ACAAA656"
 				type: "xp"
 				xp: 150
@@ -585,6 +603,7 @@
 			}
 			id: "0BD7D947F581336D"
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "39C42244F463382D"
 				type: "xp_levels"
 				xp_levels: 3
@@ -605,6 +624,7 @@
 			}
 			id: "3B3D7BD3A68D7054"
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "5B6275EEF5B1A71D"
 				type: "xp_levels"
 				xp_levels: 5

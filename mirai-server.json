@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "name": "Survival Plus",
-  "version": "1.8.3",
+  "version": "1.9.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
@@ -13,13 +13,13 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha1": "7b37b80f6feebc3179ffe51a4ec230e40ea1b41a",
+      "sha1": "ec59a2ecef021ed0e93bd2493b09c104f77e0305",
       "size": 393
     },
     {
       "path": "config/boasvindas.json",
-      "sha1": "43f27c4c5cccbdd9a9014017d082742338680f6b",
-      "size": 3413
+      "sha1": "459fce60717cf9de46af7d516774290096c70656",
+      "size": 3646
     },
     {
       "path": "config/carryon-common.toml",
@@ -55,133 +55,133 @@
     },
     {
       "path": "config/ftbquests/quests/chapters/ad_astra.snbt",
-      "sha1": "3cf0f8069307b7caf1d65c570aa5c985fbc8cd14",
-      "size": 11735
+      "sha1": "9bd975eddbd484d2f55fdc6143ebe0955bc60545",
+      "size": 12628
     },
     {
       "path": "config/ftbquests/quests/chapters/alem_do_end.snbt",
-      "sha1": "bbdcee3d5e9be4ac3500b747b14952eee2e4ce12",
-      "size": 11497
+      "sha1": "3d5d528fac6324aad8fd51097ad04ed9d9cdaf69",
+      "size": 12091
     },
     {
       "path": "config/ftbquests/quests/chapters/armazenamento.snbt",
-      "sha1": "a659c6a128c6ac7ed0affd0213fbc2c1e3b8e470",
-      "size": 6223
+      "sha1": "2b265a07d4cbeb277ca13cfc955b0fa40151a78c",
+      "size": 6753
     },
     {
       "path": "config/ftbquests/quests/chapters/aviacao.snbt",
-      "sha1": "09d2e4bf0e2089cd23f3670efc9a38c5dc16ba4f",
-      "size": 5384
+      "sha1": "ed9867d830cd545612c16a4f14e548e75c5ebffc",
+      "size": 5815
     },
     {
       "path": "config/ftbquests/quests/chapters/bem_vindo.snbt",
-      "sha1": "36c6d197d7506554af198efb06b0930e02f7688d",
-      "size": 5850
+      "sha1": "7cac5ffc1366d45c4de8c50da265e368485c5483",
+      "size": 6874
     },
     {
       "path": "config/ftbquests/quests/chapters/bosses_rise.snbt",
-      "sha1": "8ca59dd97958c9f8cfffc497a9336a416eb785a4",
-      "size": 25799
+      "sha1": "f36a4acd669f09b2926d180112da98e3ab593e3b",
+      "size": 26294
     },
     {
       "path": "config/ftbquests/quests/chapters/cataclysm.snbt",
-      "sha1": "ea3f230c490046657ffdae45ed9aa1bfd1ed00e5",
-      "size": 37527
+      "sha1": "66c44fbadf0e30d0b1be918c5a5c607189b4916b",
+      "size": 38484
     },
     {
       "path": "config/ftbquests/quests/chapters/cozinha.snbt",
-      "sha1": "f73cf0137ba391fb2feb7086ae99af068f0213a9",
-      "size": 7607
+      "sha1": "4acf1503613900236a586b2e307153f2050d3fc0",
+      "size": 8236
     },
     {
       "path": "config/ftbquests/quests/chapters/create_addons.snbt",
-      "sha1": "fa4915fd21348334b16e2fe9799ecc3e18d50606",
-      "size": 6642
+      "sha1": "7365fe4d6d3575c14979253490c404f375bcd873",
+      "size": 7104
     },
     {
       "path": "config/ftbquests/quests/chapters/create_latao.snbt",
-      "sha1": "912a0307c911caa3f540be6d460136a1ffd2ab11",
-      "size": 10346
+      "sha1": "9da60e8f82b51e518acab56e37745fccefaa5618",
+      "size": 11204
     },
     {
       "path": "config/ftbquests/quests/chapters/create.snbt",
-      "sha1": "f108d93cd2e041c6979472307e380f4cc4a76b17",
-      "size": 11409
+      "sha1": "d3e6e988e82699f19f95bb54d2d363503a2c70eb",
+      "size": 12401
     },
     {
       "path": "config/ftbquests/quests/chapters/decoracao.snbt",
-      "sha1": "a6fdd174a46d578487a75ed40e1bae95cd292e43",
-      "size": 2073
+      "sha1": "eafd36186dfbbaa93520496590230d6d64d9518f",
+      "size": 2271
     },
     {
       "path": "config/ftbquests/quests/chapters/end.snbt",
-      "sha1": "8fd5ef040668b28c7cc762d250d7309d3835c3d8",
-      "size": 7028
+      "sha1": "23b78314f3cf9d1f6cacda1ef870f8a652d09fd7",
+      "size": 7591
     },
     {
       "path": "config/ftbquests/quests/chapters/estruturas.snbt",
-      "sha1": "8c0663db45c1b666499b69a523af9dc33f3c753b",
-      "size": 19116
+      "sha1": "604e92e8e275177b3af2478ccd6b635138141916",
+      "size": 19578
     },
     {
       "path": "config/ftbquests/quests/chapters/fauna.snbt",
-      "sha1": "80baa5bcf01a15f596616635dd1f8630b541fbb3",
-      "size": 3326
+      "sha1": "763ae18dcaa24ec6fbb3c479507873d0f7a887e5",
+      "size": 3590
     },
     {
       "path": "config/ftbquests/quests/chapters/ice_and_fire.snbt",
-      "sha1": "066676287020ba202acd8f55203d91f0dfa15eed",
-      "size": 42323
+      "sha1": "511a158dad33246a81821954fb828c41385918b2",
+      "size": 44171
     },
     {
       "path": "config/ftbquests/quests/chapters/ilagers.snbt",
-      "sha1": "9470dd6803c8410c9ef255eda7487f05cfe6ba2c",
-      "size": 20071
+      "sha1": "554e77c057d3aa32bdf683e2634ebe3f274d5376",
+      "size": 20995
     },
     {
       "path": "config/ftbquests/quests/chapters/legendary.snbt",
-      "sha1": "598e4c9d00461903d7fb21c9fc4f11b834420cc9",
-      "size": 39434
+      "sha1": "656b38136d43bd4e5d4083e81640030ba155bef8",
+      "size": 40523
     },
     {
       "path": "config/ftbquests/quests/chapters/mapa.snbt",
-      "sha1": "4b87abf3752b7a070567ee5d92d58d6a7296cb09",
-      "size": 52428
+      "sha1": "d4b7fe62b568d8f0c73fbeb2e7e505961769413b",
+      "size": 52460
     },
     {
       "path": "config/ftbquests/quests/chapters/mowzies.snbt",
-      "sha1": "a93c8e4512e34f878f38eb664b88b759b55c4f74",
-      "size": 30476
+      "sha1": "5793d1f0732c77aa2277bbe810e780e87ce39173",
+      "size": 31235
     },
     {
       "path": "config/ftbquests/quests/chapters/nether.snbt",
-      "sha1": "e2be2d90e633e87a093b7ef20a135bbc3c741e7c",
-      "size": 11099
+      "sha1": "6635d38ed8bba1e83fdb3fd5d4d1c28fddfa991f",
+      "size": 11761
     },
     {
       "path": "config/ftbquests/quests/chapters/oceanos.snbt",
-      "sha1": "c3d836d6323eb61b8c04e6cd3461a814497aa975",
-      "size": 12524
+      "sha1": "f2e5ce5f9a57c918a71e47ba0f94947b0e044b77",
+      "size": 13217
     },
     {
       "path": "config/ftbquests/quests/chapters/overworld.snbt",
-      "sha1": "f646b2c10259fca9ee99e2b47b92e4eb0c914850",
-      "size": 7664
+      "sha1": "04cb93243cdc5e5cb94ca48d7176de0de0996b4f",
+      "size": 8398
     },
     {
       "path": "config/ftbquests/quests/chapters/portal_end.snbt",
-      "sha1": "19481a67e7d1fd8d76e1d0c655c28d2c5cdabd06",
-      "size": 34251
+      "sha1": "217a8de859f1eec8186d026b04e7c265dc0f3278",
+      "size": 34849
     },
     {
       "path": "config/ftbquests/quests/chapters/portal_nether.snbt",
-      "sha1": "d89fbf41da3e99ea0bf02af9b9ce5b7c060ae40b",
-      "size": 24754
+      "sha1": "046e98a9ee9e6e975d74163225047f2c1c6a02ca",
+      "size": 25253
     },
     {
       "path": "config/ftbquests/quests/chapters/qualidade_de_vida.snbt",
-      "sha1": "d682e745f7477ca7bf8e9c9640b092642eff4caf",
-      "size": 5646
+      "sha1": "406f8e61bb4af602ddcfd6ef2c5269e8683b417d",
+      "size": 6209
     },
     {
       "path": "config/ftbquests/quests/data.snbt",
@@ -190,8 +190,8 @@
     },
     {
       "path": "config/ftbquests/quests/lang/pt_br.snbt",
-      "sha1": "a5cdebc683f1c8bde82227630592690b75c5ca26",
-      "size": 179600
+      "sha1": "3bcfc773e15089e6ec464e18eed38232a744c819",
+      "size": 180525
     },
     {
       "path": "config/guardvillagers-common.toml",
@@ -221,6 +221,11 @@
       "size": 1386
     },
     {
+      "path": "config/mowziesmobs-common.toml",
+      "sha1": "58c772cfcca654e6d781a5b0b008aa9cccd81103",
+      "size": 36941
+    },
+    {
       "path": "config/neoforge-server.toml",
       "sha1": "9bd5689960669e3e0530a77273ee88b4550a4846",
       "size": 1178,
@@ -230,6 +235,11 @@
       "path": "config/openpartiesandclaims-server.toml",
       "sha1": "46cbcf8274c4f33bfdfefdca5fe647dac2cfe7f0",
       "size": 53502
+    },
+    {
+      "path": "config/pingwheel.server.json",
+      "sha1": "4e74f2455226b6db82349f58d4981eef317934be",
+      "size": 113
     },
     {
       "path": "config/serilum/collective.json",
@@ -280,14 +290,19 @@
       "size": 469
     },
     {
+      "path": "global_packs/required_data/survival-plus/data/neoforge/data_maps/item/compostables.json",
+      "sha1": "c0e3124a592f60849d28f3a87317942f04eb9162",
+      "size": 90
+    },
+    {
       "path": "global_packs/required_data/survival-plus/data/survivalplus/neoforge/biome_modifier/drowned_spawn_cost_cidades.json",
-      "sha1": "b57fc04e50e3fb5b2362f05084dd3dffcba7663c",
+      "sha1": "9cc4fce811d499801f7519ec49fd501382376382",
       "size": 204
     },
     {
       "path": "global_packs/required_data/survival-plus/data/survivalplus/neoforge/biome_modifier/drowned_spawn_cost.json",
-      "sha1": "605a5c04b4c5bc155fdd9f9301b70d034dca3f1a",
-      "size": 337
+      "sha1": "a60b2f3a1d1c841dfeb865791c5ab712a69d1154",
+      "size": 338
     },
     {
       "path": "global_packs/required_data/survival-plus/pack.mcmeta",
@@ -547,6 +562,12 @@
       "sha1": "87fb529cbb220a33fedf45a4a6f2269b8e00fffe",
       "size": 215883,
       "url": "https://cdn.modrinth.com/data/Adega8YN/versions/DldwQTMc/dummmmmmy-1.21-2.1.2-neoforge.jar"
+    },
+    {
+      "path": "mods/dungeons-and-taverns-ancient-city-overhaul-v2.jar",
+      "sha1": "85142817ffd180c2867db39d313b2d1f80635bc9",
+      "size": 945778,
+      "url": "https://cdn.modrinth.com/data/DNuNq5bb/versions/sI52k2jg/dungeons-and-taverns-ancient-city-overhaul-v2.jar"
     },
     {
       "path": "mods/dynamicportals-3.1.1.jar",
@@ -859,6 +880,12 @@
       "url": "https://cdn.modrinth.com/data/JeZoobNU/versions/CPFsfPNM/lukis-crazy-chambers-1.0.3.jar"
     },
     {
+      "path": "mods/lukis-woodland-mansions-v1.0.jar",
+      "sha1": "10b592fd66a2d347448e9a0e0df48df6f6a1a209",
+      "size": 1512532,
+      "url": "https://cdn.modrinth.com/data/RZN5D3zs/versions/1fEmTmPi/lukis-woodland-mansions-v1.0.jar"
+    },
+    {
       "path": "mods/mezz_config-1.21.1-neoforge-0.7.3-standalone.jar",
       "sha1": "8ea0f578e4554ac5283ad33accfe0eb145a4e910",
       "size": 347845,
@@ -1142,6 +1169,11 @@
       "sha1": "f48816fb1b0759350b60e96cd595512fe2b24baf",
       "size": 586133,
       "url": "https://cdn.modrinth.com/data/EEIwvQVo/versions/ahvrY85Y/tidal-towns-2.0.jar"
+    },
+    {
+      "path": "mods/titulos-1.0.0.jar",
+      "sha1": "f3562c0bed37349f19923e75743d269a1e46c715",
+      "size": 56182
     },
     {
       "path": "mods/toms_storage-1.21-2.4.2.jar",

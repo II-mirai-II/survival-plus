@@ -797,6 +797,7 @@
 			}
 			id: "0487B1D88A0E103D"
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "4A1C6AE3CC28866F"
 				type: "xp"
 				xp: 50
@@ -818,6 +819,7 @@
 			}
 			id: "489C915AC3D8EA1E"
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "5C7E8156C7362BD0"
 				type: "xp"
 				xp: 100
@@ -837,6 +839,7 @@
 			id: "7DC58B25990BCC12"
 			optional: true
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "52E5E0F4283403B8"
 				type: "xp"
 				xp: 200
@@ -858,6 +861,7 @@
 			}
 			id: "2EB9C2B7E96158CF"
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "3DEF7CAB009907D0"
 				type: "xp"
 				xp: 100
@@ -878,6 +882,7 @@
 			id: "49C439A7C21DBD03"
 			optional: true
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "36A7883D7E70A477"
 				type: "xp_levels"
 				xp_levels: 5
@@ -900,6 +905,7 @@
 			}
 			id: "1D58673C981AE0DF"
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "52CAA569A57DE686"
 				type: "xp"
 				xp: 200
@@ -918,6 +924,7 @@
 			}
 			id: "121361001AACD5BE"
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "424F77FE1793F475"
 				type: "xp"
 				xp: 100
@@ -938,6 +945,7 @@
 			id: "6DEB1185A7749590"
 			optional: true
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "3602F6FCE983A53A"
 				type: "xp_levels"
 				xp_levels: 5
@@ -961,6 +969,7 @@
 			id: "444A180E60C16534"
 			optional: true
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "54E85E3E1FABF746"
 				type: "xp"
 				xp: 100
@@ -985,6 +994,7 @@
 			id: "25AEF5D2A87D3896"
 			optional: true
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "51FF35FF262F23B0"
 				type: "xp"
 				xp: 200
@@ -1009,6 +1019,7 @@
 			id: "66CB4949A17B0073"
 			optional: true
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "50D1386AFA3999F2"
 				type: "xp_levels"
 				xp_levels: 5
@@ -1033,6 +1044,7 @@
 			id: "54E434EBE25D2C84"
 			optional: true
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "6F5E92D55AEAC7EF"
 				type: "xp_levels"
 				xp_levels: 10
@@ -1057,6 +1069,7 @@
 			id: "63E5467D0E558110"
 			optional: true
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "34B6200BFF21C372"
 				type: "xp"
 				xp: 200
@@ -1081,6 +1094,7 @@
 			id: "193F6FE743C26DB2"
 			optional: true
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "48D69B0B17119599"
 				type: "xp_levels"
 				xp_levels: 10

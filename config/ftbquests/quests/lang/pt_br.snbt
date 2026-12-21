@@ -933,6 +933,17 @@
 	quest.1FD3A0B72718F58E.title: "Braço Mecânico"
 	quest.2010A7F3141D6A08.quest_desc: ["Todo veículo começa pelo &6Casco&r (toras e ferro). A &6Vela&r (tapete branco e linha) vai nos dirigíveis, e a &6Hélice&r (ferro), nos aviões."]
 	quest.2010A7F3141D6A08.title: "Casco e vela"
+	quest.20E8D27748E1D346.quest_desc: [
+		"Todo mundo começa como &7Novato&r. Cada capítulo completo deste livro dá um título novo, e alguns marcos também: derrotar o Dragão do Ender, 100 horas de jogo..."
+		""
+		"&e[Shift+L]&r ou &e/titulo&r abre a tela de títulos. Escolha qual usar: ele aparece abaixo do seu nick para quem estiver perto."
+		""
+		"Cada título dá um &aefeito pequeno&r enquanto está em uso (um pouco mais de alcance, de armadura, de fôlego...). Só vale o título em uso, então escolha o que combina com o que você vai fazer."
+		""
+		"Na tela, passe o mouse num título para ver o efeito e como conquistá-lo."
+	]
+	quest.20E8D27748E1D346.quest_subtitle: "Um nome abaixo do seu nick"
+	quest.20E8D27748E1D346.title: "Títulos"
 	quest.20EB94643E3B5387.quest_desc: [
 		"O reino desmoronado tem uma sequência de lutas: o Cavaleiro Assombrado, depois o Ressuscitado e o Decapitado."
 		""
@@ -1154,6 +1165,8 @@
 		"O &6Ping Wheel&r marca um ponto no mundo para todo mundo ver: aperte o &ebotão lateral do mouse&r (Botão 5) olhando para o lugar, ou use &b[Radial › Marcar local]&r. Dá para trocar a tecla em Controles."
 		""
 		"Ótimo para apontar um minério, um baú ou o chefe que vocês vão enfrentar."
+		""
+		"Quer marcar só para o seu grupo? Combinem um nome e cada um digita &e/pingwheel channel <nome>&r. Para voltar a marcar para todos: &e/pingwheel channel \"\"&r."
 	]
 	quest.2AE9AA1068137565.quest_subtitle: "Ping Wheel"
 	quest.2AE9AA1068137565.title: "Olha ali!"

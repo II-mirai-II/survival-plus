@@ -1,0 +1,141 @@
+{
+  "key.categories.titulos": "Títulos",
+  "key.titulos.abrir": "Títulos",
+
+  "titulos.tela.titulo": "Títulos",
+  "titulos.tela.contagem": "%s de %s conquistados",
+  "titulos.tela.ativo": "Em uso: %s (%s)",
+  "titulos.tela.como": "Como conquistar: %s",
+  "titulos.tela.conquistado": "Conquistado: %s",
+  "titulos.tela.em_uso": "Em uso agora",
+  "titulos.tela.clique": "Clique para usar",
+
+  "titulos.ganhou": "Novo título: %s (%s).",
+  "titulos.ganhou.todos": "%s conquistou o título %s",
+  "titulos.usar": "[Usar agora]",
+  "titulos.ja_tem": "Pelo que você já fez, ganhou %s títulos. Eles aparecem abaixo do nick, e cada um dá um efeito pequeno: escolha o seu em %s.",
+  "titulos.atalho": "%s ou /titulo",
+  "titulos.trocou": "Título em uso: %s (%s).",
+  "titulos.nao_tem": "Você ainda não tem esse título.",
+  "titulos.nao_existe": "Esse título não existe.",
+
+  "titulos.titulo.novato": "Novato",
+  "titulos.efeito.novato": "+5% de XP",
+  "titulos.origem.novato": "todo mundo começa com ele",
+
+  "titulos.titulo.aprendiz": "Aprendiz",
+  "titulos.efeito.aprendiz": "+0,5 bloco de alcance com criaturas",
+  "titulos.origem.aprendiz": "complete o capítulo Bem-vindo ao Survival Plus",
+
+  "titulos.titulo.engenhoso": "Engenhoso",
+  "titulos.efeito.engenhoso": "+5% de velocidade de ataque",
+  "titulos.origem.engenhoso": "complete o capítulo Qualidade de vida",
+
+  "titulos.titulo.desbravador": "Desbravador",
+  "titulos.efeito.desbravador": "+4% de velocidade andando",
+  "titulos.origem.desbravador": "complete o capítulo Era do Overworld",
+
+  "titulos.titulo.quebra_selos": "Quebra-Selos",
+  "titulos.efeito.quebra_selos": "−25% de tempo pegando fogo",
+  "titulos.origem.quebra_selos": "complete o capítulo Portal do Nether",
+
+  "titulos.titulo.filho_das_chamas": "Filho das Chamas",
+  "titulos.efeito.filho_das_chamas": "−10% de dano de fogo e lava",
+  "titulos.origem.filho_das_chamas": "complete o capítulo Era do Nether",
+
+  "titulos.titulo.vencedor_dos_sete": "Vencedor dos Sete",
+  "titulos.efeito.vencedor_dos_sete": "+1 de armadura",
+  "titulos.origem.vencedor_dos_sete": "complete o capítulo Portal do End",
+
+  "titulos.titulo.andarilho_do_vazio": "Andarilho do Vazio",
+  "titulos.efeito.andarilho_do_vazio": "cai 2 blocos a mais sem se machucar",
+  "titulos.origem.andarilho_do_vazio": "complete o capítulo Era do End",
+
+  "titulos.titulo.lenda": "Lenda do Survival Plus",
+  "titulos.efeito.lenda": "+1 coração",
+  "titulos.origem.lenda": "complete o capítulo Além do End",
+
+  "titulos.titulo.chef": "Chef",
+  "titulos.efeito.chef": "a comida sustenta 20% a mais (saturação)",
+  "titulos.origem.chef": "complete o capítulo Cozinha",
+
+  "titulos.titulo.intendente": "Intendente",
+  "titulos.efeito.intendente": "+15% de velocidade agachado",
+  "titulos.origem.intendente": "complete o capítulo Armazenamento",
+
+  "titulos.titulo.arquiteto": "Arquiteto",
+  "titulos.efeito.arquiteto": "+1 bloco de alcance para colocar e quebrar",
+  "titulos.origem.arquiteto": "complete o capítulo Decoração e música",
+
+  "titulos.titulo.engenheiro": "Engenheiro",
+  "titulos.efeito.engenheiro": "+10% de velocidade para quebrar blocos",
+  "titulos.origem.engenheiro": "complete o capítulo Create: andesito e cobre",
+
+  "titulos.titulo.maquinista": "Maquinista",
+  "titulos.efeito.maquinista": "sobe degraus de 1 bloco sem pular",
+  "titulos.origem.maquinista": "complete o capítulo Create: latão e trens",
+
+  "titulos.titulo.arcanista": "Arcanista Industrial",
+  "titulos.efeito.arcanista": "−10% de dano mágico (poções e feitiços)",
+  "titulos.origem.arcanista": "complete o capítulo Create: energia e magia",
+
+  "titulos.titulo.as_dos_ceus": "Ás dos Céus",
+  "titulos.efeito.as_dos_ceus": "−20% de dano de queda",
+  "titulos.origem.as_dos_ceus": "complete o capítulo Aviação",
+
+  "titulos.titulo.astronauta": "Astronauta",
+  "titulos.efeito.astronauta": "−10% de gravidade: pulos e quedas mais leves",
+  "titulos.origem.astronauta": "complete o capítulo Ad Astra",
+
+  "titulos.titulo.lobo_do_mar": "Lobo do Mar",
+  "titulos.efeito.lobo_do_mar": "fôlego maior debaixo d'água",
+  "titulos.origem.lobo_do_mar": "complete o capítulo Oceanos",
+
+  "titulos.titulo.naturalista": "Naturalista",
+  "titulos.efeito.naturalista": "+10% de velocidade nadando",
+  "titulos.origem.naturalista": "complete o capítulo Fauna",
+
+  "titulos.titulo.cacador_de_reliquias": "Caçador de Relíquias",
+  "titulos.efeito.cacador_de_reliquias": "+1 de Sorte (baús e pesca melhores)",
+  "titulos.origem.cacador_de_reliquias": "complete o capítulo Estruturas do mundo",
+
+  "titulos.titulo.algoz_dos_covis": "Algoz dos Covis",
+  "titulos.efeito.algoz_dos_covis": "+5% de dano contra chefes",
+  "titulos.origem.algoz_dos_covis": "complete o capítulo Covis, saque e o arsenal dos chefes",
+
+  "titulos.titulo.discipulo_do_sol": "Discípulo do Sol",
+  "titulos.efeito.discipulo_do_sol": "+5% de dano de dia, a céu aberto",
+  "titulos.origem.discipulo_do_sol": "complete o capítulo O Escultor, o Sol e as criaturas do mundo",
+
+  "titulos.titulo.cacador_de_lendas": "Caçador de Lendas",
+  "titulos.efeito.cacador_de_lendas": "+0,5 de dano por golpe",
+  "titulos.origem.cacador_de_lendas": "complete o capítulo Legendary Monsters",
+
+  "titulos.titulo.inabalavel": "Inabalável",
+  "titulos.efeito.inabalavel": "+10% de resistência a empurrão",
+  "titulos.origem.inabalavel": "complete o capítulo de Skor, Sirok, Helvar, Nerakyss e Ashlord",
+
+  "titulos.titulo.flagelo_dos_ilagers": "Flagelo dos Ilagers",
+  "titulos.efeito.flagelo_dos_ilagers": "−10% de dano vindo de ilagers e saqueadores",
+  "titulos.origem.flagelo_dos_ilagers": "complete o capítulo Ilagers e mutantes",
+
+  "titulos.titulo.domador_de_dragoes": "Domador de Dragões",
+  "titulos.efeito.domador_de_dragoes": "+1 de resistência da armadura",
+  "titulos.origem.domador_de_dragoes": "complete o capítulo Ice and Fire",
+
+  "titulos.titulo.mestre_do_livro": "Mestre do Livro",
+  "titulos.efeito.mestre_do_livro": "recupera meio coração a cada 30 s",
+  "titulos.origem.mestre_do_livro": "complete todos os capítulos do Livro de Missões",
+
+  "titulos.titulo.matador_de_dragoes": "Matador de Dragões",
+  "titulos.efeito.matador_de_dragoes": "+10% de XP das criaturas que você derrota",
+  "titulos.origem.matador_de_dragoes": "derrote o Dragão do Ender",
+
+  "titulos.titulo.veterano": "Veterano",
+  "titulos.efeito.veterano": "−10% de dano de explosão",
+  "titulos.origem.veterano": "jogue 100 horas no servidor",
+
+  "titulos.titulo.pioneiro": "Pioneiro",
+  "titulos.efeito.pioneiro": "a fome demora um pouco mais (+1 de saturação a cada 5 min)",
+  "titulos.origem.pioneiro": "jogue no servidor até 31/12/2026"
+}

@@ -1,0 +1,34 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT License"
+
+[[mods]]
+modId = "titulos"
+version = "${version}"
+displayName = "Títulos"
+authors = "Mirai"
+description = "Títulos abaixo do nick, conquistados no Livro de Missões e em outros marcos, cada um com um efeito passivo pequeno. Também deixa o ping do Tab quase em tempo real."
+
+[[mixins]]
+config = "titulos.mixins.json"
+
+[[dependencies.titulos]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.titulos]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.titulos]]
+modId = "ftbquests"
+type = "required"
+versionRange = "[2101.1,)"
+ordering = "AFTER"
+side = "BOTH"

@@ -218,9 +218,15 @@ Para ver as tags de alguém: `/tag <jogador> list`.
 
 **Cuidado:** acrescentar um requisito depois que uma party abriu o portal **tranca o portal de novo** para ela. Tirar um requisito nunca atrapalha.
 
+## Recompensas
+
+Toda recompensa sai com `exclude_from_claim_all: true`: o botão "coletar todas" do livro não pega nenhuma, e cada uma se resgata na própria missão (regra do servidor desde a 1.9.0). O gerador grava isso em todas e não há como desligar por missão.
+
 ## Equipes
 
 O progresso do livro é por equipe do FTB Teams (`/ftbteams party create <nome>`), e cada jogador resgata a própria recompensa (`default_reward_team: false`). Isso não tem relação com a party do Dynamic Portals (tecla P). O capítulo Bem-vindo explica as duas aos jogadores.
+
+Os títulos do mod **Títulos** (`mods-src/titulos/`) também saem desse progresso: completar um capítulo dá o título dele a todos do time, inclusive a quem entrar no time depois. A ligação é pela chave do capítulo, que também é o nome do `.snbt` em `config/ftbquests/quests/chapters/`. **Renomear a chave de um capítulo quebra o título dele**; o servidor avisa no log quando não acha um capítulo.
 
 ## Comandos de op úteis
 

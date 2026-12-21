@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "net.mirai.titulos.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "mixins": ["KeepAliveMixin", "PlayerListMixin"],
+  "client": ["PlayerRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

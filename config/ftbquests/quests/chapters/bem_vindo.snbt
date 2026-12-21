@@ -1,5 +1,5 @@
 {
-	autofocus_id: "411156F33B6383BF"
+	autofocus_id: "7DF4B17A7C932180"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "bem_vindo"
@@ -19,12 +19,14 @@
 			id: "187AA4C64139FBAE"
 			rewards: [
 				{
+					exclude_from_claim_all: true
 					id: "64991D338A058FF0"
 					type: "xp"
 					xp: 50
 				}
 				{
 					count: 8
+					exclude_from_claim_all: true
 					id: "5F52A8F9B4B7B711"
 					item: {
 						count: 1
@@ -41,7 +43,7 @@
 				type: "checkmark"
 			}]
 			x: -3.75d
-			y: 0.0d
+			y: -0.75d
 		}
 		{
 			dependencies: ["187AA4C64139FBAE"]
@@ -50,6 +52,7 @@
 			}
 			id: "270A4D4896DCCC6D"
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "04FB2C5C50FB6A6B"
 				type: "xp"
 				xp: 50
@@ -60,7 +63,7 @@
 				type: "checkmark"
 			}]
 			x: -1.5d
-			y: -5.25d
+			y: -6.0d
 		}
 		{
 			dependencies: ["187AA4C64139FBAE"]
@@ -69,6 +72,7 @@
 			}
 			id: "07716FF50FF29FD7"
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "525B914BA1C55EBE"
 				type: "xp"
 				xp: 50
@@ -79,7 +83,7 @@
 				type: "checkmark"
 			}]
 			x: -1.5d
-			y: -3.75d
+			y: -4.5d
 		}
 		{
 			dependencies: ["187AA4C64139FBAE"]
@@ -88,6 +92,7 @@
 			}
 			id: "43D0182F14C8C54B"
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "7C7E4BB9F1D04824"
 				type: "xp"
 				xp: 50
@@ -98,7 +103,7 @@
 				type: "checkmark"
 			}]
 			x: -1.5d
-			y: -2.25d
+			y: -3.0d
 		}
 		{
 			dependencies: ["43D0182F14C8C54B"]
@@ -107,6 +112,7 @@
 			}
 			id: "4480DB4CA799CB7D"
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "7BB5E08AFC88CA81"
 				type: "xp"
 				xp: 50
@@ -117,7 +123,7 @@
 				type: "checkmark"
 			}]
 			x: 0.75d
-			y: -3.0d
+			y: -3.75d
 		}
 		{
 			dependencies: ["187AA4C64139FBAE"]
@@ -126,6 +132,7 @@
 			}
 			id: "473C0FBCA38272CE"
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "657F14B5AEF2EC57"
 				type: "xp"
 				xp: 50
@@ -136,7 +143,7 @@
 				type: "checkmark"
 			}]
 			x: -1.5d
-			y: -0.75d
+			y: -1.5d
 		}
 		{
 			dependencies: ["473C0FBCA38272CE"]
@@ -145,6 +152,7 @@
 			}
 			id: "0F8D7256FC78669E"
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "3C616FEFD2635277"
 				type: "xp"
 				xp: 50
@@ -155,7 +163,7 @@
 				type: "checkmark"
 			}]
 			x: 0.75d
-			y: -1.5d
+			y: -2.25d
 		}
 		{
 			dependencies: ["187AA4C64139FBAE"]
@@ -164,6 +172,7 @@
 			}
 			id: "7DF4B17A7C932180"
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "59D8427F0B30831D"
 				type: "xp"
 				xp: 50
@@ -174,7 +183,7 @@
 				type: "checkmark"
 			}]
 			x: -1.5d
-			y: 0.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7DF4B17A7C932180"]
@@ -183,6 +192,7 @@
 			}
 			id: "411156F33B6383BF"
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "54BA07D083671A82"
 				type: "xp"
 				xp: 50
@@ -193,7 +203,7 @@
 				type: "checkmark"
 			}]
 			x: 0.75d
-			y: 0.0d
+			y: -0.75d
 		}
 		{
 			dependencies: ["7DF4B17A7C932180"]
@@ -203,11 +213,13 @@
 			id: "3F5CDDD75A34FD0D"
 			rewards: [
 				{
+					exclude_from_claim_all: true
 					id: "2087D2A0A8295ABD"
 					type: "xp"
 					xp: 50
 				}
 				{
+					exclude_from_claim_all: true
 					id: "4846D0AD0D2D2A3F"
 					item: {
 						count: 1
@@ -222,7 +234,7 @@
 				type: "checkmark"
 			}]
 			x: 0.75d
-			y: 1.5d
+			y: 0.75d
 		}
 		{
 			dependencies: ["187AA4C64139FBAE"]
@@ -231,6 +243,7 @@
 			}
 			id: "50EBB567F472A698"
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "1DDF1C07F8EFFE1E"
 				type: "xp"
 				xp: 50
@@ -241,7 +254,7 @@
 				type: "checkmark"
 			}]
 			x: -1.5d
-			y: 2.25d
+			y: 1.5d
 		}
 		{
 			dependencies: ["50EBB567F472A698"]
@@ -250,6 +263,7 @@
 			}
 			id: "2AE9AA1068137565"
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "3BCEE0CC0CCFB72D"
 				type: "xp"
 				xp: 50
@@ -260,7 +274,7 @@
 				type: "checkmark"
 			}]
 			x: 0.75d
-			y: 3.0d
+			y: 2.25d
 		}
 		{
 			dependencies: ["187AA4C64139FBAE"]
@@ -269,6 +283,7 @@
 			}
 			id: "11634120014B4293"
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "679A35CE6B01D505"
 				type: "xp"
 				xp: 50
@@ -279,7 +294,7 @@
 				type: "checkmark"
 			}]
 			x: -1.5d
-			y: 3.75d
+			y: 3.0d
 		}
 		{
 			dependencies: ["11634120014B4293"]
@@ -289,6 +304,7 @@
 			id: "12B85864A6D0D49A"
 			optional: true
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "47E26CBD087CCDAC"
 				type: "xp"
 				xp: 50
@@ -301,7 +317,30 @@
 				type: "checkmark"
 			}]
 			x: 0.75d
-			y: 4.5d
+			y: 3.75d
+		}
+		{
+			dependencies: ["187AA4C64139FBAE"]
+			icon: {
+				id: "minecraft:name_tag"
+			}
+			id: "20E8D27748E1D346"
+			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "665FD77138E55C63"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "6FF7B47F85F6C23F"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["187AA4C64139FBAE"]
@@ -310,6 +349,7 @@
 			}
 			id: "2CA5E4949BC6202D"
 			rewards: [{
+				exclude_from_claim_all: true
 				id: "7A3D5EFAA834ED85"
 				type: "xp"
 				xp: 50
@@ -320,7 +360,7 @@
 				type: "checkmark"
 			}]
 			x: -1.5d
-			y: 5.25d
+			y: 4.5d
 		}
 		{
 			dependencies: [
@@ -340,12 +380,14 @@
 			id: "5D7B9C0849A9AF4D"
 			rewards: [
 				{
+					exclude_from_claim_all: true
 					id: "78F6AFEBF2D178DF"
 					type: "xp"
 					xp: 200
 				}
 				{
 					count: 16
+					exclude_from_claim_all: true
 					id: "18FA47DA9158BBBF"
 					item: {
 						count: 1
@@ -362,7 +404,7 @@
 				type: "checkmark"
 			}]
 			x: 3.0d
-			y: 0.0d
+			y: -0.75d
 		}
 	]
 }

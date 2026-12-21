@@ -8,5 +8,5 @@
     ]
   },
   "entity_types": "minecraft:drowned",
-  "spawn_cost": { "energy_budget": 0.12, "charge": 1.0 }
+  "spawn_cost": { "energy_budget": 0.084, "charge": 1.0 }
 }

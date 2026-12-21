@@ -2889,6 +2889,7 @@
 		}
 		id: "68182EFA1EDED165"
 		rewards: [{
+			exclude_from_claim_all: true
 			id: "601DD3F5515DA54F"
 			type: "xp"
 			xp: 25

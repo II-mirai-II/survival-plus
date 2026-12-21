@@ -209,7 +209,9 @@ export default {
       desc: [
         'O &6Ping Wheel&r marca um ponto no mundo para todo mundo ver: aperte o &ebotão lateral do mouse&r (Botão 5) olhando para o lugar, ou use &b[Radial › Marcar local]&r. Dá para trocar a tecla em Controles.',
         '',
-        'Ótimo para apontar um minério, um baú ou o chefe que vocês vão enfrentar.'
+        'Ótimo para apontar um minério, um baú ou o chefe que vocês vão enfrentar.',
+        '',
+        'Quer marcar só para o seu grupo? Combinem um nome e cada um digita &e/pingwheel channel <nome>&r. Para voltar a marcar para todos: &e/pingwheel channel ""&r.'
       ],
       tasks: [check()],
       rewards: [xp(50)]
@@ -249,6 +251,25 @@ export default {
         '&6Nos menus:&r &b[A]&r clica, &b[X]&r é o botão direito, &b[Y]&r move a pilha e &b[B]&r volta.',
         '',
         'Zoom, shader, habilidades de armadura e outras teclas de mods começam sem botão: ligue em &eOpções > Controlify > Controles&r.'
+      ],
+      tasks: [check()],
+      rewards: [xp(50)]
+    }),
+
+    quest('titulos', {
+      title: 'Títulos',
+      subtitle: 'Um nome abaixo do seu nick',
+      icon: 'minecraft:name_tag',
+      optional: true,
+      deps: ['livro'],
+      desc: [
+        'Todo mundo começa como &7Novato&r. Cada capítulo completo deste livro dá um título novo, e alguns marcos também: derrotar o Dragão do Ender, 100 horas de jogo...',
+        '',
+        '&e[Shift+L]&r ou &e/titulo&r abre a tela de títulos. Escolha qual usar: ele aparece abaixo do seu nick para quem estiver perto.',
+        '',
+        'Cada título dá um &aefeito pequeno&r enquanto está em uso (um pouco mais de alcance, de armadura, de fôlego...). Só vale o título em uso, então escolha o que combina com o que você vai fazer.',
+        '',
+        'Na tela, passe o mouse num título para ver o efeito e como conquistá-lo.'
       ],
       tasks: [check()],
       rewards: [xp(50)]

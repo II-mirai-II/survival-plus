@@ -1,5 +1,5 @@
 {
-  "revision": 4,
+  "revision": 5,
   "guiOnly": [
     "key.jei.",
     "key.trashslot.",
@@ -51,6 +51,7 @@
     "key.loadToolbarActivator": "key.keyboard.unknown",
     "key.advancements": "key.keyboard.unknown",
     "key.ftbquests.quests": "key.keyboard.l",
+    "key.titulos.abrir": "key.keyboard.l:SHIFT",
     "key.hotbar.1": "key.keyboard.1",
     "key.hotbar.2": "key.keyboard.2",
     "key.hotbar.3": "key.keyboard.3",
@@ -232,6 +233,7 @@
     "gui.xaero_pac_key_open_party_screen": "key.keyboard.unknown"
   },
   "baseline": {
+    "key.titulos.abrir": "key.keyboard.l:SHIFT",
     "key.dragon_fireAttack": "key.keyboard.r",
     "key.dragon_strike": "key.keyboard.g",
     "key.dragon_down": "key.keyboard.x",

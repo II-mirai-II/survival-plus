@@ -1,6 +1,6 @@
 {
   "name": "Survival Plus",
-  "version": "1.8.3",
+  "version": "1.9.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "minCurseForgeDownloads": 1000000,
@@ -157,6 +157,8 @@
       "mes-moogs-end-structures",
       "villages-and-pillages",
       "lukis-crazy-chambers",
+      "lukis-woodland-mansions",
+      "dungeons-and-taverns-ancient-city-overhaul",
       "hopo-better-underwater-ruins",
       "hopo-better-ruined-portals",
       "tidal-towns"
@@ -379,7 +381,8 @@
     "beautiful-enchanted-books-mod-edition": "beautiful-enchanted-books",
     "cerulean-advancements": "cerulean",
     "enhanced-boss-bars-mod": "enhanced-boss-bars",
-    "responsiveshields": "responsive-shields"
+    "responsiveshields": "responsive-shields",
+    "dungeons-and-taverns-ancient-city-overhaul": "dnt-ancient-city-overhaul"
   },
   "pinsNotes": "Versões fixadas. Watermedia e os binários andam juntos (o Watermedia 3.0.4 aceita só binários 3.0.4 ou mais novos). O WaterFrames 3 ainda é alfa no Modrinth, e sem pin o build pegaria a 2.1.23 (release), que não aceita o Watermedia 3.",
   "pins": {
@@ -430,7 +433,7 @@
   },
   "resetOptionsInNotes": "Versão em que o options.txt do pack substitui o de todos os jogadores (teclas, vídeo e som voltam ao padrão do pack). Vale só para essa versão: nas seguintes o options.txt volta a ser só da primeira instalação.",
   "resetOptionsIn": "1.2.0",
-  "managedConfigsNotes": "Configs que o pack sempre regrava ao atualizar (os outros só entram na primeira instalação, para não apagar ajustes do jogador). O build mantém nome e versão do bcc-common.toml iguais aos deste arquivo. Dynamic Portals e os perfis de servidor do Xaero são regras do servidor: precisam chegar também ao servidor já instalado. O Watermedia (config/watermedia.toml: lista de sites das telas, qualidade e cache) e o WaterFrames (limites das telas) também são regras do servidor e valem para todos: a lista de sites é conferida por quem assiste. O livro de quests (config/ftbquests/quests/) é gerado pelo build a partir de quests-src/ e vale igual para todos. Os terrenos do Open Parties and Claims (config/openpartiesandclaims-server.toml: parties do FTB Teams, limites e exceções) também são regra do servidor. O volume dos instrumentos (config/immersive_melodies.json) só existe no jogo de cada um: precisa chegar a quem já joga. O do Ice and Fire (config/iceandfire/iaf-client.json) mantém o menu padrão do Minecraft. Os textos de entrada (config/boasvindas.json) só existem no servidor.",
+  "managedConfigsNotes": "Configs que o pack sempre regrava ao atualizar (os outros só entram na primeira instalação, para não apagar ajustes do jogador). O build mantém nome e versão do bcc-common.toml iguais aos deste arquivo. Dynamic Portals e os perfis de servidor do Xaero são regras do servidor: precisam chegar também ao servidor já instalado. O Watermedia (config/watermedia.toml: lista de sites das telas, qualidade e cache) e o WaterFrames (limites das telas) também são regras do servidor e valem para todos: a lista de sites é conferida por quem assiste. O livro de quests (config/ftbquests/quests/) é gerado pelo build a partir de quests-src/ e vale igual para todos. Os terrenos do Open Parties and Claims (config/openpartiesandclaims-server.toml: parties do FTB Teams, limites e exceções) também são regra do servidor. O volume dos instrumentos (config/immersive_melodies.json) só existe no jogo de cada um: precisa chegar a quem já joga. O do Ice and Fire (config/iceandfire/iaf-client.json) mantém o menu padrão do Minecraft. Os textos de entrada (config/boasvindas.json) só existem no servidor. O Ping Wheel (config/pingwheel.server.json) manda toda marcação para todos (GLOBAL): no AUTO ela só chegava a quem estava no mesmo grupo de voz ou na mesma party. O Mowzie's Mobs (config/mowziesmobs-common.toml) tem a Naga 30% mais rara.",
   "managedConfigs": [
     "config/bcc-common.toml",
     "config/dynamicportals-common.toml",
@@ -447,6 +450,8 @@
     "config/carryon-common.toml",
     "config/immersive_optimization.json",
     "config/enhancedai/server.toml",
+    "config/pingwheel.server.json",
+    "config/mowziesmobs-common.toml",
     "config/ftbquests/quests/**"
   ],
   "curseforgeManual": {},
@@ -560,6 +565,15 @@
       "match": "boasvindas",
       "category": "servidor",
       "side": "servidor"
+    },
+    {
+      "name": "Títulos",
+      "local": true,
+      "own": true,
+      "page": "https://github.com/II-mirai-II/survival-plus/tree/main/mods-src/titulos",
+      "match": "titulos",
+      "category": "interface",
+      "side": "ambos"
     },
     {
       "name": "Smooth Chunk Save",

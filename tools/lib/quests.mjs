@@ -738,7 +738,8 @@ export function compileQuests({ pack, chapters }, reg) {
         const id = claim(makeId(`reward:${ch.key}/${q.key}/${rk}`), `recompensa ${ch.key}/${q.key}/${rk}`)
         const rw = `${qw}, recompensa ${i + 1}`
         text(`reward.${id}.title`, r.title)
-        const out = { id, type: r.type }
+        // Regra do servidor: nenhuma recompensa sai pelo "coletar todas" do livro; cada uma se pega na própria missão.
+        const out = { id, type: r.type, exclude_from_claim_all: true }
         switch (r.type) {
           case 'xp':
             out.xp = r.xp

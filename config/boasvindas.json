@@ -17,6 +17,7 @@
     ["", {"text": "✦ Dica: ", "color": "gold"}, "para obras grandes, segure ", {"text": "[", "color": "yellow", "extra": [{"keybind": "key.effortlessbuilding.open_radial_menu"}, "]"]}, " e escolha linha, parede ou piso: os blocos entram todos de uma vez."],
     ["", {"text": "✦ Dica: ", "color": "gold"}, "achou um lugar para onde quer voltar? Aperte ", {"text": "[", "color": "yellow", "extra": [{"keybind": "gui.xaero_new_waypoint"}, "]"]}, " para marcá-lo no mapa."],
     ["", {"text": "✦ Dica: ", "color": "gold"}, "os Obeliscos das vilas são viagem rápida. Ative os que encontrar e vá de um para o outro."],
-    ["", {"text": "✦ Dica: ", "color": "gold"}, "quer um dragão? Os covis ficam a mais de 2.000 blocos do centro. O livro ", {"text": "[", "color": "yellow", "extra": [{"keybind": "key.ftbquests.quests"}, "]"]}, " ensina a se preparar."]
+    ["", {"text": "✦ Dica: ", "color": "gold"}, "quer um dragão? Os covis ficam a mais de 2.000 blocos do centro. O livro ", {"text": "[", "color": "yellow", "extra": [{"keybind": "key.ftbquests.quests"}, "]"]}, " ensina a se preparar."],
+    ["", {"text": "✦ Dica: ", "color": "gold"}, "cada capítulo do livro completo dá um título, com um efeito pequeno. Escolha o seu em ", {"text": "[", "color": "yellow", "extra": [{"keybind": "key.titulos.abrir"}, "]"]}, "."]
   ]
 }

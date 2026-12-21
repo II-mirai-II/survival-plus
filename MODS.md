@@ -1,6 +1,6 @@
-# Survival Plus 1.8.3
+# Survival Plus 1.9.0
 
-Minecraft 1.21.1 · NeoForge 21.1.268 · 228 projetos (186 escolhidos + 42 dependências)
+Minecraft 1.21.1 · NeoForge 21.1.268 · 231 projetos (189 escolhidos + 42 dependências)
 
 > Gerado por `node tools/build.mjs`. Não edite à mão.
 
@@ -8,10 +8,10 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · 228 projetos (186 escolhidos + 42 depen
 
 | Manifesto | Quem usa | Mods | Download |
 |---|---|---|---|
-| `mirai-pack.json` | Jogadores (launcher) | 161 | 555 MB |
-| `mirai-server.json` | Servidor dedicado (`node tools/server-pack.mjs`) | 174 | 390 MB |
+| `mirai-pack.json` | Jogadores (launcher) | 162 | 555 MB |
+| `mirai-server.json` | Servidor dedicado (`node tools/server-pack.mjs`) | 177 | 392 MB |
 
-Lado: **ambos** (116) vai nos dois; **cliente** (54) só nos jogadores (visual, interface, som); **servidor** (58) só no servidor (geração de mundo, IA, otimização do servidor). Os mods de servidor não precisam estar no jogador: não registram blocos nem itens e seus canais de rede são opcionais.
+Lado: **ambos** (117) vai nos dois; **cliente** (54) só nos jogadores (visual, interface, som); **servidor** (60) só no servidor (geração de mundo, IA, otimização do servidor). Os mods de servidor não precisam estar no jogador: não registram blocos nem itens e seus canais de rede são opcionais.
 
 ## Performance (34)
 
@@ -171,13 +171,15 @@ Lado: **ambos** (116) vai nos dois; **cliente** (54) só nos jogadores (visual, 
 | [RevampedWolf](https://modrinth.com/mod/revampedwolf) | 1.21.1-13.1.0 | ambos | 27,2 mi |
 | [Variants&Ventures](https://modrinth.com/mod/variants-and-ventures) | neoforge-1.0.30+mc1.21.1 | ambos | 20,4 mi |
 
-## Mundo (20)
+## Mundo (22)
 
 | Projeto | Versão | Lado | Downloads CF |
 |---|---|---|---|
+| [Dungeons and Taverns Ancient City Overhaul](https://modrinth.com/mod/dungeons-and-taverns-ancient-city-overhaul) | v2+mod | servidor | 16,1 mi |
 | [Hopo Better Ruined Portals](https://modrinth.com/mod/hopo-better-ruined-portals) | 1.4.4b | servidor | 16,3 mi |
 | [Hopo Better Underwater Ruins](https://modrinth.com/mod/hopo-better-underwater-ruins) | 1.2.1b | servidor | 12,2 mi |
 | [Luki's Crazy Chambers](https://modrinth.com/mod/lukis-crazy-chambers) | 1.0.3+mod | servidor | 4,7 mi |
+| [Luki's Woodland Mansions](https://modrinth.com/mod/lukis-woodland-mansions) | v1.0+mod | servidor | 1,8 mi |
 | [MES - Moog's End Structures](https://modrinth.com/mod/mes-moogs-end-structures) | 2.2.1 | servidor | 64,0 mi |
 | [MNS - Moog's Nether Structures](https://modrinth.com/mod/mns-moogs-nether-structures) | 3.2.1 | servidor | 40,1 mi |
 | [Tectonic](https://modrinth.com/mod/tectonic) | 3.0.28-neoforge-21.1 | servidor | 37,0 mi |
@@ -300,7 +302,7 @@ Lado: **ambos** (116) vai nos dois; **cliente** (54) só nos jogadores (visual, 
 | [YetAnotherConfigLib (YACL)](https://modrinth.com/mod/yacl) | 3.8.2+1.21.1-neoforge | cliente | bridging-mod, controlify |
 | [YUNG's API](https://modrinth.com/mod/yungs-api) | 1.21.1-NeoForge-5.1.9 | servidor | yungs-better-desert-temples, yungs-better-dungeons, yungs-better-end-island, yungs-better-jungle-temples, yungs-better-mineshafts, yungs-better-nether-fortresses, yungs-better-ocean-monuments, yungs-better-strongholds, yungs-better-witch-huts, yungs-bridges, yungs-extras |
 
-## Jars em `mods/`: só no CurseForge ou do grupo (16)
+## Jars em `mods/`: só no CurseForge ou do grupo (17)
 
 | Projeto | Arquivo | Categoria | Lado | Downloads CF |
 |---|---|---|---|---|
@@ -318,5 +320,6 @@ Lado: **ambos** (116) vai nos dois; **cliente** (54) só nos jogadores (visual, 
 | [Dynamic Portals](https://github.com/II-mirai-II/Dynamic-Portals) | dynamicportals-3.1.1.jar | chefes e criaturas | ambos | mod do grupo |
 | [Claim Guard](https://github.com/II-mirai-II/survival-plus/tree/main/mods-src/claim-guard) | claimguard-1.0.0.jar | servidor | servidor | mod do grupo |
 | [Boas-vindas](https://github.com/II-mirai-II/survival-plus/tree/main/mods-src/boas-vindas) | boasvindas-1.1.0.jar | servidor | servidor | mod do grupo |
+| [Títulos](https://github.com/II-mirai-II/survival-plus/tree/main/mods-src/titulos) | titulos-1.0.0.jar | interface | ambos | mod do grupo |
 | [Smooth Chunk Save](https://www.curseforge.com/minecraft/mc-mods/smooth-chunk-save) | smoothchunk-1.21-4.4.jar | performance | servidor | 129,9 mi |
 | [Cupboard](https://www.curseforge.com/minecraft/mc-mods/cupboard) | cupboard-1.21.1-4.2.jar | performance | servidor | 223,9 mi |

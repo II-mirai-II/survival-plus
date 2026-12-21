@@ -581,7 +581,7 @@
       "url": "https://cdn.modrinth.com/data/joEfVgkn/versions/PV8oLZ1q/carryon-neoforge-1.21.1-2.2.6.13.jar",
       "sha1": "2ceb0d9284525b6cb2a214c88cf6511cab91f601",
       "size": 361486,
-      "latest": "2.2.7",
+      "latest": "2.2.8",
       "requiredBy": [],
       "side": "ambos",
       "curseforge": {
@@ -1288,6 +1288,29 @@
         "slug": "dimension-viewer",
         "title": "Dimension Viewer",
         "downloads": 2732423
+      }
+    },
+    {
+      "slug": "dungeons-and-taverns-ancient-city-overhaul",
+      "title": "Dungeons and Taverns Ancient City Overhaul",
+      "projectId": "DNuNq5bb",
+      "type": "mod",
+      "category": "mundo",
+      "explicit": true,
+      "versionId": "sI52k2jg",
+      "versionNumber": "v2+mod",
+      "versionType": "release",
+      "published": "2024-08-11",
+      "path": "mods/dungeons-and-taverns-ancient-city-overhaul-v2.jar",
+      "url": "https://cdn.modrinth.com/data/DNuNq5bb/versions/sI52k2jg/dungeons-and-taverns-ancient-city-overhaul-v2.jar",
+      "sha1": "85142817ffd180c2867db39d313b2d1f80635bc9",
+      "size": 945778,
+      "requiredBy": [],
+      "side": "servidor",
+      "curseforge": {
+        "slug": "dnt-ancient-city-overhaul",
+        "title": "DnT Ancient City Overhaul",
+        "downloads": 16097731
       }
     },
     {
@@ -2683,6 +2706,29 @@
       }
     },
     {
+      "slug": "lukis-woodland-mansions",
+      "title": "Luki's Woodland Mansions",
+      "projectId": "RZN5D3zs",
+      "type": "mod",
+      "category": "mundo",
+      "explicit": true,
+      "versionId": "1fEmTmPi",
+      "versionNumber": "v1.0+mod",
+      "versionType": "release",
+      "published": "2025-11-16",
+      "path": "mods/lukis-woodland-mansions-v1.0.jar",
+      "url": "https://cdn.modrinth.com/data/RZN5D3zs/versions/1fEmTmPi/lukis-woodland-mansions-v1.0.jar",
+      "sha1": "10b592fd66a2d347448e9a0e0df48df6f6a1a209",
+      "size": 1512532,
+      "requiredBy": [],
+      "side": "servidor",
+      "curseforge": {
+        "slug": "lukis-woodland-mansions",
+        "title": "Luki's Woodland Mansions",
+        "downloads": 1752965
+      }
+    },
+    {
       "slug": "mes-moogs-end-structures",
       "title": "MES - Moog's End Structures",
       "projectId": "r4PuRGfV",
@@ -3841,6 +3887,7 @@
       "url": "https://cdn.modrinth.com/data/Es5v4eyq/versions/EAPDyOJZ/sodium_options_api-2.0.0%2B1.21.1-neoforge.jar",
       "sha1": "d5dd256b2dad4860366a9712a31c9531c3f1ebab",
       "size": 404846,
+      "latest": "2.2.0+1.21.1-neoforge",
       "requiredBy": [
         "sodium-dynamic-lights"
       ],
@@ -4409,6 +4456,7 @@
       "url": "https://cdn.modrinth.com/data/kYuIpRLv/versions/A5I6bbOi/waveycapes-neoforge-1.11.3-mc1.21.1.jar",
       "sha1": "74cc771afb94cb14009f51a6d172f8620bcbf591",
       "size": 1773645,
+      "latest": "1.11.4",
       "requiredBy": [],
       "side": "cliente",
       "curseforge": {
