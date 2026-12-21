@@ -50,7 +50,8 @@ O aviso sai aqui no Discord, e a lista de servidores mostra a versão do servido
 3. Pode apagar a instância antiga.
 
 **:sparkles: Já vem pronto**
-- Mesmos mods e configs de quem usa o Mirai Launcher, com as skins dos outros jogadores (CustomSkinLoader).
+- Mesmos mods e configs de quem usa o Mirai Launcher.
+- **Skins:** o pack já traz o CustomSkinLoader e o arquivo `SurvivalPlus.json`, então você vê a skin de todo mundo, e todo mundo vê a sua (a da sua conta Microsoft). Não apague os dois.
 - Gráficos no nível **médio**, com o shader Complementary. Travando? Tecla **K** liga e desliga o shader, e **Opções > Vídeo** tem a distância de renderização.
 
 **:sos: Deu problema?**
