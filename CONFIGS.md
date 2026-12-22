@@ -76,13 +76,16 @@ O Mirai Launcher (2.4+) mede o PC e escolhe um nível de `client.presets` (em `p
 | Nível | Complementary | Distância | Entidades | Outros |
 |---|---|---|---|---|
 | Ultra | HIGH | 12 | 100% | Fancy, mipmap 4 |
-| Alto | MEDIUM | 12 | 100% | Fancy, mipmap 4 |
-| Médio | LOW | 10 | 90% | Fancy, mipmap 4 |
+| Alto | MEDIUM, com sombra de entidades | 12 | 100% | Fancy, mipmap 4 |
+| Médio | LOW, com sombra de entidades | 10 | 90% | Fancy, mipmap 4 |
 | Baixo | VERYLOW | 10 | 75% | Partículas reduzidas, folhas Fast |
 | Muito baixo | POTATO | 8 | 60% | Mipmap 2, mistura de bioma 1, nuvens Fast, folhas e chuva Fast |
 | Mínimo | POTATO, **desligado** (K liga) | 7 | 50% | Gráficos Fast, sem nuvens e sem sombra de entidade |
 
-- **Como o launcher escolhe:** cada placa de vídeo tem uma nota (GTX 1060 = 100) numa tabela de NVIDIA, AMD, Intel e Apple, com desconto para notebook e para o OpenGL das AMD antigas e das Intel Arc. A nota é dividida pelo peso do monitor (1440p pesa ~1,5×, 4K ~2,8×) e cai 10% com monitor de 120 Hz ou mais e 10% em notebook com bateria. Faixas: 320 ultra, 175 alto, 105 médio, 70 baixo, 45 muito baixo.
+- **Como o launcher escolhe:** cada placa de vídeo tem uma nota (GTX 1060 = 100) numa tabela de NVIDIA, AMD, Intel e Apple, com desconto para notebook e para o OpenGL das AMD antigas e das Intel Arc. A nota é dividida pelo peso do monitor (1440p pesa ~1,5×, 4K ~2,8×) e cai 5% com monitor de 120 Hz ou mais (10% até o launcher 2.5.3) e 10% em notebook com bateria. Faixas: 320 ultra, 175 alto, 105 médio, 70 baixo, 45 muito baixo.
+- **Sombra de entidades** (`ENTITY_SHADOW`): os perfis LOW e MEDIUM vêm sem ela, e as criaturas parecem flutuar. Numa GTX 1660 com Ryzen 5 3600 e 96 criaturas à vista, custou 0,1 ms na placa e 0,3 a 0,4 ms no processador.
+- **Fila de quadros** (`advanced.cpu_render_ahead_limit` do Sodium): 1 em todos os níveis (o padrão é 3). Com a placa no limite, o atraso caiu de 24,5 para 16,2 ms e o FPS médio foi de 114 para 112. O Sodium desaconselha valores baixos, e só medimos em NVIDIA: se alguém reclamar de engasgo, comece por aqui.
+- **Limite de FPS:** quem cuida é o launcher (depois da 2.5.3), pelo monitor de cada jogador: o dobro dos Hz abaixo de 120 Hz, e um pouco abaixo dos Hz em monitor de 120 Hz ou mais com G-Sync ou FreeSync ligado. Não ponha `maxFps` nos níveis: os dois ajustes brigariam.
 - **Tetos:** pouca VRAM (menos de 7,5 GB tira o ultra, menos de 5,5 GB o alto...) e pouca RAM (menos de 11 GB: médio; com vídeo integrado, muito baixo). O processador limita a distância e as entidades, e o shader fica no máximo um nível acima do que ele segura.
 - **Placa fora da tabela:** estima pela VRAM e o launcher mede a placa uma vez (WebGL, alguns segundos, só em PC sem vídeo híbrido). O botão "Medir de novo" fica em Configurações › Gráficos.
 - **Ajustes do jogador:** cada opção do shader, do vídeo e do Sodium que o jogador mudar no jogo continua dele, mesmo quando o nível muda. "Restaurar recomendado" volta tudo ao nível.

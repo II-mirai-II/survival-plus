@@ -257,12 +257,16 @@
         },
         "sodium": {
           "quality.leaves_quality": "DEFAULT",
-          "quality.weather_quality": "DEFAULT"
+          "quality.weather_quality": "DEFAULT",
+          "advanced.cpu_render_ahead_limit": "1"
         }
       },
       "alto": {
         "shader": "complementary-reimagined",
         "profile": "MEDIUM",
+        "shaderOptions": {
+          "ENTITY_SHADOW": "1"
+        },
         "options": {
           "renderDistance": "12",
           "entityDistanceScaling": "1.0",
@@ -275,12 +279,16 @@
         },
         "sodium": {
           "quality.leaves_quality": "DEFAULT",
-          "quality.weather_quality": "DEFAULT"
+          "quality.weather_quality": "DEFAULT",
+          "advanced.cpu_render_ahead_limit": "1"
         }
       },
       "medio": {
         "shader": "complementary-reimagined",
         "profile": "LOW",
+        "shaderOptions": {
+          "ENTITY_SHADOW": "1"
+        },
         "options": {
           "renderDistance": "10",
           "entityDistanceScaling": "0.9",
@@ -293,7 +301,8 @@
         },
         "sodium": {
           "quality.leaves_quality": "DEFAULT",
-          "quality.weather_quality": "DEFAULT"
+          "quality.weather_quality": "DEFAULT",
+          "advanced.cpu_render_ahead_limit": "1"
         }
       },
       "baixo": {
@@ -311,7 +320,8 @@
         },
         "sodium": {
           "quality.leaves_quality": "FAST",
-          "quality.weather_quality": "DEFAULT"
+          "quality.weather_quality": "DEFAULT",
+          "advanced.cpu_render_ahead_limit": "1"
         }
       },
       "muito-baixo": {
@@ -329,7 +339,8 @@
         },
         "sodium": {
           "quality.leaves_quality": "FAST",
-          "quality.weather_quality": "FAST"
+          "quality.weather_quality": "FAST",
+          "advanced.cpu_render_ahead_limit": "1"
         }
       },
       "minimo": {
@@ -348,7 +359,8 @@
         },
         "sodium": {
           "quality.leaves_quality": "FAST",
-          "quality.weather_quality": "FAST"
+          "quality.weather_quality": "FAST",
+          "advanced.cpu_render_ahead_limit": "1"
         }
       }
     },
@@ -362,7 +374,8 @@
       "options:renderClouds": "\"true\"",
       "options:entityShadows": "true",
       "sodium:quality.leaves_quality": "DEFAULT",
-      "sodium:quality.weather_quality": "DEFAULT"
+      "sodium:quality.weather_quality": "DEFAULT",
+      "sodium:advanced.cpu_render_ahead_limit": "3"
     },
     "keybinds": "keybinds.json"
   },
