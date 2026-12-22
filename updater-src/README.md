@@ -22,7 +22,7 @@ O Updater lê o mesmo `Survival-Plus.mrpack` do Release mais recente, o mesmo ar
   - **`keybindsHistory`:** o mapa de teclas de cada revisão já publicada, tirado do histórico git.
   - **`known`:** todo sha1 já publicado para cada caminho, tirado do histórico git e do `.mrpack` anterior. Serve para reconhecer, numa instância importada sem o Updater (sem registro), o que é do pack e o que o jogador mudou.
 
-O Updater só funciona com um `.mrpack` que tenha o `survival-plus.json`. O da v1.9.0 é anterior a ele.
+O Updater só funciona com um `.mrpack` que tenha o `survival-plus.json`. O da v1.9.0 ganhou o arquivo em 22/12/2026: foi exportado de novo no commit 1a0225e e trocado no Release, com os mesmos arquivos de antes (só os links do GitHub passaram do commit 9c306e3 para o 1a0225e). Os `.mrpack` mais antigos não têm.
 
 ### Regras de atualização
 
@@ -165,8 +165,12 @@ As cópias nas instâncias se atualizam sozinhas: na hora, quando sai pack novo,
 
 ## Testar
 
-- **Sem janela:** `SurvivalPlusUpdater.exe --testar-sincronizacao <pasta> --mrpack=<arquivo> [--fonte-local=<pasta>]`. Sincroniza, deixa a cópia do Updater e o agente, e escreve o resumo. `--fonte-local` copia os arquivos de uma instância pronta (como a `.cache/client/instance`), em vez de baixar.
+- **Sem janela:** `SurvivalPlusUpdater.exe --testar-sincronizacao <pasta> [--mrpack=<arquivo>] [--fonte-local=<pasta>]`. Sincroniza, deixa a cópia do Updater e o agente, e escreve o resumo. Sem `--mrpack`, usa o Release de verdade. `--fonte-local` copia os arquivos de uma instância pronta (como a `.cache/client/instance`), em vez de baixar.
 - **No jogo de verdade:** `node tools/test-client.mjs --instance=<pasta> --jvm-arg=-javaagent:.survival-plus/agente.jar --quit-after=5` abre a pasta como um launcher faria e fecha 5 s depois do menu. Com `SPU_TESTE_MRPACK=<arquivo>`, o Updater chamado pelo agente usa esse `.mrpack` em vez do Release.
+- **Pelo Release de verdade** (22/12/2026, depois da troca do `.mrpack` da v1.9.0), com o `.exe` baixado pelo link fixo:
+  - pasta vazia: instalou a 1.9.0 em 22 s, 240 arquivos idênticos aos que o `.mrpack` instala;
+  - jogo pelo agente nessa pasta: "Survival Plus 1.9.0 em dia", a conferência diária do Updater não achou versão nova, e o jogo chegou ao menu;
+  - instância instalada como o Prism instala o `.mrpack`: 240 arquivos reconhecidos sem registro, teclas na revisão 5, "nada a mudar", nenhum arquivo alterado.
 - **Launchers falsos:** `SPU_TESTE_RAIZ=<pasta>` troca o perfil do usuário (AppData, Área de Trabalho) por uma pasta, onde dá para montar um Prism, uma `.minecraft` e um CurseForge falsos.
 - **Prism de verdade:** o Prism portátil (zip do GitHub) extraído em `<raiz>\AppData\Roaming\PrismLauncher` vira o Prism que o Updater acha com `SPU_TESTE_RAIZ=<raiz>`. Na primeira abertura aparece o Quick Setup. Abrir o jogo pelo Prism exige conta Microsoft. Visto com o Prism 12.0.0 em 22/12/2026:
   - a instância criada pelo Updater aparece na lista, e o Prism regrava o `instance.cfg` mantendo os argumentos do agente;
