@@ -1,0 +1,4 @@
+# Saídas do build (o exe final fica em .cache/updater/)
+bin/
+obj/
+agente/build/

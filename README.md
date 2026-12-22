@@ -8,6 +8,8 @@ Este repositório também guarda a configuração do servidor dedicado (`servido
 
 O pack é instalado e atualizado pelo **[Mirai Launcher](https://github.com/II-mirai-II/mirai-launcher)**, que já vem configurado para ele: o jogador escolhe nick, skin e capa e clica em **Jogar**. O launcher também ajusta os gráficos ao PC de cada um e aplica as teclas do pack sem apagar as do jogador. O passo a passo, com o convite para a rede do servidor (Tailscale), está no [TUTORIAL-AMIGOS.md](https://github.com/II-mirai-II/mirai-launcher/blob/main/TUTORIAL-AMIGOS.md).
 
+Quem joga por outro launcher (Prism, Modrinth App, Minecraft original ou CurseForge) usa o **Survival Plus Updater** (`updater-src/`): um `.exe` que instala o pack no launcher da pessoa e o atualiza sozinho ao clicar em Jogar, com as mesmas regras do Mirai Launcher. Link fixo: `https://github.com/II-mirai-II/survival-plus/releases/download/updater/Survival-Plus-Updater.exe`. Veja [updater-src/README.md](updater-src/README.md).
+
 O launcher e o pack são projetos separados. O pack decide o conteúdo, as configs, as teclas e os níveis de gráficos; o launcher lê o `mirai-pack.json` publicado aqui e aplica tudo no PC do jogador. Ele instala qualquer modpack que publique esse manifesto.
 
 ## O que tem no pack
@@ -34,10 +36,10 @@ O launcher e o pack são projetos separados. O pack decide o conteúdo, as confi
 1. Mude o que quiser (mods em `pack.config.json`, configs em `config/`, `options.txt`, teclas em `keybinds.json`).
 2. Aumente `version` em `pack.config.json` e rode `node tools/build.mjs`. Leia os ERROS e AVISOS.
 3. `git add -A && git commit -m "Survival Plus x.y.z" && git push`.
-4. Para quem joga sem o launcher (Prism e Modrinth App), numa cópia limpa do que foi publicado: `node tools/mrpack-export.mjs --check-urls`, que gera `.cache/modpack/Survival-Plus.mrpack`.
-5. Publique o arquivo num Release com o nome **sempre igual**, para o link fixo do Discord (`releases/latest/download/Survival-Plus.mrpack`) trazer a versão nova:
+4. Para quem joga sem o launcher (Survival Plus Updater, Prism e Modrinth App), numa cópia limpa do que foi publicado: `node tools/mrpack-export.mjs --check-urls`, que gera `.cache/modpack/Survival-Plus.mrpack`. Confira a linha `survival-plus.json:` no fim: é o arquivo que o Survival Plus Updater lê (regras das configs, teclas e o histórico de hashes). Ele lê o `.mrpack` do Release anterior para o histórico; se esse download falhar, o export para com erro.
+5. Publique o arquivo num Release com o nome **sempre igual**, para o link fixo do Discord (`releases/latest/download/Survival-Plus.mrpack`) e o Survival Plus Updater acharem a versão nova:
    `gh release create vX.Y.Z .cache/modpack/Survival-Plus.mrpack -R II-mirai-II/survival-plus --target <commit> --title "Survival Plus X.Y.Z" --notes "..."`.
-   O tutorial dos jogadores fica em `divulgacao/tutorial-sem-launcher.md`.
+   O Updater dos jogadores pega a versão nova sozinho, no próximo Jogar. O tutorial dos jogadores fica em `divulgacao/tutorial-sem-launcher.md`.
 
 Pronto: os jogadores recebem a versão nova na próxima vez que abrirem o launcher, e o servidor dedicado a instala sozinho em até 10 minutos (avisa no chat e reinicia; com gente online, espera 5 minutos). Um commit que não muda o `mirai-server.json` (só docs, scripts ou arquivos dos jogadores) não reinicia o servidor. Veja [Servidor do grupo](#servidor-do-grupo-survival-plus).
 
@@ -170,6 +172,8 @@ O Ubuntu do grupo (`192.168.18.189` na rede de casa, `100.96.77.4` no Tailscale)
 Opções: `--fresh` (apaga `config/` e `options.txt` da instância, como numa primeira instalação), `--name=`, `--mem=` (MB), `--size=1600x900`, `--install-only`.
 
 Para testar o `.mrpack` como o Prism o instala: `node tools/mrpack-export.mjs --install=<pasta>` e depois `node tools/test-client.mjs --instance=<pasta> --join=localhost:25599 --quit-after=60` (abre a pasta como está, sem sincronizar com o pack).
+
+Para testar o Survival Plus Updater no jogo: `--jvm-arg=-javaagent:.survival-plus/agente.jar` abre a pasta como um launcher com o agente ligado, e `--quit-after=N` sem `--join` fecha o jogo N segundos depois do menu principal. Veja [updater-src/README.md](updater-src/README.md#testar).
 
 Depois da primeira abertura, `config/` tem as configs geradas. O `options.txt` só passa a listar **todas** as teclas registradas pelos mods quando o jogo salva as opções (abra e feche *Opções* no menu). É de lá que saem os padrões abaixo.
 

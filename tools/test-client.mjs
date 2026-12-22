@@ -12,6 +12,8 @@
  *   node tools/test-client.mjs --instance=DIR           abre uma pasta já instalada (ex.: o .mrpack instalado por
  *                                                       mrpack-export.mjs --install), sem sincronizar com o pack
  *   opções: --name=MiraiTeste  --mem=6144  --size=1600x900  --install-only
+ *           --jvm-arg=X  argumento a mais para a JVM (repetível), ex.: --jvm-arg=-javaagent:.survival-plus/agente.jar
+ *                        para testar o Survival Plus Updater como um launcher o chamaria
  *
  * Login offline: só entra em servidor com online-mode=false (o de teste é assim).
  * Servidor de verdade (online-mode=true + authlib-injector), como o launcher faz:
@@ -20,6 +22,7 @@
  *   authlib-injector apontando para ele.
  *   --quit-after=30   fecha o jogo 30 s depois de entrar no mundo (teste automático: sai com 0 só se entrou
  *                     e continuou conectado até lá; queda por tempo esgotado ou expulsão = falha).
+ *                     Sem --join: fecha 30 s depois de chegar ao menu principal (sai com 0 se chegou).
  */
 import { spawn } from 'node:child_process'
 import { createHash, randomUUID } from 'node:crypto'
@@ -42,6 +45,7 @@ const [WIDTH, HEIGHT] = arg('size', '1600x900').split('x')
 const JOIN = arg('join', null)
 const SESSION = arg('session', null)
 const QUIT_AFTER = Number(arg('quit-after', '0'))
+const EXTRA_JVM = process.argv.filter((a) => a.startsWith('--jvm-arg=')).map((a) => a.slice('--jvm-arg='.length))
 
 const sha1 = (buf) => createHash('sha1').update(buf).digest('hex')
 const readJson = (p) => JSON.parse(readFileSync(p, 'utf8'))
@@ -275,7 +279,7 @@ const vars = {
   classpath_separator: WIN ? ';' : ':',
   library_directory: join(MC, 'libraries')
 }
-const jvm = [`-Xmx${MEM}M`, `-Xms${Math.min(1024, MEM)}M`, ...(login ? [login.agent] : []), ...expand(parent.arguments.jvm, vars), ...expand(child.arguments.jvm, vars)]
+const jvm = [`-Xmx${MEM}M`, `-Xms${Math.min(1024, MEM)}M`, ...(login ? [login.agent] : []), ...EXTRA_JVM, ...expand(parent.arguments.jvm, vars), ...expand(child.arguments.jvm, vars)]
 const game = [...expand(parent.arguments.game, vars), ...expand(child.arguments.game, vars), '--width', WIDTH, '--height', HEIGHT]
 if (JOIN) game.push('--quickPlayMultiplayer', JOIN)
 else if (arg('world', null)) game.push('--quickPlaySingleplayer', arg('world', null))
@@ -304,6 +308,11 @@ const onLine = (line) => {
     console.log(`  [${secs()} s] Dentro do servidor${QUIT_AFTER > 0 ? `; o jogo fecha em ${QUIT_AFTER} s` : ''}.`)
     if (QUIT_AFTER > 0) setTimeout(() => { closedByUs = true; proc.kill() }, QUIT_AFTER * 1000)
   }
+  if (!joined && !JOIN && QUIT_AFTER > 0 && /Sound engine started/.test(line)) {
+    joined = true
+    console.log(`  [${secs()} s] No menu principal; o jogo fecha em ${QUIT_AFTER} s.`)
+    setTimeout(() => { closedByUs = true; proc.kill() }, QUIT_AFTER * 1000)
+  }
   // Queda vinda do servidor ou da rede (tempo esgotado, expulsão). Sair pelo menu não gera esta linha.
   if (joined && !dropped && /Client disconnected with reason: /.test(line)) dropped = line.slice(line.indexOf('reason: ') + 8).slice(0, 160)
   if (/\b(FATAL)\b|Mod Loading has failed|Crash report saved|Exception in thread "main"|Failed to (load|start)/.test(line)) console.log('  ' + line)
@@ -320,10 +329,10 @@ for (const s of [proc.stdout, proc.stderr]) {
 proc.on('exit', (code) => {
   console.log(`\nMinecraft fechou (código ${code}) depois de ${secs()} s. Log: ${join(INST, 'logs', 'latest.log')}`)
   if (QUIT_AFTER > 0) {
-    if (!joined) console.log('Falhou: não chegou a entrar no servidor.')
+    if (!joined) console.log(JOIN ? 'Falhou: não chegou a entrar no servidor.' : 'Falhou: não chegou ao menu principal.')
     else if (dropped) console.log(`Falhou: caiu do servidor antes de ${QUIT_AFTER} s (${dropped}).`)
     else if (!closedByUs) console.log(`O jogo foi fechado antes de ${QUIT_AFTER} s, sem queda de conexão.`)
-    else console.log(`Passou: ficou ${QUIT_AFTER} s no servidor sem cair.`)
+    else console.log(JOIN ? `Passou: ficou ${QUIT_AFTER} s no servidor sem cair.` : 'Passou: chegou ao menu principal.')
     process.exitCode = joined && !dropped && (closedByUs || code === 0) ? 0 : 1
   } else if (code) process.exitCode = 1
 })

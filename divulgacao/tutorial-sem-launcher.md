@@ -1,11 +1,11 @@
 <!--
-Tutorial fixo do Discord para quem joga SEM o Mirai Launcher (Prism ou Modrinth App), com o .mrpack.
-São 3 mensagens (limite de 2000 caracteres cada): poste na ordem e fixe a primeira.
-O link do .mrpack é sempre o da última versão: não precisa editar o post a cada atualização.
+Tutorial fixo do Discord para quem joga SEM o Mirai Launcher (Prism, Modrinth App, Minecraft original ou CurseForge).
+São 3 mensagens (limite de 2000 caracteres cada), separadas por "---": poste na ordem e fixe a primeira.
+Os dois links são fixos (o do Updater e o do .mrpack): não precisa editar o post a cada atualização.
 -->
 
 # :package: Jogar o Survival Plus sem o Mirai Launcher
-Para quem tem **Minecraft original** (conta Microsoft) e prefere o **Prism Launcher** ou o **Modrinth App**.
+Para quem tem **Minecraft original** (conta Microsoft) e prefere o **Prism Launcher**, o **Modrinth App**, o **CurseForge** ou o próprio **Minecraft Launcher**.
 -# Não tem Minecraft original? Use o Mirai Launcher: ele é o único caminho sem conta paga.
 
 **:one: Tailscale (a conexão com o servidor)**
@@ -13,49 +13,53 @@ Para quem tem **Minecraft original** (conta Microsoft) e prefere o **Prism Launc
 2. Peça o **link de convite** ao mirai, abra e clique em **Accept**, com a mesma conta.
 3. Deixe o Tailscale **ligado** sempre que for jogar (ícone perto do relógio do Windows).
 
-**:two: Baixe o modpack**
-<https://github.com/II-mirai-II/survival-plus/releases/latest/download/Survival-Plus.mrpack>
-É um arquivo pequeno: os mods baixam sozinhos na importação, direto do Modrinth e do GitHub do pack.
-Esse link sempre traz a versão mais nova.
-
-**:three: Importe no seu launcher** (escolha um, instruções na próxima mensagem)
-- **Modrinth App:** <https://modrinth.com/app>
-- **Prism Launcher:** <https://prismlauncher.org/download>
+**:two: Baixe o Survival Plus Updater**
+<https://github.com/II-mirai-II/survival-plus/releases/download/updater/Survival-Plus-Updater.exe>
+Um programinha (0,5 MB) que instala o pack no seu launcher e **deixa a atualização automática ligada**: toda vez que você clicar em Jogar, ele confere se saiu versão nova e atualiza antes de o jogo abrir, sem mexer nas suas teclas, no seu vídeo nem nos seus mods.
+- Na primeira vez, o Windows mostra **"O Windows protegeu o computador"**: clique em **Mais informações > Executar assim mesmo**. É só essa vez, e ele não pede administrador.
+- Ao abrir, ele mostra os launchers que achou no seu PC. Escolha um e clique em **Instalar aqui** (instruções na próxima mensagem).
+- Depois de instalar, pode apagar o arquivo baixado: o Updater fica guardado dentro da instância do jogo.
 
 ---
 
-**:arrow_down: Modrinth App**
-1. Abra e entre com a sua conta Microsoft (canto superior direito).
-2. Clique no **+** (Criar instância), aba **Do arquivo** (*From file*) e escolha o `Survival-Plus.mrpack`.
-3. Espere baixar tudo. Depois, na instância: **⋮ > Configurações > Java e memória** e ponha **6144 MB** (ou **5120 MB** se o seu PC tem 8 GB de RAM).
-4. Clique em **Jogar**.
+**:arrow_down: Prism Launcher** (<https://prismlauncher.org/download>)
+1. Feche o Prism e clique em **Instalar aqui** no cartão dele. O Updater cria a instância **Survival Plus**, com a memória certa para o seu PC.
+2. Abra o Prism. Se for a primeira vez, deixe ele baixar o Java e adicione sua conta **Microsoft** em **Contas**.
+3. Escolha a instância **Survival Plus** e clique em **Iniciar**.
 
-**:arrow_down: Prism Launcher**
-1. Na primeira abertura, deixe ele baixar o Java quando perguntar. Depois, em **Contas > Gerenciar contas**, adicione a sua conta **Microsoft**.
-2. **Adicionar instância > Importar**. Cole o link do passo 2 (ou escolha o arquivo baixado) e clique em **OK**.
-3. Espere baixar tudo. Depois: botão direito na instância **> Editar > Configurações > Java**, marque **Memória** e ponha a máxima em **6144 MB** (ou **5120 MB** com 8 GB de RAM).
-4. Clique em **Iniciar**.
+**:arrow_down: Minecraft original (Minecraft Launcher)**
+1. Abra o Minecraft Launcher uma vez, entre com a sua conta e feche.
+2. No Updater, **Instalar aqui**. Ele instala o NeoForge e cria o perfil **Survival Plus**, numa pasta só dele (seus mundos de sempre ficam onde estão). Leva uns minutos.
+3. No Minecraft Launcher, escolha o perfil **Survival Plus** ao lado do botão Jogar e clique em **Jogar**.
+
+**:arrow_down: CurseForge**
+1. No CurseForge, em **Minecraft**, clique em **Criar perfil personalizado**: nome **Survival Plus**, **Minecraft 1.21.1** com **NeoForge 21.1.268**. Não adicione mods.
+2. No Updater, **Instalar aqui** e depois **Usar este perfil**. Os mods aparecem no CurseForge como "adicionados à mão": é assim mesmo.
+3. O CurseForge não deixa ligar a atualização ao clicar em Jogar. O Updater cria um atalho **Atualizar o Survival Plus** na Área de Trabalho: abra ele antes de jogar.
+
+**:arrow_down: Modrinth App** (<https://modrinth.com/app>)
+1. No Updater, **Instalar aqui**. O Modrinth App abre a instalação (ou o Updater pede para arrastar o arquivo para a janela dele). Confirme e espere baixar.
+2. Para ligar a atualização ao clicar em Jogar, o Updater mostra uma linha com o botão **Copiar** e onde colar: **⚙ da instância > Java e memória > Argumentos Java personalizados**.
+3. No Modrinth App e no CurseForge, confira a memória: **6144 MB** (ou **5120 MB** com 8 GB de RAM).
+
+---
 
 **:video_game: Primeira entrada**
 O servidor **Survival Plus** já aparece em **Multijogador**. Na **primeira vez**, a conexão é recusada com uma mensagem de que não deu para verificar o seu nome: é normal. O mirai recebe o aviso no celular e te libera. Depois é só entrar de novo.
 -# O nick é o da sua conta Microsoft, do jeitinho que ela é.
 
----
-
 **:arrows_counterclockwise: Quando sair versão nova**
-O aviso sai aqui no Discord, e a lista de servidores mostra a versão do servidor diferente da sua. O Prism e o Modrinth App não atualizam um pack importado sozinhos, então:
-1. Importe o `.mrpack` de novo (mesmo link), criando uma instância nova.
-2. **Antes de abrir a nova**, copie da pasta da instância antiga para a nova: o arquivo `options.txt` (suas teclas e o vídeo) e a pasta `xaero` (seus mapas e pontos marcados).
-   -# Pasta da instância: Modrinth App **⋮ > Abrir pasta**; Prism **Pasta** (na lateral).
-3. Pode apagar a instância antiga.
+Não precisa fazer nada: ao clicar em Jogar, aparece uma janelinha "Atualizando o Survival Plus" e o jogo abre na versão nova. Sem internet, o jogo abre na versão que você já tem.
+-# Já tinha o pack instalado à mão pelo `.mrpack`? Abra o Updater: ele acha a instância e a atualiza, guardando o que você mudou.
 
 **:sparkles: Já vem pronto**
 - Mesmos mods e configs de quem usa o Mirai Launcher.
-- **Skins:** o pack já traz o CustomSkinLoader e o arquivo `SurvivalPlus.json`, então você vê a skin de todo mundo, e todo mundo vê a sua (a da sua conta Microsoft). Não apague os dois.
+- **Skins:** o pack traz o CustomSkinLoader, então você vê a skin de todo mundo, e todo mundo vê a sua (a da sua conta Microsoft).
 - Gráficos no nível **médio**, com o shader Complementary. Travando? Tecla **K** liga e desliga o shader, e **Opções > Vídeo** tem a distância de renderização.
 
 **:sos: Deu problema?**
 - **"Não encontrei o servidor" / tempo esgotado:** o Tailscale está ligado? Você aceitou o convite? O servidor abre das **9h às 3h30**.
-- **"Mods incompatíveis" / versão diferente:** saiu versão nova; veja acima.
-- **Falta memória ou fecha sozinho:** confira a memória do passo 3.
+- **"Mods incompatíveis" / versão diferente:** abra o Updater e clique em **Atualizar** na sua instância.
+- **O Updater não achou meu launcher** (portátil, outra pasta): **Procurar pasta…** e escolha a pasta da instância.
+- **Sem o Updater:** o pack também sai em `.mrpack` para importar à mão (Prism: **Adicionar instância > Importar**; Modrinth App: **+ > Do arquivo**): <https://github.com/II-mirai-II/survival-plus/releases/latest/download/Survival-Plus.mrpack> No Prism, marque **I trust this modpack** no aviso "Easy There!". Assim a atualização é à mão a cada versão.
 Ainda travou? Mande print aqui marcando o mirai.

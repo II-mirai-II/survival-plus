@@ -7,6 +7,7 @@
  *   node tools/mrpack-export.mjs --check-urls    também confere que cada link de download responde
  *   node tools/mrpack-export.mjs --install=DIR   instala o .mrpack gerado em DIR, como o Prism faria (teste)
  *   node tools/mrpack-export.mjs --allow-unpushed  gera mesmo com o commit fora do GitHub (só para teste local)
+ *   node tools/mrpack-export.mjs --sem-anterior    não lê o .mrpack publicado para o histórico (só para teste local)
  *
  * O .mrpack não leva jar: cada arquivo aponta para o MESMO link e o MESMO hash que o Mirai Launcher baixa
  * (Modrinth, ou o repositório no GitHub preso ao commit, para os jars do CurseForge e os mods do grupo).
@@ -16,6 +17,11 @@
  * O que o launcher faz por máquina vira um padrão fixo: gráficos no nível "medio" (shader Complementary no
  * perfil LOW), teclas do keybinds.json (o build já as grava no options.txt) e os resource packs ligados.
  * Só no .mrpack: CustomSkinLoader, para ver as skins de quem usa o launcher (servidor de sessão, rota /csl/).
+ *
+ * Também vai na raiz do zip o survival-plus.json, lido pelo Survival Plus Updater (updater-src/): a regra de cada
+ * arquivo de overrides/ ("sempre" ou "primeira", a marca overwrite do mirai-pack.json, a mesma do launcher), as
+ * teclas e os resource packs do pack e "known", os sha1 já publicados de cada caminho (histórico git do
+ * mirai-pack.json e o .mrpack anterior). O Prism e o Modrinth App ignoram arquivos fora de overrides/.
  *
  * Rode numa cópia limpa do que está publicado (o commit precisa estar no GitHub, senão os links dos
  * arquivos do repositório não existem).
@@ -213,6 +219,88 @@ if (preset?.shader) {
   }
 }
 
+/* ------------------------------------------------------------------ survival-plus.json (Survival Plus Updater) */
+
+/** O que o .mrpack grava além do mirai-pack.json: a regra de cada um. */
+const EXTRA_RULES = { 'CustomSkinLoader/ExtraList/SurvivalPlus.json': 'sempre' }
+
+/**
+ * Versão mínima do Survival Plus Updater para este pack. Suba quando o pack depender de um ajuste do Updater (regra
+ * nova, correção na sincronização): quem tem uma cópia mais velha se atualiza pelo Release "updater" antes de aplicar
+ * o pack. Publique o Updater novo ANTES do pack que pede por ele.
+ */
+const MIN_UPDATER = '1.0.0'
+
+/** Caminho -> sha1 já publicados (o atual, o de cada versão do launcher e o de cada .mrpack). */
+const known = new Map()
+const addKnown = (path, sha1) => {
+  if (!path || !/^[0-9a-f]{40}$/i.test(sha1 ?? '')) return
+  if (!known.has(path)) known.set(path, new Set())
+  known.get(path).add(sha1.toLowerCase())
+}
+
+/**
+ * Mapa de teclas de cada revisão do keybinds.json. Numa instância sem registro (importada só pelo .mrpack), o
+ * Updater descobre por ele qual revisão está no options.txt e, daí, quais teclas o jogador trocou.
+ */
+const keybindsHistory = {}
+
+// O que o Mirai Launcher instalou em cada versão: histórico do mirai-pack.json no git (sem a API do GitHub).
+for (const c of git('log', '--format=%H', '--', 'mirai-pack.json').split('\n').filter(Boolean)) {
+  try {
+    const old = JSON.parse(execFileSync('git', ['show', `${c}:mirai-pack.json`], { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 }))
+    for (const f of old.files ?? []) addKnown(f.path, f.sha1)
+    const kb = old.client?.keybinds
+    if (kb?.revision && kb.keys && !keybindsHistory[kb.revision]) keybindsHistory[kb.revision] = kb.keys
+  } catch {
+    // commit com o arquivo quebrado ou ausente: não há o que aproveitar
+  }
+}
+
+// O que o .mrpack publicado gravou (options.txt e iris.properties do nível fixo, o .txt do shader, o CustomSkinLoader),
+// mais o histórico que ele já trazia.
+if (!has('sem-anterior')) {
+  const url = `https://github.com/${repo}/releases/latest/download/Survival-Plus.mrpack`
+  try {
+    const prev = openZip(await download(url))
+    const index = JSON.parse(prev.read('modrinth.index.json').toString('utf8'))
+    for (const f of index.files ?? []) addKnown(f.path, f.hashes?.sha1)
+    for (const name of prev.names()) {
+      if (name.startsWith('overrides/') && !name.endsWith('/')) addKnown(name.slice('overrides/'.length), sha('sha1', prev.read(name)))
+    }
+    const meta = prev.read('survival-plus.json')
+    if (meta) for (const [p, list] of Object.entries(JSON.parse(meta.toString('utf8')).known ?? {})) for (const h of list) addKnown(p, h)
+  } catch (err) {
+    errors.push(`Não deu para ler o .mrpack publicado (${url}): ${err.message}. Sem ele o Updater não reconhece os arquivos do .mrpack anterior (use --sem-anterior só em teste).`)
+  }
+}
+
+for (const f of files) addKnown(f.path, f.hashes.sha1)
+for (const [p, data] of overrides) addKnown(p, sha('sha1', data))
+
+const rules = {}
+for (const p of overrides.keys()) {
+  const f = manifest.files.find((x) => x.path === p)
+  rules[p] = f ? (f.overwrite === false ? 'primeira' : 'sempre') : (EXTRA_RULES[p] ?? 'primeira')
+}
+
+const updaterMeta = {
+  formatVersion: 1,
+  minUpdater: MIN_UPDATER,
+  name: manifest.name,
+  version: manifest.version,
+  commit,
+  minecraft: manifest.minecraft,
+  neoforge: manifest.neoforge,
+  rules: Object.fromEntries(Object.entries(rules).sort(([a], [b]) => a.localeCompare(b))),
+  client: {
+    ...(manifest.client?.keybinds ? { keybinds: manifest.client.keybinds } : {}),
+    resourcePacks: manifest.client?.resourcePacks ?? []
+  },
+  keybindsHistory: { ...keybindsHistory, ...(manifest.client?.keybinds ? { [manifest.client.keybinds.revision]: manifest.client.keybinds.keys } : {}) },
+  known: Object.fromEntries([...known].sort(([a], [b]) => a.localeCompare(b)).map(([p, set]) => [p, [...set].sort()]))
+}
+
 /* ------------------------------------------------------------------ conferências */
 
 if (has('check-urls')) {
@@ -287,6 +375,7 @@ function zip(list) {
 
 const entries = [
   { name: 'modrinth.index.json', data: Buffer.from(`${JSON.stringify(index, null, 2)}\n`) },
+  { name: 'survival-plus.json', data: Buffer.from(`${JSON.stringify(updaterMeta)}\n`) },
   ...[...overrides].map(([p, data]) => ({ name: `overrides/${p}`, data }))
 ].sort((a, b) => (a.name < b.name ? -1 : 1))
 
@@ -296,6 +385,7 @@ const fromRepo = files.filter((f) => f.downloads[0].includes('raw.githubusercont
 console.log(`OK: ${OUT}`)
 console.log(`  ${manifest.name} ${manifest.version} (commit ${commit.slice(0, 7)}), Minecraft ${manifest.minecraft}, NeoForge ${manifest.neoforge}`)
 console.log(`  ${files.length} arquivos para baixar (${fromRepo} do repositório no GitHub, o resto do Modrinth), ${overrides.size} em overrides`)
+console.log(`  survival-plus.json: ${Object.values(rules).filter((r) => r === 'sempre').length} overrides "sempre", ${Object.values(rules).filter((r) => r === 'primeira').length} "primeira", ${known.size} caminhos com histórico`)
 
 /* ------------------------------------------------------------------ teste: instalar como o Prism */
 
