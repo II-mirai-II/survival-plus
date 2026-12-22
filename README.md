@@ -151,7 +151,7 @@ O Ubuntu do grupo (`192.168.18.189` na rede de casa, `100.96.77.4` no Tailscale)
 - `survival-pack.timer` roda `scripts/atualizar-pack.sh` a cada 10 minutos: com commit novo no GitHub que muda o `mirai-server.json`, baixa os jars (`--baixar`), avisa no chat e reinicia; os outros commits só são registrados. Antes de abrir o mundo, `scripts/iniciar.sh` sincroniza (`git` + `server-pack.mjs`) e instala o NeoForge se a versão mudou. O mundo e o `server.properties` nunca são tocados.
 - Uma versão que falhou não reinicia o servidor de novo (histórico em `journalctl -t survival-pack`).
 - Serviços: `survival-minecraft`, `survival-sessao`, `survival-pack`, `survival-dia`/`survival-noite` (horários), `survival-acordar`, `survival-vigia`, `survival-wol`, `survival-backup`.
-- Horários (`energia/horarios.conf`): todos os dias, das 9h às 3h30. Fora disso a máquina dorme e acorda sozinha pelo RTC; o Wake-on-LAN acorda antes, se preciso.
+- Horários (`energia/horarios.conf`): todos os dias, das 8h às 4h. Fora disso a máquina dorme e acorda sozinha pelo RTC; o Wake-on-LAN acorda antes, se preciso.
 - Entrada só por whitelist, pela rede do Tailscale. Liberar, tirar e banir jogadores: [servidor-linux/COMO-LIBERAR-JOGADOR.md](servidor-linux/COMO-LIBERAR-JOGADOR.md).
 - Discord: o Simple Discord Link manda chat, mortes e liga/desliga por webhook, com a cabeça da skin de cada jogador. O `discord-status.py` renomeia o canal de status (online, offline, manutenção) com o bot do próprio Simple Discord Link. Os segredos (URL do webhook e token) ficam só no servidor, nunca neste repositório.
 

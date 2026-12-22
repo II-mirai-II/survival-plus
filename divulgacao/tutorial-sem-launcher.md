@@ -58,7 +58,7 @@ Não precisa fazer nada: ao clicar em Jogar, aparece uma janelinha "Atualizando 
 - Gráficos no nível **médio**, com o shader Complementary. Travando? Tecla **K** liga e desliga o shader, e **Opções > Vídeo** tem a distância de renderização.
 
 **:sos: Deu problema?**
-- **"Não encontrei o servidor" / tempo esgotado:** o Tailscale está ligado? Você aceitou o convite? O servidor abre das **9h às 3h30**.
+- **"Não encontrei o servidor" / tempo esgotado:** o Tailscale está ligado? Você aceitou o convite? O servidor abre das **8h às 4h**.
 - **"Mods incompatíveis" / versão diferente:** abra o Updater e clique em **Atualizar** na sua instância.
 - **O Updater não achou meu launcher** (portátil, outra pasta): **Procurar pasta…** e escolha a pasta da instância.
 - **Sem o Updater:** o pack também sai em `.mrpack` para importar à mão (Prism: **Adicionar instância > Importar**; Modrinth App: **+ > Do arquivo**): <https://github.com/II-mirai-II/survival-plus/releases/latest/download/Survival-Plus.mrpack> No Prism, marque **I trust this modpack** no aviso "Easy There!". Assim a atualização é à mão a cada versão.

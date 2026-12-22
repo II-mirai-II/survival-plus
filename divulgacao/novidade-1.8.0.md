@@ -24,6 +24,6 @@ Chefes em 3D, fundo animado em cada capítulo, um capítulo só de Ice and Fire 
 - **Tab** com o ping em número e a dimensão de cada um, e **F3** limpo e em português.
 
 **:clock9: Horário novo**
-Todos os dias, das **9h às 3h30** da madrugada.
+Todos os dias, das **8h às 4h** da madrugada.
 
 O launcher atualiza tudo sozinho: é só abrir.

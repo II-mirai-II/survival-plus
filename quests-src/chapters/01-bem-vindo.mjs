@@ -39,7 +39,7 @@ export default {
       icon: 'minecraft:clock',
       deps: ['livro'],
       desc: [
-        'O servidor fica ligado &etodos os dias, das 9h às 3h30 da madrugada&r. Fora disso a máquina dorme e o jogo não conecta.',
+        'O servidor fica ligado &etodos os dias, das 8h às 4h da madrugada&r. Fora disso a máquina dorme e o jogo não conecta.',
         '',
         'O chat do jogo aparece no Discord do grupo, com a cabeça da sua skin, e o canal de status mostra se o servidor está aberto. Segure &e[Tab]&r para ver quem está jogando, com o ping e a dimensão de cada um.',
         '',

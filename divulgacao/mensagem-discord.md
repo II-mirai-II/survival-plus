@@ -29,7 +29,7 @@ Voz de proximidade, mochilas, armazenamento em rede, viagem rápida, minimapa, J
 - Chat e mortes aparecem em #🗺️・world.
 - Canal de status: :green_heart:・online, :red_circle:・offline ou :tools:・manutenção.
 
-**:clock9: Aberto todos os dias, das 9h às 3h30**
+**:clock8: Aberto todos os dias, das 8h às 4h**
 O chat avisa 5 minutos antes de fechar.
 
 <!-- Mensagem 2 de 2 -->

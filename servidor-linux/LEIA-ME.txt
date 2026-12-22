@@ -73,7 +73,7 @@ Modpack: atualiza SOZINHO pelo GitHub
 Memoria: 10 GB em servidor/user_jvm_args.txt (-Xms10G / -Xmx10G). A maquina tem 15,5 GB; nao passe de 10-11 GB.
 
 Energia e horarios (automatico, arquivo energia/horarios.conf)
-  Online:  todos os dias, das 09:00 as 03:30
+  Online:  todos os dias, das 08:00 as 04:00 (desde 22/12/2026; antes 09:00-03:30)
   5 min antes de fechar: avisa no chat; fecha o mundo salvando e SUSPENDE a maquina (~2-5 W)
   3 min antes de abrir: a placa-mae acorda sozinha (RTC); o mundo reabre e a CPU volta ao normal
   Mudar horarios: edite ~/survival/energia/horarios.conf e rode
