@@ -1,7 +1,10 @@
 <!--
 Tutorial fixo do Discord para quem joga SEM o Mirai Launcher (Prism, Modrinth App, Minecraft original ou CurseForge).
 São 3 mensagens (limite de 2000 caracteres cada), separadas por "---": poste na ordem e fixe a primeira.
-Os dois links são fixos (o do Updater e o do .mrpack): não precisa editar o post a cada atualização.
+Os três links são fixos (o do Updater, o do .mrpack e o do zip completo): não precisa editar o post a cada atualização.
+A mensagem 3 está perto do limite (cerca de 1975 caracteres): ao mexer nela, confira o tamanho.
+O link do perfil do CurseForge vale só 7 dias: vai num post fixado à parte (curseforge-codigo.md), trocado a cada versão do
+pack e, sem versão nova, a cada 7 dias.
 -->
 
 # :package: Jogar o Survival Plus sem o Mirai Launcher
@@ -33,9 +36,9 @@ Um programinha (0,5 MB) que instala o pack no seu launcher e **deixa a atualiza�
 3. No Minecraft Launcher, escolha o perfil **Survival Plus** ao lado do botão Jogar e clique em **Jogar**.
 
 **:arrow_down: CurseForge**
-1. No CurseForge, em **Minecraft**, clique em **Criar perfil personalizado**: nome **Survival Plus**, **Minecraft 1.21.1** com **NeoForge 21.1.268**. Não adicione mods.
-2. No Updater, **Instalar aqui** e depois **Usar este perfil**. Os mods aparecem no CurseForge como "adicionados à mão": é assim mesmo.
-3. O CurseForge não deixa ligar a atualização ao clicar em Jogar. O Updater cria um atalho **Atualizar o Survival Plus** na Área de Trabalho: abra ele antes de jogar.
+1. Abra o **link do perfil** fixado no canal (vale 7 dias) ou use **Import > Use Profile Code**. Sem link válido: **Create**, perfil vazio com **Minecraft 1.21.1** e **NeoForge 21.1.268**.
+2. No Updater, clique em **Atualizar** no perfil (no vazio: **Instalar aqui > Usar este perfil**). Ele completa os mods do grupo, que o CurseForge não leva: sem esse passo, o servidor recusa a entrada.
+3. Depois, **criar o atalho**: o **Atualizar o Survival Plus** da Área de Trabalho, para abrir antes de jogar. Nunca use o **Update all** do CurseForge.
 
 **:arrow_down: Modrinth App** (<https://modrinth.com/app>)
 1. No Updater, **Instalar aqui**. O Modrinth App abre a instalação (ou o Updater pede para arrastar o arquivo para a janela dele). Confirme e espere baixar.
@@ -61,5 +64,6 @@ Não precisa fazer nada: ao clicar em Jogar, aparece uma janelinha "Atualizando 
 - **"Não encontrei o servidor" / tempo esgotado:** o Tailscale está ligado? Você aceitou o convite? O servidor abre das **8h às 4h**.
 - **"Mods incompatíveis" / versão diferente:** abra o Updater e clique em **Atualizar** na sua instância.
 - **O Updater não achou meu launcher** (portátil, outra pasta): **Procurar pasta…** e escolha a pasta da instância.
-- **Sem o Updater:** o pack também sai em `.mrpack` para importar à mão (Prism: **Adicionar instância > Importar**; Modrinth App: **+ > Do arquivo**): <https://github.com/II-mirai-II/survival-plus/releases/latest/download/Survival-Plus.mrpack> No Prism, marque **I trust this modpack** no aviso "Easy There!". Assim a atualização é à mão a cada versão.
+- **Sem o Updater:** importe o `.mrpack` no Prism (**Adicionar instância > Importar**, marque **I trust this modpack**) ou no Modrinth App (**+ > Do arquivo**): <https://github.com/II-mirai-II/survival-plus/releases/latest/download/Survival-Plus.mrpack>
+- **Última opção, tudo à mão:** o pack completo em zip (550 MB, com um LEIA-ME), para extrair na pasta do jogo: <https://github.com/II-mirai-II/survival-plus/releases/latest/download/Survival-Plus-Completo.zip>
 Ainda travou? Mande print aqui marcando o mirai.

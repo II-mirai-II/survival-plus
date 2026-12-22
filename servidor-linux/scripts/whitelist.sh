@@ -2,15 +2,18 @@
 # Whitelist do Survival Plus: so entra no mundo quem estiver na lista.
 #
 #   whitelist.sh                        mostra quem esta na lista
-#   whitelist.sh add Nick [Nick ...]    libera (o jogador precisa ter clicado em Jogar no launcher uma vez antes)
+#   whitelist.sh add Nick [Nick ...]    libera (o jogador precisa ter clicado em Jogar no launcher uma vez antes;
+#                                       conta original que esta em contas-mojang.txt nao precisa)
 #   whitelist.sh remove Nick [Nick ...] tira (com o mundo aberto, quem estiver online e expulso na hora)
 #
 # Do PC, pelo PowerShell (rede de casa ou Tailscale ligado):
 #   ssh nilvs@100.96.77.4 "~/survival/scripts/whitelist.sh add Nick"
 #
-# Mundo aberto: manda o comando para o console e mostra a resposta. Mundo fechado: edita o whitelist.json, que o
-# servidor le ao abrir. O nick e conferido no servidor de sessao: so passa quem ja entrou pelo launcher, e com a
-# grafia exata (o UUID do jogador depende das maiusculas).
+# add grava o UUID exato no whitelist.json e, com o mundo aberto, manda o servidor reler a lista. O comando
+# "whitelist add" do jogo nao serve: com "Fulano" e "fulano" registrados, ele pode liberar o personagem errado.
+# remove usa o console com o mundo aberto (expulsa na hora) ou edita o arquivo com ele fechado.
+# O nick e conferido no servidor de sessao: so passa quem ja entrou pelo launcher, e com a grafia exata (o UUID
+# do jogador depende das maiusculas).
 set -u
 RAIZ="$(cd "$(dirname "$0")/.." && pwd)"
 LISTA="$RAIZ/servidor/whitelist.json"
@@ -19,7 +22,7 @@ SESSAO=http://127.0.0.1:25585
 
 rodando() { screen -list 2>/dev/null | grep -q '\.survival[[:space:]]'; }
 console() { screen -S survival -p 0 -X stuff "$1^M"; }
-uso() { sed -n '4,6p' "$0" | sed 's/^# //'; exit 2; }
+uso() { sed -n '4,7p' "$0" | sed 's/^# //'; exit 2; }
 
 mostrar() {
   python3 - "$LISTA" <<'EOF'
@@ -35,16 +38,33 @@ EOF
 }
 
 # "Nome UUID-com-tracos" do perfil registrado no servidor de sessao (vazio se o nick nunca entrou pelo launcher).
+# A mesma pessoa pode ter registrado "Fulano" e "fulano": vale a grafia pedida; sem ela, a primeira.
 perfil() {
   curl -s -m 5 -H 'Content-Type: application/json' -d "[\"$1\"]" "$SESSAO/api/profiles/minecraft" | python3 -c '
 import json, sys
 l = json.load(sys.stdin)
 if l:
-    i = l[0]["id"]
-    print(l[0]["name"], f"{i[:8]}-{i[8:12]}-{i[12:16]}-{i[16:20]}-{i[20:]}")'
+    p = next((p for p in l if p["name"] == sys.argv[1]), l[0])
+    i = p["id"]
+    print(p["name"], f"{i[:8]}-{i[8:12]}-{i[12:16]}-{i[16:20]}-{i[20:]}")' "$1"
 }
 
-# Edita o whitelist.json com o mundo fechado.  arquivo <add|remove> <nome> [uuid]
+# O mesmo para a conta original que ainda nao entrou: o UUID sai do nick, com a grafia de contas-mojang.txt (e o que
+# o servidor de sessao da a ela). Vazio se o nick nao esta la.
+perfil_original() {
+  python3 - "$RAIZ/sessao/dados/contas-mojang.txt" "$1" <<'EOF'
+import hashlib, sys, uuid
+try:
+    linhas = [l.strip() for l in open(sys.argv[1], encoding='utf-8')]
+except OSError:
+    linhas = []
+nome = next((l for l in linhas if l.lower() == sys.argv[2].lower()), None)
+if nome:
+    print(nome, uuid.UUID(bytes=hashlib.md5(f'OfflinePlayer:{nome}'.encode()).digest(), version=3))
+EOF
+}
+
+# Edita o whitelist.json.  editar <add|remove> <nome> [uuid]
 editar() {
   python3 - "$LISTA" "$@" <<'EOF'
 import json, os, sys
@@ -55,7 +75,7 @@ except FileNotFoundError:
     lista = []
 ja = any(e['name'].lower() == nome.lower() for e in lista)
 if acao == 'add':
-    if ja:
+    if any(e['uuid'] == sys.argv[4] for e in lista):
         print(f"{nome}: ja estava na whitelist")
         sys.exit(0)
     lista.append({'uuid': sys.argv[4], 'name': nome})
@@ -73,24 +93,36 @@ os.replace(tmp, arquivo)
 EOF
 }
 
-# Manda "whitelist <acao> <nome>" ao console e traduz a resposta do servidor (espera ate 10 s).
-pelo_console() {
+# Faz o servidor aberto reler o whitelist.json (espera a confirmacao ate 10 s).  recarregar <nome>
+recarregar() {
   ANTES=$(wc -l < "$LOGMC" 2>/dev/null || echo 0)
-  console "whitelist $1 $2"
+  console "whitelist reload"
   i=0
   while [ "$i" -lt 20 ]; do
-    R=$(tail -n +"$((ANTES + 1))" "$LOGMC" 2>/dev/null | grep -oE "Added .* to the whitelist|Removed .* from the whitelist|Player is already whitelisted|Player is not whitelisted|That player does not exist" | head -1)
+    tail -n +"$((ANTES + 1))" "$LOGMC" 2>/dev/null | grep -q "Reloaded the whitelist" && return 0
+    i=$((i + 1))
+    sleep 0.5
+  done
+  echo "$1: gravado na lista, mas o servidor nao confirmou em 10 s (se ele nao entrar, rode de novo)"
+  return 1
+}
+
+# Manda "whitelist remove <nome>" ao console e traduz a resposta do servidor (espera ate 10 s).
+tirar_pelo_console() {
+  ANTES=$(wc -l < "$LOGMC" 2>/dev/null || echo 0)
+  console "whitelist remove $1"
+  i=0
+  while [ "$i" -lt 20 ]; do
+    R=$(tail -n +"$((ANTES + 1))" "$LOGMC" 2>/dev/null | grep -oE "Removed .* from the whitelist|Player is not whitelisted|That player does not exist" | head -1)
     case "$R" in
-      Added*) echo "$2: liberado"; return 0 ;;
-      Removed*) echo "$2: removido"; return 0 ;;
-      "Player is already whitelisted") echo "$2: ja estava na whitelist"; return 0 ;;
-      "Player is not whitelisted") echo "$2: nao estava na whitelist"; return 0 ;;
-      "That player does not exist") echo "$2: o servidor nao achou esse jogador"; return 1 ;;
+      Removed*) echo "$1: removido"; return 0 ;;
+      "Player is not whitelisted") echo "$1: nao estava na whitelist"; return 0 ;;
+      "That player does not exist") echo "$1: o servidor nao achou esse jogador"; return 1 ;;
     esac
     i=$((i + 1))
     sleep 0.5
   done
-  echo "$2: comando enviado, mas o servidor nao respondeu em 10 s (confira com: whitelist.sh)"
+  echo "$1: comando enviado, mas o servidor nao respondeu em 10 s (confira com: whitelist.sh)"
   return 1
 }
 
@@ -112,6 +144,7 @@ for NICK in "$@"; do
   UUID=""
   if [ "$ACAO" = add ]; then
     P=$(perfil "$NICK")
+    [ -n "$P" ] || P=$(perfil_original "$NICK")
     if [ -z "$P" ]; then
       echo "$NICK: ainda nao entrou pelo launcher. Peca para ele clicar em Jogar uma vez e tente de novo."
       FALHAS=$((FALHAS + 1))
@@ -120,10 +153,12 @@ for NICK in "$@"; do
     NOME="${P% *}"
     UUID="${P#* }"
   fi
-  if rodando; then
-    pelo_console "$ACAO" "$NOME" || FALHAS=$((FALHAS + 1))
+  if [ "$ACAO" = add ]; then
+    editar add "$NOME" "$UUID" && { ! rodando || recarregar "$NOME"; } || FALHAS=$((FALHAS + 1))
+  elif rodando; then
+    tirar_pelo_console "$NOME" || FALHAS=$((FALHAS + 1))
   else
-    editar "$ACAO" "$NOME" $UUID || FALHAS=$((FALHAS + 1))
+    editar remove "$NOME" || FALHAS=$((FALHAS + 1))
   fi
 done
 [ "$FALHAS" -eq 0 ]

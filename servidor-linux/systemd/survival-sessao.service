@@ -8,7 +8,7 @@ User=nilvs
 Group=nilvs
 WorkingDirectory=/home/nilvs/survival/sessao
 EnvironmentFile=/home/nilvs/survival/sessao/sessao.env
-ExecStart=/home/nilvs/survival/node/bin/node /home/nilvs/survival/sessao/mirai-session-server.cjs --public-host ${PUBLIC_HOST} --host :: --port 25585 --name "Survival Plus" --data /home/nilvs/survival/sessao/dados
+ExecStart=/home/nilvs/survival/node/bin/node /home/nilvs/survival/sessao/mirai-session-server.cjs --public-host ${PUBLIC_HOST} --host :: --port 25585 --name "Survival Plus" --data /home/nilvs/survival/sessao/dados --minecraft /home/nilvs/survival/servidor
 Restart=always
 RestartSec=5
 

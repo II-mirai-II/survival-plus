@@ -386,6 +386,7 @@ console.log(`OK: ${OUT}`)
 console.log(`  ${manifest.name} ${manifest.version} (commit ${commit.slice(0, 7)}), Minecraft ${manifest.minecraft}, NeoForge ${manifest.neoforge}`)
 console.log(`  ${files.length} arquivos para baixar (${fromRepo} do repositório no GitHub, o resto do Modrinth), ${overrides.size} em overrides`)
 console.log(`  survival-plus.json: ${Object.values(rules).filter((r) => r === 'sempre').length} overrides "sempre", ${Object.values(rules).filter((r) => r === 'primeira').length} "primeira", ${known.size} caminhos com histórico`)
+console.log('Agora gere o pack completo em zip (a última opção, tudo à mão), que vai no mesmo Release: node tools/pack-completo.mjs')
 
 /* ------------------------------------------------------------------ teste: instalar como o Prism */
 

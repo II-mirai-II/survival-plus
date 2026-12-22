@@ -8,6 +8,7 @@ Survival em grupo no Minecraft 1.21.1, com mais de 150 mods escolhidos pela qual
 - **Livro de Missões (tecla L):** mais de 500 missões com recompensas, do primeiro dia até além do End.
 - **Portais trancados (tecla P):** vença 5 chefes para abrir o Nether e mais 7 para o End.
 - **Party:** o chefe que um vence vale para todos. A do mirai está aberta: clique no código que aparece no chat ao entrar.
+- **Títulos:** cada capítulo completo do livro dá um título embaixo do nick, com um bônus pequeno. Escolha o seu com **Shift+L**.
 
 **:dragon_face: Para enfrentar**
 - **Dragões** de fogo, gelo e raio (**Ice and Fire**): cace, ou choque um ovo e monte o seu.
@@ -25,7 +26,7 @@ Voz de proximidade, mochilas, armazenamento em rede, viagem rápida, minimapa, J
 
 **:scroll: Regras da casa**
 - **Dívida de Alma:** ao morrer, você fica com os itens, mas perde 1 de 2 pilhas sorteadas (você escolhe qual).
-- Metade dos jogadores dormindo já pula a noite.
+- Basta 1 em cada 4 jogadores dormir para pular a noite.
 - Chat e mortes aparecem em #🗺️・world.
 - Canal de status: :green_heart:・online, :red_circle:・offline ou :tools:・manutenção.
 
@@ -54,6 +55,6 @@ Feito para o Survival Plus, mas é um projeto à parte: o modpack define o conte
 
 **:paperclip: Links**
 1. Tailscale: https://tailscale.com/download
-2. Mirai Launcher: https://drive.google.com/file/d/1caZG1Cz5lJQcXBY-3bZlsoqiC43DSIZM/view?usp=sharing
+2. Mirai Launcher (sempre a versão mais nova): https://github.com/II-mirai-II/mirai-launcher/releases/latest/download/Mirai-Launcher-Setup.exe
 3. Lista completa de mods: <https://github.com/II-mirai-II/survival-plus/blob/main/MODS.md>
 4. Launcher no GitHub: <https://github.com/II-mirai-II/mirai-launcher>

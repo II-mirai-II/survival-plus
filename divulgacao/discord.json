@@ -1,0 +1,42 @@
+{
+  "_leia": "Canais da categoria MINECRAFT SERVER do Discord e as mensagens que o bot mantém (ids gravados por tools/discord.mjs). O dev é o canal particular do mirai: só recebe os rascunhos de novidades que ele pediu.",
+  "dono": "293809450790420480",
+  "cargoAvisos": "1393961772867784835",
+  "canais": {
+    "online": "1431237847163080825",
+    "como-jogar": "1584847502207885444",
+    "world": "1581368827826937966",
+    "novidades": "1581369139795206184",
+    "dev": "1311080262838255717",
+    "confiabilidade": "1585055319770276153"
+  },
+  "sincronizados": {
+    "como-jogar": {
+      "arquivo": "divulgacao/como-jogar.md",
+      "canal": "como-jogar",
+      "mensagens": [
+        "1585053008335740950",
+        "1585053011636392150",
+        "1585053013897121943",
+        "1585053015847600131"
+      ]
+    },
+    "confiabilidade": {
+      "arquivo": "divulgacao/confiabilidade.md",
+      "canal": "confiabilidade",
+      "mensagens": [
+        "1585065872874147941",
+        "1585065876325924906",
+        "1585065881225007144",
+        "1585065893103140895",
+        "1585065898488758494",
+        "1585065903328985150"
+      ]
+    }
+  },
+  "novidades": {
+    "divulgacao/novidade-2026-12-22.md": [
+      "1585066991876833404"
+    ]
+  }
+}

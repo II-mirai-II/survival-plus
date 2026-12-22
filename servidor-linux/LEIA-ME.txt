@@ -7,7 +7,7 @@ Pastas
   sessao/     Servidor de sessao do Mirai Launcher (skins, capas e login). Dados em sessao/dados (FACA BACKUP:
               a chave de la identifica o servidor para os launchers)
   energia/    Horarios, suspensao e economia de CPU
-  scripts/    iniciar.sh, parar.sh, console.sh, atualizar-pack.sh, status.py
+  scripts/    iniciar.sh, parar.sh, console.sh, atualizar-pack.sh, status.py, whitelist.sh, discord-liberar.py
   node/       Node.js usado pela sessao e pela sincronizacao do pack
 
 Enderecos para os amigos (o launcher ja vem com tudo isso embutido)
@@ -137,8 +137,23 @@ Whitelist: LIGADA (so entra no mundo quem estiver na lista; enforce-whitelist ex
   ~/survival/scripts/whitelist.sh                  lista
   ~/survival/scripts/whitelist.sh remove Nick      tira
   Do PC (PowerShell): ssh nilvs@192.168.18.189 "~/survival/scripts/whitelist.sh add Nick"
-  Funciona com o mundo aberto (pelo console) ou fechado (edita o whitelist.json). Desligar: "whitelist off"
-  no console.
+  Funciona com o mundo aberto (o servidor rele a lista na hora) ou fechado. Desligar: "whitelist off" no
+  console.
+  PELO CELULAR (Discord, desde 20/12/2026): quando alguem clica em Jogar sem estar liberado, o bot manda uma
+  mensagem direta ao dono, com ✅ (libera) e ❌ (para de avisar sobre esse nick; um ✅ depois ainda libera). So vale
+  a reacao da conta LIBERAR_DONO. Quem faz: scripts/discord-liberar.py (servico survival-liberar).
+  O launcher (2.5.4 em diante) pergunta ao servidor de sessao antes de abrir o jogo (opcao --minecraft do
+  survival-sessao) e espera a liberacao numa janela; o nick chega ao bot por sessao/dados/pedidos-liberacao.txt.
+  Com launcher antigo, o bot ve a recusa no latest.log. Quem entra por outro launcher e barrado antes da whitelist
+  ("tried to join with an invalid session"): o aviso pergunta se e conta original, e o ✅ poe o nick em
+  contas-mojang.txt e na whitelist de uma vez.
+    python3 ~/survival/scripts/discord-liberar.py ver      avisos abertos e ignorados
+    python3 ~/survival/scripts/discord-liberar.py teste    manda um aviso de teste (nao mexe na whitelist)
+    journalctl -u survival-liberar                         historico
+    Config: LIBERAR_DONO (id da conta do Discord) em ~/survival/discord-status.env. Para avisar num canal em
+    vez da mensagem direta: LIBERAR_CANAL=<id>. Mudou? sudo systemctl restart survival-liberar
+    Nao chega mensagem: o log mostra o motivo. HTTP 403 = mensagem direta bloqueada (no Discord, libere as
+    mensagens diretas de membros do servidor) ou o bot sem acesso ao canal.
 
 Nicks (servidor de sessao): cada nick pertence ao primeiro launcher que entrou com ele, para sempre
   (sem diferenca entre maiusculas e minusculas). Nao existe login so pelo nick.
@@ -147,10 +162,10 @@ Nicks (servidor de sessao): cada nick pertence ao primeiro launcher que entrou c
   O proximo Jogar com esse nick o assume; o launcher antigo perde o nick e a linha sai do arquivo.
   Conta original em outro launcher (Prism etc.): nick numa linha de ~/survival/sessao/dados/contas-mojang.txt
     (+ whitelist.sh add). O servidor de sessao confirma com a Mojang quem entrou; o Mirai Launcher nao
-    registra esses nicks; tirar a linha corta o acesso. Hoje: Erico205. Detalhes em COMO-LIBERAR-JOGADOR.md.
+    registra esses nicks; tirar a linha corta o acesso. Hoje: Erico205 e MateusAshbel. Detalhes em COMO-LIBERAR-JOGADOR.md.
   Skins para quem joga sem o launcher: /csl/<nick>.json (formato CustomSkinAPI do mod CustomSkinLoader).
-  Versao anterior do servidor de sessao: sessao/mirai-session-server.cjs.antes-2026-12-16
-    (e a de antes dela: .antes-2026-12-15)
+  Versao anterior do servidor de sessao: sessao/mirai-session-server.cjs.antes-2026-12-20
+    (e as de antes dela: .antes-2026-12-16 e .antes-2026-12-15)
 
 Senha da sessao: DESLIGADA (o Tailscale ja barra quem nao recebeu convite)
   A senha antiga continua em sessao/sessao.env (SESSION_PASSWORD).
@@ -181,8 +196,8 @@ Discord (bot Simple Discord Link, roda dentro do servidor Minecraft)
     python3 ~/survival/scripts/discord-status.py ver      nome atual do canal e o ultimo aplicado
     python3 ~/survival/scripts/discord-status.py canais   ids dos canais (para trocar o CANAL)
     Config: ~/survival/discord-status.env (TOKEN do bot, CANAL e os 3 nomes; so no servidor, chmod 600).
-    Trocou o token do bot? Atualize botToken no toml do mod E o TOKEN desse arquivo. Historico:
-    journalctl -t survival-discord
+    Trocou o token do bot? Atualize botToken no toml do mod E o TOKEN desse arquivo, e reinicie o
+    survival-liberar. Historico: journalctl -t survival-discord
     O bot precisa de "Gerenciar canal" nesse canal (sem isso o log mostra HTTP 403).
   Enquanto o servidor dorme, o bot fica offline (volta junto com o mundo).
   Aviso no log "Bot appears to be in multiple discord servers": o bot esta em mais de um servidor do
@@ -194,7 +209,7 @@ Lista de servidores (nome, icone, MOTD)
 
 Regras do mundo
   Dificuldade: hard (server.properties: difficulty=)
-  Dormir: basta metade dos jogadores na cama (gamerule playersSleepingPercentage 50, gravado no mundo)
+  Dormir: basta 1 em cada 4 jogadores na cama (gamerule playersSleepingPercentage 25, gravado no mundo; era 50 ate 21/12/2026)
   Terreno pre-gerado com o Chunky (raio de 2000 blocos em volta do spawn): menos lag ao explorar.
     Mais terreno: no console  chunky radius 4000  e  chunky start  (chunky pause / chunky continue)
   Mundo novo: com o servidor parado, apague servidor/world e servidor/config/chunky/tasks e abra de novo.

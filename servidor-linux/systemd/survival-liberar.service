@@ -1,0 +1,14 @@
+[Unit]
+Description=Survival Plus - avisa no Discord quem foi recusado pela whitelist e libera pela reacao do dono
+After=network-online.target survival-sessao.service
+Wants=network-online.target
+
+[Service]
+User=nilvs
+Group=nilvs
+ExecStart=/usr/bin/python3 /home/nilvs/survival/scripts/discord-liberar.py
+Restart=on-failure
+RestartSec=30
+
+[Install]
+WantedBy=multi-user.target

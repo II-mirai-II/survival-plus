@@ -21,7 +21,7 @@ if pgrep -u nilvs -f 'neoforge/.*/unix_args.txt' >/dev/null; then
   ONLINE=$(python3 "$DIR/../scripts/status.py" --online 2>/dev/null) || exit 0
   discord online
   if [ -f "$MUNDO/level.dat" ] && [ ! -f "$MUNDO/.survival-preparado" ]; then
-    for c in 'gamerule playersSleepingPercentage 50' 'chunky world minecraft:overworld' 'chunky shape square' \
+    for c in 'gamerule playersSleepingPercentage 25' 'chunky world minecraft:overworld' 'chunky shape square' \
       'chunky spawn' 'chunky radius 2000' 'chunky start'; do
       console "$c"
       sleep 1
