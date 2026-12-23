@@ -1,11 +1,12 @@
 {
-  "revision": 6,
+  "revision": 7,
   "guiOnly": [
     "key.jei.",
     "key.trashslot.",
     "key.sophisticatedcore.",
     "key.inventorysorter.",
     "key.trade_cycling.",
+    "key.relics.research_relic",
     "key.ponder.",
     "gui.xaero_quick_confirm"
   ],
@@ -52,6 +53,9 @@
     "key.advancements": "key.keyboard.unknown",
     "key.ftbquests.quests": "key.keyboard.l",
     "key.titulos.abrir": "key.keyboard.l:SHIFT",
+    "key.survivalplus.ranking": "key.keyboard.tab:SHIFT",
+    "key.relics.active_abilities_list": "key.keyboard.x",
+    "key.relics.research_relic": "key.keyboard.left.shift",
     "key.weaponmaster_ydm.opengui": "key.keyboard.unknown",
     "key.hotbar.1": "key.keyboard.1",
     "key.hotbar.2": "key.keyboard.2",
@@ -235,6 +239,9 @@
   },
   "baseline": {
     "key.titulos.abrir": "key.keyboard.l:SHIFT",
+    "key.survivalplus.ranking": "key.keyboard.tab:SHIFT",
+    "key.relics.active_abilities_list": "key.keyboard.left.alt",
+    "key.relics.research_relic": "key.keyboard.left.shift",
     "key.dragon_fireAttack": "key.keyboard.r",
     "key.dragon_strike": "key.keyboard.g",
     "key.dragon_down": "key.keyboard.x",

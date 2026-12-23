@@ -51,6 +51,9 @@ key_key.loadToolbarActivator:key.keyboard.unknown
 key_key.advancements:key.keyboard.unknown
 key_key.ftbquests.quests:key.keyboard.l
 key_key.titulos.abrir:key.keyboard.l:SHIFT
+key_key.survivalplus.ranking:key.keyboard.tab:SHIFT
+key_key.relics.active_abilities_list:key.keyboard.x
+key_key.relics.research_relic:key.keyboard.left.shift
 key_key.weaponmaster_ydm.opengui:key.keyboard.unknown
 key_key.hotbar.1:key.keyboard.1
 key_key.hotbar.2:key.keyboard.2

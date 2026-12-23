@@ -122,6 +122,9 @@
   "titulos.titulo.domador_de_dragoes": "Dragon Tamer",
   "titulos.efeito.domador_de_dragoes": "+1 armor toughness",
   "titulos.origem.domador_de_dragoes": "complete the Ice and Fire chapter",
+  "titulos.titulo.portador_de_reliquias": "Relic Bearer",
+  "titulos.efeito.portador_de_reliquias": "5% stronger jump",
+  "titulos.origem.portador_de_reliquias": "complete the Relics chapter",
 
   "titulos.titulo.mestre_do_livro": "Master of the Book",
   "titulos.efeito.mestre_do_livro": "heals half a heart every 30 s",

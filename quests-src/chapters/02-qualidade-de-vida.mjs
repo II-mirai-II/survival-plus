@@ -75,7 +75,23 @@ export default {
         '',
         '&7-&r os &6Élitros&r têm um espaço próprio, e o peitoral fica livre para armadura;',
         '&7-&r o &6Totem da Imortalidade&r funciona no espaço de amuleto (charm), sem ocupar a mão;',
-        '&7-&r vários itens de chefes do Cataclysm e do Legendary Monsters vão nesses espaços.'
+        '&7-&r vários itens de chefes do Cataclysm e do Legendary Monsters vão nesses espaços;',
+        '&7-&r as &6relíquias&r também: veja o capítulo Relíquias.'
+      ],
+      tasks: [check()],
+      rewards: [xp(50)]
+    }),
+
+    quest('aparencia', {
+      title: 'A armadura que você quer mostrar',
+      subtitle: "Cosmetic Armor Reworked, YDM's Weapon Master",
+      icon: 'minecraft:armor_stand',
+      optional: true,
+      deps: ['intro'],
+      desc: [
+        'No inventário, clique na &6camiseta&r ao lado do seu boneco: ela abre os espaços de &6armadura cosmética&r. O que você puser ali é o que os outros veem; a proteção continua sendo a da armadura de verdade. Dá também para esconder só uma peça, como o capacete.',
+        '',
+        'As armas e ferramentas da sua barra de atalhos aparecem presas no corpo: espada na cintura, arco nas costas. Não precisa configurar nada.'
       ],
       tasks: [check()],
       rewards: [xp(50)]

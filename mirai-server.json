@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "name": "Survival Plus",
-  "version": "1.9.1",
+  "version": "2.0.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
@@ -13,24 +13,18 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha1": "0da961d9691f472043579970f022bba286d0cc8b",
+      "sha1": "88fcb1e32085e3b831e771836b852b51e57d5beb",
       "size": 393
     },
     {
       "path": "config/boasvindas.json",
-      "sha1": "459fce60717cf9de46af7d516774290096c70656",
-      "size": 3646
+      "sha1": "1a3fbe6fb13f8478746ae3106f0c575dc4d10a64",
+      "size": 4144
     },
     {
       "path": "config/carryon-common.toml",
       "sha1": "3e18c74bf77bf15cdd5603a8332f7bc66bb171ba",
       "size": 9239
-    },
-    {
-      "path": "config/dimensionviewer-common.toml",
-      "sha1": "d20b1c23d9edfd02aac56f90bb9648f79fd98023",
-      "size": 3609,
-      "overwrite": false
     },
     {
       "path": "config/dynamicportals-common.toml",
@@ -75,8 +69,8 @@
     },
     {
       "path": "config/ftbquests/quests/chapters/bem_vindo.snbt",
-      "sha1": "7cac5ffc1366d45c4de8c50da265e368485c5483",
-      "size": 6874
+      "sha1": "ba72dd5c0601abe8b616817f7f5cb6b1e679b667",
+      "size": 7270
     },
     {
       "path": "config/ftbquests/quests/chapters/bosses_rise.snbt",
@@ -100,13 +94,13 @@
     },
     {
       "path": "config/ftbquests/quests/chapters/create_latao.snbt",
-      "sha1": "9da60e8f82b51e518acab56e37745fccefaa5618",
-      "size": 11204
+      "sha1": "db2f8c3d6be16d2dd92a4089fae9b7bd2f932905",
+      "size": 12684
     },
     {
       "path": "config/ftbquests/quests/chapters/create.snbt",
-      "sha1": "d3e6e988e82699f19f95bb54d2d363503a2c70eb",
-      "size": 12401
+      "sha1": "e543701a6b5a4d5ada304a1c51515c36d0799c12",
+      "size": 12829
     },
     {
       "path": "config/ftbquests/quests/chapters/decoracao.snbt",
@@ -145,8 +139,8 @@
     },
     {
       "path": "config/ftbquests/quests/chapters/mapa.snbt",
-      "sha1": "d4b7fe62b568d8f0c73fbeb2e7e505961769413b",
-      "size": 52460
+      "sha1": "ac98abfaa2120641fe4a88c27249fdd88dbf82ed",
+      "size": 53864
     },
     {
       "path": "config/ftbquests/quests/chapters/mowzies.snbt",
@@ -180,8 +174,13 @@
     },
     {
       "path": "config/ftbquests/quests/chapters/qualidade_de_vida.snbt",
-      "sha1": "406f8e61bb4af602ddcfd6ef2c5269e8683b417d",
-      "size": 6209
+      "sha1": "1290840cd6f6d7ab3ad03d2e0445fb307fbddfcb",
+      "size": 6600
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/relics.snbt",
+      "sha1": "814825915a461b29a2d97ced0422c15a3e1f268d",
+      "size": 33632
     },
     {
       "path": "config/ftbquests/quests/data.snbt",
@@ -190,8 +189,8 @@
     },
     {
       "path": "config/ftbquests/quests/lang/pt_br.snbt",
-      "sha1": "0e65704f26cb75a1e88ea0c81586f9a35bfe2bd2",
-      "size": 180523
+      "sha1": "8cddd7f7fd14199037afe76d364f24cd546042b4",
+      "size": 196112
     },
     {
       "path": "config/guardvillagers-common.toml",
@@ -557,10 +556,10 @@
       "url": "https://cdn.modrinth.com/data/fnAffV0n/versions/TuD0Zvi3/deeperdarker-neoforge-1.21.1-1.4.1.jar"
     },
     {
-      "path": "mods/dimensionviewer-neoforge-1.21-2.2.1.jar",
-      "sha1": "f0c711b8262fdc43df2617541919ba1429b8311f",
-      "size": 222897,
-      "url": "https://cdn.modrinth.com/data/3aeFezQk/versions/gZEtZOY7/dimensionviewer-neoforge-1.21-2.2.1.jar"
+      "path": "mods/deployer-1.3.0.jar",
+      "sha1": "037cc0516f239a02a2bad0237d51b4582667c8cd",
+      "size": 2147549,
+      "url": "https://cdn.modrinth.com/data/OZhUIuou/versions/sJV60roi/deployer-1.3.0.jar"
     },
     {
       "path": "mods/dummmmmmy-1.21-2.1.2-neoforge.jar",
@@ -1058,6 +1057,18 @@
       "url": "https://cdn.modrinth.com/data/hhnR8xqU/versions/KIbZmC3Q/redirected-2.0.0%2B1.21.1-neoforge.jar"
     },
     {
+      "path": "mods/relics-1.21.1-0.10.7.8.jar",
+      "sha1": "7f7fd59273ac5ef6511a811518bc9af01705a528",
+      "size": 2753166,
+      "url": "https://cdn.modrinth.com/data/OCJRPujW/versions/nvZZMhJS/relics-1.21.1-0.10.7.8.jar"
+    },
+    {
+      "path": "mods/repackaged-0.3.0.jar",
+      "sha1": "ebe33a8b525c0346d3f7233ec38468c9101ea903",
+      "size": 1137728,
+      "url": "https://cdn.modrinth.com/data/D6daOdv9/versions/lJfe97fA/repackaged-0.3.0.jar"
+    },
+    {
       "path": "mods/resourcefulconfig-neoforge-1.21-3.0.11.jar",
       "sha1": "6bf2b6ea9c071c00a2abcdc552667fb6f7d21031",
       "size": 341009,
@@ -1158,9 +1169,9 @@
       "url": "https://cdn.modrinth.com/data/ayPU0OHc/versions/cn0D1llp/structure_layout_optimizer-neoforge-1.0.13.jar"
     },
     {
-      "path": "mods/survivalplus-1.0.0.jar",
-      "sha1": "42f196c6dde71a48b6e97cb84bca12a1ad5f6ee5",
-      "size": 69843
+      "path": "mods/survivalplus-1.1.0.jar",
+      "sha1": "e6acf481dd689c8ced37afdfe62539adaf89d385",
+      "size": 114812
     },
     {
       "path": "mods/t_and_t-fabric-neoforge-1.13.11.jar",

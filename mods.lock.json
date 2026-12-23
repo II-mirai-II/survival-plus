@@ -1014,7 +1014,9 @@
         "create-central-kitchen",
         "create-connected",
         "create-dragons-plus",
-        "create-enchantment-industry"
+        "create-enchantment-industry",
+        "deployer",
+        "repackaged"
       ],
       "side": "ambos",
       "curseforge": {
@@ -1269,27 +1271,24 @@
       }
     },
     {
-      "slug": "dimension-viewer",
-      "title": "Dimension Viewer",
-      "projectId": "3aeFezQk",
+      "slug": "deployer",
+      "title": "Create: Deployer API",
+      "projectId": "OZhUIuou",
       "type": "mod",
-      "category": "servidor",
-      "explicit": true,
-      "versionId": "gZEtZOY7",
-      "versionNumber": "2.2.1",
+      "category": "dependências",
+      "explicit": false,
+      "versionId": "sJV60roi",
+      "versionNumber": "1.3.0",
       "versionType": "release",
-      "published": "2026-08-20",
-      "path": "mods/dimensionviewer-neoforge-1.21-2.2.1.jar",
-      "url": "https://cdn.modrinth.com/data/3aeFezQk/versions/gZEtZOY7/dimensionviewer-neoforge-1.21-2.2.1.jar",
-      "sha1": "f0c711b8262fdc43df2617541919ba1429b8311f",
-      "size": 222897,
-      "requiredBy": [],
-      "side": "servidor",
-      "curseforge": {
-        "slug": "dimension-viewer",
-        "title": "Dimension Viewer",
-        "downloads": 2732423
-      }
+      "published": "2026-12-18",
+      "path": "mods/deployer-1.3.0.jar",
+      "url": "https://cdn.modrinth.com/data/OZhUIuou/versions/sJV60roi/deployer-1.3.0.jar",
+      "sha1": "037cc0516f239a02a2bad0237d51b4582667c8cd",
+      "size": 2147549,
+      "requiredBy": [
+        "repackaged"
+      ],
+      "side": "ambos"
     },
     {
       "slug": "dungeons-and-taverns-ancient-city-overhaul",
@@ -3485,6 +3484,52 @@
         "slug": "reeses-sodium-options",
         "title": "Reese's Sodium Options",
         "downloads": 82349372
+      }
+    },
+    {
+      "slug": "relics-mod",
+      "title": "Relics",
+      "projectId": "OCJRPujW",
+      "type": "mod",
+      "category": "conteúdo",
+      "explicit": true,
+      "versionId": "nvZZMhJS",
+      "versionNumber": "0.10.7.8",
+      "versionType": "release",
+      "published": "2026-02-06",
+      "path": "mods/relics-1.21.1-0.10.7.8.jar",
+      "url": "https://cdn.modrinth.com/data/OCJRPujW/versions/nvZZMhJS/relics-1.21.1-0.10.7.8.jar",
+      "sha1": "7f7fd59273ac5ef6511a811518bc9af01705a528",
+      "size": 2753166,
+      "latest": "0.12.14",
+      "requiredBy": [],
+      "side": "ambos",
+      "curseforge": {
+        "slug": "relics-mod",
+        "downloads": null
+      }
+    },
+    {
+      "slug": "repackaged",
+      "title": "Create: Repackaged",
+      "projectId": "D6daOdv9",
+      "type": "mod",
+      "category": "addons do create",
+      "explicit": true,
+      "versionId": "lJfe97fA",
+      "versionNumber": "0.3.0",
+      "versionType": "release",
+      "published": "2026-12-15",
+      "path": "mods/repackaged-0.3.0.jar",
+      "url": "https://cdn.modrinth.com/data/D6daOdv9/versions/lJfe97fA/repackaged-0.3.0.jar",
+      "sha1": "ebe33a8b525c0346d3f7233ec38468c9101ea903",
+      "size": 1137728,
+      "requiredBy": [],
+      "side": "ambos",
+      "curseforge": {
+        "slug": "repackaged",
+        "title": "Create: Repackaged",
+        "downloads": 29598
       }
     },
     {

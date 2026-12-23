@@ -1,5 +1,5 @@
 {
-	autofocus_id: "1CB797E61AC1323D"
+	autofocus_id: "5568DE8F544B8E76"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "create"
@@ -331,6 +331,30 @@
 				type: "advancement"
 			}]
 			x: 18.0d
+			y: -3.75d
+		}
+		{
+			dependencies: ["0327170CC6B7F551"]
+			icon: {
+				id: "create:asurine"
+			}
+			id: "7B3D6D0BF6629F92"
+			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6B4EB04055A975B0"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "7FF9170A00F6BB9E"
+				item: { count: 1, id: "create:asurine" }
+				type: "item"
+			}]
+			x: 20.25d
 			y: -3.75d
 		}
 		{

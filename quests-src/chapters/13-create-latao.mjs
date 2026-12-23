@@ -1,4 +1,4 @@
-import { adv, check, levels, link, quest, xp } from '../../tools/lib/quests/dsl.mjs'
+import { adv, check, item, levels, link, quest, xp } from '../../tools/lib/quests/dsl.mjs'
 
 // Create, segunda metade: começa no Nether (o Blaze do Queimador) e vai até trens e a rede de pacotes.
 export default {
@@ -225,6 +225,50 @@ export default {
       deps: ['pedido'],
       desc: ['Coloque itens à venda num &6Pano de Mesa&r ligado ao Painel de Estoque: os outros jogadores compram sem você estar lá. Comércio no servidor!'],
       tasks: [adv('create:table_cloth_shop')],
+      rewards: [xp(200)]
+    }),
+
+    /* Create: Repackaged */
+    quest('pacote_fluido', {
+      title: 'Fluidos pelo correio',
+      subtitle: 'Create: Repackaged',
+      icon: 'repackaged:fluid_packager',
+      optional: true,
+      deps: ['empacotadora'],
+      desc: [
+        'A &6Empacotadora de Fluidos&r (Fluid Packager) encostada num tanque engarrafa o líquido e manda pela mesma rede dos pacotes. Lava, água, experiência líquida: tudo aparece no Painel de Estoque e se pede igual a um item.',
+        '',
+        'O &6Fluid Gauge&r é o Indicador de Fábrica dos líquidos: pede mais sozinho quando o tanque baixa.'
+      ],
+      tasks: [item('repackaged:fluid_packager')],
+      rewards: [xp(200)]
+    }),
+    quest('pacote_energia', {
+      title: 'Energia pelo correio',
+      subtitle: 'Create: Repackaged',
+      icon: 'repackaged:battery_charger',
+      optional: true,
+      deps: ['empacotadora'],
+      desc: [
+        'O &6Battery Charger&r encostado num banco de energia (o Acumulador Modular, por exemplo) enche &6baterias&r com FE e as despacha pela rede de pacotes. Serve para levar energia longe sem puxar fio.',
+        '',
+        'Encher leva um tempo, conforme a velocidade do banco.'
+      ],
+      tasks: [item('repackaged:battery_charger')],
+      rewards: [xp(200)]
+    }),
+    quest('separar_pacotes', {
+      title: 'Cada pacote no seu lugar',
+      subtitle: 'Create: Repackaged',
+      icon: 'repackaged:packager_connector',
+      optional: true,
+      deps: ['empacotadora'],
+      desc: [
+        'O &6Packager Connector&r liga uma empacotadora à outra: o pacote que uma recusa segue pela linha até achar a certa. Acerte a direção com a &6Chave Inglesa&r.',
+        '',
+        'A &6Package Shelf&r junta os pacotes de um pedido grande que vêm de lugares diferentes e só solta quando chegar tudo. O &6Ponder&r (&e[W]&r) mostra as duas funcionando.'
+      ],
+      tasks: [item('repackaged:packager_connector'), item('repackaged:package_shelf')],
       rewards: [xp(200)]
     }),
 

@@ -1,0 +1,34 @@
+{
+  "key.categories.survivalplus": "Survival Plus",
+  "key.survivalplus.ranking": "Server ranking",
+
+  "ranking.tela.titulo": "Server ranking",
+  "ranking.tela.premio": "1st place: %s",
+  "ranking.tela.carregando": "Loading...",
+  "ranking.tela.vazio": "Nobody has scored yet",
+  "ranking.tela.lidera": "You are on top: the prize is yours",
+  "ranking.tela.posicao": "You: #%s (%s)",
+  "ranking.tela.sem_posicao": "You have not scored here yet",
+
+  "ranking.lider": "%s took 1st place in %s",
+  "ranking.lider.de": "%s took 1st place in %s from %s",
+
+  "ranking.categoria.tempo": "Hours played",
+  "ranking.premio.tempo": "+5% XP",
+  "ranking.categoria.criaturas": "Creatures killed",
+  "ranking.premio.criaturas": "+0.5 damage per hit",
+  "ranking.categoria.chefes": "Bosses defeated",
+  "ranking.premio.chefes": "+1 armor",
+  "ranking.categoria.mineracao": "Blocks broken",
+  "ranking.premio.mineracao": "breaks blocks 10% faster",
+  "ranking.categoria.fabricacao": "Items crafted",
+  "ranking.premio.fabricacao": "+0.5 block reach",
+  "ranking.categoria.distancia": "Distance traveled",
+  "ranking.premio.distancia": "+3% speed",
+  "ranking.categoria.pesca": "Fish caught",
+  "ranking.premio.pesca": "+1 Luck",
+  "ranking.categoria.titulos": "Titles",
+  "ranking.premio.titulos": "+1 heart",
+  "ranking.categoria.mortes": "Deaths",
+  "ranking.premio.mortes": "No prize, only fame"
+}

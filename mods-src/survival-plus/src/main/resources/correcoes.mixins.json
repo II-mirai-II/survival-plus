@@ -3,6 +3,7 @@
   "package": "net.mirai.correcoes.mixin",
   "compatibilityLevel": "JAVA_21",
   "minVersion": "0.8",
-  "mixins": ["ElokosaFollowerMixin"],
+  "mixins": ["ElokosaFollowerMixin", "SporeEntityMixin", "StockKeeperMenuMixin"],
+  "server": ["ItemTooltipMixin"],
   "injectors": { "defaultRequire": 1 }
 }

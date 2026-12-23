@@ -8,6 +8,7 @@ Nos dois lados: um título escrito abaixo do nick de cada jogador, com um efeito
 - Cada capítulo completo do Livro de Missões dá um título. O progresso é do time do FTB Teams, então todos do time ganham, inclusive quem entra no time depois.
 - Alguns títulos vêm de fora do livro: matar o Dragão do End, 100 horas de jogo e ter entrado até 31/12/2026.
 - O jogador escolhe o título em uso na tela (Shift+L ou `/titulo`). **Só o efeito do título em uso vale**, e nenhum passa de um ajuste pequeno.
+- No Tab, o título em uso vem depois do nick.
 - Quem ganha um título recebe o aviso com um "[Usar agora]" clicável, e os outros jogadores veem uma linha no chat.
 
 O mod também acelera o ping do Tab (veja *Ping no Tab* no `CONFIGS.md`): mede a cada 2 s e manda para o Tab a cada 2 s.
@@ -44,6 +45,7 @@ A lista fica em `Titulo.java`: id, cor, origem e efeito. Os textos ficam em `ass
 | Complete o capítulo de Skor, Sirok, Helvar, Nerakyss e Ashlord | Inabalável | +10% de resistência a empurrão |
 | Complete o capítulo Ilagers e mutantes | Flagelo dos Ilagers | −10% de dano vindo de ilagers e saqueadores |
 | Complete o capítulo Ice and Fire | Domador de Dragões | +1 de resistência da armadura |
+| Complete o capítulo Relíquias | Portador de Relíquias | pulo 5% mais forte |
 | Complete todos os capítulos do Livro de Missões | Mestre do Livro | recupera meio coração a cada 30 s |
 | Derrote o Dragão do Ender | Matador de Dragões | +10% de XP das criaturas que você derrota |
 | Jogue 100 horas no servidor | Veterano | −10% de dano de explosão |

@@ -7,7 +7,7 @@ modId = "survivalplus"
 version = "${version}"
 displayName = "Survival Plus"
 authors = "Mirai"
-description = "O mod do servidor Survival Plus: títulos abaixo do nick, ping do Tab quase em tempo real, terrenos protegidos dos dragões, mensagem de boas-vindas e correções de falhas de outros mods."
+description = "O mod do servidor Survival Plus: títulos abaixo do nick, ranking com prêmios, ping do Tab quase em tempo real, terrenos protegidos dos dragões, mensagem de boas-vindas e correções de falhas de outros mods."
 
 [[mixins]]
 config = "titulos.mixins.json"
@@ -17,6 +17,9 @@ config = "claimguard.mixins.json"
 
 [[mixins]]
 config = "correcoes.mixins.json"
+
+[[mixins]]
+config = "ranking.mixins.json"
 
 [[dependencies.survivalplus]]
 modId = "neoforge"

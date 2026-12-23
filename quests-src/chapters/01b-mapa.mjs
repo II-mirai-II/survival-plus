@@ -17,6 +17,7 @@ const JORNADA = [
 const AVENTURA = [
   ['fauna/intro', 'Fauna'],
   ['estruturas/intro', 'Estruturas'],
+  ['relics/intro', 'Relíquias'],
   ['ilagers/intro', 'Ilagers'],
   ['mowzies/intro', "Mowzie's"],
   ['legendary/intro', 'Legendary'],

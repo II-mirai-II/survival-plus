@@ -66,6 +66,8 @@ public enum Titulo {
     FLAGELO_DOS_ILAGERS("flagelo_dos_ilagers", ChatFormatting.DARK_GRAY, Origem.capitulo("ilagers"), Efeito.especial(Especial.ILAGERS)),
     DOMADOR_DE_DRAGOES("domador_de_dragoes", ChatFormatting.DARK_PURPLE, Origem.capitulo("ice_and_fire"),
             Efeito.atributo(Attributes.ARMOR_TOUGHNESS, 1, Operation.ADD_VALUE)),
+    PORTADOR_DE_RELIQUIAS("portador_de_reliquias", ChatFormatting.BLUE, Origem.capitulo("relics"),
+            Efeito.atributo(Attributes.JUMP_STRENGTH, 0.05, Operation.ADD_MULTIPLIED_BASE)),
 
     MESTRE_DO_LIVRO("mestre_do_livro", ChatFormatting.GOLD, Origem.todosOsCapitulos(), Efeito.especial(Especial.REGENERACAO)),
     MATADOR_DE_DRAGOES("matador_de_dragoes", ChatFormatting.DARK_PURPLE, Origem.avanco("minecraft:end/kill_dragon"),

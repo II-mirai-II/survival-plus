@@ -105,6 +105,8 @@ A `baseline` é o padrão de cada ação: o `options.txt` original do pack, o pa
 |---|---|---|
 | **H / J / X** | Habilidade do capacete / do peitoral / das botas (Cataclysm, Legendary Monsters; no J também o impulso do élitro de alma do Deeper Darker e o voo do traje do Ad Astra) | Uma peça de armadura por vez em cada parte do corpo: as ações da mesma tecla nunca disparam juntas, mesmo aparecendo em vermelho na tela de Controles. O `options.txt` do pack já punha o voo do Ad Astra no J, mas com o id antigo (`Toggle Suit Flight`), e ele ficava no padrão V. |
 | **L** | Livro de missões (FTB Quests) | O FTB Quests vem sem tecla. O L era das conquistas do vanilla, que o livro substitui como guia; as conquistas continuam no menu de pausa e ficam sem tecla (`revision` 2). |
+| **Shift+Tab** | Ranking do servidor (mod do grupo) | Pedido do mirai para a 2.0.0. O Tab sozinho continua sendo a lista de jogadores. O painel da Steam usa o mesmo atalho: quem abre o jogo por ela troca um dos dois (`revision` 7). |
+| **X** (segurar) | Habilidades ativas do Relics | O padrão do mod é o Alt esquerdo, que trava a roda do mouse nas ferramentas e nos moldes do Create (issue 328 do Relics). No X ficam as habilidades de bota, uma peça que ninguém usa junto com frequência, e a do Relics só age com uma relíquia ativa equipada. Pesquisar (Shift sobre o item) é só de inventário (`revision` 7). |
 | **V** | Transmissor do Deeper Darker. A "habilidade" do Cataclysm também fica no V, mas nenhum item do mod usa essa tecla nesta versão (conferido no jar); as armas dele funcionam pelo botão direito. | Sem mudança (é o que o `options.txt` do pack já fazia). |
 | **O** | Menu do Simple Voice Chat | O padrão do mod é o V, que no pack é da habilidade do item. O O fica junto dos outros menus (U, I, P). Na primeira entrada no servidor o mod avisa no chat "aperte O para configurar" e pergunta push-to-talk ou ativação por voz e a tecla de falar, por isso o pack não escolhe tecla de falar (o mod também vem sem). |
 | **R**, **'** (à esquerda do 1) | Escavar em veio (segurar), forma da escavação | Sem mudança. O rádio do Ad Astra também é R, mas só abre dentro do rover. |
@@ -177,13 +179,31 @@ O Guard Villagers tinha um conserto parecido, só abaixo de 60 de vida e 3 vezes
 | `immersive_optimization.json` | Fora da redução de tick: chefes (`#c:bosses`), Cataclysm, Mowzie's, Legendary Monsters, Block Factory's Bosses, Mutant Monsters, Ice and Fire, aviões do Immersive Aircraft e foguetes do Ad Astra | O mod reduz o tick de entidades longe ou fora da visão, o que é ótimo para o TPS. Num chefe que está te atacando pelas costas, ou num veículo, isso vira travada na luta ou no voo. São poucas entidades, então o custo é desprezível. |
 | `structure_layout_optimizer.jsonc` | `deduplicateShuffledTemplatePoolElementList = true` | Gera as estruturas um pouco mais rápido, o que pesa com YUNG's, Towns and Towers e Moog's juntos. O layout continua correto; só deixa de bater com a mesma seed do vanilla puro. |
 | `neoforge-server.toml` | `advertiseDedicatedServerToLan = false` | Não anuncia o servidor dedicado na rede local. |
-| `dimensionviewer-common.toml` | Dimensão de cada jogador no Tab, com nomes em português e cor por dimensão | O Dimension Viewer mostra onde cada um está. |
 | `global_packs/required_data/survival-plus/` | Datapack do pack, carregado pelo GlobalPacks: limite de densidade do Afogado (`neoforge:add_spawn_costs`) e cidade submersa do Hopo; conquista raiz do Ice and Fire sem anúncio no chat; carne podre na composteira (`data_maps/item/compostables.json`, 50% de chance por item, como a fatia de melancia); asurine e veridium no misturador do Create (`recipe/mixing/`: 3 bolas de argila, 1 sílex e 250 mB de água dão asurine; com 50 mB de lava no lugar da água, veridium) | Veja *Afogados*. A composteira usa o data map da NeoForge, sem mod a mais. A conquista se ganha só por entrar no mundo, e o anúncio ia para todo mundo. As duas receitas dão cobre e zinco renováveis: o Create já mói as duas pedras (asurine dá zinco, veridium dá cobre), só não havia como fabricá-las. São as receitas do mod Create: Copper & Zinc, que ficou fora porque não traz mais nada; as dele estão no formato antigo do Create, e aqui usam o do 6.0.10. Na conta do Create, cada asurine rende em média 3 pepitas de zinco e cada veridium umas 8 de cobre (moendo e lavando), e lavar o cobre moído devolve argila metade das vezes. Como as receitas vêm do servidor, valem para todo jogador, de qualquer launcher, e aparecem no JEI. |
 | `pingwheel.server.json` | `defaultChannelMode = "GLOBAL"` (era `AUTO`) | No modo `AUTO`, a marcação do Ping Wheel só chegava a quem estava no mesmo grupo de voz, no mesmo time do FTB Teams ou no mesmo time do placar: quem tinha party não via a marcação de quem não tinha, e vice-versa. Por isso "às vezes não aparecia para todos". Com `GLOBAL`, chega a todos. Quem quiser marcar só para um grupo combina um canal: `/pingwheel channel <nome>`. |
 | `mowziesmobs-common.toml` | Naga: `spawn_rate = 14` (era 20). O resto é o padrão do mod | 30% menos Nagas (pedido de 21/12/2026). O arquivo vai para os dois lados, mas só o servidor decide o spawn. |
 | (gamerule, no mundo) | `playersSleepingPercentage = 25` (era 50) | Basta 1 em cada 4 jogadores online dormir para pular a noite. Não é arquivo do pack: fica gravada no `level.dat` do mundo e foi aplicada pelo console em 21/12/2026. Mundo novo precisa de `gamerule playersSleepingPercentage 25` de novo. |
 | `boasvindas.json` | Textos da parte Boas-vindas do mod do grupo | O que cada jogador lê no chat ao entrar, conforme a situação dele: o Livro de Missões, quantos chefes faltam para o próximo portal, o convite para a party aberta do mirai no Dynamic Portals e uma dica sorteada. O convite some para quem já tem party, e para todos quando ela lota (20 pessoas) ou acaba. Se o código da party mudar, troque `party.codigo`. Detalhes em `mods-src/survival-plus/docs/boas-vindas.md`. |
 | `world/effortlessbuilding/server_config.json` (na pasta do mundo, fora do pack) | `showWelcomeMessage = false` | O Effortless Building dava boas-vindas em inglês a cada jogador novo. A dica dele entrou no Boas-vindas. |
+
+### Relics
+
+**Versão presa na 0.10.7.8,** a última estável para 1.21.1 (fevereiro de 2026). A 0.11 e a 0.12 são beta, têm falhas abertas graves e **trocam as relíquias por outras**: o autor avisa que não são compatíveis com a versão anterior e que o progresso se perde. Não suba a versão sem avisar os jogadores.
+
+Não há config nossa: valem os padrões do mod (33% dos baús de estrutura têm uma relíquia, sorteada pela dimensão, pelo bioma e pelo tipo de baú).
+
+As falhas abertas no GitHub do mod foram conferidas no código da 0.10.7.8 e no servidor de teste em 23/12/2026:
+
+| Falha | Aqui |
+|---|---|
+| Relíquia na barra + Painel de Estoque do Create: item duplicado e queda (345, 368) | A causa é do Create 6.0.10. **Corrigida** no mod do grupo. |
+| Ler a descrição de um item no servidor derruba o servidor (252) | Acontecia com qualquer item. **Corrigida** no mod do grupo. |
+| Esporo sem item de origem não pode ser salvo (263) | **Corrigida** no mod do grupo. |
+| O Alt esquerdo atrapalha o Create (328) | A tecla foi para o X. |
+| Absorção que não acaba (372) | Não acontece: testado, vai a 8 e volta a 0. |
+| Servidor travado com a Serpente Marinha do Ice and Fire (260) | Não acontece: a 0.10.7.8 já confere se o chunk está carregado antes. |
+| Relíquias dentro da mochila pesando no servidor (322, 329) e queda na tela de pesquisa (288, 295) | O código é da 0.11 e da 0.12. |
+| Constelação que mata várias vezes (373), Manto Bugado (343, 356) | As duas relíquias não existem na 0.10.7.8. |
 
 ### Afogados
 

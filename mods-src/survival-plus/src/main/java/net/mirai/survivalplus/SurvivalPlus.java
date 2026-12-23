@@ -2,6 +2,7 @@ package net.mirai.survivalplus;
 
 import net.mirai.boasvindas.BoasVindas;
 import net.mirai.claimguard.ClaimGuard;
+import net.mirai.ranking.Ranking;
 import net.mirai.titulos.Titulos;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
@@ -18,6 +19,7 @@ public final class SurvivalPlus {
 
     public SurvivalPlus(IEventBus modBus) {
         new Titulos(modBus);
+        new Ranking(modBus);
         // Só no servidor do grupo: no jogo de cada um, estas partes não têm o que fazer.
         if (FMLEnvironment.dist == Dist.DEDICATED_SERVER) {
             new ClaimGuard();

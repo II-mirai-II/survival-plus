@@ -1,6 +1,6 @@
 {
   "name": "Survival Plus",
-  "version": "1.9.1",
+  "version": "2.0.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "minCurseForgeDownloads": 1000000,
@@ -110,13 +110,15 @@
       "immersive-aircraft",
       "mmmmmmmmmmmm",
       "effortless-building",
-      "immersive-melodies"
+      "immersive-melodies",
+      "relics-mod"
     ],
     "addons do create": [
       "create-connected",
       "create-enchantment-industry",
       "createaddition",
-      "create-central-kitchen"
+      "create-central-kitchen",
+      "repackaged"
     ],
     "addons do farmer's delight": [
       "oceans-delight",
@@ -200,7 +202,6 @@
       "log-begone",
       "globalpacks",
       "bad-mobs",
-      "dimension-viewer",
       "too-fast",
       "get-it-together-drops",
       "open-parties-and-claims"
@@ -397,11 +398,12 @@
     "responsiveshields": "responsive-shields",
     "dungeons-and-taverns-ancient-city-overhaul": "dnt-ancient-city-overhaul"
   },
-  "pinsNotes": "Versões fixadas. Watermedia e os binários andam juntos (o Watermedia 3.0.4 aceita só binários 3.0.4 ou mais novos). O WaterFrames 3 ainda é alfa no Modrinth, e sem pin o build pegaria a 2.1.23 (release), que não aceita o Watermedia 3.",
+  "pinsNotes": "Versões fixadas. Watermedia e os binários andam juntos (o Watermedia 3.0.4 aceita só binários 3.0.4 ou mais novos). O WaterFrames 3 ainda é alfa no Modrinth, e sem pin o build pegaria a 2.1.23 (release), que não aceita o Watermedia 3. Relics: a última versão estável. As 0.11 e 0.12 são beta, com falhas abertas que pesam aqui (duplicação com o Stock Keeper, mortes em série e queda com o Sodium), e trocam as relíquias por outras: não suba sem olhar.",
   "pins": {
     "watermedia": "3.0.4",
     "watermedia-binaries": "3.0.4",
-    "waterframes": "NEOFORGE-mc1.21.1-v3.0.0-alpha.2"
+    "waterframes": "NEOFORGE-mc1.21.1-v3.0.0-alpha.2",
+    "relics-mod": "0.10.7.8"
   },
   "sidesNotes": "Corrige o lado que o autor declara no Modrinth. ambos = jogadores e servidor; cliente = só jogadores; servidor = só servidor dedicado. Motivos em tools/review/notes.json (sides).",
   "sides": {
@@ -424,8 +426,7 @@
     "watermedia": "ambos",
     "watermedia-binaries": "cliente",
     "open-parties-and-claims": "ambos",
-    "bad-mobs": "servidor",
-    "dimension-viewer": "servidor"
+    "bad-mobs": "servidor"
   },
   "configSidesNotes": "Lado dos arquivos de config/. Sem regra aqui: nome com client (ex.: x-client.toml, xaero/minimap/client.cfg) vai só para os jogadores; o resto vai para os dois lados, inclusive os *-server.toml, para o mundo single-player usar o mesmo ajuste. Use * para um trecho do nome e ** para pastas.",
   "configSides": {
@@ -439,7 +440,6 @@
     "servidor": [
       "config/neoforge-server.toml",
       "config/structure_layout_optimizer.jsonc",
-      "config/dimensionviewer-common.toml",
       "config/immersive_optimization.json",
       "config/boasvindas.json"
     ]

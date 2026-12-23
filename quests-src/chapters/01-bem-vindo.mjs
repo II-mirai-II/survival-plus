@@ -41,7 +41,7 @@ export default {
       desc: [
         'O servidor fica ligado &etodos os dias, das 8h às 4h da madrugada&r. Fora disso a máquina dorme e o jogo não conecta.',
         '',
-        'O chat do jogo aparece no Discord do grupo, com a cabeça da sua skin, e o canal de status mostra se o servidor está aberto. Segure &e[Tab]&r para ver quem está jogando, com o ping e a dimensão de cada um.',
+        'O chat do jogo aparece no Discord do grupo, com a cabeça da sua skin, e o canal de status mostra se o servidor está aberto. Segure &e[Tab]&r para ver quem está jogando, com o ping e o título de cada um.',
         '',
         'O mundo tem cópia de segurança de hora em hora enquanto há gente online. Mesmo assim, nada de destruir o que é dos outros.'
       ],
@@ -265,11 +265,28 @@ export default {
       desc: [
         'Todo mundo começa como &7Novato&r. Cada capítulo completo deste livro dá um título novo, e alguns marcos também: derrotar o Dragão do Ender, 100 horas de jogo...',
         '',
-        '&e[Shift+L]&r ou &e/titulo&r abre a tela de títulos. Escolha qual usar: ele aparece abaixo do seu nick para quem estiver perto.',
+        '&e[Shift+L]&r ou &e/titulo&r abre a tela de títulos. Escolha qual usar: ele aparece abaixo do seu nick para quem estiver perto, e no &e[Tab]&r para todo mundo.',
         '',
         'Cada título dá um &aefeito pequeno&r enquanto está em uso (um pouco mais de alcance, de armadura, de fôlego...). Só vale o título em uso, então escolha o que combina com o que você vai fazer.',
         '',
         'Na tela, passe o mouse num título para ver o efeito e como conquistá-lo.'
+      ],
+      tasks: [check()],
+      rewards: [xp(50)]
+    }),
+
+    quest('ranking', {
+      title: 'Ranking do servidor',
+      subtitle: 'Quem está no topo ganha um prêmio',
+      icon: 'minecraft:golden_helmet',
+      optional: true,
+      deps: ['livro'],
+      desc: [
+        '&e[Shift+Tab]&r ou &e/ranking&r abre os placares: horas de jogo, criaturas, chefes, blocos quebrados, itens fabricados, distância, peixes, títulos e mortes.',
+        '',
+        'O &61º lugar&r de cada placar ganha um &aprêmio pequeno&r enquanto ficar no topo: um pouco mais de armadura, de velocidade, de XP... A tela mostra o prêmio de cada um. Só o de mortes não dá nada.',
+        '',
+        'Vale tudo o que você já fez no servidor, desde o primeiro dia. Quando alguém toma a liderança, o chat avisa.'
       ],
       tasks: [check()],
       rewards: [xp(50)]

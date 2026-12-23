@@ -4,7 +4,8 @@ Um mod só, nos dois lados, com tudo o que o grupo fez para o servidor. **Tudo o
 
 | Parte | Pacote | Lado | O que faz |
 |---|---|---|---|
-| [Títulos](docs/titulos.md) | `net.mirai.titulos` | ambos | Título abaixo do nick, com um efeito pequeno, e o ping do Tab a cada 2 s |
+| [Títulos](docs/titulos.md) | `net.mirai.titulos` | ambos | Título abaixo do nick e no Tab, com um efeito pequeno, e o ping do Tab a cada 2 s |
+| [Ranking](docs/ranking.md) | `net.mirai.ranking` | ambos | Placares do servidor (Shift+Tab), com um prêmio pequeno para o 1º lugar de cada um |
 | [Claim Guard](docs/claim-guard.md) | `net.mirai.claimguard` | servidor | Os monstros do Ice and Fire não quebram blocos dentro de um terreno |
 | [Boas-vindas](docs/boas-vindas.md) | `net.mirai.boasvindas` | servidor | Mensagem no chat de quem entra (`config/boasvindas.json`) |
 | Correções | `net.mirai.correcoes` | ambos | Falhas de outros mods, corrigidas por mixin (tabela abaixo) |
@@ -16,8 +17,11 @@ Até o pack 1.9.0, os três primeiros eram mods separados (`titulos`, `claimguar
 | Mod | Falha | Correção |
 |---|---|---|
 | Mowzie's Mobs 1.8.2 | As Elokosas seguidoras travavam o servidor por segundos (22/12/2026). Para escolher um salto, elas avaliam milhares de blocos, e em cada um procuravam o líder do bando duas vezes entre as criaturas em volta. | `ElokosaFollowerMixin`: a busca do líder é feita uma vez por tick. O comportamento da criatura não muda. |
+| Create 6.0.10 | O servidor abria a tela errada nos pedidos do Painel de Estoque, com um espaço a mais que a do jogador: itens apareciam duplicados e quem tinha no 9º espaço um item que muda (uma relíquia, por exemplo) caía. | `StockKeeperMenuMixin`: abre a tela certa, como o Create já faz na branch de desenvolvimento. Apague quando sair a versão com isso. |
+| Relics 0.10.7.8 | Ler a descrição de qualquer item no servidor (busca, filtro) derrubava o servidor (issue 252). | `ItemTooltipMixin`, só no servidor. |
+| Relics 0.10.7.8 | Um esporo sem item de origem não podia ser salvo (issue 263). | `SporeEntityMixin` |
 
-Se uma versão nova do mod mudar o método corrigido, o jogo não abre. Veja se o autor resolveu a falha: se resolveu, apague o mixin.
+Se uma versão nova do mod mudar o método corrigido, o jogo não abre. Veja se o autor resolveu a falha: se resolveu, apague o mixin. As outras falhas do Relics foram conferidas uma a uma em 23/12/2026 (veja *Relics* no `CONFIGS.md` do pack).
 
 ## Acrescentar uma parte
 

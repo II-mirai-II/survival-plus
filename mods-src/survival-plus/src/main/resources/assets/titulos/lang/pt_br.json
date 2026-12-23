@@ -122,6 +122,9 @@
   "titulos.titulo.domador_de_dragoes": "Domador de Dragões",
   "titulos.efeito.domador_de_dragoes": "+1 de resistência da armadura",
   "titulos.origem.domador_de_dragoes": "complete o capítulo Ice and Fire",
+  "titulos.titulo.portador_de_reliquias": "Portador de Relíquias",
+  "titulos.efeito.portador_de_reliquias": "pula 5% mais forte",
+  "titulos.origem.portador_de_reliquias": "complete o capítulo Relíquias",
 
   "titulos.titulo.mestre_do_livro": "Mestre do Livro",
   "titulos.efeito.mestre_do_livro": "recupera meio coração a cada 30 s",

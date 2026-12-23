@@ -11,6 +11,7 @@ import java.util.Iterator;
 import java.util.Map;
 import java.util.Set;
 import java.util.UUID;
+import net.minecraft.ChatFormatting;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
 import net.minecraft.commands.SharedSuggestionProvider;
@@ -19,6 +20,7 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.scores.PlayerTeam;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.loading.FMLEnvironment;
 import net.neoforged.neoforge.common.NeoForge;
@@ -70,6 +72,7 @@ public final class Titulos {
         NeoForge.EVENT_BUS.addListener(PlayerEvent.PlayerRespawnEvent.class, event -> {
             if (event.getEntity() instanceof ServerPlayer player) Efeitos.aplicar(player, Dados.de(player.server).emUso(player.getUUID()));
         });
+        NeoForge.EVENT_BUS.addListener(PlayerEvent.TabListNameFormat.class, Titulos::nomeNoTab);
         NeoForge.EVENT_BUS.addListener(ServerTickEvent.Post.class, event -> tick(event.getServer()));
 
         NeoForge.EVENT_BUS.addListener(PlayerXpEvent.XpChange.class, Efeitos::xp);
@@ -81,6 +84,15 @@ public final class Titulos {
 
     public static ResourceLocation id(String caminho) {
         return ResourceLocation.fromNamespaceAndPath(ID, caminho);
+    }
+
+    /** No Tab, o título em uso vem depois do nick. O servidor manda o texto, e cada um lê no idioma do próprio jogo. */
+    private static void nomeNoTab(PlayerEvent.TabListNameFormat event) {
+        if (!(event.getEntity() instanceof ServerPlayer player)) return;
+        Titulo titulo = Dados.de(player.server).emUso(player.getUUID());
+        if (titulo == null) return;
+        Component nome = event.getDisplayName() != null ? event.getDisplayName() : PlayerTeam.formatNameForTeam(player.getTeam(), player.getName());
+        event.setDisplayName(Component.empty().append(nome).append(Component.literal(" · ").withStyle(ChatFormatting.DARK_GRAY)).append(titulo.nome()));
     }
 
     private void entrou(ServerPlayer player) {

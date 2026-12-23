@@ -1,6 +1,6 @@
-# Survival Plus 1.9.1
+# Survival Plus 2.0.0
 
-Minecraft 1.21.1 · NeoForge 21.1.268 · 231 projetos (189 escolhidos + 42 dependências)
+Minecraft 1.21.1 · NeoForge 21.1.268 · 233 projetos (190 escolhidos + 43 dependências)
 
 > Gerado por `node tools/build.mjs`. Não edite à mão.
 
@@ -8,10 +8,10 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · 231 projetos (189 escolhidos + 42 depen
 
 | Manifesto | Quem usa | Mods | Download |
 |---|---|---|---|
-| `mirai-pack.json` | Jogadores (launcher) | 164 | 555 MB |
-| `mirai-server.json` | Servidor dedicado (`node tools/server-pack.mjs`) | 177 | 393 MB |
+| `mirai-pack.json` | Jogadores (launcher) | 167 | 561 MB |
+| `mirai-server.json` | Servidor dedicado (`node tools/server-pack.mjs`) | 179 | 398 MB |
 
-Lado: **ambos** (119) vai nos dois; **cliente** (54) só nos jogadores (visual, interface, som); **servidor** (58) só no servidor (geração de mundo, IA, otimização do servidor). Os mods de servidor não precisam estar no jogador: não registram blocos nem itens e seus canais de rede são opcionais.
+Lado: **ambos** (122) vai nos dois; **cliente** (54) só nos jogadores (visual, interface, som); **servidor** (57) só no servidor (geração de mundo, IA, otimização do servidor). Os mods de servidor não precisam estar no jogador: não registram blocos nem itens e seus canais de rede são opcionais.
 
 ## Performance (34)
 
@@ -122,7 +122,7 @@ Lado: **ambos** (119) vai nos dois; **cliente** (54) só nos jogadores (visual, 
 | [Storage Drawers](https://modrinth.com/mod/storagedrawers) | 1.21.1-13.11.4 | ambos | 245,2 mi |
 | [Tom's Simple Storage Mod](https://modrinth.com/mod/toms-storage) | 1.21-2.4.2 | ambos | 58,0 mi |
 
-## Conteúdo (8)
+## Conteúdo (9)
 
 | Projeto | Versão | Lado | Downloads CF |
 |---|---|---|---|
@@ -134,8 +134,9 @@ Lado: **ambos** (119) vai nos dois; **cliente** (54) só nos jogadores (visual, 
 | [Immersive Melodies](https://modrinth.com/mod/immersive-melodies) | 0.8.6+1.21.1 | ambos | 23,8 mi |
 | [Iron Furnaces](https://modrinth.com/mod/iron-furnaces) | 4.3.2 | ambos | 101,2 mi |
 | [MmmMmmMmmMmm](https://modrinth.com/mod/mmmmmmmmmmmm) | 1.21-2.1.2 | ambos | 175,2 mi |
+| [Relics](https://modrinth.com/mod/relics-mod) | 0.10.7.8 | ambos | ? |
 
-## Addons do create (4)
+## Addons do create (5)
 
 | Projeto | Versão | Lado | Downloads CF |
 |---|---|---|---|
@@ -143,6 +144,7 @@ Lado: **ambos** (119) vai nos dois; **cliente** (54) só nos jogadores (visual, 
 | [Create: Connected](https://modrinth.com/mod/create-connected) | 1.3.4-mc1.21.1 | ambos | 24,8 mi |
 | [Create: Enchantment Industry](https://modrinth.com/mod/create-enchantment-industry) | 2.4.2 | ambos | 64,3 mi |
 | [Create Crafts & Additions](https://modrinth.com/mod/createaddition) | neoforge-1.21.1-1.7.2 | ambos | ? |
+| [Create: Repackaged](https://modrinth.com/mod/repackaged) | 0.3.0 | ambos | 30 mil |
 
 ## Addons do farmer's delight (3)
 
@@ -238,14 +240,13 @@ Lado: **ambos** (119) vai nos dois; **cliente** (54) só nos jogadores (visual, 
 | [Immersive Paintings](https://modrinth.com/mod/immersive-paintings) | 0.8.2+1.21.1 | ambos | 22,4 mi |
 | [WATERFrAMES: Multimedia Displays](https://modrinth.com/mod/waterframes) | NEOFORGE-mc1.21.1-v3.0.0-alpha.2 | ambos | 7,6 mi |
 
-## Servidor (12)
+## Servidor (11)
 
 | Projeto | Versão | Lado | Downloads CF |
 |---|---|---|---|
 | [Bad Mobs](https://modrinth.com/mod/bad-mobs) | 21.1.1 | servidor | 62,0 mi |
 | [Better Compatibility Checker](https://modrinth.com/mod/better-compatibility-checker) | 21.1.8 | ambos | 128,1 mi |
 | [Chunky](https://modrinth.com/mod/chunky) | 1.4.23 | servidor | ? |
-| [Dimension Viewer](https://modrinth.com/mod/dimension-viewer) | 2.2.1 | servidor | 2,7 mi |
 | [Get It Together, Drops!](https://modrinth.com/mod/get-it-together-drops) | v1.4 | servidor | 63,8 mi |
 | [Global Packs](https://modrinth.com/mod/globalpacks) | 21.0.6 | ambos | 43,2 mi |
 | [Krypton Reno](https://modrinth.com/mod/krypton-fnp) | 0.2.28.1-1.21.1 | servidor | 11,9 mi |
@@ -255,7 +256,7 @@ Lado: **ambos** (119) vai nos dois; **cliente** (54) só nos jogadores (visual, 
 | [Simple Discord Link](https://modrinth.com/mod/sdlink) | 3.4.5 | servidor | ? |
 | [Too Fast](https://modrinth.com/mod/too-fast) | 0.4.3.5 | servidor | 71,8 mi |
 
-## Dependências (42)
+## Dependências (43)
 
 | Projeto | Versão | Lado | Exigido por |
 |---|---|---|---|
@@ -275,6 +276,7 @@ Lado: **ambos** (119) vai nos dois; **cliente** (54) só nos jogadores (visual, 
 | [CreativeCore](https://modrinth.com/mod/creativecore) | 2.13.58 | cliente | itemphysic-lite |
 | [Cristel Lib](https://modrinth.com/mod/cristel-lib) | neoforge-1.21.1-3.1.7 | servidor | towns-and-towers |
 | [Curios API](https://modrinth.com/mod/curios) | 9.6.1+1.21.1 | ambos | charm-of-undying, elytra-slot, l_enders-cataclysm |
+| [Create: Deployer API](https://modrinth.com/mod/deployer) | 1.3.0 | ambos | repackaged |
 | [Fzzy Config](https://modrinth.com/mod/fzzy-config) | 0.7.7+fix1+1.21+neoforge | ambos | immersive-paintings, particle-core |
 | [Geckolib](https://modrinth.com/mod/geckolib) | 4.9.6 | ambos | bossesrise, hybrid-api, hybrid-aquatic, mowzies-mobs |
 | [Hybrid API [HAPI]](https://modrinth.com/mod/hybrid-api) | mc1.21.1-1.2.1-neoforge | ambos | hybrid-aquatic |
@@ -318,7 +320,7 @@ Lado: **ambos** (119) vai nos dois; **cliente** (54) só nos jogadores (visual, 
 | [FTB XMod Compat](https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat) | ftb-xmod-compat-neoforge-21.1.15.jar | interface | ambos | 142,2 mi |
 | [Soul Debt](https://github.com/II-mirai-II/Soul-Debt-v4) | souldebt-4.2.0.jar | qualidade de vida | ambos | mod do grupo |
 | [Dynamic Portals](https://github.com/II-mirai-II/Dynamic-Portals) | dynamicportals-3.1.1.jar | chefes e criaturas | ambos | mod do grupo |
-| [Survival Plus (mod do grupo)](https://github.com/II-mirai-II/survival-plus/tree/main/mods-src/survival-plus) | survivalplus-1.0.0.jar | servidor | ambos | mod do grupo |
+| [Survival Plus (mod do grupo)](https://github.com/II-mirai-II/survival-plus/tree/main/mods-src/survival-plus) | survivalplus-1.1.0.jar | servidor | ambos | mod do grupo |
 | [Cosmetic Armor Reworked](https://www.curseforge.com/minecraft/mc-mods/cosmetic-armor-reworked) | cosmeticarmorreworked-1.21.1-v1-neoforge.jar | qualidade de vida | ambos | 210,3 mi |
 | [YDM's Weapon Master](https://www.curseforge.com/minecraft/mc-mods/ydms-weapon-master) | weaponmaster_ydm-1.21.1-neoforge-4.2.7.jar | qualidade de vida | ambos | 32,2 mi |
 | [Smooth Chunk Save](https://www.curseforge.com/minecraft/mc-mods/smooth-chunk-save) | smoothchunk-1.21-4.4.jar | performance | servidor | 129,9 mi |

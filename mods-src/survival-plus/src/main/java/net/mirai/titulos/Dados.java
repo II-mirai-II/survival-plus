@@ -63,6 +63,11 @@ public final class Dados extends SavedData {
         return tag;
     }
 
+    /** Quantos títulos o jogador conquistou (o ranking usa). */
+    public int quantos(UUID uuid) {
+        return (int) titulos.getOrDefault(uuid, Set.of()).stream().filter(id -> Titulo.porId(id) != null).count();
+    }
+
     /** O título em uso, ou {@code null} se o jogador ainda não passou pelo mod ou o título deixou de existir. */
     public Titulo emUso(UUID uuid) {
         return Titulo.porId(ativo.get(uuid));

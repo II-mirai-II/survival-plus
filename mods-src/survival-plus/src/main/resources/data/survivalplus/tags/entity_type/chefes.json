@@ -1,0 +1,14 @@
+{
+  "values": [
+    "#c:bosses",
+    "minecraft:elder_guardian",
+    "minecraft:warden",
+    { "id": "cataclysm:kobolediator", "required": false },
+    { "id": "legendary_monsters:overgrown_colossus", "required": false },
+    { "id": "iceandfire:fire_dragon", "required": false },
+    { "id": "iceandfire:ice_dragon", "required": false },
+    { "id": "iceandfire:lightning_dragon", "required": false },
+    { "id": "iceandfire:hydra", "required": false },
+    { "id": "iceandfire:cyclops", "required": false }
+  ]
+}

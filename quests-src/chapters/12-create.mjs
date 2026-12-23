@@ -1,4 +1,4 @@
-import { adv, check, give, levels, link, quest, xp } from '../../tools/lib/quests/dsl.mjs'
+import { adv, check, item, give, levels, link, quest, xp } from '../../tools/lib/quests/dsl.mjs'
 
 // Create, primeira metade: rotação, processamento, esteiras, engenhocas e fluidos. Tudo dá para fazer no Overworld;
 // o latão (e o resto) precisa do Queimador de Blaze, que mora no capítulo seguinte.
@@ -171,6 +171,22 @@ export default {
     }),
 
     /* esteiras */
+    quest('pedra_metal', {
+      title: 'Cobre e zinco sem minerar',
+      subtitle: 'Receitas do servidor',
+      icon: 'create:asurine',
+      optional: true,
+      deps: ['misturador'],
+      desc: [
+        'O &6Misturador&r faz as duas pedras que dão metal, com 3 bolas de argila e 1 sílex:',
+        '&7-&r com &bágua&r (um quarto de balde): &6Asurina&r, que os trituradores transformam em &6zinco&r;',
+        '&7-&r com &6lava&r (um vigésimo de balde): &6Veridium&r, que vira &6cobre&r.',
+        '',
+        'Argila e sílex saem de máquinas (cascalho lavado, por exemplo), então dá para montar uma fábrica que nunca para. As receitas estão no JEI (&e[R]&r).'
+      ],
+      tasks: [item('create:asurine')],
+      rewards: [xp(200)]
+    }),
     quest('esteira', {
       title: 'Esteira Mecânica',
       icon: 'create:belt_connector',

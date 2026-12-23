@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "name": "Survival Plus",
-  "version": "1.9.1",
+  "version": "2.0.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
@@ -13,7 +13,7 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha1": "0da961d9691f472043579970f022bba286d0cc8b",
+      "sha1": "88fcb1e32085e3b831e771836b852b51e57d5beb",
       "size": 393
     },
     {
@@ -70,8 +70,8 @@
     },
     {
       "path": "config/ftbquests/quests/chapters/bem_vindo.snbt",
-      "sha1": "7cac5ffc1366d45c4de8c50da265e368485c5483",
-      "size": 6874
+      "sha1": "ba72dd5c0601abe8b616817f7f5cb6b1e679b667",
+      "size": 7270
     },
     {
       "path": "config/ftbquests/quests/chapters/bosses_rise.snbt",
@@ -95,13 +95,13 @@
     },
     {
       "path": "config/ftbquests/quests/chapters/create_latao.snbt",
-      "sha1": "9da60e8f82b51e518acab56e37745fccefaa5618",
-      "size": 11204
+      "sha1": "db2f8c3d6be16d2dd92a4089fae9b7bd2f932905",
+      "size": 12684
     },
     {
       "path": "config/ftbquests/quests/chapters/create.snbt",
-      "sha1": "d3e6e988e82699f19f95bb54d2d363503a2c70eb",
-      "size": 12401
+      "sha1": "e543701a6b5a4d5ada304a1c51515c36d0799c12",
+      "size": 12829
     },
     {
       "path": "config/ftbquests/quests/chapters/decoracao.snbt",
@@ -140,8 +140,8 @@
     },
     {
       "path": "config/ftbquests/quests/chapters/mapa.snbt",
-      "sha1": "d4b7fe62b568d8f0c73fbeb2e7e505961769413b",
-      "size": 52460
+      "sha1": "ac98abfaa2120641fe4a88c27249fdd88dbf82ed",
+      "size": 53864
     },
     {
       "path": "config/ftbquests/quests/chapters/mowzies.snbt",
@@ -175,8 +175,13 @@
     },
     {
       "path": "config/ftbquests/quests/chapters/qualidade_de_vida.snbt",
-      "sha1": "406f8e61bb4af602ddcfd6ef2c5269e8683b417d",
-      "size": 6209
+      "sha1": "1290840cd6f6d7ab3ad03d2e0445fb307fbddfcb",
+      "size": 6600
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/relics.snbt",
+      "sha1": "814825915a461b29a2d97ced0422c15a3e1f268d",
+      "size": 33632
     },
     {
       "path": "config/ftbquests/quests/data.snbt",
@@ -185,8 +190,8 @@
     },
     {
       "path": "config/ftbquests/quests/lang/pt_br.snbt",
-      "sha1": "0e65704f26cb75a1e88ea0c81586f9a35bfe2bd2",
-      "size": 180523
+      "sha1": "8cddd7f7fd14199037afe76d364f24cd546042b4",
+      "size": 196112
     },
     {
       "path": "config/guardvillagers-common.toml",
@@ -582,6 +587,12 @@
       "sha1": "b6094adde68bd4b909bc75c64901e1f3fb99ad8f",
       "size": 3906057,
       "url": "https://cdn.modrinth.com/data/fnAffV0n/versions/TuD0Zvi3/deeperdarker-neoforge-1.21.1-1.4.1.jar"
+    },
+    {
+      "path": "mods/deployer-1.3.0.jar",
+      "sha1": "037cc0516f239a02a2bad0237d51b4582667c8cd",
+      "size": 2147549,
+      "url": "https://cdn.modrinth.com/data/OZhUIuou/versions/sJV60roi/deployer-1.3.0.jar"
     },
     {
       "path": "mods/dummmmmmy-1.21-2.1.2-neoforge.jar",
@@ -1061,6 +1072,18 @@
       "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/j25gmOs5/reeses-sodium-options-neoforge-2.2.9%2Bmc1.21.1.jar"
     },
     {
+      "path": "mods/relics-1.21.1-0.10.7.8.jar",
+      "sha1": "7f7fd59273ac5ef6511a811518bc9af01705a528",
+      "size": 2753166,
+      "url": "https://cdn.modrinth.com/data/OCJRPujW/versions/nvZZMhJS/relics-1.21.1-0.10.7.8.jar"
+    },
+    {
+      "path": "mods/repackaged-0.3.0.jar",
+      "sha1": "ebe33a8b525c0346d3f7233ec38468c9101ea903",
+      "size": 1137728,
+      "url": "https://cdn.modrinth.com/data/D6daOdv9/versions/lJfe97fA/repackaged-0.3.0.jar"
+    },
+    {
       "path": "mods/resourcefulconfig-neoforge-1.21-3.0.11.jar",
       "sha1": "6bf2b6ea9c071c00a2abcdc552667fb6f7d21031",
       "size": 341009,
@@ -1174,9 +1197,9 @@
       "url": "https://cdn.modrinth.com/data/guitPqEi/versions/px0CCB06/StorageDrawers-neoforge-1.21.1-13.11.4.jar"
     },
     {
-      "path": "mods/survivalplus-1.0.0.jar",
-      "sha1": "42f196c6dde71a48b6e97cb84bca12a1ad5f6ee5",
-      "size": 69843
+      "path": "mods/survivalplus-1.1.0.jar",
+      "sha1": "e6acf481dd689c8ced37afdfe62539adaf89d385",
+      "size": 114812
     },
     {
       "path": "mods/toms_storage-1.21-2.4.2.jar",
@@ -1304,8 +1327,8 @@
     },
     {
       "path": "options.txt",
-      "sha1": "a666562d213df9c0cfa5c3835ada534ad50cece1",
-      "size": 11535,
+      "sha1": "6cfd4e6836df37d1d3ff47f5c9f3f9020c083d55",
+      "size": 11693,
       "overwrite": false
     },
     {
@@ -1345,8 +1368,8 @@
     },
     {
       "path": "resourcepacks/Mirai Livro.zip",
-      "sha1": "5e9a0f547f4d16e98228d012487ef4ebc2c85979",
-      "size": 7026940
+      "sha1": "c4f58e3d387cfd0db323b2790b9ba5d1145b7a8c",
+      "size": 7026952
     },
     {
       "path": "resourcepacks/Simple Grass Flowers v2.0.0.zip",
@@ -1550,7 +1573,7 @@
       "sodium:advanced.cpu_render_ahead_limit": "3"
     },
     "keybinds": {
-      "revision": 6,
+      "revision": 7,
       "keys": {
         "key.dragon_fireAttack": "key.keyboard.r",
         "key.dragon_strike": "key.keyboard.v",
@@ -1583,6 +1606,9 @@
         "key.advancements": "key.keyboard.unknown",
         "key.ftbquests.quests": "key.keyboard.l",
         "key.titulos.abrir": "key.keyboard.l:SHIFT",
+        "key.survivalplus.ranking": "key.keyboard.tab:SHIFT",
+        "key.relics.active_abilities_list": "key.keyboard.x",
+        "key.relics.research_relic": "key.keyboard.left.shift",
         "key.weaponmaster_ydm.opengui": "key.keyboard.unknown",
         "key.hotbar.1": "key.keyboard.1",
         "key.hotbar.2": "key.keyboard.2",
@@ -1766,6 +1792,9 @@
       },
       "baseline": {
         "key.titulos.abrir": "key.keyboard.l:SHIFT",
+        "key.survivalplus.ranking": "key.keyboard.tab:SHIFT",
+        "key.relics.active_abilities_list": "key.keyboard.left.alt",
+        "key.relics.research_relic": "key.keyboard.left.shift",
         "key.dragon_fireAttack": "key.keyboard.r",
         "key.dragon_strike": "key.keyboard.g",
         "key.dragon_down": "key.keyboard.x",
@@ -1982,6 +2011,7 @@
         "key.sophisticatedcore.",
         "key.inventorysorter.",
         "key.trade_cycling.",
+        "key.relics.research_relic",
         "key.ponder.",
         "gui.xaero_quick_confirm"
       ],

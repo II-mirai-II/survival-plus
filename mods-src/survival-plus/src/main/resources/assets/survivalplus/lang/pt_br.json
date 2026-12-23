@@ -1,0 +1,34 @@
+{
+  "key.categories.survivalplus": "Survival Plus",
+  "key.survivalplus.ranking": "Ranking do servidor",
+
+  "ranking.tela.titulo": "Ranking do servidor",
+  "ranking.tela.premio": "1º lugar: %s",
+  "ranking.tela.carregando": "Carregando...",
+  "ranking.tela.vazio": "Ninguém pontuou ainda",
+  "ranking.tela.lidera": "Você está no topo: o prêmio é seu",
+  "ranking.tela.posicao": "Você: %sº lugar (%s)",
+  "ranking.tela.sem_posicao": "Você ainda não pontuou aqui",
+
+  "ranking.lider": "%s assumiu o 1º lugar em %s",
+  "ranking.lider.de": "%s assumiu o 1º lugar em %s, que era de %s",
+
+  "ranking.categoria.tempo": "Horas de jogo",
+  "ranking.premio.tempo": "+5% de XP",
+  "ranking.categoria.criaturas": "Criaturas mortas",
+  "ranking.premio.criaturas": "+0,5 de dano por golpe",
+  "ranking.categoria.chefes": "Chefes vencidos",
+  "ranking.premio.chefes": "+1 de armadura",
+  "ranking.categoria.mineracao": "Blocos quebrados",
+  "ranking.premio.mineracao": "quebra blocos 10% mais rápido",
+  "ranking.categoria.fabricacao": "Itens fabricados",
+  "ranking.premio.fabricacao": "+0,5 bloco de alcance",
+  "ranking.categoria.distancia": "Distância viajada",
+  "ranking.premio.distancia": "+3% de velocidade",
+  "ranking.categoria.pesca": "Peixes pescados",
+  "ranking.premio.pesca": "+1 de Sorte",
+  "ranking.categoria.titulos": "Títulos",
+  "ranking.premio.titulos": "+1 coração",
+  "ranking.categoria.mortes": "Mortes",
+  "ranking.premio.mortes": "Sem prêmio, só a fama"
+}

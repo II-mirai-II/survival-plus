@@ -16,6 +16,8 @@ dependencies {
     // O Architectury (do FTB Quests) e o Open Parties and Claims (do Claim Guard) já foram baixados pelo build do
     // pack: rode antes `node tools/build.mjs` na raiz do pack.
     compileOnly files("../../.cache/jars/${lockJar('architectury-api')}", "../../.cache/jars/${lockJar('open-parties-and-claims')}")
+    // Correções: o Create é alvo de um mixin.
+    compileOnly files("../../.cache/jars/${lockJar('create')}")
 }
 
 /** O cache do pack guarda os jars pelo SHA-1; o nome do arquivo está no mods.lock.json. */

@@ -20,11 +20,12 @@ O launcher e o pack são projetos separados. O pack decide o conteúdo, as confi
 | **Espaço e veículos** | Ad Astra (Lua, Marte, Vênus, Mercúrio e Glacio) e Immersive Aircraft |
 | **Chefes e criaturas** | L_Ender's Cataclysm, Mowzie's Mobs, Bosses'Rise, Legendary Monsters, Ice and Fire (dragões), Mutant Monsters, Illager Invasion, Deeper and Darker; Enhanced AI, Guard Villagers, Naturalist, Hybrid Aquatic |
 | **Progressão** | Livro de missões (FTB Quests, tecla L): guia do primeiro dia ao fim de jogo, com os chefes de cada portal, retratos 3D e fundos animados. Dynamic Portals: o Nether e o End começam trancados e abrem conforme os chefes caem (tecla P). Soul Debt, mod do grupo: morrer não derruba os itens, mas o jogador perde 1 de 2 pilhas sorteadas, à escolha dele |
+| **Relíquias** | Relics: itens raros de baú, com habilidades que evoluem |
 | **Mundo** | Tectonic, 12 mods YUNG's, Towns and Towers, Villages&Pillages, Tidal Towns, Luki's Crazy Chambers, estruturas do Moog no Nether e no End |
 | **Culinária** | Farmer's Delight com Ocean's, My Nether's e Ender's Delight |
 | **Armazenamento** | Sophisticated Backpacks, Storage Drawers, Tom's Simple Storage (rede e terminal sem fio) |
-| **Qualidade de vida** | Waystones, Carry On, Effortless Building, Ore Excavation, RightClickHarvest, Easy Anvils, Easy Magic, Elytra Slot, Wall-Jump e outros |
-| **Interface** | JEI, Jade, Xaero's Minimap e World Map, Ping Wheel, Chat Heads, F3 organizado (BetterF3), Tab com ping em número e a dimensão de cada um, Inventory Sorter; jogo completo no controle (Controlify, com os botões do resource pack **Mirai Controles**) |
+| **Qualidade de vida** | Waystones, Carry On, Effortless Building, Ore Excavation, RightClickHarvest, Easy Anvils, Easy Magic, Elytra Slot, Wall-Jump, Cosmetic Armor Reworked, YDM's Weapon Master e outros |
+| **Interface** | JEI, Jade, Xaero's Minimap e World Map, Ping Wheel, Chat Heads, F3 organizado (BetterF3), Tab com ping em número e o título de cada um, ranking do servidor (Shift+Tab), Inventory Sorter; jogo completo no controle (Controlify, com os botões do resource pack **Mirai Controles**) |
 | **Visual e som** | Iris com Complementary Reimagined, Sodium Dynamic Lights, 3D Skin Layers, Not Enough Animations, Sound Physics Remastered e texture packs |
 | **Decoração** | Handcrafted, Immersive Paintings, WaterFrames (imagens e vídeos em telas) |
 | **Voz** | Simple Voice Chat, por proximidade |

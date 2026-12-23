@@ -164,5 +164,7 @@ final class Servico {
             if (id != null && Titulo.porId(id) != null) ativos.put(p.getUUID(), id);
         }
         PacketDistributor.sendToAllPlayers(new Rede.Ativos(ativos));
+        // Só vai para os outros o nome que mudou.
+        for (ServerPlayer p : server.getPlayerList().getPlayers()) p.refreshTabListName();
     }
 }
