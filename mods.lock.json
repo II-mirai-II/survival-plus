@@ -311,6 +311,7 @@
       "url": "https://cdn.modrinth.com/data/pcqEicMM/versions/XeLhIDWZ/BEB-NeoForge-1.21-6.0.0.jar",
       "sha1": "4a1828c61a420b3ef1b759b9cbe595de5c85a48e",
       "size": 1772579,
+      "latest": "7.0.0",
       "requiredBy": [],
       "side": "cliente",
       "curseforge": {
@@ -813,7 +814,7 @@
       "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/dJmFvXIg/collective-1.21.1-8.92.jar",
       "sha1": "8090b525607fe31cbb5b8f850f0025f7223c0691",
       "size": 1704972,
-      "latest": "1.21.1-9.5-fabric+forge+neo",
+      "latest": "1.21.1-9.7-fabric+forge+neo",
       "requiredBy": [
         "followers-teleport-too",
         "stack-refill"
@@ -2857,6 +2858,7 @@
       "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/bxqTIGhS/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar",
       "sha1": "394ceee6751bb4139972337828d6b2fb61272a85",
       "size": 643128,
+      "latest": "5.29.0+mc1.21.1",
       "requiredBy": [],
       "side": "ambos",
       "curseforge": {
@@ -3336,7 +3338,7 @@
       "url": "https://cdn.modrinth.com/data/QQXAdCzh/versions/Zrh2Fmn9/Ping-Wheel-1.12.2-neoforge-1.21.1.jar",
       "sha1": "bfc416a7bc2edde6ff98672a7df43a3d9930a396",
       "size": 153528,
-      "latest": "1.13.0",
+      "latest": "1.13.1",
       "requiredBy": [],
       "side": "ambos",
       "curseforge": {
@@ -3548,7 +3550,7 @@
       "curseforge": {
         "slug": "responsive-shields",
         "title": "Responsive Shields",
-        "downloads": 16612587
+        "downloads": 16679477
       }
     },
     {

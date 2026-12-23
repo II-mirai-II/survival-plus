@@ -1,0 +1,61 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT License"
+
+[[mods]]
+modId = "survivalplus"
+version = "${version}"
+displayName = "Survival Plus"
+authors = "Mirai"
+description = "O mod do servidor Survival Plus: títulos abaixo do nick, ping do Tab quase em tempo real, terrenos protegidos dos dragões, mensagem de boas-vindas e correções de falhas de outros mods."
+
+[[mixins]]
+config = "titulos.mixins.json"
+
+[[mixins]]
+config = "claimguard.mixins.json"
+
+[[mixins]]
+config = "correcoes.mixins.json"
+
+[[dependencies.survivalplus]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.survivalplus]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.survivalplus]]
+modId = "ftbquests"
+type = "required"
+versionRange = "[2101.1,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.survivalplus]]
+modId = "dynamicportals"
+type = "required"
+versionRange = "[3.1.1,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.survivalplus]]
+modId = "openpartiesandclaims"
+type = "required"
+versionRange = "[0.34,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.survivalplus]]
+modId = "mowziesmobs"
+type = "optional"
+versionRange = "[1.8,)"
+ordering = "AFTER"
+side = "BOTH"

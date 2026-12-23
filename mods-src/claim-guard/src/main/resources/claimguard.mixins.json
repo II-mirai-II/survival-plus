@@ -1,8 +1,0 @@
-{
-  "required": true,
-  "package": "net.mirai.claimguard.mixin",
-  "compatibilityLevel": "JAVA_21",
-  "minVersion": "0.8",
-  "mixins": ["LevelMixin", "ServerLevelMixin"],
-  "injectors": { "defaultRequire": 1 }
-}

@@ -1,5 +1,5 @@
 {
-  "revision": 5,
+  "revision": 6,
   "guiOnly": [
     "key.jei.",
     "key.trashslot.",
@@ -52,6 +52,7 @@
     "key.advancements": "key.keyboard.unknown",
     "key.ftbquests.quests": "key.keyboard.l",
     "key.titulos.abrir": "key.keyboard.l:SHIFT",
+    "key.weaponmaster_ydm.opengui": "key.keyboard.unknown",
     "key.hotbar.1": "key.keyboard.1",
     "key.hotbar.2": "key.keyboard.2",
     "key.hotbar.3": "key.keyboard.3",

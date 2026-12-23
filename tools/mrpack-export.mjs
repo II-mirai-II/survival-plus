@@ -219,6 +219,18 @@ if (preset?.shader) {
   }
 }
 
+// Opções do Sodium do nível (o launcher as grava no jogo de cada um). O que não está aqui o Sodium completa com o padrão.
+if (Object.keys(preset?.sodium ?? {}).length) {
+  const sodium = {}
+  for (const [path, value] of Object.entries(preset.sodium)) {
+    const keys = path.split('.')
+    let node = sodium
+    for (const k of keys.slice(0, -1)) node = node[k] ??= {}
+    node[keys.at(-1)] = /^-?\d+$/.test(value) ? Number(value) : value === 'true' || value === 'false' ? value === 'true' : value
+  }
+  overrides.set('config/sodium-options.json', Buffer.from(`${JSON.stringify(sodium, null, 2)}\n`))
+}
+
 /* ------------------------------------------------------------------ survival-plus.json (Survival Plus Updater) */
 
 /** O que o .mrpack grava além do mirai-pack.json: a regra de cada um. */

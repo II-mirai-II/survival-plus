@@ -126,7 +126,7 @@ Internet: Tailscale (rede privada; atravessa o CGNAT)
   Banir alguem de verdade: remover o compartilhamento da maquina para a conta dele (Machines >
   survival-plus > Share). Ban pelo nick nao segura: com outro nick a pessoa tem outro UUID.
 
-Mensagem de entrada no chat (mod Boas-vindas): textos em servidor/config/boasvindas.json, lido a cada entrada
+Mensagem de entrada no chat (mod do grupo): textos em servidor/config/boasvindas.json, lido a cada entrada
   (da para testar sem reiniciar). Para valer de vez, mude no pack: o arquivo e regravado a cada versao.
   O convite aponta para a party KP77Q do Dynamic Portals, a do mirai. Se ela for refeita, troque "codigo".
   A saudacao em ingles do Effortless Building fica desligada em world/effortlessbuilding/server_config.json.

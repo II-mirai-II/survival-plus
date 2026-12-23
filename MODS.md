@@ -1,4 +1,4 @@
-# Survival Plus 1.9.0
+# Survival Plus 1.9.1
 
 Minecraft 1.21.1 · NeoForge 21.1.268 · 231 projetos (189 escolhidos + 42 dependências)
 
@@ -8,10 +8,10 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · 231 projetos (189 escolhidos + 42 depen
 
 | Manifesto | Quem usa | Mods | Download |
 |---|---|---|---|
-| `mirai-pack.json` | Jogadores (launcher) | 162 | 555 MB |
-| `mirai-server.json` | Servidor dedicado (`node tools/server-pack.mjs`) | 177 | 392 MB |
+| `mirai-pack.json` | Jogadores (launcher) | 164 | 555 MB |
+| `mirai-server.json` | Servidor dedicado (`node tools/server-pack.mjs`) | 177 | 393 MB |
 
-Lado: **ambos** (117) vai nos dois; **cliente** (54) só nos jogadores (visual, interface, som); **servidor** (60) só no servidor (geração de mundo, IA, otimização do servidor). Os mods de servidor não precisam estar no jogador: não registram blocos nem itens e seus canais de rede são opcionais.
+Lado: **ambos** (119) vai nos dois; **cliente** (54) só nos jogadores (visual, interface, som); **servidor** (58) só no servidor (geração de mundo, IA, otimização do servidor). Os mods de servidor não precisam estar no jogador: não registram blocos nem itens e seus canais de rede são opcionais.
 
 ## Performance (34)
 
@@ -102,7 +102,7 @@ Lado: **ambos** (117) vai nos dois; **cliente** (54) só nos jogadores (visual, 
 | [Nature's Compass](https://modrinth.com/mod/natures-compass) | 1.21.1-3.4.0-neoforge | ambos | 314,3 mi |
 | [NetherPortalFix](https://modrinth.com/mod/netherportalfix) | 21.1.1+neoforge-1.21.1 | servidor | 171,4 mi |
 | [Polymorph](https://modrinth.com/mod/polymorph) | 1.1.0+1.21.1 | ambos | 238,2 mi |
-| [Responsive Shields](https://modrinth.com/mod/responsiveshields) | 2.4 | ambos | 16,6 mi |
+| [Responsive Shields](https://modrinth.com/mod/responsiveshields) | 2.4 | ambos | 16,7 mi |
 | [RightClickHarvest](https://modrinth.com/mod/rightclickharvest) | 4.7.2+1.21.1 | servidor | ? |
 | [Smarter Farmers (farmers replant)](https://modrinth.com/mod/smarter-farmers-farmers-replant) | 1.21-2.2.4 | servidor | 51,6 mi |
 | [Stack Refill](https://modrinth.com/mod/stack-refill) | 1.21.1-6.2-fabric+forge+neo | ambos | ? |
@@ -318,8 +318,8 @@ Lado: **ambos** (117) vai nos dois; **cliente** (54) só nos jogadores (visual, 
 | [FTB XMod Compat](https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat) | ftb-xmod-compat-neoforge-21.1.15.jar | interface | ambos | 142,2 mi |
 | [Soul Debt](https://github.com/II-mirai-II/Soul-Debt-v4) | souldebt-4.2.0.jar | qualidade de vida | ambos | mod do grupo |
 | [Dynamic Portals](https://github.com/II-mirai-II/Dynamic-Portals) | dynamicportals-3.1.1.jar | chefes e criaturas | ambos | mod do grupo |
-| [Claim Guard](https://github.com/II-mirai-II/survival-plus/tree/main/mods-src/claim-guard) | claimguard-1.0.0.jar | servidor | servidor | mod do grupo |
-| [Boas-vindas](https://github.com/II-mirai-II/survival-plus/tree/main/mods-src/boas-vindas) | boasvindas-1.1.0.jar | servidor | servidor | mod do grupo |
-| [Títulos](https://github.com/II-mirai-II/survival-plus/tree/main/mods-src/titulos) | titulos-1.0.0.jar | interface | ambos | mod do grupo |
+| [Survival Plus (mod do grupo)](https://github.com/II-mirai-II/survival-plus/tree/main/mods-src/survival-plus) | survivalplus-1.0.0.jar | servidor | ambos | mod do grupo |
+| [Cosmetic Armor Reworked](https://www.curseforge.com/minecraft/mc-mods/cosmetic-armor-reworked) | cosmeticarmorreworked-1.21.1-v1-neoforge.jar | qualidade de vida | ambos | 210,3 mi |
+| [YDM's Weapon Master](https://www.curseforge.com/minecraft/mc-mods/ydms-weapon-master) | weaponmaster_ydm-1.21.1-neoforge-4.2.7.jar | qualidade de vida | ambos | 32,2 mi |
 | [Smooth Chunk Save](https://www.curseforge.com/minecraft/mc-mods/smooth-chunk-save) | smoothchunk-1.21-4.4.jar | performance | servidor | 129,9 mi |
 | [Cupboard](https://www.curseforge.com/minecraft/mc-mods/cupboard) | cupboard-1.21.1-4.2.jar | performance | servidor | 223,9 mi |

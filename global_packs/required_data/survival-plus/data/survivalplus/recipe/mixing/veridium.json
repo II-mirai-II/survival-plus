@@ -1,0 +1,13 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    { "item": "minecraft:clay_ball" },
+    { "item": "minecraft:clay_ball" },
+    { "item": "minecraft:clay_ball" },
+    { "item": "minecraft:flint" },
+    { "type": "neoforge:single", "amount": 50, "fluid": "minecraft:lava" }
+  ],
+  "results": [
+    { "id": "create:veridium" }
+  ]
+}
