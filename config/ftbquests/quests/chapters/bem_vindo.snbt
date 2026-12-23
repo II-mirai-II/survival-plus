@@ -8,7 +8,179 @@
 		id: "ftbquests:book"
 	}
 	id: "3E11EEF0B4CDE9F4"
-	images: [ ]
+	images: [
+		{
+			alpha: 45
+			color: 15251546
+			height: 1.9433d
+			id: "5EF92FE931A56CF4"
+			image: "survivalplus:textures/gui/livro/moldura.png"
+			order: -6
+			rotation: 0.0d
+			width: 5.0d
+			x: 2.25d
+			y: 5.81d
+		}
+		{
+			alpha: 230
+			color: 15251546
+			height: 0.1167d
+			id: "22291EDB3D07A732"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 5.0d
+			x: 2.25d
+			y: 5.03d
+		}
+		{
+			alpha: 230
+			color: 15251546
+			height: 0.1167d
+			id: "4C7E55CF9E50E4C0"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 5.0d
+			x: 2.25d
+			y: 6.59d
+		}
+		{
+			alpha: 230
+			color: 15251546
+			height: 1.9433d
+			id: "4305CBA7AC75057E"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 0.1167d
+			x: 0.16d
+			y: 5.81d
+		}
+		{
+			alpha: 230
+			color: 15251546
+			height: 1.9433d
+			id: "48B93B9DF811D5AD"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: -5
+			rotation: 0.0d
+			width: 0.1167d
+			x: 4.34d
+			y: 5.81d
+		}
+		{
+			color: 15251546
+			height: 0.35d
+			id: "1BAB3FCAA3463F22"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: 0.26d
+			y: 5.13d
+		}
+		{
+			color: 15251546
+			height: 0.35d
+			id: "25B2EE761BCCD39B"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: 4.24d
+			y: 5.13d
+		}
+		{
+			color: 15251546
+			height: 0.35d
+			id: "52F0E7764AA75A53"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: 0.26d
+			y: 6.49d
+		}
+		{
+			color: 15251546
+			height: 0.35d
+			id: "785CD916C876A452"
+			image: "survivalplus:textures/gui/livro/rebite.png"
+			order: -4
+			rotation: 0.0d
+			width: 0.35d
+			x: 4.24d
+			y: 6.49d
+		}
+		{
+			alpha: 235
+			color: 15251546
+			height: 0.6533d
+			id: "763BD7474342C9C7"
+			image: "survivalplus:textures/gui/livro/placa.png"
+			order: 3
+			rotation: 0.0d
+			width: 3.5233d
+			x: 1.97d
+			y: 4.98d
+		}
+		{
+			color: 15251546
+			height: 0.07d
+			id: "3E96F76D40BA8A6C"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 3.5233d
+			x: 1.97d
+			y: 4.73d
+		}
+		{
+			color: 15251546
+			height: 0.07d
+			id: "52493AA7BDC9EC57"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 3.5233d
+			x: 1.97d
+			y: 5.23d
+		}
+		{
+			color: 15251546
+			height: 0.6533d
+			id: "01EC30399BD50A96"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: 0.49d
+			y: 4.98d
+		}
+		{
+			color: 15251546
+			height: 0.6533d
+			id: "4F380CCB6A3B8EDD"
+			image: "survivalplus:textures/gui/livro/linha.png"
+			order: 4
+			rotation: 0.0d
+			width: 0.07d
+			x: 3.45d
+			y: 4.98d
+		}
+		{
+			height: 0.3267d
+			id: "42DCD9DE7A8BCF47"
+			image: "survivalplus:textures/gui/livro/vazio.png"
+			order: 6
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 2.94d
+			x: 1.97d
+			y: 4.98d
+		}
+	]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
@@ -42,8 +214,8 @@
 				id: "344BFBDB0C8CCBBD"
 				type: "checkmark"
 			}]
-			x: -3.75d
-			y: -1.5d
+			x: -6.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["187AA4C64139FBAE"]
@@ -62,8 +234,8 @@
 				id: "1D71BDADD5A48180"
 				type: "checkmark"
 			}]
-			x: -1.5d
-			y: -6.75d
+			x: -3.75d
+			y: -6.0d
 		}
 		{
 			dependencies: ["187AA4C64139FBAE"]
@@ -82,8 +254,8 @@
 				id: "210AF434AD121F79"
 				type: "checkmark"
 			}]
-			x: -1.5d
-			y: -5.25d
+			x: -3.75d
+			y: -4.5d
 		}
 		{
 			dependencies: ["187AA4C64139FBAE"]
@@ -102,8 +274,8 @@
 				id: "525BD673464875DF"
 				type: "checkmark"
 			}]
-			x: -1.5d
-			y: -3.75d
+			x: -3.75d
+			y: -3.0d
 		}
 		{
 			dependencies: ["43D0182F14C8C54B"]
@@ -122,8 +294,8 @@
 				id: "1431D02E42D35950"
 				type: "checkmark"
 			}]
-			x: 0.75d
-			y: -4.5d
+			x: -2.25d
+			y: -3.0d
 		}
 		{
 			dependencies: ["187AA4C64139FBAE"]
@@ -142,8 +314,8 @@
 				id: "4296A367EE4CFB03"
 				type: "checkmark"
 			}]
-			x: -1.5d
-			y: -2.25d
+			x: -3.75d
+			y: -1.5d
 		}
 		{
 			dependencies: ["473C0FBCA38272CE"]
@@ -162,8 +334,8 @@
 				id: "628F18D4A982E873"
 				type: "checkmark"
 			}]
-			x: 0.75d
-			y: -3.0d
+			x: -2.25d
+			y: -1.5d
 		}
 		{
 			dependencies: ["187AA4C64139FBAE"]
@@ -182,8 +354,8 @@
 				id: "62F525410CB3E354"
 				type: "checkmark"
 			}]
-			x: -1.5d
-			y: -0.75d
+			x: -3.75d
+			y: 0.75d
 		}
 		{
 			dependencies: ["7DF4B17A7C932180"]
@@ -202,8 +374,8 @@
 				id: "59D7BE337CC03E10"
 				type: "checkmark"
 			}]
-			x: 0.75d
-			y: -1.5d
+			x: -2.25d
+			y: 1.5d
 		}
 		{
 			dependencies: ["7DF4B17A7C932180"]
@@ -233,7 +405,7 @@
 				id: "7C5B66902873DB1F"
 				type: "checkmark"
 			}]
-			x: 0.75d
+			x: -2.25d
 			y: 0.0d
 		}
 		{
@@ -253,8 +425,8 @@
 				id: "70D85CF0804180EA"
 				type: "checkmark"
 			}]
-			x: -1.5d
-			y: 0.75d
+			x: -3.75d
+			y: 3.0d
 		}
 		{
 			dependencies: ["50EBB567F472A698"]
@@ -273,8 +445,8 @@
 				id: "66602C23EA6FF29C"
 				type: "checkmark"
 			}]
-			x: 0.75d
-			y: 1.5d
+			x: -2.25d
+			y: 3.0d
 		}
 		{
 			dependencies: ["187AA4C64139FBAE"]
@@ -293,11 +465,12 @@
 				id: "02475C3DF4AC15AA"
 				type: "checkmark"
 			}]
-			x: -1.5d
-			y: 2.25d
+			x: -3.75d
+			y: 4.5d
 		}
 		{
 			dependencies: ["11634120014B4293"]
+			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:lever"
 			}
@@ -316,11 +489,12 @@
 				id: "6B9D679185C322E5"
 				type: "checkmark"
 			}]
-			x: 0.75d
-			y: 3.0d
+			x: 3.75d
+			y: 6.0d
 		}
 		{
 			dependencies: ["187AA4C64139FBAE"]
+			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:name_tag"
 			}
@@ -339,11 +513,12 @@
 				id: "6FF7B47F85F6C23F"
 				type: "checkmark"
 			}]
-			x: -1.5d
-			y: 5.25d
+			x: 0.75d
+			y: 6.0d
 		}
 		{
 			dependencies: ["187AA4C64139FBAE"]
+			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:golden_helmet"
 			}
@@ -362,8 +537,8 @@
 				id: "6F29B051983B948B"
 				type: "checkmark"
 			}]
-			x: -1.5d
-			y: 6.75d
+			x: 2.25d
+			y: 6.0d
 		}
 		{
 			dependencies: ["187AA4C64139FBAE"]
@@ -382,8 +557,8 @@
 				id: "64FB0E62DF2C5658"
 				type: "checkmark"
 			}]
-			x: -1.5d
-			y: 3.75d
+			x: -3.75d
+			y: 6.0d
 		}
 		{
 			dependencies: [
@@ -426,8 +601,8 @@
 				id: "317C68492427784A"
 				type: "checkmark"
 			}]
-			x: 3.0d
-			y: -1.5d
+			x: 5.25d
+			y: 0.0d
 		}
 	]
 }

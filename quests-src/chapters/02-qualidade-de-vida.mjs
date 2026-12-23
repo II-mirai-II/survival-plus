@@ -8,6 +8,26 @@ export default {
   subtitle: 'Os atalhos que fazem falta no vanilla',
   icon: 'sophisticatedbackpacks:backpack',
   autofocus: 'intro',
+  // à direita, os assuntos com continuação; à esquerda, os avulsos
+  pos: {
+    intro: [0, 0],
+    mochila: [2.25, -3],
+    mochila_ferro: [3.75, -3],
+    ore_excavation: [2.25, -0.75],
+    construcao: [3.75, -1.5],
+    carry_on: [3.75, 0],
+    encantar: [2.25, 1.5],
+    xp_tome: [3.75, 1.5],
+    trocas: [2.25, 3],
+    guardas: [3.75, 3],
+    organizar: [-2.25, -3],
+    curios: [-2.25, -1.5],
+    movimento: [-2.25, 0],
+    fazenda: [-2.25, 1.5],
+    detalhes: [-2.25, 3],
+    aparencia: [-0.75, -3],
+    cavalo: [-0.75, 3]
+  },
   quests: [
     quest('intro', {
       title: 'Facilidades do pack',

@@ -8,6 +8,26 @@ export default {
   subtitle: 'Do primeiro dia ao primeiro portal',
   icon: 'minecraft:grass_block',
   autofocus: 'primeiro_dia',
+  pos: {
+    primeiro_dia: [0, 0],
+    comida: [-1.5, 1.5],
+    cama: [2.25, -1.5],
+    ferro: [2.25, 0],
+    fornalha_ferro: [2.25, 1.5],
+    armadura_ferro: [3.75, -2.25],
+    escudo: [3.75, 0],
+    bussola_explorador: [3.75, 1.5],
+    bussola_natureza: [3.75, 3],
+    diamante: [5.25, -2.25],
+    encantar: [6.75, -3.75],
+    armadura_diamante: [6.75, -2.25],
+    obsidiana: [6.75, -0.75],
+    rumo_ao_nether: [9, 0],
+    vila: [0, 2.25],
+    calabouco: [-1.5, 3.75],
+    templo_deserto: [0, 3.75],
+    trial: [1.5, 3.75]
+  },
   quests: [
     quest('primeiro_dia', {
       title: 'Primeiro dia',

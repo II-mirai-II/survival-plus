@@ -17,6 +17,7 @@ export default (ctx) => {
     subtitle: 'O Escultor, o Sol e as criaturas do mundo',
     icon: 'mowziesmobs:wrought_helmet',
     autofocus: 'intro',
+    colunas: [['Neve', 'Subsolo', 'Savana'], ['Picos', 'Selva', 'Costa', 'À noite']],
     images: [
       ...faixa('Neve', { color: '#7FD4FF', rows: [0], cols: [0, 3], hover: 'Biomas nevados: o Frostmaw dorme encolhido, parecendo um monte de neve.' }),
       ...faixa('Subsolo', { color: '#A8A8B8', rows: [1], cols: [0, 3], hover: 'Uma câmara de pedra subterrânea, com uma grade na entrada: o Wroughtnaut.' }),
@@ -272,6 +273,7 @@ export default (ctx) => {
         optional: true,
         ...at(2, 3),
         deps: ['intro'],
+        hideDeps: true,
         desc: ['&dUm segredo do mod.&r Você achou a pista:', '', 'Os guerreiros do Bosque Umvuthana atacam quem é de fora. E quem se parece com eles?'],
         tasks: [adv('mowziesmobs:sneak_grove')],
         rewards: [xp(150)]

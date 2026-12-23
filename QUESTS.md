@@ -69,6 +69,8 @@ quest('mochila', {
 **Desenho à mão** (opções do capítulo, para quando o layout automático embaralha as linhas):
 - `pos: { chave: [x, y] }`: posição de cada missão ou link (`'capitulo/quest'`). O que ficar de fora segue automático.
 - `explorar: { y, x, quests: [...] }`: fileira das opcionais avulsas numa moldura "Para explorar", sem as linhas até a primeira missão.
+- `colunas: [['Faixa A', 'Faixa B'], ['Faixa C']]`: põe as faixas do capítulo lado a lado, cada coluna empilhada por conta própria. `colunasTopo` desce a segunda coluna (em casas), para caber algo em cima dela.
+- **Todo capítulo precisa caber inteiro na tela**, sem arrastar: até umas 32 casas de largura por 16 de altura (1080p, escala 2). Alto demais: `colunas`. Comprido demais: `pos` em fileiras, a segunda voltando para a esquerda. Linha que atravessaria outra faixa: `hideDeps: true`.
 - `centrar: true`: põe o meio do capítulo no ponto (0, 0). Só o primeiro capítulo precisa: o FTB abre o livro nesse ponto e ignora o `autofocus`.
 - Dois links também se ligam por uma linha quando a missão original de um depende da do outro: deixe-os perto.
 
@@ -141,6 +143,8 @@ O FTB desenha as linhas de dependência por baixo das imagens: não ponha imagem
 Quem desenha o fundo é o **Certain Questing Additions**, um mod só de cliente. Sem ele, o livro continua inteiro, com o fundo liso do tema. A opção vem ligada por `defaultconfigs/certain_questing_additions/client-config.snbt` (o padrão do mod é desligada); o jogador muda nas configurações do mod.
 
 ### Retratos 3D
+
+O retrato tem os pés da criatura embaixo do quadro, para ela pisar no pedestal. Como ícone de missão, a criatura comprida (dragão, serpente) ficaria pendurada: `python tools/retratos/icones.py` grava a cópia centralizada `<criatura>_icone.png`, e o gerador a usa sozinho. Rode-o quando uma criatura nova virar ícone.
 
 As criaturas que giram no livro são imagens animadas (APNG), filmadas no jogo. Ficam em `resourcepacks-src/Mirai Livro/assets/survivalplus/textures/gui/livro/mobs/<mod>/<criatura>.png`.
 

@@ -1,5 +1,5 @@
 {
-	autofocus_id: "71473C2E0DB355B0"
+	autofocus_id: "0D1CE8929EAC08AD"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "qualidade_de_vida"
@@ -51,7 +51,7 @@
 				type: "item"
 			}]
 			x: 2.25d
-			y: -6.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["1447A6EAE7E06FB8"]
@@ -74,8 +74,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:iron_backpack" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: -6.0d
+			x: 3.75d
+			y: -3.0d
 		}
 		{
 			dependencies: ["0D1CE8929EAC08AD"]
@@ -94,8 +94,8 @@
 				id: "00DE8B3A08CF4B52"
 				type: "checkmark"
 			}]
-			x: 2.25d
-			y: -4.5d
+			x: -2.25d
+			y: -3.0d
 		}
 		{
 			dependencies: ["0D1CE8929EAC08AD"]
@@ -114,8 +114,8 @@
 				id: "0CEC4BB4FCF71EE0"
 				type: "checkmark"
 			}]
-			x: 2.25d
-			y: -3.0d
+			x: -2.25d
+			y: -1.5d
 		}
 		{
 			dependencies: ["0D1CE8929EAC08AD"]
@@ -137,8 +137,8 @@
 				id: "62807910FE0D2066"
 				type: "checkmark"
 			}]
-			x: 2.25d
-			y: 7.5d
+			x: -0.75d
+			y: -3.0d
 		}
 		{
 			dependencies: ["0D1CE8929EAC08AD"]
@@ -158,7 +158,7 @@
 				type: "checkmark"
 			}]
 			x: 2.25d
-			y: -1.5d
+			y: -0.75d
 		}
 		{
 			dependencies: ["2E63652D89569715"]
@@ -177,7 +177,7 @@
 				id: "44C1F00EB2676A5C"
 				type: "checkmark"
 			}]
-			x: 4.5d
+			x: 3.75d
 			y: -1.5d
 		}
 		{
@@ -197,7 +197,7 @@
 				id: "76FADE62C81E8464"
 				type: "checkmark"
 			}]
-			x: 4.5d
+			x: 3.75d
 			y: 0.0d
 		}
 		{
@@ -217,7 +217,7 @@
 				id: "55DA0D82102B0D42"
 				type: "checkmark"
 			}]
-			x: 2.25d
+			x: -2.25d
 			y: 0.0d
 		}
 		{
@@ -257,7 +257,7 @@
 				item: { count: 1, id: "xpbook:xp_tome" }
 				type: "item"
 			}]
-			x: 4.5d
+			x: 3.75d
 			y: 1.5d
 		}
 		{
@@ -289,8 +289,8 @@
 				id: "2F335E248DB4626B"
 				type: "checkmark"
 			}]
-			x: 2.25d
-			y: 3.0d
+			x: -2.25d
+			y: 1.5d
 		}
 		{
 			dependencies: ["0D1CE8929EAC08AD"]
@@ -310,7 +310,7 @@
 				type: "checkmark"
 			}]
 			x: 2.25d
-			y: 4.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["000EFCD90771E562"]
@@ -330,8 +330,8 @@
 				id: "2C2A501C982D9B35"
 				type: "advancement"
 			}]
-			x: 4.5d
-			y: 4.5d
+			x: 3.75d
+			y: 3.0d
 		}
 		{
 			dependencies: ["0D1CE8929EAC08AD"]
@@ -354,8 +354,8 @@
 				item: { count: 1, id: "horseman:copper_horn" }
 				type: "item"
 			}]
-			x: 2.25d
-			y: 9.0d
+			x: -0.75d
+			y: 3.0d
 		}
 		{
 			dependencies: ["0D1CE8929EAC08AD"]
@@ -374,8 +374,8 @@
 				id: "3033A2DBEDA5B276"
 				type: "checkmark"
 			}]
-			x: 2.25d
-			y: 6.0d
+			x: -2.25d
+			y: 3.0d
 		}
 	]
 }

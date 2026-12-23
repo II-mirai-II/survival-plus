@@ -17,6 +17,7 @@ export default (ctx) => {
     subtitle: 'Covis, saque e o arsenal dos chefes',
     icon: 'cataclysm:ignitium_ingot',
     autofocus: 'intro',
+    colunas: [['Prisão do Gelo', 'Pirâmide', 'Arena do Fogo', 'Forja das Almas'], ['Fábrica Ancestral', 'Cidade Abissal', 'Acrópole', 'Cidadela (End)']],
     images: [
       ...faixa('Prisão do Gelo', { color: '#7FD4FF', rows: [0, 1], cols: [0, 6], hover: 'Planícies nevadas. Aptrgangr nos andares e ruínas em volta; Maledictus no Túmulo Amaldiçoado, no fundo.' }),
       ...faixa('Pirâmide', { color: '#E8C170', rows: [2, 3], cols: [0, 6], hover: 'A Pirâmide Amaldiçoada, no deserto. O Cobóleto Gladiador nos andares de baixo; o Fóssil Ancestral na câmara do fundo.' }),
@@ -24,8 +25,8 @@ export default (ctx) => {
       ...faixa('Forja das Almas', { color: '#C0563A', rows: [5], cols: [0, 6], hover: 'No Nether. A Monstruosidade de Netherita acorda quando você chega perto.' }),
       ...faixa('Fábrica Ancestral', { color: '#A8A8B8', rows: [6, 7], cols: [0, 6], hover: 'Subsolo do Overworld. O Wither Robô-Mecânico (Harbinger) liga com uma Estrela do Nether.' }),
       ...faixa('Cidade Abissal', { color: '#3FB5A8', rows: [8], cols: [0, 6], hover: 'Fundo dos oceanos profundos. O Leviatã vem com um Sacrifício Abissal no Altar do Abismo.' }),
-      ...faixa('Acrópole', { color: '#6FA8DC', rows: [9], cols: [0, 6], hover: 'Cidade submersa nos oceanos quentes, onde mora a Scylla.' }),
-      ...faixa('Cidadela (End)', { color: '#B48CFF', rows: [10], cols: [0, 6], hover: 'Ruínas nas terras altas do End, com o Guardião Ender.' })
+      ...faixa('Acrópole', { color: '#6FA8DC', rows: [9, 10], cols: [0, 6], hover: 'Cidade submersa nos oceanos quentes, onde mora a Scylla.' }),
+      ...faixa('Cidadela (End)', { color: '#B48CFF', rows: [11], cols: [0, 6], hover: 'Ruínas nas terras altas do End, com o Guardião Ender.' })
     ],
     quests: [
       quest('intro', {
@@ -285,7 +286,8 @@ export default (ctx) => {
         icon: 'cataclysm:ignitium_elytra_chestplate',
         optional: true,
         deps: ['bigorna', 'armadura_ignitio'],
-        ...at(5, 7),
+        hideDeps: true,
+        ...at(4, 7),
         desc: ['Na Bigorna de Fusão: Peitoral de Ignítio + Élitro. Armadura e voo na mesma peça.'],
         tasks: [item('cataclysm:ignitium_elytra_chestplate')],
         rewards: [levels(5)]
@@ -295,7 +297,8 @@ export default (ctx) => {
         icon: 'cataclysm:void_forge',
         optional: true,
         deps: ['bigorna', 'forja_infernal', 'nucleo_vazio'],
-        ...at(6, 7),
+        hideDeps: true,
+        ...at(5, 7),
         desc: ['Na Bigorna de Fusão: Forja Infernal + Núcleo do Vazio. O golpe no bloco passa a invocar runas do vazio em leque.'],
         tasks: [item('cataclysm:void_forge')],
         rewards: [levels(5)]
@@ -343,18 +346,18 @@ export default (ctx) => {
       }),
 
       /* Cidadela Arruinada (End): Guardião Ender */
-      link('end/cidadela', at(0, 10)),
+      link('end/cidadela', at(0, 11)),
       quest('nucleo_vazio', {
         title: 'Núcleo do Vazio',
         icon: 'cataclysm:void_core',
-        ...at(1, 10),
+        ...at(1, 11),
         desc: ['Os Golens Ender da Cidadela Arruinada deixam cair o &6Núcleo do Vazio&r: o botão direito faz runas do vazio brotarem do chão. Ele também entra em fusões.'],
         tasks: [item('cataclysm:void_core')],
         rewards: [levels(3)]
       }),
-      link('end/guardiao_ender', { ...at(2, 10), size: 1.25 }),
+      link('end/guardiao_ender', { ...at(2, 11), size: 1.25 }),
 
-      link('alem_do_end/todos_cataclysm', { ...at(7.75, 5), size: 1.5 })
+      link('alem_do_end/todos_cataclysm', { ...at(3, 10), size: 1.25 })
     ]
   }
 }

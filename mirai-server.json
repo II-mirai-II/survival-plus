@@ -49,13 +49,13 @@
     },
     {
       "path": "config/ftbquests/quests/chapters/ad_astra.snbt",
-      "sha1": "9bd975eddbd484d2f55fdc6143ebe0955bc60545",
-      "size": 12628
+      "sha1": "1d52d64732654fbcb1432a6becec57251d8afd20",
+      "size": 12609
     },
     {
       "path": "config/ftbquests/quests/chapters/alem_do_end.snbt",
-      "sha1": "3d5d528fac6324aad8fd51097ad04ed9d9cdaf69",
-      "size": 12091
+      "sha1": "0d6adde78a1f895ddce452a4ff6737c12e602353",
+      "size": 12097
     },
     {
       "path": "config/ftbquests/quests/chapters/armazenamento.snbt",
@@ -69,18 +69,18 @@
     },
     {
       "path": "config/ftbquests/quests/chapters/bem_vindo.snbt",
-      "sha1": "ba72dd5c0601abe8b616817f7f5cb6b1e679b667",
-      "size": 7270
+      "sha1": "4c747e7aba8aa4fabc53ad607a577f07a00c7af4",
+      "size": 10399
     },
     {
       "path": "config/ftbquests/quests/chapters/bosses_rise.snbt",
-      "sha1": "f36a4acd669f09b2926d180112da98e3ab593e3b",
-      "size": 26294
+      "sha1": "809fa741ccdb6d3828b4dddfddef377abce67e10",
+      "size": 26319
     },
     {
       "path": "config/ftbquests/quests/chapters/cataclysm.snbt",
-      "sha1": "66c44fbadf0e30d0b1be918c5a5c607189b4916b",
-      "size": 38484
+      "sha1": "349d061a918a3a53cd1567b3b70f84f0f75d1a24",
+      "size": 38583
     },
     {
       "path": "config/ftbquests/quests/chapters/cozinha.snbt",
@@ -89,13 +89,13 @@
     },
     {
       "path": "config/ftbquests/quests/chapters/create_addons.snbt",
-      "sha1": "7365fe4d6d3575c14979253490c404f375bcd873",
+      "sha1": "c3d1dbc978a9329b016ca373eeca087e6bde861c",
       "size": 7104
     },
     {
       "path": "config/ftbquests/quests/chapters/create_latao.snbt",
-      "sha1": "db2f8c3d6be16d2dd92a4089fae9b7bd2f932905",
-      "size": 12684
+      "sha1": "29f00e2178a8f99216d0cd10a2825a4fdca2b5b5",
+      "size": 12688
     },
     {
       "path": "config/ftbquests/quests/chapters/create.snbt",
@@ -109,8 +109,8 @@
     },
     {
       "path": "config/ftbquests/quests/chapters/end.snbt",
-      "sha1": "23b78314f3cf9d1f6cacda1ef870f8a652d09fd7",
-      "size": 7591
+      "sha1": "5765c0517ef6e08b8b4faeda8bd786721a4e9163",
+      "size": 7596
     },
     {
       "path": "config/ftbquests/quests/chapters/estruturas.snbt",
@@ -124,18 +124,18 @@
     },
     {
       "path": "config/ftbquests/quests/chapters/ice_and_fire.snbt",
-      "sha1": "511a158dad33246a81821954fb828c41385918b2",
-      "size": 44171
+      "sha1": "6493d2e6bac19aa5334652985ba04e4da014101d",
+      "size": 44264
     },
     {
       "path": "config/ftbquests/quests/chapters/ilagers.snbt",
-      "sha1": "554e77c057d3aa32bdf683e2634ebe3f274d5376",
-      "size": 20995
+      "sha1": "22942f45b164a79b9507e0d8e83f43835d59e742",
+      "size": 20985
     },
     {
       "path": "config/ftbquests/quests/chapters/legendary.snbt",
-      "sha1": "656b38136d43bd4e5d4083e81640030ba155bef8",
-      "size": 40523
+      "sha1": "db950ab48f17b1be4e9d00dff24028880752270e",
+      "size": 40529
     },
     {
       "path": "config/ftbquests/quests/chapters/mapa.snbt",
@@ -144,8 +144,8 @@
     },
     {
       "path": "config/ftbquests/quests/chapters/mowzies.snbt",
-      "sha1": "5793d1f0732c77aa2277bbe810e780e87ce39173",
-      "size": 31235
+      "sha1": "b8c0c323e25212d7f6d0c7d311b0cc78153ba8a3",
+      "size": 31214
     },
     {
       "path": "config/ftbquests/quests/chapters/nether.snbt",
@@ -159,27 +159,27 @@
     },
     {
       "path": "config/ftbquests/quests/chapters/overworld.snbt",
-      "sha1": "04cb93243cdc5e5cb94ca48d7176de0de0996b4f",
-      "size": 8398
+      "sha1": "35020f11d57e0f0ddb2b1dd1f6a4e9f98dd59ad9",
+      "size": 8399
     },
     {
       "path": "config/ftbquests/quests/chapters/portal_end.snbt",
-      "sha1": "217a8de859f1eec8186d026b04e7c265dc0f3278",
-      "size": 34849
+      "sha1": "f4d9903ac6ef1e2ebb75cd1f1379da58f88007bd",
+      "size": 34854
     },
     {
       "path": "config/ftbquests/quests/chapters/portal_nether.snbt",
-      "sha1": "046e98a9ee9e6e975d74163225047f2c1c6a02ca",
-      "size": 25253
+      "sha1": "8cfd7e8a3ff71beaadab9ab0be426d322e490640",
+      "size": 25244
     },
     {
       "path": "config/ftbquests/quests/chapters/qualidade_de_vida.snbt",
-      "sha1": "1290840cd6f6d7ab3ad03d2e0445fb307fbddfcb",
-      "size": 6600
+      "sha1": "772b7baf1ce320afd564d0bf498d413ef9cdd9fd",
+      "size": 6614
     },
     {
       "path": "config/ftbquests/quests/chapters/relics.snbt",
-      "sha1": "814825915a461b29a2d97ced0422c15a3e1f268d",
+      "sha1": "caac2d6e1ff5404140bf9f31f7de1f75347e4a99",
       "size": 33632
     },
     {
@@ -189,8 +189,8 @@
     },
     {
       "path": "config/ftbquests/quests/lang/pt_br.snbt",
-      "sha1": "8cddd7f7fd14199037afe76d364f24cd546042b4",
-      "size": 196112
+      "sha1": "7af2a62edec65f9ef277e716e4fb22367c474f91",
+      "size": 196279
     },
     {
       "path": "config/guardvillagers-common.toml",
@@ -325,16 +325,16 @@
       "url": "https://cdn.modrinth.com/data/3ufwT9JF/versions/9pnKHdCG/adastra-1.21.1-1.16.26-neoforge.jar"
     },
     {
-      "path": "mods/AdvancedCoreInfo-neoforge-1.21.1-1.6.0.jar",
-      "sha1": "cef33f3d62e5c8a7b0522b3f5ed0b93164c3f905",
-      "size": 276565,
-      "url": "https://cdn.modrinth.com/data/BaR4ijFC/versions/568y4Xkr/AdvancedCoreInfo-neoforge-1.21.1-1.6.0.jar"
+      "path": "mods/AdvancedCoreInfo-neoforge-1.21.1-1.7.0.jar",
+      "sha1": "966367665fea65948bb933fcb44b7df852f52683",
+      "size": 281253,
+      "url": "https://cdn.modrinth.com/data/BaR4ijFC/versions/E8YNrktj/AdvancedCoreInfo-neoforge-1.21.1-1.7.0.jar"
     },
     {
-      "path": "mods/AdvancedLootInfo-neoforge-1.21.1-2.6.0.jar",
-      "sha1": "d378bfb3264970841ae1691fea81724773a38954",
-      "size": 767058,
-      "url": "https://cdn.modrinth.com/data/PEPVViac/versions/Lg9nr5Un/AdvancedLootInfo-neoforge-1.21.1-2.6.0.jar"
+      "path": "mods/AdvancedLootInfo-neoforge-1.21.1-3.0.0.jar",
+      "sha1": "0c53a77863ca7ac0c4ed2e63ced6de0176380ee8",
+      "size": 863510,
+      "url": "https://cdn.modrinth.com/data/PEPVViac/versions/hb0eBM52/AdvancedLootInfo-neoforge-1.21.1-3.0.0.jar"
     },
     {
       "path": "mods/AI-Improvements-1.21-0.5.3.jar",
@@ -420,10 +420,10 @@
       "url": "https://cdn.modrinth.com/data/40FYwb4z/versions/KsfI4QsR/caelus-neoforge-7.0.1%2B1.21.1.jar"
     },
     {
-      "path": "mods/carryon-neoforge-1.21.1-2.2.6.13.jar",
-      "sha1": "2ceb0d9284525b6cb2a214c88cf6511cab91f601",
-      "size": 361486,
-      "url": "https://cdn.modrinth.com/data/joEfVgkn/versions/PV8oLZ1q/carryon-neoforge-1.21.1-2.2.6.13.jar"
+      "path": "mods/carryon-neoforge-1.21.1-2.2.8.jar",
+      "sha1": "8c82ba56cc0341633ecebde9480c69cc48d98ddf",
+      "size": 370879,
+      "url": "https://cdn.modrinth.com/data/joEfVgkn/versions/2Zp8DMwR/carryon-neoforge-1.21.1-2.2.8.jar"
     },
     {
       "path": "mods/cerulean-2.0.0+1.21.1-neoforge.jar",
@@ -444,10 +444,10 @@
       "url": "https://cdn.modrinth.com/data/fALzjamp/versions/LuFhm4eU/Chunky-NeoForge-1.4.23.jar"
     },
     {
-      "path": "mods/cloth-config-15.0.140-neoforge.jar",
-      "sha1": "c3e5733ba4503b102589a026000fd5ce0212f6f2",
-      "size": 1163890,
-      "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/izKINKFg/cloth-config-15.0.140-neoforge.jar"
+      "path": "mods/cloth-config-15.0.166-neoforge.jar",
+      "sha1": "f884a24fd4ff2f6ad94bc6524e5a03611f4eeb28",
+      "size": 1164704,
+      "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/hKRoaPL6/cloth-config-15.0.166-neoforge.jar"
     },
     {
       "path": "mods/Clumps-neoforge-1.21.1-19.0.0.1.jar",
@@ -456,10 +456,10 @@
       "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/jo7lDoK4/Clumps-neoforge-1.21.1-19.0.0.1.jar"
     },
     {
-      "path": "mods/collective-1.21.1-8.92.jar",
-      "sha1": "8090b525607fe31cbb5b8f850f0025f7223c0691",
-      "size": 1704972,
-      "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/dJmFvXIg/collective-1.21.1-8.92.jar"
+      "path": "mods/collective-1.21.1-9.7.jar",
+      "sha1": "ccf9e3ee999610e4aa74e633791215a366e5345b",
+      "size": 1801799,
+      "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/U8IXsFNj/collective-1.21.1-9.7.jar"
     },
     {
       "path": "mods/common-storage-lib-neoforge-1.21.1-0.0.10.jar",
@@ -539,9 +539,9 @@
       "url": "https://cdn.modrinth.com/data/cRci7UZp/versions/E1a1mySE/cropsloverain-3.2.2.jar"
     },
     {
-      "path": "mods/cupboard-1.21.1-4.2.jar",
-      "sha1": "6c2d786a161f49470dad92b2edaefdac38a1e79b",
-      "size": 30517
+      "path": "mods/cupboard-1.21.1-4.4.jar",
+      "sha1": "2a2edafd91e922b76ef976a7edefa66f3aaa6f5f",
+      "size": 30530
     },
     {
       "path": "mods/curios-neoforge-9.6.1+1.21.1.jar",
@@ -609,10 +609,10 @@
       "url": "https://cdn.modrinth.com/data/2uEhdGKt/versions/5S67w5gs/endersdelight-1.3.1.jar"
     },
     {
-      "path": "mods/enhancedai-4.3.8.1.jar",
-      "sha1": "cb9e971dea1ab5e01f2708a307c4c66abef07fba",
-      "size": 1471861,
-      "url": "https://cdn.modrinth.com/data/TDdoftI1/versions/E9VLNOJ7/enhancedai-4.3.8.1.jar"
+      "path": "mods/enhancedai-4.3.9.1.jar",
+      "sha1": "980a338da69f45f12419809278c47e6b68cc2901",
+      "size": 1472089,
+      "url": "https://cdn.modrinth.com/data/TDdoftI1/versions/weAqEPWr/enhancedai-4.3.9.1.jar"
     },
     {
       "path": "mods/ExplorersCompass-1.21.1-3.4.0-neoforge.jar",
@@ -639,10 +639,10 @@
       "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar"
     },
     {
-      "path": "mods/followersteleporttoo-1.21.1-3.2.jar",
-      "sha1": "06a27da56135330aa45f8fa594561fe747d5f971",
-      "size": 46159,
-      "url": "https://cdn.modrinth.com/data/E5YVNsbH/versions/paVu3Lrc/followersteleporttoo-1.21.1-3.2.jar"
+      "path": "mods/followersteleporttoo-1.21.1-3.3.jar",
+      "sha1": "9e1e516546c6e47f5a65c79839595e1866fdfe06",
+      "size": 44531,
+      "url": "https://cdn.modrinth.com/data/E5YVNsbH/versions/skpZQtJZ/followersteleporttoo-1.21.1-3.3.jar"
     },
     {
       "path": "mods/ftb-library-neoforge-2101.1.41.jar",
@@ -650,9 +650,9 @@
       "size": 1709635
     },
     {
-      "path": "mods/ftb-quests-neoforge-2101.1.41.jar",
-      "sha1": "775d2baf1de8005db76b89dc88c8de566f535729",
-      "size": 1748472
+      "path": "mods/ftb-quests-neoforge-2101.1.42.jar",
+      "sha1": "d9572906eaf9d35737ccef7c9fcea5b1681b7950",
+      "size": 1748879
     },
     {
       "path": "mods/ftb-teams-neoforge-2101.1.12.jar",
@@ -689,10 +689,10 @@
       "url": "https://cdn.modrinth.com/data/NRLPy2mk/versions/FPcUOp35/globalpacks-neoforge-1.21.1-21.0.6.jar"
     },
     {
-      "path": "mods/guardvillagers-2.4.13-1.21.1.jar",
-      "sha1": "62ed676c45f5a00eb872b0109229f66c16f4d9af",
-      "size": 283466,
-      "url": "https://cdn.modrinth.com/data/H1sntfo8/versions/zRqiO7Nj/guardvillagers-2.4.13-1.21.1.jar"
+      "path": "mods/guardvillagers-2.4.14-1.21.1.jar",
+      "sha1": "56481369efaaa58369575972fa5dde6ba17006b2",
+      "size": 286295,
+      "url": "https://cdn.modrinth.com/data/H1sntfo8/versions/QsyeOCGv/guardvillagers-2.4.14-1.21.1.jar"
     },
     {
       "path": "mods/handcrafted-neoforge-1.21.1-4.0.3.jar",
@@ -766,10 +766,10 @@
       "url": "https://cdn.modrinth.com/data/6txNkua3/versions/8fksg6yl/immersive_paintings-neoforge-1.21.1-0.8.2.jar"
     },
     {
-      "path": "mods/insanelib-2.5.8.0.jar",
-      "sha1": "b01509239b677c01b440515b822a8a2eb64094ec",
-      "size": 1317046,
-      "url": "https://cdn.modrinth.com/data/USZyvOJq/versions/KsCErKvE/insanelib-2.5.8.0.jar"
+      "path": "mods/insanelib-2.5.10.1.jar",
+      "sha1": "4c74273c706cf58ce8d91ee7a8a41216a9d33230",
+      "size": 1321538,
+      "url": "https://cdn.modrinth.com/data/USZyvOJq/versions/sJIUKPw2/insanelib-2.5.10.1.jar"
     },
     {
       "path": "mods/inventorysorter-1.21.1-24.0.24.jar",
@@ -890,16 +890,16 @@
       "url": "https://cdn.modrinth.com/data/RZN5D3zs/versions/1fEmTmPi/lukis-woodland-mansions-v1.0.jar"
     },
     {
-      "path": "mods/mezz_config-1.21.1-neoforge-0.7.3-standalone.jar",
-      "sha1": "8ea0f578e4554ac5283ad33accfe0eb145a4e910",
-      "size": 347845,
-      "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/20M07wi0/mezz_config-1.21.1-neoforge-0.7.3-standalone.jar"
+      "path": "mods/mezz_config-1.21.1-neoforge-0.7.6-standalone.jar",
+      "sha1": "1253984011719f6b2f34836b68c0fd0bfbba96dd",
+      "size": 347841,
+      "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/SRjy4ICI/mezz_config-1.21.1-neoforge-0.7.6-standalone.jar"
     },
     {
-      "path": "mods/modernfix-neoforge-5.28.0+mc1.21.1.jar",
-      "sha1": "394ceee6751bb4139972337828d6b2fb61272a85",
-      "size": 643128,
-      "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/bxqTIGhS/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar"
+      "path": "mods/modernfix-neoforge-5.29.0+mc1.21.1.jar",
+      "sha1": "f73bb3a14c24d90977e63e47c69e50d068b116a6",
+      "size": 633020,
+      "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/LNWemKr5/modernfix-neoforge-5.29.0%2Bmc1.21.1.jar"
     },
     {
       "path": "mods/MoogsEndStructures-universal-1.21-2.2.1.jar",
@@ -908,10 +908,10 @@
       "url": "https://cdn.modrinth.com/data/r4PuRGfV/versions/dhC9IOqq/MoogsEndStructures-universal-1.21-2.2.1.jar"
     },
     {
-      "path": "mods/MoogsNetherStructures-universal-1.21-3.2.1.jar",
-      "sha1": "32c386788f921117cd5a5683248350ed78b0384b",
-      "size": 5048648,
-      "url": "https://cdn.modrinth.com/data/nGUXvjTa/versions/heY9ASA2/MoogsNetherStructures-universal-1.21-3.2.1.jar"
+      "path": "mods/MoogsNetherStructures-universal-1.21-3.2.2.jar",
+      "sha1": "35759ad92b8536ea2bd44d38d2e54211daa3a813",
+      "size": 5048651,
+      "url": "https://cdn.modrinth.com/data/nGUXvjTa/versions/5J0Tdae7/MoogsNetherStructures-universal-1.21-3.2.2.jar"
     },
     {
       "path": "mods/MoogsStructureLib-neoforge-1.21.1-4.1.1.jar",
@@ -920,10 +920,10 @@
       "url": "https://cdn.modrinth.com/data/1oUDhxuy/versions/lS90J0dm/MoogsStructureLib-neoforge-1.21.1-4.1.1.jar"
     },
     {
-      "path": "mods/moonlight-1.21.1-3.9.4-neoforge.jar",
-      "sha1": "8766052578f0159305a8e99b88c2d2c888d2333d",
-      "size": 2394277,
-      "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/8J2Epu7B/moonlight-1.21.1-3.9.4-neoforge.jar"
+      "path": "mods/moonlight-1.21.1-3.9.6-neoforge.jar",
+      "sha1": "4b60db30bca9e3d032146256ba7553834997ec32",
+      "size": 2394413,
+      "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/RPo9xKin/moonlight-1.21.1-3.9.6-neoforge.jar"
     },
     {
       "path": "mods/mowziesmobs-1.21.1-1.8.2.jar",
@@ -1051,10 +1051,10 @@
       "url": "https://cdn.modrinth.com/data/QAGBst4M/versions/kmN5PWk9/puzzleslib-v21.1.66-mc1.21.1%2Bneoforge.jar"
     },
     {
-      "path": "mods/redirected-2.0.0+1.21.1-neoforge.jar",
-      "sha1": "0608eb02019e810636c99b133a3b7f55b59f992b",
-      "size": 153880,
-      "url": "https://cdn.modrinth.com/data/hhnR8xqU/versions/KIbZmC3Q/redirected-2.0.0%2B1.21.1-neoforge.jar"
+      "path": "mods/redirected-2.0.1+1.21.1-neoforge.jar",
+      "sha1": "cb5647d161f8e9f9d2f4d36f93e556a3bd0a5689",
+      "size": 154731,
+      "url": "https://cdn.modrinth.com/data/hhnR8xqU/versions/pXGlNbru/redirected-2.0.1%2B1.21.1-neoforge.jar"
     },
     {
       "path": "mods/relics-1.21.1-0.10.7.8.jar",
@@ -1134,10 +1134,10 @@
       "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/vhkbiwCN/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar"
     },
     {
-      "path": "mods/sophisticatedcore-1.21.1-1.5.49.2524.jar",
-      "sha1": "bfb645d12c0f498906beeba43227a92f8d4107ea",
-      "size": 1882482,
-      "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/SK3rLYCp/sophisticatedcore-1.21.1-1.5.49.2524.jar"
+      "path": "mods/sophisticatedcore-1.21.1-1.5.52.2544.jar",
+      "sha1": "9a05a777a9132dd56791c0d92c1ff70e4d525d77",
+      "size": 1888177,
+      "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/1LO8b7wj/sophisticatedcore-1.21.1-1.5.52.2544.jar"
     },
     {
       "path": "mods/souldebt-4.2.0.jar",
@@ -1163,10 +1163,10 @@
       "url": "https://cdn.modrinth.com/data/guitPqEi/versions/px0CCB06/StorageDrawers-neoforge-1.21.1-13.11.4.jar"
     },
     {
-      "path": "mods/structure_layout_optimizer-neoforge-1.0.13.jar",
-      "sha1": "f6c9a3393e9b833ca4671c093c38fccabcdaea0d",
-      "size": 95065,
-      "url": "https://cdn.modrinth.com/data/ayPU0OHc/versions/cn0D1llp/structure_layout_optimizer-neoforge-1.0.13.jar"
+      "path": "mods/structure_layout_optimizer-neoforge-1.0.14.jar",
+      "sha1": "b674b1e8828851e54a364eee542161448e4aa494",
+      "size": 94978,
+      "url": "https://cdn.modrinth.com/data/ayPU0OHc/versions/aLLYkEeX/structure_layout_optimizer-neoforge-1.0.14.jar"
     },
     {
       "path": "mods/survivalplus-1.1.0.jar",
@@ -1227,16 +1227,16 @@
       "size": 222386
     },
     {
-      "path": "mods/variantsandventures-neoforge-1.0.30+mc1.21.1.jar",
-      "sha1": "5cccc4eeee90a01ec090aec0c54c12b253b5a3cd",
-      "size": 1101030,
-      "url": "https://cdn.modrinth.com/data/lNDRiXkY/versions/Efvt97uC/variantsandventures-neoforge-1.0.30%2Bmc1.21.1.jar"
+      "path": "mods/variantsandventures-neoforge-1.0.31+mc1.21.1.jar",
+      "sha1": "b89625d4dd3ece128431bb838588e204bc660a33",
+      "size": 1124412,
+      "url": "https://cdn.modrinth.com/data/lNDRiXkY/versions/5RByYYYw/variantsandventures-neoforge-1.0.31%2Bmc1.21.1.jar"
     },
     {
-      "path": "mods/villagesandpillages-neoforge-2.0.0+mc1.21.1.jar",
-      "sha1": "5093a1cdcf72cf188e4c8c899e9ae087a96b2a8f",
-      "size": 154295,
-      "url": "https://cdn.modrinth.com/data/klXONLDA/versions/4wFzeVeV/villagesandpillages-neoforge-2.0.0%2Bmc1.21.1.jar"
+      "path": "mods/villagesandpillages-neoforge-2.0.1+mc1.21.1.jar",
+      "sha1": "92db7e041fd9bde6f3132f662c4f8723f13e99e3",
+      "size": 153396,
+      "url": "https://cdn.modrinth.com/data/klXONLDA/versions/GfHsyvpo/villagesandpillages-neoforge-2.0.1%2Bmc1.21.1.jar"
     },
     {
       "path": "mods/VisualWorkbench-v21.1.2-1.21.1-NeoForge.jar",

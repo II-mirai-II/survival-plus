@@ -18,6 +18,7 @@ export default (ctx) => {
     subtitle: 'Templos, chefes e o equipamento deles',
     icon: `${LM}:frozen_rune`,
     autofocus: 'intro',
+    colunas: [['Templo Gélido', 'Pirâmide', 'Templo Musgoso', 'Forte Ancestral', 'Cripta'], ['Nether', 'Templo Nebuloso', 'End']],
     images: [
       ...faixa('Templo Gélido', { color: '#7FD4FF', rows: [0], cols: [0, 3], hover: 'Planícies nevadas, taigas nevadas e picos de gelo.' }),
       ...faixa('Pirâmide', { color: '#E8C170', rows: [1], cols: [0, 3], hover: 'A Pirâmide Arruinada, nos desertos.' }),

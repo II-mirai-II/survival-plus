@@ -361,7 +361,7 @@ export function portalChapter(ctx, opts) {
     // o chefe acima do portal tem a linha saindo por baixo: nele, o nome vai para o lado da missão
     const noTopo = x === 0 && reqs.length > 1
     const nomeEm = noTopo ? { x: x - 1.8, y: y + baixo - 0.1 } : { x, y: y + baixo + 1.05 }
-    const feitoEm = noTopo ? { x: x - 1.8, y: y + baixo + 0.5 } : { x: x - 1.7, y: y + baixo }
+    const feitoEm = noTopo ? { x: x - 1.8, y: y + baixo + 0.5 } : { x, y: y + baixo + 1.65 }
     images.push(
       image(PEDESTAL, { key: `pedestal_${rk}`, x, y: y + 1.35, w: 3.4, h: 1.1, color, alpha: 210, order: 1 }),
       ...(retrato ? [mob(r.target, { key: `retrato_${rk}`, x, y: y + 1.45 - (h?.tamanho ?? 3.3) / 2, size: h?.tamanho ?? 3.3, order: 2, quest: rk, hover: name })] : []),
@@ -380,7 +380,7 @@ export function portalChapter(ctx, opts) {
           title: h.find.title,
           icon: 'explorerscompass:explorerscompass',
           optional: true,
-          x: x + 1.5,
+          x: x + (x < 0 ? -1.5 : 1.5), // do lado de fora: a linha até o portal sai pelo de dentro
           y: y + baixo,
           desc: [
             h.where,

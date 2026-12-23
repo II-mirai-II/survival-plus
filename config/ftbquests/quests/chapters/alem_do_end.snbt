@@ -589,7 +589,7 @@
 			dependencies: ["4BACA2ED0B2895BA"]
 			icon: {
 				components: {
-					"ftbquests:icon": "survivalplus:textures/gui/livro/mobs/block_factorys_bosses/infernal_dragon.png"
+					"ftbquests:icon": "survivalplus:textures/gui/livro/mobs/block_factorys_bosses/infernal_dragon_icone.png"
 				}
 				id: "ftbquests:custom_icon"
 			}

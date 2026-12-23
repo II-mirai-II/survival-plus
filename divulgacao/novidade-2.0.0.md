@@ -17,8 +17,11 @@ Mande **fluidos e energia** pela rede de pacotes. E, no misturador, 3 argilas + 
 **🎭 Do seu jeito**
 Use uma armadura e mostre outra pela **camiseta** do inventário. As armas da barra aparecem no seu corpo. E o Tab agora mostra o **título** de cada um.
 
+**📖 Livro arrumado**
+Todos os 27 capítulos foram revistos: agora cada um **cabe inteiro na tela**, sem linhas passando por cima de nada.
+
 **⚡ Fim das travadas**
-As Elokosas, lobos das selvas, paravam o servidor por uma falha do mod. Corrigida, e elas voltaram.
+As Elokosas, lobos das selvas, paravam o servidor por uma falha do mod. Corrigida, e elas voltaram. Também atualizamos **28 mods**.
 
 **🖥️ Mirai Launcher 2.5.6**
 Acerta o limite de FPS pelo seu monitor e prepara o G-Sync ou o FreeSync.

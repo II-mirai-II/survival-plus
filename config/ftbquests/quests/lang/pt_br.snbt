@@ -137,6 +137,7 @@
 	image.41353400DF14EB6D.title: "Forja"
 	image.415B796F3508A232.title: "Fóssil Ancestral, O dinossauro Egípcio"
 	image.41FF19C34E8EE5AB.title: "Latão e trens"
+	image.42DCD9DE7A8BCF47.title: "Para conhecer"
 	image.433DA6D6A9494F09.title: "Dragão de Raio\\nPântanos, selvas, savanas e mesas."
 	image.434EC6BDB62D0A93.title: "Preparo"
 	image.436C94F2DB93A716.title: "A espinha do livro: do primeiro dia até depois do End, com os dois portais trancados no caminho."
@@ -319,7 +320,7 @@
 	]
 	quest.032BACB6E3C7DA3A.title: "Golem Gélido"
 	quest.0396AC1D614F0A50.quest_desc: [
-		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/fire_dragon.png width:80 height:80 align:center}"
+		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/fire_dragon_icone.png width:80 height:80 align:center}"
 		""
 		"Os mais novos pousam em ninhos de terra queimada, a céu aberto, em desertos, planícies, selvas e mesas. Os antigos dormem em cavernas, no subsolo dos mesmos biomas, sobre uma montanha de ouro. Qualquer idade vale."
 		""
@@ -352,7 +353,7 @@
 	]
 	quest.0487B1D88A0E103D.title: "O que há por aí"
 	quest.049A1DA7961A1342.quest_desc: [
-		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/sea_serpent.png width:80 height:80 align:center}"
+		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/sea_serpent_icone.png width:80 height:80 align:center}"
 		""
 		"A dona do alto-mar, e &6muito rara&r por aqui: quase ninguém vai cruzar com uma. Quando ela saltar, acerte no ar."
 		""
@@ -374,7 +375,7 @@
 	]
 	quest.04D1BEC4663C422C.title: "Uma \"experiência\" de banho"
 	quest.053475D06E354C44.quest_desc: [
-		"{image:survivalplus:textures/gui/livro/mobs/block_factorys_bosses/infernal_dragon.png width:80 height:80 align:center}"
+		"{image:survivalplus:textures/gui/livro/mobs/block_factorys_bosses/infernal_dragon_icone.png width:80 height:80 align:center}"
 		""
 		"Derrote os cinco chefes do Bosses'Rise: Skor, Sirok, Nerakyss, Helvar e Ashlord."
 	]
@@ -465,7 +466,7 @@
 	quest.07716FF50FF29FD7.quest_subtitle: "Soul Debt: a dívida da alma"
 	quest.07716FF50FF29FD7.title: "Morrer aqui custa caro"
 	quest.0785F7C5A6E2D829.quest_desc: [
-		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/hippocampus.png width:80 height:80 align:center}"
+		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/hippocampus_icone.png width:80 height:80 align:center}"
 		""
 		"O cavalo do mar. Dê &6alga&r para domar e ponha uma sela: não há nada mais rápido na água. As &6Escamas Brilhantes&r que ele deixa fazem poção de respiração aquática."
 	]
@@ -517,7 +518,7 @@
 	]
 	quest.0A977AD83ED905CD.title: "Derrote: Sirok, The Sandworm"
 	quest.0AB3C261CBA2932B.quest_desc: [
-		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/hydra.png width:80 height:80 align:center}"
+		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/hydra_icone.png width:80 height:80 align:center}"
 		""
 		"Corte uma cabeça e nascem duas. O remédio é &6fogo&r: com a hidra em chamas, o pescoço não cresce de novo. Ela só morre quando sobra uma cabeça."
 		""
@@ -581,7 +582,7 @@
 	]
 	quest.0CA7F37CCF117F1F.title: "Armas da tempestade"
 	quest.0CBAFB2922D7389D.quest_desc: [
-		"{image:survivalplus:textures/gui/livro/mobs/legendary_monsters/cloud_golem.png width:80 height:80 align:center}"
+		"{image:survivalplus:textures/gui/livro/mobs/legendary_monsters/cloud_golem_icone.png width:80 height:80 align:center}"
 		""
 		"Guarda o Templo Nebuloso, nos picos e prados das montanhas."
 		""
@@ -622,7 +623,7 @@
 	quest.0D31053F9005B90A.quest_desc: ["O esqueleto de uma baleia no fundo do mar, cheio de vida em volta."]
 	quest.0D31053F9005B90A.title: "Carcaça de baleia"
 	quest.0DA6AC8799344D4A.quest_desc: [
-		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/stymphalian_bird.png width:80 height:80 align:center}"
+		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/stymphalian_bird_icone.png width:80 height:80 align:center}"
 		""
 		"Bandos de bronze nos pântanos, que atiram as próprias penas. Leve escudo."
 		""
@@ -791,7 +792,7 @@
 	]
 	quest.145177D733764AC7.title: "Botas Flamejantes"
 	quest.1470E9F44C7602F8.quest_desc: [
-		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/gorgon.png width:80 height:80 align:center}"
+		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/gorgon_icone.png width:80 height:80 align:center}"
 		""
 		"Olhar nos olhos dela é morrer na hora, &cpetrificado&r. Entre com a &6Venda&r."
 		""
@@ -898,7 +899,7 @@
 	quest.19A7F9DFF92FE0A9.quest_desc: ["Rebata a bola de fogo do ghast com um golpe ou uma flecha. Três ghasts derrotados fecham a missão."]
 	quest.19A7F9DFF92FE0A9.title: "Devolver ao remetente"
 	quest.1A5602B291568620.quest_desc: [
-		"{image:survivalplus:textures/gui/livro/mobs/cataclysm/maledictus.png width:80 height:80 align:center}"
+		"{image:survivalplus:textures/gui/livro/mobs/cataclysm/maledictus_icone.png width:80 height:80 align:center}"
 		""
 		"O cavaleiro espectral desperta no Túmulo Amaldiçoado, no andar mais fundo da Prisão do Gelo."
 		""
@@ -1147,7 +1148,7 @@
 	quest.25AEF5D2A87D3896.quest_subtitle: "Moog's Nether Structures"
 	quest.25AEF5D2A87D3896.title: "Arena do Nether"
 	quest.25E38F91B4EE85D3.quest_desc: [
-		"{image:survivalplus:textures/gui/livro/mobs/block_factorys_bosses/infernal_dragon.png width:80 height:80 align:center}"
+		"{image:survivalplus:textures/gui/livro/mobs/block_factorys_bosses/infernal_dragon_icone.png width:80 height:80 align:center}"
 		""
 		"Ashlord mora no alto da Torre do Dragão, em planícies, selvas, pântanos e savanas."
 		""
@@ -1341,7 +1342,7 @@
 	quest.2F7275CE9724A59F.quest_desc: ["Jogue um favo de mel para um urso. Eles ficam nas florestas, e um urso bravo machuca muito: não chegue perto dos filhotes."]
 	quest.2F7275CE9724A59F.title: "Ursos gostam de mel"
 	quest.2F7AE472B1B4BD51.quest_desc: [
-		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/cockatrice.png width:80 height:80 align:center}"
+		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/cockatrice_icone.png width:80 height:80 align:center}"
 		""
 		"A cocatrice das savanas fere só de olhar. Encare-a de volta, sem desviar, até ela ceder: ela vira sua. Se não quiser o duelo, use a Venda."
 	]
@@ -1565,7 +1566,7 @@
 	quest.3BC22C8C9DC67B51.quest_desc: ["O &6Molde de Melhoria de Mergulho&r aparece em baús e caixotes do mar. Com ele, a roupa fica reforçada (mais proteção) ou luminosa (brilha no escuro do fundo)."]
 	quest.3BC22C8C9DC67B51.title: "Mais fundo"
 	quest.3BC5BE1B1C011CB8.quest_desc: [
-		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/ice_dragon.png width:80 height:80 align:center}"
+		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/ice_dragon_icone.png width:80 height:80 align:center}"
 		""
 		"Planícies nevadas, taigas e picos. O sopro congela você num bloco de gelo. Ele nada, então água não é abrigo."
 		""
@@ -1666,7 +1667,7 @@
 	]
 	quest.413445B08D1AE490.title: "O arsenal do Maledictus"
 	quest.4172A10DC303EA95.quest_desc: [
-		"{image:survivalplus:textures/gui/livro/mobs/block_factorys_bosses/underworld_knight.png width:80 height:80 align:center}"
+		"{image:survivalplus:textures/gui/livro/mobs/block_factorys_bosses/underworld_knight_icone.png width:80 height:80 align:center}"
 		""
 		"Helvar espera numa arena subterrânea dos Ermos do Nether e dos Vales das Almas."
 		""
@@ -1740,7 +1741,7 @@
 	quest.43D0182F14C8C54B.quest_subtitle: "Dynamic Portals"
 	quest.43D0182F14C8C54B.title: "Portais trancados"
 	quest.441825FE06B2C7C8.quest_desc: [
-		"{image:survivalplus:textures/gui/livro/mobs/legendary_monsters/lava_eater.png width:80 height:80 align:center}"
+		"{image:survivalplus:textures/gui/livro/mobs/legendary_monsters/lava_eater_icone.png width:80 height:80 align:center}"
 		""
 		"Vive no Ninho do Devora-Lava, nos Ermos do Nether."
 		""
@@ -1783,7 +1784,7 @@
 	]
 	quest.454A317489943ED0.title: "Escudo das Chamas"
 	quest.45CB9D78E4DE6D97.quest_desc: [
-		"{image:survivalplus:textures/gui/livro/mobs/legendary_monsters/withered_abomination.png width:80 height:80 align:center}"
+		"{image:survivalplus:textures/gui/livro/mobs/legendary_monsters/withered_abomination_icone.png width:80 height:80 align:center}"
 		""
 		"Guarda as Ruínas da Fortaleza da Alma, nos Vales das Almas e Ermos do Nether."
 		""
@@ -2005,7 +2006,7 @@
 	quest.517F361078FBD532.quest_desc: ["Visite todos os biomas do Otherside e derrote uma criatura de cada tipo de sculk."]
 	quest.517F361078FBD532.title: "Ecolocalização"
 	quest.5192B5C67EF746FB.quest_desc: [
-		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/lightning_dragon.png width:80 height:80 align:center}"
+		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/lightning_dragon_icone.png width:80 height:80 align:center}"
 		""
 		"Pântanos, selvas, savanas e mesas. O sopro é um raio contínuo: fique atrás de alguma coisa sólida e ataque quando ele parar."
 		""
@@ -2345,7 +2346,7 @@
 	]
 	quest.631ECBAD2D3A9A3B.title: "Bem-vindo ao End"
 	quest.6338890ED616A691.quest_desc: [
-		"{image:survivalplus:textures/gui/livro/mobs/cataclysm/ender_guardian.png width:80 height:80 align:center}"
+		"{image:survivalplus:textures/gui/livro/mobs/cataclysm/ender_guardian_icone.png width:80 height:80 align:center}"
 		""
 		"Um guardião blindado e resistente: escudo, armadura de netherita e poções de cura."
 		""
@@ -2515,7 +2516,7 @@
 	]
 	quest.6B4B513B9A644864.title: "Alternador"
 	quest.6B75524AF15DC3D3.quest_desc: [
-		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/siren.png width:80 height:80 align:center}"
+		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/siren_icone.png width:80 height:80 align:center}"
 		""
 		"O canto puxa você para o mar, e é lá que ela mostra os dentes. Vá de &6Protetores de Ouvido&r."
 	]
@@ -2591,7 +2592,7 @@
 	]
 	quest.6E783656BFDCD0F0.title: "Umvuthi, o Pássaro do Sol"
 	quest.6E786A74CC9AD81B.quest_desc: [
-		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/hippogryph.png width:80 height:80 align:center}"
+		"{image:survivalplus:textures/gui/livro/mobs/iceandfire/hippogryph_icone.png width:80 height:80 align:center}"
 		""
 		"Metade águia, metade cavalo. Vive em colinas, picos, savanas e taigas."
 		""
@@ -2747,7 +2748,7 @@
 	quest.73CB7EDA98CE3B23.quest_subtitle: "Pés, baús de montanhas"
 	quest.73CB7EDA98CE3B23.title: "Springy Boot"
 	quest.73D506E83F9D195B.quest_desc: [
-		"{image:survivalplus:textures/gui/livro/mobs/cataclysm/the_leviathan.png width:80 height:80 align:center}"
+		"{image:survivalplus:textures/gui/livro/mobs/cataclysm/the_leviathan_icone.png width:80 height:80 align:center}"
 		""
 		"A luta é na Cidade Abissal, no fundo dos oceanos profundos: ponha um Sacrifício Abissal no Altar do Abismo."
 		""

@@ -1,5 +1,5 @@
 {
-	autofocus_id: "73BEA8418674D3E4"
+	autofocus_id: "221BC813E46EBF78"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "end"
@@ -32,7 +32,7 @@
 				type: "dimension"
 			}]
 			x: 0.0d
-			y: 0.0d
+			y: 0.75d
 		}
 		{
 			dependencies: ["631ECBAD2D3A9A3B"]
@@ -55,8 +55,8 @@
 				id: "5B4989FED1EDDFA3"
 				type: "advancement"
 			}]
-			x: 3.0d
-			y: -0.75d
+			x: 2.25d
+			y: -1.5d
 		}
 		{
 			dependencies: ["06044F32E5F8A6CD"]
@@ -80,8 +80,8 @@
 				id: "3F90997DA8213338"
 				type: "advancement"
 			}]
-			x: 5.25d
-			y: -0.75d
+			x: 4.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["631ECBAD2D3A9A3B"]
@@ -101,8 +101,8 @@
 				id: "4B168A7779B92CB0"
 				type: "advancement"
 			}]
-			x: 3.0d
-			y: 1.5d
+			x: 2.25d
+			y: 3.0d
 		}
 		{
 			dependencies: ["7F4E47B70CE63284"]
@@ -122,8 +122,8 @@
 				id: "517F07C3356DC826"
 				type: "advancement"
 			}]
-			x: 5.25d
-			y: 0.75d
+			x: 4.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["03F9ACE3A4720F14"]
@@ -158,8 +158,8 @@
 				id: "791CB6F5627FC4C3"
 				type: "advancement"
 			}]
-			x: 7.5d
-			y: 0.0d
+			x: 6.0d
+			y: -0.75d
 		}
 		{
 			dependencies: ["03F9ACE3A4720F14"]
@@ -178,8 +178,8 @@
 				item: { count: 1, id: "minecraft:shulker_box" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 1.5d
+			x: 6.0d
+			y: 0.75d
 		}
 		{
 			dependencies: ["7F4E47B70CE63284"]
@@ -203,7 +203,7 @@
 				id: "0271EC456EEA395A"
 				type: "advancement"
 			}]
-			x: 5.25d
+			x: 4.5d
 			y: 3.75d
 		}
 		{
@@ -228,8 +228,8 @@
 				id: "4E5C7E8C830218B3"
 				type: "advancement"
 			}]
-			x: 7.5d
-			y: 6.0d
+			x: 6.0d
+			y: 3.75d
 		}
 		{
 			dependencies: ["7F4E47B70CE63284"]
@@ -249,14 +249,14 @@
 				id: "2631203573D421AA"
 				type: "advancement"
 			}]
-			x: 5.25d
+			x: 4.5d
 			y: 2.25d
 		}
 		{
 			dependencies: ["221BC813E46EBF78"]
 			icon: {
 				components: {
-					"ftbquests:icon": "survivalplus:textures/gui/livro/mobs/cataclysm/ender_guardian.png"
+					"ftbquests:icon": "survivalplus:textures/gui/livro/mobs/cataclysm/ender_guardian_icone.png"
 				}
 				id: "ftbquests:custom_icon"
 			}
@@ -281,8 +281,8 @@
 				id: "3427C31E2343A1E1"
 				type: "advancement"
 			}]
-			x: 7.5d
-			y: 3.75d
+			x: 6.0d
+			y: 2.25d
 		}
 		{
 			dependencies: ["7F4E47B70CE63284"]
@@ -306,7 +306,7 @@
 				id: "70274183F513B352"
 				type: "advancement"
 			}]
-			x: 5.25d
+			x: 4.5d
 			y: 5.25d
 		}
 		{
@@ -331,8 +331,8 @@
 				id: "779BC67EF6357387"
 				type: "advancement"
 			}]
-			x: 7.5d
-			y: 7.5d
+			x: 6.0d
+			y: 5.25d
 		}
 		{
 			dependencies: ["7F4E47B70CE63284"]
@@ -356,7 +356,7 @@
 				id: "06A47BB3102DACEF"
 				type: "advancement"
 			}]
-			x: 5.25d
+			x: 4.5d
 			y: 6.75d
 		}
 		{
@@ -381,8 +381,8 @@
 				id: "64CBEF391D4C4E8D"
 				type: "advancement"
 			}]
-			x: 7.5d
-			y: 9.0d
+			x: 6.0d
+			y: 6.75d
 		}
 		{
 			dependencies: [
@@ -406,8 +406,8 @@
 				id: "41B5DD959DE3F52B"
 				type: "checkmark"
 			}]
-			x: 9.75d
-			y: 0.75d
+			x: 8.25d
+			y: 0.0d
 		}
 	]
 }

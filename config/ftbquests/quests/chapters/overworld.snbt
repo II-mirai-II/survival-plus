@@ -1,5 +1,5 @@
 {
-	autofocus_id: "52B805AB6BFDD83A"
+	autofocus_id: "38CCD626F95E7F88"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "overworld"
@@ -108,8 +108,8 @@
 				item: { count: 1, id: "ironfurnaces:iron_furnace" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 3.75d
+			x: 2.25d
+			y: 1.5d
 		}
 		{
 			dependencies: ["0B5BEF5079B44EAD"]
@@ -129,7 +129,7 @@
 				id: "3D826D051C187FEA"
 				type: "advancement"
 			}]
-			x: 4.5d
+			x: 3.75d
 			y: -2.25d
 		}
 		{
@@ -149,8 +149,8 @@
 				item: { count: 1, id: "minecraft:shield" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: -0.75d
+			x: 3.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0C65265A989F8F9A"]
@@ -170,7 +170,7 @@
 				id: "145A777B507CD898"
 				type: "advancement"
 			}]
-			x: 6.75d
+			x: 5.25d
 			y: -2.25d
 		}
 		{
@@ -203,7 +203,7 @@
 				id: "3139010BBBC370DB"
 				type: "advancement"
 			}]
-			x: 9.0d
+			x: 6.75d
 			y: -3.75d
 		}
 		{
@@ -224,7 +224,7 @@
 				id: "433A00E8D992C136"
 				type: "advancement"
 			}]
-			x: 9.0d
+			x: 6.75d
 			y: -2.25d
 		}
 		{
@@ -244,8 +244,8 @@
 				item: { count: 1, id: "explorerscompass:explorerscompass" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 0.75d
+			x: 3.75d
+			y: 1.5d
 		}
 		{
 			dependencies: ["0B5BEF5079B44EAD"]
@@ -264,8 +264,8 @@
 				item: { count: 1, id: "naturescompass:naturescompass" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 2.25d
+			x: 3.75d
+			y: 3.0d
 		}
 		{
 			dependencies: ["67DABD174EEF871E"]
@@ -296,8 +296,8 @@
 				id: "06FD0E83C2DA4C29"
 				type: "checkmark"
 			}]
-			x: 2.25d
-			y: 1.5d
+			x: 0.0d
+			y: 2.25d
 		}
 		{
 			dependencies: ["0F0F187B858647CB"]
@@ -321,8 +321,8 @@
 				id: "52961E98DC24ABC6"
 				type: "advancement"
 			}]
-			x: 4.5d
-			y: 5.25d
+			x: -1.5d
+			y: 3.75d
 		}
 		{
 			dependencies: ["0F0F187B858647CB"]
@@ -346,8 +346,8 @@
 				id: "7B52F8887BEF1874"
 				type: "advancement"
 			}]
-			x: 4.5d
-			y: 6.75d
+			x: 0.0d
+			y: 3.75d
 		}
 		{
 			dependencies: ["0F0F187B858647CB"]
@@ -371,8 +371,8 @@
 				id: "7684425977C496BD"
 				type: "advancement"
 			}]
-			x: 4.5d
-			y: 8.25d
+			x: 1.5d
+			y: 3.75d
 		}
 		{
 			dependencies: ["67DABD174EEF871E"]
@@ -395,8 +395,8 @@
 				item: { count: 1, id: "farmersdelight:cooking_pot" }
 				type: "item"
 			}]
-			x: 2.25d
-			y: 3.0d
+			x: -1.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["6ECD5728324AFE9F"]
@@ -416,7 +416,7 @@
 				id: "1C02F5E15D2729CA"
 				type: "advancement"
 			}]
-			x: 9.0d
+			x: 6.75d
 			y: -0.75d
 		}
 		{
@@ -456,8 +456,8 @@
 				id: "1AB78D7C68AB78C9"
 				type: "checkmark"
 			}]
-			x: 11.25d
-			y: -1.5d
+			x: 9.0d
+			y: 0.0d
 		}
 	]
 }

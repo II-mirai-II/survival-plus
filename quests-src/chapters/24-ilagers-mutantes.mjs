@@ -16,6 +16,7 @@ export default (ctx) => ({
   subtitle: 'Ataques às vilas, magos ilagers e monstros mutantes',
   icon: 'minecraft:crossbow',
   autofocus: 'intro',
+  colunas: [['Vilas', 'Ilagers'], ['Mutantes']],
     images: [
       ...faixa('Vilas', { color: '#6BCB5B', rows: [0], cols: [0, 4], hover: 'Vilas, guardas e ataques.' }),
       ...faixa('Ilagers', { color: '#8C8C9E', rows: [1.5, 3.5], cols: [0, 4], hover: 'As estruturas e a magia do Illager Invasion.' }),

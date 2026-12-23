@@ -18,6 +18,7 @@ export default (ctx) => {
     subtitle: 'Skor, Sirok, Helvar, Nerakyss e Ashlord',
     icon: `${NS}:knight_sword`,
     autofocus: 'intro',
+    colunas: [['Skor', 'Sirok', 'Helvar'], ['Nerakyss', 'Ashlord', 'Desafios']],
     images: [
       ...faixa('Skor', { color: '#7FD4FF', rows: [0], cols: [0, 3], hover: 'O Esconderijo do Yeti, nas planícies nevadas.' }),
       ...faixa('Sirok', { color: '#E8C170', rows: [1], cols: [0, 3], hover: 'O Ninho do Verme, nos desertos.' }),

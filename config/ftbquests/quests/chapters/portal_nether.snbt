@@ -285,8 +285,8 @@
 			order: 3
 			rotation: 0.0d
 			width: 2.1541d
-			x: -13.7d
-			y: 2.25d
+			x: -12.0d
+			y: 3.9d
 		}
 		{
 			color: 6280042
@@ -297,8 +297,8 @@
 			order: 4
 			rotation: 0.0d
 			width: 2.1541d
-			x: -13.7d
-			y: 2.03d
+			x: -12.0d
+			y: 3.68d
 		}
 		{
 			color: 6280042
@@ -309,8 +309,8 @@
 			order: 4
 			rotation: 0.0d
 			width: 2.1541d
-			x: -13.7d
-			y: 2.47d
+			x: -12.0d
+			y: 4.12d
 		}
 		{
 			color: 6280042
@@ -321,8 +321,8 @@
 			order: 4
 			rotation: 0.0d
 			width: 0.07d
-			x: -14.59d
-			y: 2.25d
+			x: -12.89d
+			y: 3.9d
 		}
 		{
 			color: 6280042
@@ -333,8 +333,8 @@
 			order: 4
 			rotation: 0.0d
 			width: 0.07d
-			x: -12.81d
-			y: 2.25d
+			x: -11.11d
+			y: 3.9d
 		}
 		{
 			click_action: "open_quest:312E277DF0FA0108"
@@ -346,8 +346,8 @@
 			rotation: 0.0d
 			text_on_image: 1b
 			width: 1.5708d
-			x: -13.7d
-			y: 2.25d
+			x: -12.0d
+			y: 3.9d
 		}
 		{
 			alpha: 210
@@ -452,8 +452,8 @@
 			order: 3
 			rotation: 0.0d
 			width: 2.1541d
-			x: -8.45d
-			y: -1.5d
+			x: -6.75d
+			y: 0.15d
 		}
 		{
 			color: 6280042
@@ -464,8 +464,8 @@
 			order: 4
 			rotation: 0.0d
 			width: 2.1541d
-			x: -8.45d
-			y: -1.72d
+			x: -6.75d
+			y: -0.07d
 		}
 		{
 			color: 6280042
@@ -476,8 +476,8 @@
 			order: 4
 			rotation: 0.0d
 			width: 2.1541d
-			x: -8.45d
-			y: -1.28d
+			x: -6.75d
+			y: 0.37d
 		}
 		{
 			color: 6280042
@@ -488,8 +488,8 @@
 			order: 4
 			rotation: 0.0d
 			width: 0.07d
-			x: -9.34d
-			y: -1.5d
+			x: -7.64d
+			y: 0.15d
 		}
 		{
 			color: 6280042
@@ -500,8 +500,8 @@
 			order: 4
 			rotation: 0.0d
 			width: 0.07d
-			x: -7.56d
-			y: -1.5d
+			x: -5.86d
+			y: 0.15d
 		}
 		{
 			click_action: "open_quest:2FDA7282CA066EE1"
@@ -513,8 +513,8 @@
 			rotation: 0.0d
 			text_on_image: 1b
 			width: 1.5708d
-			x: -8.45d
-			y: -1.5d
+			x: -6.75d
+			y: 0.15d
 		}
 		{
 			alpha: 210
@@ -786,8 +786,8 @@
 			order: 3
 			rotation: 0.0d
 			width: 2.1541d
-			x: 5.05d
-			y: -1.5d
+			x: 6.75d
+			y: 0.15d
 		}
 		{
 			color: 6280042
@@ -798,8 +798,8 @@
 			order: 4
 			rotation: 0.0d
 			width: 2.1541d
-			x: 5.05d
-			y: -1.72d
+			x: 6.75d
+			y: -0.07d
 		}
 		{
 			color: 6280042
@@ -810,8 +810,8 @@
 			order: 4
 			rotation: 0.0d
 			width: 2.1541d
-			x: 5.05d
-			y: -1.28d
+			x: 6.75d
+			y: 0.37d
 		}
 		{
 			color: 6280042
@@ -822,8 +822,8 @@
 			order: 4
 			rotation: 0.0d
 			width: 0.07d
-			x: 4.16d
-			y: -1.5d
+			x: 5.86d
+			y: 0.15d
 		}
 		{
 			color: 6280042
@@ -834,8 +834,8 @@
 			order: 4
 			rotation: 0.0d
 			width: 0.07d
-			x: 5.94d
-			y: -1.5d
+			x: 7.64d
+			y: 0.15d
 		}
 		{
 			click_action: "open_quest:0D14358F8DBFBA3E"
@@ -847,8 +847,8 @@
 			rotation: 0.0d
 			text_on_image: 1b
 			width: 1.5708d
-			x: 5.05d
-			y: -1.5d
+			x: 6.75d
+			y: 0.15d
 		}
 		{
 			alpha: 210
@@ -953,8 +953,8 @@
 			order: 3
 			rotation: 0.0d
 			width: 2.1541d
-			x: 10.3d
-			y: 2.25d
+			x: 12.0d
+			y: 3.9d
 		}
 		{
 			color: 6280042
@@ -965,8 +965,8 @@
 			order: 4
 			rotation: 0.0d
 			width: 2.1541d
-			x: 10.3d
-			y: 2.03d
+			x: 12.0d
+			y: 3.68d
 		}
 		{
 			color: 6280042
@@ -977,8 +977,8 @@
 			order: 4
 			rotation: 0.0d
 			width: 2.1541d
-			x: 10.3d
-			y: 2.47d
+			x: 12.0d
+			y: 4.12d
 		}
 		{
 			color: 6280042
@@ -989,8 +989,8 @@
 			order: 4
 			rotation: 0.0d
 			width: 0.07d
-			x: 9.41d
-			y: 2.25d
+			x: 11.11d
+			y: 3.9d
 		}
 		{
 			color: 6280042
@@ -1001,8 +1001,8 @@
 			order: 4
 			rotation: 0.0d
 			width: 0.07d
-			x: 11.19d
-			y: 2.25d
+			x: 12.89d
+			y: 3.9d
 		}
 		{
 			click_action: "open_quest:6063F1FAD278B6D7"
@@ -1014,8 +1014,8 @@
 			rotation: 0.0d
 			text_on_image: 1b
 			width: 1.5708d
-			x: 10.3d
-			y: 2.25d
+			x: 12.0d
+			y: 3.9d
 		}
 	]
 	order_index: 1
@@ -1062,7 +1062,7 @@
 				structure: "betteroceanmonuments:ocean_monument"
 				type: "structure"
 			}]
-			x: -10.5d
+			x: -13.5d
 			y: 2.25d
 		}
 		{
@@ -1107,7 +1107,7 @@
 				structure: "mowziesmobs:frostmaw_spawn"
 				type: "structure"
 			}]
-			x: -5.25d
+			x: -8.25d
 			y: -1.5d
 		}
 		{

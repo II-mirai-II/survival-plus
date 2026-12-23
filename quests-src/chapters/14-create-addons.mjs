@@ -31,9 +31,9 @@ export default {
     segredo_banho: [4.5, 3],
     escotilha: [4.5, 4.5],
     mo: [4.5, 6],
-    'create_latao/queimador': [2.25, 7.5],
+    'create_latao/queimador': [6.75, 7.5],
     encantador: [4.5, 7.5],
-    'create_latao/latao': [2.25, 9],
+    'create_latao/latao': [6.75, 9],
     impressora: [4.5, 9]
   },
   quests: [

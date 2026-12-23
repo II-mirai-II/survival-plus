@@ -9,6 +9,25 @@ export default {
   icon: 'ftbquests:book',
   autofocus: 'mapa',
   centrar: true, // é o capítulo que abre com o livro
+  // quem leva a outra missão fica no meio; quem vai direto para "Comece" fica nas pontas, e nenhuma linha cruza ícone
+  pos: {
+    livro: [0, 0.75],
+    servidor: [2.25, -5.25],
+    soul_debt: [2.25, -3.75],
+    dynamic_portals: [2.25, -2.25],
+    jei: [2.25, -0.75],
+    mapa: [2.25, 1.5],
+    voz: [2.25, 3.75],
+    graficos: [2.25, 5.25],
+    legenda: [2.25, 6.75],
+    party: [3.75, -2.25],
+    jade: [3.75, -0.75],
+    waystones: [3.75, 0.75],
+    terrenos: [3.75, 2.25],
+    ping: [3.75, 3.75],
+    comecar: [11.25, 0.75]
+  },
+  explorar: { x: 6.75, y: 6.75, quests: ['titulos', 'ranking', 'controle'], nome: 'Para conhecer' },
   quests: [
     quest('livro', {
       title: 'O livro de missões',

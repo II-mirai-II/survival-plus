@@ -400,6 +400,7 @@
   },
   "pinsNotes": "Versões fixadas. Watermedia e os binários andam juntos (o Watermedia 3.0.4 aceita só binários 3.0.4 ou mais novos). O WaterFrames 3 ainda é alfa no Modrinth, e sem pin o build pegaria a 2.1.23 (release), que não aceita o Watermedia 3. Relics: a última versão estável. As 0.11 e 0.12 são beta, com falhas abertas que pesam aqui (duplicação com o Stock Keeper, mortes em série e queda com o Sodium), e trocam as relíquias por outras: não suba sem olhar.",
   "pins": {
+    "ping-wheel": "1.12.2",
     "watermedia": "3.0.4",
     "watermedia-binaries": "3.0.4",
     "waterframes": "NEOFORGE-mc1.21.1-v3.0.0-alpha.2",

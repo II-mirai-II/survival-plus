@@ -85,8 +85,8 @@ export default {
       subtitle: 'Relics',
       icon: 'relics:magic_mirror',
       kind: 'intro',
-      x: -3,
-      y: -1.5,
+      x: -2,
+      y: -2,
       desc: [
         '&6Relíquias&r são itens com habilidades que nenhum outro tem: andar sobre a lava, voar numa área, voltar para casa com um espelho. Elas ganham experiência conforme você as usa, e cada uma pode ficar bem melhor do que quando saiu do baú.',
         '',

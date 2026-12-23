@@ -1,5 +1,5 @@
 {
-	autofocus_id: "71575451EBE56DC8"
+	autofocus_id: "140807C11C806BD4"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "create_latao"
@@ -16,14 +16,14 @@
 			linked_quest: "16390C4C97D169EE"
 			size: 1.5d
 			x: 0.0d
-			y: -0.75d
+			y: -3.75d
 		}
 		{
 			id: "041A3990A56D59A7"
 			linked_quest: "0327170CC6B7F551"
 			size: 1.5d
-			x: 2.25d
-			y: 1.5d
+			x: 0.0d
+			y: -2.25d
 		}
 	]
 	quests: [
@@ -45,8 +45,8 @@
 				id: "6617658D964AEC6E"
 				type: "checkmark"
 			}]
-			x: -3.0d
-			y: 3.0d
+			x: -2.25d
+			y: -3.0d
 		}
 		{
 			dependencies: ["16390C4C97D169EE"]
@@ -70,7 +70,7 @@
 				type: "advancement"
 			}]
 			x: 2.25d
-			y: -0.75d
+			y: -3.75d
 		}
 		{
 			dependencies: [
@@ -97,7 +97,7 @@
 				type: "advancement"
 			}]
 			x: 4.5d
-			y: 0.75d
+			y: -3.0d
 		}
 		{
 			dependencies: ["140807C11C806BD4"]
@@ -117,8 +117,8 @@
 				id: "4DAA15CD62A57667"
 				type: "advancement"
 			}]
-			x: 6.75d
-			y: 0.0d
+			x: 6.0d
+			y: -3.0d
 		}
 		{
 			dependencies: [
@@ -145,8 +145,8 @@
 				id: "3BB904CD4E05DC77"
 				type: "advancement"
 			}]
-			x: 4.5d
-			y: 3.0d
+			x: 2.25d
+			y: -5.25d
 		}
 		{
 			dependencies: ["6F09B1BE8EC5FDD0"]
@@ -166,8 +166,8 @@
 				id: "0BEAC8C886C774FF"
 				type: "advancement"
 			}]
-			x: 9.0d
-			y: 0.0d
+			x: 7.5d
+			y: -3.0d
 		}
 		{
 			dependencies: ["287FB19A3A0CD231"]
@@ -187,8 +187,8 @@
 				id: "5E976A866117E799"
 				type: "advancement"
 			}]
-			x: 11.25d
-			y: 0.0d
+			x: 9.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["7A23FA86BD288E8E"]
@@ -208,8 +208,8 @@
 				id: "79618FD1CD6F9B43"
 				type: "advancement"
 			}]
-			x: 13.5d
-			y: 0.0d
+			x: 10.5d
+			y: -3.0d
 		}
 		{
 			dependencies: ["42A75630AD1A7D98"]
@@ -229,8 +229,8 @@
 				id: "76E31CBD459E2989"
 				type: "advancement"
 			}]
-			x: 15.75d
-			y: 0.0d
+			x: 12.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["1FD3A0B72718F58E"]
@@ -250,7 +250,7 @@
 				id: "7BD7DB6C78BE9E6B"
 				type: "advancement"
 			}]
-			x: 18.0d
+			x: 12.0d
 			y: 0.0d
 		}
 		{
@@ -274,7 +274,7 @@
 				id: "26D4906E2973B455"
 				type: "advancement"
 			}]
-			x: 20.25d
+			x: 10.5d
 			y: 0.0d
 		}
 		{
@@ -295,7 +295,7 @@
 				id: "2C57995E71EF01AD"
 				type: "advancement"
 			}]
-			x: 22.5d
+			x: 9.0d
 			y: 0.0d
 		}
 		{
@@ -316,7 +316,7 @@
 				id: "532703A8DDB74593"
 				type: "advancement"
 			}]
-			x: 24.75d
+			x: 7.5d
 			y: 0.0d
 		}
 		{
@@ -340,7 +340,7 @@
 				id: "0E097827F4B63E2F"
 				type: "advancement"
 			}]
-			x: 27.0d
+			x: 6.0d
 			y: 0.0d
 		}
 		{
@@ -361,7 +361,7 @@
 				id: "7E2BA886D90DB957"
 				type: "advancement"
 			}]
-			x: 29.25d
+			x: 4.5d
 			y: 0.0d
 		}
 		{
@@ -382,7 +382,7 @@
 				id: "30C4D5C8A2C3D41D"
 				type: "advancement"
 			}]
-			x: 31.5d
+			x: 3.0d
 			y: 0.0d
 		}
 		{
@@ -407,7 +407,7 @@
 				id: "56D3C6BEA79E7679"
 				type: "advancement"
 			}]
-			x: 29.25d
+			x: 5.25d
 			y: 1.5d
 		}
 		{
@@ -428,8 +428,8 @@
 				id: "6449B67D5F87CAD0"
 				type: "advancement"
 			}]
-			x: 6.75d
-			y: 1.5d
+			x: 6.0d
+			y: -5.25d
 		}
 		{
 			dependencies: ["01C1CACAC917B2E4"]
@@ -449,8 +449,8 @@
 				id: "5266CC9E156D46E5"
 				type: "advancement"
 			}]
-			x: 9.0d
-			y: 1.5d
+			x: 7.5d
+			y: -5.25d
 		}
 		{
 			dependencies: ["2CB4C9CFBEBFB97B"]
@@ -470,8 +470,8 @@
 				id: "1C9CF6F29D41D75C"
 				type: "advancement"
 			}]
-			x: 11.25d
-			y: 1.5d
+			x: 9.0d
+			y: -5.25d
 		}
 		{
 			dependencies: ["3234570DB91ADF2A"]
@@ -491,8 +491,8 @@
 				id: "1504102BBC34B6C1"
 				type: "advancement"
 			}]
-			x: 13.5d
-			y: 1.5d
+			x: 10.5d
+			y: -5.25d
 		}
 		{
 			dependencies: ["284261CB3428D073"]
@@ -512,8 +512,8 @@
 				id: "70A8E3C1E8B65FCA"
 				type: "advancement"
 			}]
-			x: 15.75d
-			y: 1.5d
+			x: 12.0d
+			y: -5.25d
 		}
 		{
 			dependencies: ["3234570DB91ADF2A"]
@@ -537,8 +537,8 @@
 				id: "66F4F2514B4F3382"
 				type: "advancement"
 			}]
-			x: 13.5d
-			y: 4.5d
+			x: 10.5d
+			y: -6.75d
 		}
 		{
 			dependencies: ["2CB4C9CFBEBFB97B"]
@@ -561,8 +561,8 @@
 				item: { count: 1, id: "repackaged:fluid_packager" }
 				type: "item"
 			}]
-			x: 11.25d
-			y: 3.0d
+			x: 6.0d
+			y: -6.75d
 		}
 		{
 			dependencies: ["2CB4C9CFBEBFB97B"]
@@ -585,8 +585,8 @@
 				item: { count: 1, id: "repackaged:battery_charger" }
 				type: "item"
 			}]
-			x: 11.25d
-			y: 4.5d
+			x: 7.5d
+			y: -6.75d
 		}
 		{
 			dependencies: ["2CB4C9CFBEBFB97B"]
@@ -616,8 +616,8 @@
 					type: "item"
 				}
 			]
-			x: 11.25d
-			y: 6.0d
+			x: 9.0d
+			y: -6.75d
 		}
 		{
 			dependencies: ["7A23FA86BD288E8E"]
@@ -645,8 +645,8 @@
 				id: "6344070A3E75318B"
 				type: "advancement"
 			}]
-			x: 13.5d
-			y: 3.0d
+			x: 9.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["5130417382D0D1E5"]
@@ -674,8 +674,8 @@
 				id: "3AB7BF368D4127A1"
 				type: "advancement"
 			}]
-			x: 33.0d
-			y: 0.0d
+			x: 3.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["6A18AFA730300BF9"]
@@ -703,8 +703,8 @@
 				id: "5DC6C48238A25227"
 				type: "advancement"
 			}]
-			x: 29.25d
-			y: 3.0d
+			x: 6.75d
+			y: 1.5d
 		}
 	]
 }

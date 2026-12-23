@@ -27,6 +27,8 @@ export default (ctx) => {
 
   return {
     key: 'ice_and_fire',
+    colunas: [['Preparo', 'Companheiros', 'Monstros'], ['Dragões', 'Criação', 'Forja']],
+    colunasTopo: 1.5, // os três dragões ficam em cima da segunda coluna
     group: 'aventura',
     cena: 'gelo_fogo',
     title: 'Ice and Fire',
@@ -34,9 +36,9 @@ export default (ctx) => {
     icon: `${IF}:dragon_skull_fire`,
     autofocus: 'intro',
     images: [
-      mob(`${IF}:fire_dragon`, { key: 'vitrine_fogo', x: 1, y: -4.1, size: 4.6, quest: fogo, hover: ['Dragão de Fogo', 'Desertos, planícies, selvas e mesas.'] }),
-      mob(`${IF}:ice_dragon`, { key: 'vitrine_gelo', x: 5, y: -4.1, size: 4.6, quest: 'dragao_gelo', hover: ['Dragão de Gelo', 'Planícies nevadas, taigas e picos.'] }),
-      mob(`${IF}:lightning_dragon`, { key: 'vitrine_raio', x: 9, y: -4.1, size: 4.6, quest: 'dragao_raio', hover: ['Dragão de Raio', 'Pântanos, selvas, savanas e mesas.'] }),
+      mob(`${IF}:fire_dragon`, { key: 'vitrine_fogo', x: 10.6, y: -1.15, size: 3.4, quest: fogo, hover: ['Dragão de Fogo', 'Desertos, planícies, selvas e mesas.'] }),
+      mob(`${IF}:ice_dragon`, { key: 'vitrine_gelo', x: 14, y: -1.15, size: 3.4, quest: 'dragao_gelo', hover: ['Dragão de Gelo', 'Planícies nevadas, taigas e picos.'] }),
+      mob(`${IF}:lightning_dragon`, { key: 'vitrine_raio', x: 17.4, y: -1.15, size: 3.4, quest: 'dragao_raio', hover: ['Dragão de Raio', 'Pântanos, selvas, savanas e mesas.'] }),
       ...faixa('Preparo', { color: '#E8B85A', rows: [0], cols: [0, 5], hover: 'O que levar na mochila antes de sair atrás de fera.' }),
       ...faixa('Companheiros', { color: '#7BCB5B', rows: [1, 2], cols: [0, 5], hover: 'Criaturas que dá para domar.' }),
       ...faixa('Monstros', { color: '#B48CFF', rows: [3, 6], cols: [0, 5], hover: 'Cada um tem um truque. Nenhum portal pede estes: é desafio por conta própria.' }),
@@ -51,7 +53,7 @@ export default (ctx) => {
         icon: `${IF}:dragon_skull_fire`,
         kind: 'intro',
         x: -2.5,
-        y: -4,
+        y: -2,
         desc: [
           'Dragões de verdade: nascem pequenos, crescem por meses, guardam tesouro e &cqueimam tudo em volta&r quando brigam. Dá para caçá-los ou para criar o seu desde o ovo.',
           '',
@@ -496,6 +498,7 @@ export default (ctx) => {
         title: 'Tijolo de Forja',
         icon: `${IF}:dragonforge_fire_brick`,
         deps: ['ossos'],
+        hideDeps: true,
         ...at(0, 11),
         desc: ['Tijolos de pedra com escamas de dragão. Use sempre o mesmo elemento na forja inteira: a forja de fogo só aceita sopro de fogo.'],
         tasks: [conquista('dragon_forge_brick')],

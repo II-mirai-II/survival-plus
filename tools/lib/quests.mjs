@@ -121,6 +121,7 @@ function centrar(ch) {
     const vs = nodes.map((n) => n[k])
     const meio = snap((Math.min(...vs) + Math.max(...vs)) / 2)
     for (const n of nodes) n[k] = round(n[k] - meio)
+    for (const { moldura: m } of ch.images ?? []) if (m) m.area = { ...m.area, [k]: m.area[k].map((v) => v - meio) }
   }
 }
 
@@ -332,7 +333,10 @@ const RETRATO_MIN = 1.5
 const RETRATO_ESCALA = 1.45
 function portrait(icon, reg) {
   const m = /^([a-z0-9_.-]+:[a-z0-9_./-]+)_spawn_egg$/.exec(iconItemId(icon) ?? '')
-  const tex = m && mobTexture(m[1])
+  // criatura comprida fica nos pés do quadro (para pisar no pedestal); como ícone, a cópia "_icone" vem no meio
+  const pes = m && mobTexture(m[1])
+  const meio = pes?.replace(/\.png$/, '_icone.png')
+  const tex = meio && reg?.textures.has(meio) ? meio : pes
   return tex && reg?.textures.has(tex) ? { id: 'ftbquests:custom_icon', components: { 'ftbquests:icon': tex } } : icon
 }
 
@@ -441,6 +445,25 @@ function decorations(ch, errors) {
     frames.push(f)
   }
 
+  /* colunas: [[nomes da esquerda], [nomes da direita]] põe as molduras lado a lado (a página alta demais cabe na tela) */
+  if (ch.colunas) {
+    const box0 = (fs) => ({ x0: Math.min(...fs.flatMap((f) => f.members.map((q) => q.x - ext(q)))), x1: Math.max(...fs.flatMap((f) => f.members.map((q) => q.x + ext(q)))), y0: Math.min(...fs.flatMap((f) => f.members.map((q) => q.y - ext(q)))) })
+    const cols = ch.colunas.map((nomes) => nomes.map((n) => frames.find((f) => f.nome === n) ?? errors.push(`${where}: colunas: moldura "${n}" não existe.`)).filter((f) => f.members?.length))
+    for (const f of frames) if (!cols.some((c) => c.includes(f))) errors.push(`${where}: moldura "${f.nome}" fora de colunas.`)
+    cols.forEach((fs, c) => {
+      for (const f of fs) f.alinhar = `${f.alinhar}:${c}`
+      if (!c) return
+      const prev = box0(cols[c - 1])
+      const lw = Math.max(...fs.map((f) => placaW(f.nome))) + 0.4 // a coluna do nome, à esquerda das quests
+      const dx = Math.round((prev.x1 + 2 * fs[0].pad + lw + 0.7 - box0(fs).x0) * 4) / 4
+      const dy = round(box0(cols[0]).y0 + (ch.colunasTopo ?? 0) - box0(fs).y0)
+      for (const f of fs) {
+        for (const q of f.members) ((q.x = round(q.x + dx)), (q.y = round(q.y + dy)))
+        f.area = { x: f.area.x.map((v) => v + dx), y: f.area.y.map((v) => v + dy) }
+      }
+    })
+  }
+
   /* empilhadas: o mesmo vão entre todas (a de baixo sobe ou desce, junto com tudo que está abaixo dela) */
   const GAP = 0.5
   const box = (list) => ({
@@ -461,7 +484,8 @@ function decorations(ch, errors) {
       if (delta === 0) continue
       const from = Math.min(...fs[i].members.map((q) => q.y)) - 1e-6
       const above0 = Math.max(...fs[i - 1].members.map((q) => q.y))
-      for (const q of nodes) if (q.y >= from && q.y > above0) q.y = round(q.y + delta)
+      const move = ch.colunas ? new Set(fs.slice(i).flatMap((f) => f.members)) : nodes
+      for (const q of move) if (q.y >= from && q.y > above0) q.y = round(q.y + delta)
     }
   }
 

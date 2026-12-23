@@ -9,6 +9,24 @@ export default {
   subtitle: 'O Dragão, as cidades e os élitros',
   icon: 'minecraft:end_stone',
   autofocus: 'chegada',
+  pos: {
+    chegada: [0, 0.75],
+    dragao: [2.25, -1.5],
+    ovo: [4.5, -1.5],
+    passagem: [2.25, 3],
+    cidade: [4.5, 0],
+    elitros: [6, -0.75],
+    shulker: [6, 0.75],
+    alem: [8.25, 0],
+    cidadela: [4.5, 2.25],
+    guardiao_ender: [6, 2.25],
+    mes: [4.5, 3.75],
+    mega_navio: [6, 3.75],
+    torre_shulker: [4.5, 5.25],
+    shulker_mimico: [6, 5.25],
+    torre_ancestral: [4.5, 6.75],
+    sentinela_coro: [6, 6.75]
+  },
   quests: [
     quest('chegada', {
       title: 'Bem-vindo ao End',

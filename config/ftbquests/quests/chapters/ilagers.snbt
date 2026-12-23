@@ -1,5 +1,5 @@
 {
-	autofocus_id: "015448D1CD89A091"
+	autofocus_id: "5573DFE89275D9D2"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "ilagers"
@@ -17,8 +17,8 @@
 			image: "survivalplus:textures/gui/livro/moldura.png"
 			order: -6
 			rotation: 0.0d
-			width: 11.4606d
-			x: 1.73d
+			width: 11.0612d
+			x: 1.9d
 			y: 0.0d
 		}
 		{
@@ -29,8 +29,8 @@
 			image: "survivalplus:textures/gui/livro/linha.png"
 			order: -5
 			rotation: 0.0d
-			width: 11.4606d
-			x: 1.73d
+			width: 11.0612d
+			x: 1.9d
 			y: -0.89d
 		}
 		{
@@ -41,8 +41,8 @@
 			image: "survivalplus:textures/gui/livro/linha.png"
 			order: -5
 			rotation: 0.0d
-			width: 11.4606d
-			x: 1.73d
+			width: 11.0612d
+			x: 1.9d
 			y: 0.89d
 		}
 		{
@@ -54,7 +54,7 @@
 			order: -5
 			rotation: 0.0d
 			width: 0.1167d
-			x: -3.13d
+			x: -2.79d
 			y: 0.0d
 		}
 		{
@@ -77,7 +77,7 @@
 			order: -4
 			rotation: 0.0d
 			width: 0.35d
-			x: -3.03d
+			x: -2.69d
 			y: -0.79d
 		}
 		{
@@ -99,7 +99,7 @@
 			order: -4
 			rotation: 0.0d
 			width: 0.35d
-			x: -3.03d
+			x: -2.69d
 			y: 0.79d
 		}
 		{
@@ -121,8 +121,8 @@
 			image: "survivalplus:textures/gui/livro/placa.png"
 			order: 3
 			rotation: 0.0d
-			width: 2.2689d
-			x: -1.96d
+			width: 1.9945d
+			x: -1.73d
 			y: 0.0d
 		}
 		{
@@ -132,8 +132,8 @@
 			image: "survivalplus:textures/gui/livro/linha.png"
 			order: 4
 			rotation: 0.0d
-			width: 2.2689d
-			x: -1.96d
+			width: 1.9945d
+			x: -1.73d
 			y: -0.25d
 		}
 		{
@@ -143,8 +143,8 @@
 			image: "survivalplus:textures/gui/livro/linha.png"
 			order: 4
 			rotation: 0.0d
-			width: 2.2689d
-			x: -1.96d
+			width: 1.9945d
+			x: -1.73d
 			y: 0.25d
 		}
 		{
@@ -155,7 +155,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 0.07d
-			x: -2.9d
+			x: -2.56d
 			y: 0.0d
 		}
 		{
@@ -166,7 +166,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 0.07d
-			x: -1.02d
+			x: -0.91d
 			y: 0.0d
 		}
 		{
@@ -177,7 +177,7 @@
 			rotation: 0.0d
 			text_on_image: 1b
 			width: 0.8624d
-			x: -1.96d
+			x: -1.73d
 			y: 0.0d
 		}
 		{
@@ -188,8 +188,8 @@
 			image: "survivalplus:textures/gui/livro/moldura.png"
 			order: -6
 			rotation: 0.0d
-			width: 11.4606d
-			x: 1.73d
+			width: 11.0612d
+			x: 1.9d
 			y: 3.65d
 		}
 		{
@@ -200,8 +200,8 @@
 			image: "survivalplus:textures/gui/livro/linha.png"
 			order: -5
 			rotation: 0.0d
-			width: 11.4606d
-			x: 1.73d
+			width: 11.0612d
+			x: 1.9d
 			y: 1.46d
 		}
 		{
@@ -212,8 +212,8 @@
 			image: "survivalplus:textures/gui/livro/linha.png"
 			order: -5
 			rotation: 0.0d
-			width: 11.4606d
-			x: 1.73d
+			width: 11.0612d
+			x: 1.9d
 			y: 5.84d
 		}
 		{
@@ -225,7 +225,7 @@
 			order: -5
 			rotation: 0.0d
 			width: 0.1167d
-			x: -3.13d
+			x: -2.79d
 			y: 3.65d
 		}
 		{
@@ -248,7 +248,7 @@
 			order: -4
 			rotation: 0.0d
 			width: 0.35d
-			x: -3.03d
+			x: -2.69d
 			y: 1.56d
 		}
 		{
@@ -270,7 +270,7 @@
 			order: -4
 			rotation: 0.0d
 			width: 0.35d
-			x: -3.03d
+			x: -2.69d
 			y: 5.74d
 		}
 		{
@@ -292,8 +292,8 @@
 			image: "survivalplus:textures/gui/livro/placa.png"
 			order: 3
 			rotation: 0.0d
-			width: 2.2689d
-			x: -1.96d
+			width: 1.9945d
+			x: -1.73d
 			y: 3.65d
 		}
 		{
@@ -303,8 +303,8 @@
 			image: "survivalplus:textures/gui/livro/linha.png"
 			order: 4
 			rotation: 0.0d
-			width: 2.2689d
-			x: -1.96d
+			width: 1.9945d
+			x: -1.73d
 			y: 3.4d
 		}
 		{
@@ -314,8 +314,8 @@
 			image: "survivalplus:textures/gui/livro/linha.png"
 			order: 4
 			rotation: 0.0d
-			width: 2.2689d
-			x: -1.96d
+			width: 1.9945d
+			x: -1.73d
 			y: 3.9d
 		}
 		{
@@ -326,7 +326,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 0.07d
-			x: -2.9d
+			x: -2.56d
 			y: 3.65d
 		}
 		{
@@ -337,7 +337,7 @@
 			order: 4
 			rotation: 0.0d
 			width: 0.07d
-			x: -1.02d
+			x: -0.91d
 			y: 3.65d
 		}
 		{
@@ -348,7 +348,7 @@
 			rotation: 0.0d
 			text_on_image: 1b
 			width: 1.4112d
-			x: -1.96d
+			x: -1.73d
 			y: 3.65d
 		}
 		{
@@ -359,9 +359,9 @@
 			image: "survivalplus:textures/gui/livro/moldura.png"
 			order: -6
 			rotation: 0.0d
-			width: 11.4606d
-			x: 1.73d
-			y: 10.15d
+			width: 7.9606d
+			x: 10.73d
+			y: 2.79d
 		}
 		{
 			alpha: 230
@@ -371,9 +371,9 @@
 			image: "survivalplus:textures/gui/livro/linha.png"
 			order: -5
 			rotation: 0.0d
-			width: 11.4606d
-			x: 1.73d
-			y: 6.46d
+			width: 7.9606d
+			x: 10.73d
+			y: -0.9d
 		}
 		{
 			alpha: 230
@@ -383,9 +383,9 @@
 			image: "survivalplus:textures/gui/livro/linha.png"
 			order: -5
 			rotation: 0.0d
-			width: 11.4606d
-			x: 1.73d
-			y: 13.84d
+			width: 7.9606d
+			x: 10.73d
+			y: 6.48d
 		}
 		{
 			alpha: 230
@@ -396,8 +396,8 @@
 			order: -5
 			rotation: 0.0d
 			width: 0.1167d
-			x: -3.13d
-			y: 10.15d
+			x: 7.37d
+			y: 2.79d
 		}
 		{
 			alpha: 230
@@ -408,8 +408,8 @@
 			order: -5
 			rotation: 0.0d
 			width: 0.1167d
-			x: 6.59d
-			y: 10.15d
+			x: 14.09d
+			y: 2.79d
 		}
 		{
 			color: 10275941
@@ -419,8 +419,8 @@
 			order: -4
 			rotation: 0.0d
 			width: 0.35d
-			x: -3.03d
-			y: 6.56d
+			x: 7.47d
+			y: -0.8d
 		}
 		{
 			color: 10275941
@@ -430,8 +430,8 @@
 			order: -4
 			rotation: 0.0d
 			width: 0.35d
-			x: 6.49d
-			y: 6.56d
+			x: 13.99d
+			y: -0.8d
 		}
 		{
 			color: 10275941
@@ -441,8 +441,8 @@
 			order: -4
 			rotation: 0.0d
 			width: 0.35d
-			x: -3.03d
-			y: 13.74d
+			x: 7.47d
+			y: 6.38d
 		}
 		{
 			color: 10275941
@@ -452,8 +452,8 @@
 			order: -4
 			rotation: 0.0d
 			width: 0.35d
-			x: 6.49d
-			y: 13.74d
+			x: 13.99d
+			y: 6.38d
 		}
 		{
 			alpha: 235
@@ -464,8 +464,8 @@
 			order: 3
 			rotation: 0.0d
 			width: 2.2689d
-			x: -1.96d
-			y: 10.15d
+			x: 8.54d
+			y: 2.79d
 		}
 		{
 			color: 10275941
@@ -475,8 +475,8 @@
 			order: 4
 			rotation: 0.0d
 			width: 2.2689d
-			x: -1.96d
-			y: 9.9d
+			x: 8.54d
+			y: 2.54d
 		}
 		{
 			color: 10275941
@@ -486,8 +486,8 @@
 			order: 4
 			rotation: 0.0d
 			width: 2.2689d
-			x: -1.96d
-			y: 10.4d
+			x: 8.54d
+			y: 3.04d
 		}
 		{
 			color: 10275941
@@ -497,8 +497,8 @@
 			order: 4
 			rotation: 0.0d
 			width: 0.07d
-			x: -2.9d
-			y: 10.15d
+			x: 7.6d
+			y: 2.79d
 		}
 		{
 			color: 10275941
@@ -508,8 +508,8 @@
 			order: 4
 			rotation: 0.0d
 			width: 0.07d
-			x: -1.02d
-			y: 10.15d
+			x: 9.48d
+			y: 2.79d
 		}
 		{
 			height: 0.3267d
@@ -519,8 +519,8 @@
 			rotation: 0.0d
 			text_on_image: 1b
 			width: 1.6856d
-			x: -1.96d
-			y: 10.15d
+			x: 8.54d
+			y: 2.79d
 		}
 	]
 	order_index: 7
@@ -880,8 +880,8 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 0.0d
-			y: 7.25d
+			x: 10.5d
+			y: -0.11d
 		}
 		{
 			dependencies: ["47CF08A08755E68D"]
@@ -900,8 +900,8 @@
 				item: { count: 1, id: "mutantmonsters:hulk_hammer" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 7.25d
+			x: 12.0d
+			y: -0.11d
 		}
 		{
 			dependencies: ["47CF08A08755E68D"]
@@ -925,8 +925,8 @@
 				id: "2B1A85728374D64C"
 				type: "advancement"
 			}]
-			x: 3.0d
-			y: 7.25d
+			x: 13.5d
+			y: -0.11d
 		}
 		{
 			icon: {
@@ -948,8 +948,8 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 0.0d
-			y: 8.75d
+			x: 10.5d
+			y: 1.39d
 		}
 		{
 			dependencies: ["1CE4B96336D4B4DA"]
@@ -968,8 +968,8 @@
 				item: { count: 1, id: "mutantmonsters:mutant_skeleton_chestplate" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 8.75d
+			x: 12.0d
+			y: 1.39d
 		}
 		{
 			dependencies: ["529B63BC4B79F5DA"]
@@ -993,8 +993,8 @@
 				id: "1CFE5EC8775C7C09"
 				type: "advancement"
 			}]
-			x: 3.0d
-			y: 8.75d
+			x: 13.5d
+			y: 1.39d
 		}
 		{
 			icon: {
@@ -1016,8 +1016,8 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 0.0d
-			y: 10.25d
+			x: 10.5d
+			y: 2.89d
 		}
 		{
 			dependencies: ["5581930630B159BC"]
@@ -1041,8 +1041,8 @@
 				id: "67D130FBC98CFB60"
 				type: "advancement"
 			}]
-			x: 1.5d
-			y: 10.25d
+			x: 12.0d
+			y: 2.89d
 		}
 		{
 			icon: {
@@ -1064,8 +1064,8 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 0.0d
-			y: 11.75d
+			x: 10.5d
+			y: 4.39d
 		}
 		{
 			dependencies: ["3CCC448CDF7332F9"]
@@ -1084,8 +1084,8 @@
 				item: { count: 1, id: "mutantmonsters:endersoul_hand" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 11.75d
+			x: 12.0d
+			y: 4.39d
 		}
 		{
 			icon: {
@@ -1108,8 +1108,8 @@
 				id: "48469DE6AD2953E8"
 				type: "advancement"
 			}]
-			x: 0.0d
-			y: 13.25d
+			x: 10.5d
+			y: 5.89d
 		}
 		{
 			icon: {
@@ -1132,8 +1132,8 @@
 				id: "4CD80A86C5C7B263"
 				type: "advancement"
 			}]
-			x: 1.5d
-			y: 13.25d
+			x: 12.0d
+			y: 5.89d
 		}
 		{
 			icon: {
@@ -1156,8 +1156,8 @@
 				id: "72A8D1FD13FDA6AA"
 				type: "advancement"
 			}]
-			x: 3.0d
-			y: 13.25d
+			x: 13.5d
+			y: 5.89d
 		}
 	]
 }
