@@ -57,9 +57,9 @@ Ao abrir, ele mostra os launchers do seu PC:
 # 🧰 Outras formas de baixar
 Também para quem tem Minecraft original.
 
-**CurseForge:** perfil do Survival Plus 2.0.0, válido até **30/12**
-<https://www.curseforge.com/minecraft/share/GEM3CG3d>
-No app: **Import > Use Profile Code** > `GEM3CG3d`. Depois, o **Atualizar** no Updater (mensagem acima), senão o servidor recusa a entrada.
+**CurseForge:** perfil do Survival Plus 2.0.1, válido até **30/12**
+<https://www.curseforge.com/minecraft/share/AFXJtD2a>
+No app: **Import > Use Profile Code** > `AFXJtD2a`. Depois, o **Atualizar** no Updater (mensagem acima), senão o servidor recusa a entrada.
 -# Código vencido? Crie no CurseForge um perfil vazio (**Minecraft 1.21.1** e **NeoForge 21.1.268**) e, no Updater, use **Instalar aqui > Usar este perfil**.
 
 **.mrpack (Prism e Modrinth App, sem o Updater)**
