@@ -20,7 +20,8 @@
 //
 //   node tools/discord.mjs novidade <arquivo.md> [--publicar]
 //                                                   posta no 🔁・novidades e notifica o cargo de avisos (cargoAvisos do
-//                                                   discord.json), se o texto o marcar; os ids ficam em discord.json
+//                                                   discord.json), se o texto o marcar; os ids ficam em discord.json. Arquivo já
+//                                                   postado: edita a mensagem no lugar, sem notificar de novo
 //   node tools/discord.mjs canal <canal|id>         nome do canal
 //   node tools/discord.mjs cargos                   cargos do servidor (id e nome)
 //   node tools/discord.mjs apagar <canal> <id> --publicar   apaga uma mensagem (guarde uma cópia antes; o 🍀・dev não)
@@ -283,20 +284,26 @@ function novidade(arquivo) {
   console.log(`${arquivo} → 🔁・novidades, ${mensagens.length} mensagens:`)
   if (!conferir(mensagens)) process.exit(1)
   const marca = `<@&${config.cargoAvisos}>`
-  const notifica = mensagens.some((m) => m.texto.includes(marca))
-  console.log(notifica ? '  notifica o cargo de avisos' : '  não marca o cargo de avisos: ninguém é notificado')
+  const chave = relative(ROOT, resolve(arquivo)).replace(/\\/g, '/')
+  const postadas = config.novidades?.[chave] ?? []
+  if (postadas.length && postadas.length !== mensagens.length) throw new Error(`${chave} já foi postado com ${postadas.length} mensagens: edite sem mudar a quantidade`)
+  const notifica = !postadas.length && mensagens.some((m) => m.texto.includes(marca))
+  if (postadas.length) console.log(`  já postado: edita ${postadas.join(', ')}`)
+  console.log(notifica ? '  notifica o cargo de avisos' : '  ninguém é notificado')
   if (!('publicar' in flags)) return console.log('\nNada enviado. Com --publicar, posta no 🔁・novidades.')
   const id = canal('novidades')
-  const acoes = mensagens.map(({ texto, anexos }) => {
+  const acoes = mensagens.map(({ texto, anexos }, i) => {
     const arquivos = anexos.map((a) => ({ nome: basename(a), b64: readFileSync(a).toString('base64') }))
-    const acao = { op: 'post', canal: id, texto, cargos: texto.includes(marca) ? [config.cargoAvisos] : [] }
+    const acao = postadas.length ? { op: 'patch', canal: id, id: postadas[i], texto } : { op: 'post', canal: id, texto, cargos: texto.includes(marca) ? [config.cargoAvisos] : [] }
     return arquivos.length ? { ...acao, anexos: arquivos } : acao
   })
   const resultado = noServidor(acoes)
   const ok = relatar(resultado)
-  config.novidades ??= {}
-  config.novidades[relative(ROOT, resolve(arquivo)).replace(/\\/g, '/')] = resultado.filter((r) => r.status < 300).map((r) => r.id)
-  salvarConfig()
+  if (!postadas.length) {
+    config.novidades ??= {}
+    config.novidades[chave] = resultado.filter((r) => r.status < 300).map((r) => r.id)
+    salvarConfig()
+  }
   if (!ok) process.exit(1)
 }
 

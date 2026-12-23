@@ -1,11 +1,15 @@
 <!--
-Novidade do pack 2.0 (2.0.0 e 2.0.1) e do launcher 2.5.6, postada pelo bot no 🔁・novidades em 23/12/2026, a pedido do mirai.
+Novidade do pack 2.0 (2.0.0 a 2.0.2) e do launcher 2.5.6, postada pelo bot no 🔁・novidades em 23/12/2026, a pedido do mirai.
+A 2.0.2 foi postada à parte e depois juntada aqui, também a pedido dele (a cópia está em historico/).
 Substitui o rascunho da 1.9.1, que não foi publicada.
 -->
 
 # 🏆 Survival Plus 2.0
 **🏆 Ranking do servidor**
-**Shift+Tab** abre os placares: horas de jogo, criaturas, chefes, blocos, distância e mais. Quem está em **1º lugar ganha um bônus** enquanto ficar lá. Tudo o que você já fez conta.
+**Shift+Tab** abre os placares ao vivo: horas de jogo, criaturas, chefes, blocos, distância e mais. Quem está em **1º lugar ganha um bônus** enquanto ficar lá. Tudo o que você já fez conta, e chefe novo conta para **todos que ajudaram** na luta.
+
+**♛ Títulos de campeão**
+O 1º lugar também ganha um **título com coroa** para mostrar abaixo do nick (**Shift+L**), sem perder o efeito do título comum. Ele evolui com **3** e com **7 dias** seguidos no topo. Perdeu o lugar, perdeu o título.
 
 **🔮 Relíquias**
 Itens raros de baú, com habilidades que evoluem: andar na lava, voar numa área, trocar de lugar com um inimigo (**Relics**). O livro (**L**) tem um capítulo sobre elas, e completar o capítulo dá um título novo.
