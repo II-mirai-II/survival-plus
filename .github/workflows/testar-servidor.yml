@@ -1,0 +1,30 @@
+# Sobe o servidor do pack no Linux, com um mundo novo, e confere se ele abre (tools/test-server.mjs). Só roda à mão.
+name: Testar o servidor no Linux
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: 'branch ou commit'
+        default: fila
+
+permissions:
+  contents: read
+
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - run: mkdir -p .cache/java21 && ln -s "$JAVA_HOME" .cache/java21/jdk
+      - run: node tools/test-server.mjs --cmd="list" --cmd="neoforge mods"

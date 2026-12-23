@@ -1,0 +1,66 @@
+# Lança uma versão preparada, com o servidor fechado e sem nenhum PC ligado.
+#
+# Como preparar (na véspera): a versão vai pronta para a branch "fila" (feita em cima da main) e o Release dela fica
+# como RASCUNHO, com os assets. Entre 4h e 7h50 (horário de Brasília) esta tarefa leva a main até a fila, publica o
+# Release e apaga a fila. O servidor pega a versão ao acordar, às 7h57, antes de abrir.
+# Para desistir: apague a branch "fila". Sem ela, esta tarefa não faz nada.
+name: Lançar no fechamento
+
+on:
+  schedule:
+    # Horário UTC: 7h às 10h50 = 4h às 7h50 de Brasília. Várias tentativas, porque o GitHub atrasa e pula horários.
+    - cron: '6,16,26,36,46,56 7-9 * * *'
+    - cron: '6,16,26,36 10 * * *'
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: 'conferir (não publica) ou publicar (agora, mesmo fora do horário)'
+        type: choice
+        options: [conferir, publicar]
+        default: conferir
+
+permissions:
+  contents: write
+
+concurrency: lancar
+
+jobs:
+  lancar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      MODO: ${{ github.event_name == 'schedule' && 'agendado' || inputs.modo }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: main
+      - name: Lançar
+        shell: bash
+        run: |
+          set -euo pipefail
+          if ! git rev-parse -q --verify origin/fila >/dev/null; then echo "Nada na fila."; exit 0; fi
+          FILA=$(git rev-parse origin/fila)
+          git merge-base --is-ancestor origin/main "$FILA" || { echo "::error::A fila não está em cima da main: refaça a fila."; exit 1; }
+          VERSAO=$(git show "$FILA:mirai-pack.json" | jq -r .version)
+          [ "$VERSAO" = "$(git show "$FILA:mirai-server.json" | jq -r .version)" ] || { echo "::error::As versões dos manifestos não batem."; exit 1; }
+          TAG="v$VERSAO"
+          INFO=$(gh release view "$TAG" --json isDraft,targetCommitish,assets)
+          for ASSET in Survival-Plus.mrpack Survival-Plus-Completo.zip; do
+            jq -e --arg a "$ASSET" '.assets | any(.name == $a and .state == "uploaded")' <<<"$INFO" >/dev/null || { echo "::error::O Release $TAG não tem $ASSET."; exit 1; }
+          done
+          # O .mrpack guarda o commit de onde saiu: tem de ser o da fila, senão os links dele não batem com a versão.
+          gh release download "$TAG" -p Survival-Plus.mrpack -D /tmp/pack
+          COMMIT=$(unzip -p /tmp/pack/Survival-Plus.mrpack survival-plus.json | jq -r .commit)
+          [ "$COMMIT" = "$FILA" ] || { echo "::error::O .mrpack é do commit $COMMIT, e a fila está em $FILA."; exit 1; }
+          echo "Pronto para lançar: Survival Plus $VERSAO ($FILA)"
+          if [ "$MODO" = conferir ]; then exit 0; fi
+          if [ "$MODO" = agendado ]; then
+            HORA=$(TZ=America/Sao_Paulo date +%H%M)
+            if [ "$HORA" -lt 0403 ] || [ "$HORA" -gt 0750 ]; then echo "Fora do horário ($HORA): fica para a próxima."; exit 0; fi
+          fi
+          git push origin "$FILA:refs/heads/main"
+          gh release edit "$TAG" --draft=false --latest --target "$FILA"
+          git push origin --delete fila
+          echo "Lançado: Survival Plus $VERSAO"
