@@ -9,6 +9,7 @@ Nos dois lados: um título escrito abaixo do nick de cada jogador, com um efeito
 - Alguns títulos vêm de fora do livro: matar o Dragão do End, 100 horas de jogo e ter entrado até 31/12/2026.
 - O jogador escolhe o título em uso na tela (Shift+L ou `/titulo`). **Só o efeito do título em uso vale**, e nenhum passa de um ajuste pequeno.
 - No Tab, o título em uso vem depois do nick.
+- Quem lidera um placar do ranking pode mostrar o **título de campeão** no lugar do comum. É só exibição: o efeito continua sendo o do título em uso. Detalhes em [ranking.md](ranking.md).
 - Quem ganha um título recebe o aviso com um "[Usar agora]" clicável, e os outros jogadores veem uma linha no chat.
 
 O mod também acelera o ping do Tab (veja *Ping no Tab* no `CONFIGS.md`): mede a cada 2 s e manda para o Tab a cada 2 s.
@@ -71,7 +72,7 @@ O servidor confere os títulos de quem está online na entrada e a cada 10 s.
 ## Como funciona
 
 - **Servidor:** `Servico` (conquista e escolha), `Dados` (o `SavedData`), `Livro` (lê o FTB Quests) e `Efeitos`. Os efeitos de atributo usam um modificador de id `titulos:efeito`, que não é salvo e é reaplicado na entrada, no respawn e a cada troca. Os outros (XP, saturação, dano por tipo, regeneração) são eventos da NeoForge.
-- **Rede:** `Rede` registra os pacotes: os títulos do jogador, o título em uso de cada jogador online, o pedido para abrir a tela e o pedido de troca (conferido no servidor).
+- **Rede:** `Rede` registra os pacotes: os títulos do jogador, os de campeão (`coroas`, opcional, porque nasceu no pack 2.0.2), o título em uso de cada jogador online, o pedido para abrir a tela e o pedido de troca (conferido no servidor).
 - **Jogador:** `cliente/Desenho` escreve o título no lugar do nick e sobe o nick uma linha, do mesmo jeito que o placar `belowName` do vanilla. Some junto com o nick (agachado, invisível ou longe). `cliente/TelaTitulos` é a tela.
 - **Mixins:** `KeepAliveMixin` e `PlayerListMixin` (ping, só servidor) e `PlayerRendererMixin` (desenho, só jogador).
 

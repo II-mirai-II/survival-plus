@@ -1,6 +1,9 @@
 package net.mirai.titulos.cliente;
 
+import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Map;
+import java.util.Objects;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.Button;
@@ -9,6 +12,8 @@ import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.CommonComponents;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
+import net.mirai.ranking.Campeao;
+import net.mirai.ranking.cliente.Brilho;
 import net.mirai.titulos.EstadoCliente;
 import net.mirai.titulos.Rede;
 import net.mirai.titulos.Titulo;
@@ -16,7 +21,8 @@ import net.neoforged.neoforge.network.PacketDistributor;
 
 /**
  * Todos os títulos numa grade. Os conquistados aparecem na cor deles e trocam com um clique; os que faltam ficam em
- * cinza, com o caminho para conquistar no balão do mouse.
+ * cinza, com o caminho para conquistar no balão do mouse. Quem lidera algum placar do ranking vê antes os títulos de
+ * campeão, que são só exibição: o título escolhido embaixo continua dando o efeito.
  */
 final class TelaTitulos extends Screen {
     private static final int LARGURA = 124;
@@ -26,6 +32,7 @@ final class TelaTitulos extends Screen {
     private static final int RODAPE = 32;
 
     private int pagina;
+    private final Map<Button, Campeao> coroas = new LinkedHashMap<>();
 
     TelaTitulos() {
         super(Component.translatable("titulos.tela.titulo"));
@@ -39,19 +46,34 @@ final class TelaTitulos extends Screen {
     protected void init() {
         Titulo[] todos = Titulo.values();
         int colunas = Math.max(1, Math.min(3, (width - 20 + ESPACO) / (LARGURA + ESPACO)));
-        int linhas = Math.max(1, (height - TOPO - RODAPE + ESPACO) / (ALTURA + ESPACO));
+        List<Campeao> minhas = EstadoCliente.coroas.stream().map(Campeao::ler).filter(Objects::nonNull).toList();
+        int linhasDeCoroas = (minhas.size() + colunas - 1) / colunas;
+        int topo = TOPO + (minhas.isEmpty() ? 0 : linhasDeCoroas * (ALTURA + ESPACO) + ESPACO);
+        int linhas = Math.max(1, (height - topo - RODAPE + ESPACO) / (ALTURA + ESPACO));
         int porPagina = colunas * linhas;
         int paginas = (todos.length + porPagina - 1) / porPagina;
         pagina = Math.min(pagina, paginas - 1);
 
         int esquerda = (width - (colunas * (LARGURA + ESPACO) - ESPACO)) / 2;
+        coroas.clear();
+        for (int i = 0; i < minhas.size(); i++) {
+            Campeao c = minhas.get(i);
+            boolean aMostra = c.categoria().id.equals(EstadoCliente.coroa);
+            Button botao = Button.builder(rotulo(c), b -> PacketDistributor.sendToServer(
+                            new Rede.Escolher(aMostra ? "topo" : Campeao.PREFIXO + c.categoria().id)))
+                    .bounds(esquerda + (i % colunas) * (LARGURA + ESPACO), TOPO + (i / colunas) * (ALTURA + ESPACO), LARGURA, ALTURA)
+                    .tooltip(Tooltip.create(balao(c, aMostra)))
+                    .build();
+            coroas.put(botao, c);
+            addRenderableWidget(botao);
+        }
         List<String> meus = EstadoCliente.meus;
         int inicio = pagina * porPagina;
         for (int i = inicio; i < Math.min(todos.length, inicio + porPagina); i++) {
             Titulo t = todos[i];
             int pos = i - inicio;
             int x = esquerda + (pos % colunas) * (LARGURA + ESPACO);
-            int y = TOPO + (pos / colunas) * (ALTURA + ESPACO);
+            int y = topo + (pos / colunas) * (ALTURA + ESPACO);
             boolean tem = meus.contains(t.id);
             boolean emUso = t.id.equals(EstadoCliente.ativo);
             Button botao = Button.builder(rotulo(t, tem, emUso), b -> escolher(t))
@@ -94,12 +116,26 @@ final class TelaTitulos extends Screen {
         return texto;
     }
 
+    private static Component rotulo(Campeao c) {
+        Component nome = Brilho.texto(c);
+        return c.categoria().id.equals(EstadoCliente.coroa) ? Component.literal("» ").append(nome).append(" «") : nome;
+    }
+
+    private static Component balao(Campeao c, boolean aMostra) {
+        return Component.empty().append(c.texto().withStyle(ChatFormatting.BOLD)).append("\n")
+                .append(Component.translatable("ranking.campeao.origem", c.categoria().nome()).withStyle(ChatFormatting.GRAY)).append("\n")
+                .append(c.niveis()).append("\n")
+                .append(Component.translatable("ranking.campeao.sem_efeito").withStyle(ChatFormatting.GRAY)).append("\n")
+                .append(Component.translatable(aMostra ? "titulos.tela.coroa.tirar" : "titulos.tela.coroa.mostrar").withStyle(ChatFormatting.YELLOW));
+    }
+
     private void escolher(Titulo t) {
         PacketDistributor.sendToServer(new Rede.Escolher(t.id));
     }
 
     @Override
     public void render(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
+        coroas.forEach((botao, c) -> botao.setMessage(rotulo(c)));
         super.render(graphics, mouseX, mouseY, partialTick);
         graphics.drawCenteredString(font, title, width / 2, 10, 0xFFFFFF);
         int total = Titulo.values().length;

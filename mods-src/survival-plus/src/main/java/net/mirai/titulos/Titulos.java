@@ -5,9 +5,11 @@ import com.mojang.brigadier.arguments.StringArgumentType;
 import com.mojang.brigadier.context.CommandContext;
 import com.mojang.brigadier.exceptions.CommandSyntaxException;
 import com.mojang.brigadier.suggestion.SuggestionProvider;
+import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.HashMap;
 import java.util.Iterator;
+import java.util.List;
 import java.util.Map;
 import java.util.Set;
 import java.util.UUID;
@@ -21,6 +23,8 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.scores.PlayerTeam;
+import net.mirai.ranking.Campeao;
+import net.mirai.ranking.Ranking;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.loading.FMLEnvironment;
 import net.neoforged.neoforge.common.NeoForge;
@@ -89,10 +93,22 @@ public final class Titulos {
     /** No Tab, o título em uso vem depois do nick. O servidor manda o texto, e cada um lê no idioma do próprio jogo. */
     private static void nomeNoTab(PlayerEvent.TabListNameFormat event) {
         if (!(event.getEntity() instanceof ServerPlayer player)) return;
-        Titulo titulo = Dados.de(player.server).emUso(player.getUUID());
-        if (titulo == null) return;
+        Dados dados = Dados.de(player.server);
+        Campeao campeao = dados.campeao(player.server, player.getUUID());
+        Titulo titulo = dados.emUso(player.getUUID());
+        if (campeao == null && titulo == null) return;
         Component nome = event.getDisplayName() != null ? event.getDisplayName() : PlayerTeam.formatNameForTeam(player.getTeam(), player.getName());
-        event.setDisplayName(Component.empty().append(nome).append(Component.literal(" · ").withStyle(ChatFormatting.DARK_GRAY)).append(titulo.nome()));
+        event.setDisplayName(Component.empty().append(nome).append(Component.literal(" · ").withStyle(ChatFormatting.DARK_GRAY)).append(campeao != null ? campeao.texto() : titulo.nome()));
+    }
+
+    /** O 1º lugar de algum placar mudou de dono, ou um título de campeão subiu de nível. */
+    public static void coroasMudaram(MinecraftServer server) {
+        for (ServerPlayer player : server.getPlayerList().getPlayers()) Servico.enviarMeus(player);
+        Servico.enviarAtivos(server);
+    }
+
+    public static void coroou(ServerPlayer player, Campeao campeao, boolean silencio) {
+        Servico.coroou(player, campeao, silencio);
     }
 
     private void entrou(ServerPlayer player) {
@@ -115,6 +131,7 @@ public final class Titulos {
             ServerPlayer player = server.getPlayerList().getPlayer(entrada.getKey());
             if (player == null) continue;
             Servico.conferir(player);
+            Servico.apresentarCoroas(player);
             // Na primeira entrada o Novato só passa a valer agora.
             Efeitos.aplicar(player, Dados.de(server).emUso(player.getUUID()));
             reenviarAtivos = true;
@@ -133,7 +150,9 @@ public final class Titulos {
     private static void comandos(CommandDispatcher<CommandSourceStack> dispatcher) {
         SuggestionProvider<CommandSourceStack> meus = (ctx, builder) -> {
             ServerPlayer player = ctx.getSource().getPlayer();
-            Set<String> ids = player == null ? Set.of() : Dados.de(ctx.getSource().getServer()).titulos.getOrDefault(player.getUUID(), Set.of());
+            if (player == null) return builder.buildFuture();
+            List<String> ids = new ArrayList<>(Dados.de(player.server).titulos.getOrDefault(player.getUUID(), Set.of()));
+            for (Campeao c : Ranking.coroas(player.server, player.getUUID())) ids.add(Campeao.PREFIXO + c.categoria().id);
             return SharedSuggestionProvider.suggest(ids, builder);
         };
         SuggestionProvider<CommandSourceStack> todos = (ctx, builder) ->

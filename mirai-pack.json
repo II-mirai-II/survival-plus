@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "name": "Survival Plus",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
@@ -13,7 +13,7 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha1": "979f163e58443c760c4847fa5f15b8964123cf20",
+      "sha1": "3b3347cb66231f93111a0dbc928e7711e0c05b2d",
       "size": 393
     },
     {
@@ -190,8 +190,8 @@
     },
     {
       "path": "config/ftbquests/quests/lang/pt_br.snbt",
-      "sha1": "7af2a62edec65f9ef277e716e4fb22367c474f91",
-      "size": 196279
+      "sha1": "39f626f7e5eabf24c6c3a46c66490662945ca68f",
+      "size": 196500
     },
     {
       "path": "config/guardvillagers-common.toml",
@@ -1197,9 +1197,9 @@
       "url": "https://cdn.modrinth.com/data/guitPqEi/versions/px0CCB06/StorageDrawers-neoforge-1.21.1-13.11.4.jar"
     },
     {
-      "path": "mods/survivalplus-1.1.1.jar",
-      "sha1": "02114586e0e7bdb80a5b141836f0b2840f2d745b",
-      "size": 115799
+      "path": "mods/survivalplus-1.1.2.jar",
+      "sha1": "9fda8c05d55586fb9583e1e14869493429f0d7d4",
+      "size": 135341
     },
     {
       "path": "mods/toms_storage-1.21-2.4.2.jar",

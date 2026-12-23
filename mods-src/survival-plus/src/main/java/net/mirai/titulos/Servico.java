@@ -19,6 +19,8 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.stats.Stats;
+import net.mirai.ranking.Campeao;
+import net.mirai.ranking.Ranking;
 import net.neoforged.neoforge.network.PacketDistributor;
 
 /** Conquista, troca e avisos. Tudo roda na thread do servidor. */
@@ -27,6 +29,9 @@ final class Servico {
     private static final LocalDate FIM_PIONEIRO = LocalDate.of(2027, 1, 1);
     private static final ZoneId BRASILIA = ZoneId.of("America/Sao_Paulo");
     private static final long TICKS_POR_HORA = 72_000L;
+
+    /** Pedido para voltar a mostrar o título comum. */
+    static final String SEM_COROA = "topo";
 
     private Servico() {}
 
@@ -85,16 +90,20 @@ final class Servico {
     }
 
     private static void anunciar(ServerPlayer player, Titulo t) {
-        MutableComponent usar = Component.translatable("titulos.usar").withStyle(style -> style
-                .withColor(ChatFormatting.GREEN)
-                .withClickEvent(new ClickEvent(ClickEvent.Action.RUN_COMMAND, "/titulo usar " + t.id))
-                .withHoverEvent(new HoverEvent(HoverEvent.Action.SHOW_TEXT, t.descricaoEfeito())));
+        MutableComponent usar = botaoUsar(t.id, t.descricaoEfeito());
         player.sendSystemMessage(Component.translatable("titulos.ganhou", nomeComEfeito(t), t.descricaoEfeito())
                 .withStyle(ChatFormatting.GRAY).append(" ").append(usar));
         Component todos = Component.translatable("titulos.ganhou.todos", player.getDisplayName(), nomeComEfeito(t)).withStyle(ChatFormatting.GRAY);
         for (ServerPlayer outro : player.server.getPlayerList().getPlayers()) {
             if (outro != player) outro.sendSystemMessage(todos);
         }
+    }
+
+    private static MutableComponent botaoUsar(String id, Component balao) {
+        return Component.translatable("titulos.usar").withStyle(style -> style
+                .withColor(ChatFormatting.GREEN)
+                .withClickEvent(new ClickEvent(ClickEvent.Action.RUN_COMMAND, "/titulo usar " + id))
+                .withHoverEvent(new HoverEvent(HoverEvent.Action.SHOW_TEXT, balao)));
     }
 
     /** O nome do título com o efeito no balão do mouse. */
@@ -109,6 +118,7 @@ final class Servico {
 
     /** Troca o título em uso. {@code forcar} vale para op, que pode usar qualquer título. */
     static boolean escolher(ServerPlayer player, String id, boolean forcar) {
+        if (id.equals(SEM_COROA) || id.startsWith(Campeao.PREFIXO)) return mostrarCoroa(player, id);
         Titulo t = Titulo.porId(id);
         Dados dados = Dados.de(player.server);
         Set<String> meus = dados.titulos.get(player.getUUID());
@@ -123,6 +133,47 @@ final class Servico {
         enviarMeus(player);
         enviarAtivos(player.server);
         return true;
+    }
+
+    /** Põe ou tira o título de campeão. O título comum continua escolhido, e o efeito dele também. */
+    private static boolean mostrarCoroa(ServerPlayer player, String id) {
+        Dados dados = Dados.de(player.server);
+        Campeao pedido = Campeao.ler(id);
+        Campeao meu = null;
+        for (Campeao c : Ranking.coroas(player.server, player.getUUID())) if (pedido != null && c.categoria() == pedido.categoria()) meu = c;
+        if (!id.equals(SEM_COROA) && meu == null) {
+            player.sendSystemMessage(Component.translatable("titulos.coroa.nao_tem").withStyle(ChatFormatting.RED));
+            return false;
+        }
+        dados.coroa.put(player.getUUID(), meu == null ? "" : meu.categoria().id);
+        dados.setDirty();
+        player.sendSystemMessage((meu == null ? Component.translatable("titulos.coroa.tirou")
+                : Component.translatable("titulos.coroa.usando", meu.texto())).withStyle(ChatFormatting.GRAY));
+        enviarMeus(player);
+        enviarAtivos(player.server);
+        return true;
+    }
+
+    /** Acabou de chegar ao topo de um placar. Em silêncio (liderança trocando toda hora), só avisa quem nunca soube. */
+    static void coroou(ServerPlayer player, Campeao campeao, boolean silencio) {
+        Dados dados = Dados.de(player.server);
+        if (silencio && dados.coroa.containsKey(player.getUUID())) return;
+        // Já mostrava o deste placar antes de perder o topo: ele volta sozinho.
+        if (campeao.categoria().id.equals(dados.coroa.get(player.getUUID()))) return;
+        dados.coroa.putIfAbsent(player.getUUID(), "");
+        dados.setDirty();
+        player.sendSystemMessage(Component.translatable("titulos.coroa.ganhou", campeao.texto()).withStyle(ChatFormatting.GRAY)
+                .append(" ").append(botaoUsar(Campeao.PREFIXO + campeao.categoria().id, Component.translatable("titulos.coroa.evolui"))));
+    }
+
+    /** Quem já liderava quando os títulos de campeão chegaram fica sabendo na entrada, uma vez só. */
+    static void apresentarCoroas(ServerPlayer player) {
+        Dados dados = Dados.de(player.server);
+        if (dados.coroa.containsKey(player.getUUID()) || Ranking.coroas(player.server, player.getUUID()).isEmpty()) return;
+        dados.coroa.put(player.getUUID(), "");
+        dados.setDirty();
+        player.sendSystemMessage(Component.literal("♛ ").withStyle(ChatFormatting.GOLD)
+                .append(Component.translatable("titulos.coroa.apresentar", atalho()).withStyle(ChatFormatting.GRAY)));
     }
 
     /** Dá um título (comando de op). */
@@ -154,14 +205,19 @@ final class Servico {
         List<String> meus = List.copyOf(dados.titulos.getOrDefault(player.getUUID(), Set.of()));
         String ativo = dados.ativo.getOrDefault(player.getUUID(), "");
         PacketDistributor.sendToPlayer(player, new Rede.Meus(meus, ativo));
+        if (!player.connection.hasChannel(Rede.Coroas.TYPE)) return;
+        Campeao mostrado = dados.campeao(player.server, player.getUUID());
+        PacketDistributor.sendToPlayer(player, new Rede.Coroas(
+                Ranking.coroas(player.server, player.getUUID()).stream().map(Campeao::id).toList(), mostrado == null ? "" : mostrado.categoria().id));
     }
 
     static void enviarAtivos(MinecraftServer server) {
         Dados dados = Dados.de(server);
         Map<UUID, String> ativos = new HashMap<>();
         for (ServerPlayer p : server.getPlayerList().getPlayers()) {
-            String id = dados.ativo.get(p.getUUID());
-            if (id != null && Titulo.porId(id) != null) ativos.put(p.getUUID(), id);
+            Campeao campeao = dados.campeao(server, p.getUUID());
+            String id = campeao != null ? campeao.id() : dados.ativo.get(p.getUUID());
+            if (campeao != null || Titulo.porId(id) != null) ativos.put(p.getUUID(), id);
         }
         PacketDistributor.sendToAllPlayers(new Rede.Ativos(ativos));
         // Só vai para os outros o nome que mudou.

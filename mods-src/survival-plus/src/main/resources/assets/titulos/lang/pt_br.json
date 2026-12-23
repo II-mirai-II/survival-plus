@@ -140,5 +140,14 @@
 
   "titulos.titulo.pioneiro": "Pioneiro",
   "titulos.efeito.pioneiro": "a fome demora um pouco mais (+1 de saturação a cada 5 min)",
-  "titulos.origem.pioneiro": "jogue no servidor até 31/12/2026"
+  "titulos.origem.pioneiro": "jogue no servidor até 31/12/2026",
+
+  "titulos.coroa.ganhou": "Você chegou ao topo e ganhou o título %s, seu enquanto liderar.",
+  "titulos.coroa.evolui": "Aparece no lugar do título comum, que continua dando o efeito. Evolui com 3 e com 7 dias no topo.",
+  "titulos.coroa.apresentar": "Você lidera o ranking e tem um título de campeão, seu enquanto ficar no topo. Escolha com %s.",
+  "titulos.coroa.usando": "Título de campeão à mostra: %s",
+  "titulos.coroa.tirou": "Você voltou a mostrar o título comum",
+  "titulos.coroa.nao_tem": "Esse título é só de quem lidera o placar",
+  "titulos.tela.coroa.mostrar": "Clique para mostrar abaixo do nick",
+  "titulos.tela.coroa.tirar": "À mostra. Clique para voltar ao título comum"
 }

@@ -5,7 +5,7 @@ Um mod só, nos dois lados, com tudo o que o grupo fez para o servidor. **Tudo o
 | Parte | Pacote | Lado | O que faz |
 |---|---|---|---|
 | [Títulos](docs/titulos.md) | `net.mirai.titulos` | ambos | Título abaixo do nick e no Tab, com um efeito pequeno, e o ping do Tab a cada 2 s |
-| [Ranking](docs/ranking.md) | `net.mirai.ranking` | ambos | Placares do servidor (Shift+Tab), com um prêmio pequeno para o 1º lugar de cada um |
+| [Ranking](docs/ranking.md) | `net.mirai.ranking` | ambos | Placares do servidor (Shift+Tab), com um prêmio pequeno e um título de campeão para o 1º lugar de cada um |
 | [Claim Guard](docs/claim-guard.md) | `net.mirai.claimguard` | servidor | Os monstros do Ice and Fire não quebram blocos dentro de um terreno |
 | [Boas-vindas](docs/boas-vindas.md) | `net.mirai.boasvindas` | servidor | Mensagem no chat de quem entra (`config/boasvindas.json`) |
 | Correções | `net.mirai.correcoes` | ambos | Falhas de outros mods, corrigidas por mixin (tabela abaixo) |

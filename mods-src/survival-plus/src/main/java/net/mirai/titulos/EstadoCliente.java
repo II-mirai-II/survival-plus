@@ -10,6 +10,10 @@ public final class EstadoCliente {
     public static volatile String ativo = "";
     public static volatile Map<UUID, String> ativos = Map.of();
 
+    /** Os títulos de campeão do próprio jogador ({@code topo.<placar>.<nível>}) e o placar do que está à mostra. */
+    public static volatile List<String> coroas = List.of();
+    public static volatile String coroa = "";
+
     private EstadoCliente() {}
 
     /** Ao sair do servidor, para não levar os títulos de um mundo para outro. */
@@ -17,5 +21,7 @@ public final class EstadoCliente {
         meus = List.of();
         ativo = "";
         ativos = Map.of();
+        coroas = List.of();
+        coroa = "";
     }
 }

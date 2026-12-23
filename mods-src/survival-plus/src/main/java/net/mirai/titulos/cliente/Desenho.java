@@ -10,6 +10,8 @@ import net.minecraft.client.renderer.entity.player.PlayerRenderer;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.entity.EntityAttachment;
 import net.minecraft.world.phys.Vec3;
+import net.mirai.ranking.Campeao;
+import net.mirai.ranking.cliente.Brilho;
 import net.mirai.titulos.EstadoCliente;
 import net.mirai.titulos.Titulo;
 import net.neoforged.neoforge.client.ClientHooks;
@@ -24,14 +26,16 @@ public final class Desenho {
 
     public static void titulo(PlayerRenderer renderer, AbstractClientPlayer player, PoseStack pose, MultiBufferSource buffers, int luz,
             float parcial) {
-        Titulo titulo = Titulo.porId(EstadoCliente.ativos.get(player.getUUID()));
-        if (titulo == null) return;
+        String id = EstadoCliente.ativos.get(player.getUUID());
+        Campeao campeao = Campeao.ler(id);
+        Titulo titulo = Titulo.porId(id);
+        if (campeao == null && titulo == null) return;
         EntityRenderDispatcher dispatcher = Minecraft.getInstance().getEntityRenderDispatcher();
         if (!ClientHooks.isNameplateInRenderDistance(player, dispatcher.distanceToSqr(player))) return;
         Vec3 ponto = player.getAttachments().getNullable(EntityAttachment.NAME_TAG, 0, player.getViewYRot(parcial));
         if (ponto == null) return;
 
-        Component texto = titulo.nome();
+        Component texto = campeao != null ? Brilho.texto(campeao) : titulo.nome();
         boolean atravessa = !player.isDiscrete();
         pose.pushPose();
         pose.translate(ponto.x, ponto.y + 0.5, ponto.z);

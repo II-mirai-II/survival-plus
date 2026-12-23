@@ -140,5 +140,14 @@
 
   "titulos.titulo.pioneiro": "Pioneer",
   "titulos.efeito.pioneiro": "hunger takes a bit longer (+1 saturation every 5 min)",
-  "titulos.origem.pioneiro": "play on the server by 12/31/2026"
+  "titulos.origem.pioneiro": "play on the server by 12/31/2026",
+
+  "titulos.coroa.ganhou": "You reached the top and earned the title %s, yours while you lead.",
+  "titulos.coroa.evolui": "Shown instead of your regular title, which keeps its effect. Evolves after 3 and 7 days on top.",
+  "titulos.coroa.apresentar": "You lead the ranking and have a champion title, yours while you stay on top. Pick it with %s.",
+  "titulos.coroa.usando": "Champion title shown: %s",
+  "titulos.coroa.tirou": "You are showing your regular title again",
+  "titulos.coroa.nao_tem": "That title belongs to whoever leads the board",
+  "titulos.tela.coroa.mostrar": "Click to show it below your name",
+  "titulos.tela.coroa.tirar": "Shown. Click to go back to your regular title"
 }

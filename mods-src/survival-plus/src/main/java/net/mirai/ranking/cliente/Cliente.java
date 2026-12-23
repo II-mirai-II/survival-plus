@@ -2,6 +2,7 @@ package net.mirai.ranking.cliente;
 
 import com.mojang.blaze3d.platform.InputConstants;
 import java.util.List;
+import java.util.Map;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
 import net.mirai.ranking.Rede;
@@ -22,6 +23,8 @@ public final class Cliente {
 
     /** A última resposta do servidor: a tela reabre com ela enquanto a nova não chega. */
     static List<Rede.Tabela> tabelas = List.of();
+    /** Há quanto tempo (ms) cada líder está no topo. */
+    public static Map<String, Long> reinados = Map.of();
 
     private Cliente() {}
 
@@ -30,7 +33,10 @@ public final class Cliente {
         NeoForge.EVENT_BUS.addListener(ClientTickEvent.Post.class, event -> {
             while (TECLA.consumeClick()) abrir();
         });
-        NeoForge.EVENT_BUS.addListener(ClientPlayerNetworkEvent.LoggingOut.class, event -> tabelas = List.of());
+        NeoForge.EVENT_BUS.addListener(ClientPlayerNetworkEvent.LoggingOut.class, event -> {
+            tabelas = List.of();
+            reinados = Map.of();
+        });
     }
 
     public static void abrir() {

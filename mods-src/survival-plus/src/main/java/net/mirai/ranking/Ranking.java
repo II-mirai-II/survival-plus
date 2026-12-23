@@ -2,6 +2,7 @@ package net.mirai.ranking;
 
 import java.util.ArrayList;
 import java.util.EnumMap;
+import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.UUID;
@@ -16,11 +17,13 @@ import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.ai.attributes.AttributeInstance;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.mirai.survivalplus.SurvivalPlus;
+import net.mirai.titulos.Titulos;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.loading.FMLEnvironment;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.common.UsernameCache;
 import net.neoforged.neoforge.event.RegisterCommandsEvent;
+import net.neoforged.neoforge.event.TagsUpdatedEvent;
 import net.neoforged.neoforge.event.entity.player.PlayerEvent;
 import net.neoforged.neoforge.event.entity.player.PlayerXpEvent;
 import net.neoforged.neoforge.event.server.ServerStartedEvent;
@@ -34,8 +37,10 @@ import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
  * no topo. Tudo roda na thread do servidor.
  */
 public final class Ranking {
-    /** De quanto em quanto tempo os placares são refeitos (30 s). */
-    private static final int INTERVALO = 600;
+    /** De quanto em quanto tempo os placares são refeitos (2 s). */
+    private static final int INTERVALO = 40;
+    /** A tela aberta pede os placares a cada 100 ticks: quem pediu há menos que isto ainda está olhando. */
+    private static final int OLHANDO = 120;
     /** Dois jogadores disputando ponto a ponto não enchem o chat: um aviso por placar a cada 10 min. */
     private static final int SILENCIO = 12_000;
     private static final int LINHAS = 10;
@@ -45,6 +50,10 @@ public final class Ranking {
     private final Placar placar = new Placar();
     private final Map<Categoria, List<Placar.Posicao>> tabelas = new EnumMap<>(Categoria.class);
     private final Map<Categoria, Integer> ultimoAviso = new EnumMap<>(Categoria.class);
+    /** O último nível visto do título de campeão de cada placar. */
+    private final Map<Categoria, Integer> niveis = new EnumMap<>(Categoria.class);
+    /** Quem está com a tela aberta e o tick do último pedido. */
+    private final Map<UUID, Integer> olhando = new HashMap<>();
 
     public Ranking(IEventBus modBus) {
         ativo = this;
@@ -58,10 +67,16 @@ public final class Ranking {
         NeoForge.EVENT_BUS.addListener(ServerStoppedEvent.class, event -> {
             tabelas.clear();
             ultimoAviso.clear();
+            olhando.clear();
+            niveis.clear();
         });
         NeoForge.EVENT_BUS.addListener(ServerTickEvent.Post.class, event -> {
-            if (event.getServer().getTickCount() % INTERVALO == 0) refazer(event.getServer());
+            if (event.getServer().getTickCount() % INTERVALO != 0) return;
+            refazer(event.getServer());
+            mostrar(event.getServer());
         });
+        NeoForge.EVENT_BUS.addListener(TagsUpdatedEvent.class, event -> placar.esquecerTipos());
+        Chefes.iniciar();
         NeoForge.EVENT_BUS.addListener(PlayerEvent.PlayerLoggedInEvent.class, event -> {
             if (event.getEntity() instanceof ServerPlayer player) premiar(player);
         });
@@ -93,27 +108,64 @@ public final class Ranking {
             tabelas.put(c, tabela);
             if (tabela.isEmpty() || tabela.getFirst().uuid().equals(antes)) continue;
             Placar.Posicao novo = tabela.getFirst();
-            dados.lideres.put(c, novo.uuid());
-            dados.setDirty();
+            long reinado = dados.reinado(c);
+            dados.coroar(c, novo.uuid());
+            niveis.put(c, 1);
             mudou = true;
-            if (antes != null) avisar(server, c, novo, UsernameCache.getLastKnownUsername(antes));
+            if (antes != null) avisar(server, c, novo, UsernameCache.getLastKnownUsername(antes), reinado);
         }
         if (mudou) for (ServerPlayer player : server.getPlayerList().getPlayers()) premiar(player);
+        if (evoluir(server, dados) || mudou) Titulos.coroasMudaram(server);
     }
 
-    private void avisar(MinecraftServer server, Categoria c, Placar.Posicao novo, String antes) {
+    /** Com três e com sete dias no topo, o título de campeão sobe de nível. */
+    private boolean evoluir(MinecraftServer server, Lideres dados) {
+        boolean mudou = false;
+        for (Map.Entry<Categoria, UUID> e : dados.lideres.entrySet()) {
+            Categoria c = e.getKey();
+            Campeao campeao = Campeao.de(c, dados.reinado(c));
+            Integer antes = niveis.put(c, campeao.nivel());
+            // Na primeira vez depois de abrir o servidor ainda não há com o que comparar.
+            if (antes == null || antes >= campeao.nivel()) continue;
+            mudou = true;
+            String nome = UsernameCache.getLastKnownUsername(e.getValue());
+            if (nome != null) anunciar(server, Component.translatable("ranking.evoluiu", Component.literal(nome).withStyle(ChatFormatting.WHITE),
+                    dados.reinado(c) / Campeao.DIA, c.nome().withStyle(ChatFormatting.YELLOW), campeao.texto()));
+        }
+        return mudou;
+    }
+
+    private void avisar(MinecraftServer server, Categoria c, Placar.Posicao novo, String antes, long reinado) {
         int agora = server.getTickCount();
         Integer ultimo = ultimoAviso.get(c);
-        if (ultimo != null && agora - ultimo < SILENCIO) return;
+        boolean silencio = ultimo != null && agora - ultimo < SILENCIO;
+        ServerPlayer campeao = server.getPlayerList().getPlayer(novo.uuid());
+        if (campeao != null) Titulos.coroou(campeao, new Campeao(c, 1), silencio);
+        if (silencio) return;
         ultimoAviso.put(c, agora);
         MutableComponent placarNome = c.nome().withStyle(style -> style.withColor(ChatFormatting.YELLOW)
                 .withHoverEvent(new HoverEvent(HoverEvent.Action.SHOW_TEXT, c.premio())));
         Component nome = Component.literal(novo.nome()).withStyle(ChatFormatting.WHITE);
-        Component texto = antes == null
-                ? Component.translatable("ranking.lider", nome, placarNome)
-                : Component.translatable("ranking.lider.de", nome, placarNome, Component.literal(antes).withStyle(ChatFormatting.WHITE));
+        Component rival = antes == null ? null : Component.literal(antes).withStyle(ChatFormatting.WHITE);
+        long dias = reinado / Campeao.DIA;
+        anunciar(server, rival == null ? Component.translatable("ranking.lider", nome, placarNome)
+                : dias < 2 ? Component.translatable("ranking.lider.de", nome, placarNome, rival)
+                : Component.translatable("ranking.lider.reinado", nome, placarNome, dias, rival));
+    }
+
+    private static void anunciar(MinecraftServer server, MutableComponent texto) {
         server.getPlayerList().broadcastSystemMessage(
-                Component.literal("★ ").withStyle(ChatFormatting.GOLD).append(texto.copy().withStyle(ChatFormatting.GRAY)), false);
+                Component.literal("★ ").withStyle(ChatFormatting.GOLD).append(texto.withStyle(ChatFormatting.GRAY)), false);
+    }
+
+    /** Os títulos de campeão que o jogador tem agora. */
+    public static List<Campeao> coroas(MinecraftServer server, UUID uuid) {
+        Lideres dados = Lideres.de(server);
+        List<Campeao> lista = new ArrayList<>();
+        dados.lideres.forEach((c, lider) -> {
+            if (lider.equals(uuid)) lista.add(Campeao.de(c, dados.reinado(c)));
+        });
+        return lista;
     }
 
     /** Põe os prêmios de quem lidera e tira os de quem perdeu o lugar. */
@@ -141,8 +193,23 @@ public final class Ranking {
         event.setAmount(event.getAmount() + inteiro);
     }
 
-    /** Manda os placares para quem abriu a tela. */
-    static void enviar(ServerPlayer player) {
+    /** Quem está com a tela aberta vê os números mudarem sozinhos. */
+    private void mostrar(MinecraftServer server) {
+        int agora = server.getTickCount();
+        olhando.values().removeIf(pedido -> agora - pedido > OLHANDO);
+        for (UUID uuid : olhando.keySet()) {
+            ServerPlayer player = server.getPlayerList().getPlayer(uuid);
+            if (player != null) enviar(player);
+        }
+    }
+
+    /** A tela abriu, ou continua aberta. */
+    static void pediu(ServerPlayer player) {
+        ativo.olhando.put(player.getUUID(), player.server.getTickCount());
+        enviar(player);
+    }
+
+    private static void enviar(ServerPlayer player) {
         List<Rede.Tabela> lista = new ArrayList<>();
         for (Categoria c : Categoria.values()) {
             List<Placar.Posicao> tabela = ativo.tabelas.getOrDefault(c, List.of());
@@ -156,5 +223,10 @@ public final class Ranking {
             lista.add(new Rede.Tabela(c.id, topo, minha, minha == 0 ? 0 : tabela.get(minha - 1).valor()));
         }
         PacketDistributor.sendToPlayer(player, new Rede.Placares(lista));
+        if (!player.connection.hasChannel(Rede.Reinados.TYPE)) return;
+        Lideres dados = Lideres.de(player.server);
+        Map<String, Long> reinados = new HashMap<>();
+        for (Categoria c : dados.lideres.keySet()) reinados.put(c.id, dados.reinado(c));
+        PacketDistributor.sendToPlayer(player, new Rede.Reinados(reinados));
     }
 }

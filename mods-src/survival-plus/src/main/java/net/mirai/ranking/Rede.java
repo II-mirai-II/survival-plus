@@ -1,6 +1,8 @@
 package net.mirai.ranking;
 
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.UUID;
 import net.minecraft.core.UUIDUtil;
 import net.minecraft.network.RegistryFriendlyByteBuf;
@@ -39,6 +41,18 @@ public final class Rede {
         }
     }
 
+    /** Há quanto tempo (ms) cada líder está no topo. Opcional: quem ainda está no pack 2.0.1 não conhece este pacote. */
+    public record Reinados(Map<String, Long> reinados) implements CustomPacketPayload {
+        public static final Type<Reinados> TYPE = new Type<>(Ranking.id("reinados"));
+        public static final StreamCodec<RegistryFriendlyByteBuf, Reinados> CODEC = StreamCodec.composite(
+                ByteBufCodecs.map(HashMap::new, ByteBufCodecs.STRING_UTF8, ByteBufCodecs.VAR_LONG), Reinados::reinados, Reinados::new);
+
+        @Override
+        public Type<Reinados> type() {
+            return TYPE;
+        }
+    }
+
     /** A tela abriu (ou continua aberta) e quer os números de agora. */
     public record Pedir() implements CustomPacketPayload {
         public static final Type<Pedir> TYPE = new Type<>(Ranking.id("pedir_placares"));
@@ -66,11 +80,14 @@ public final class Rede {
         registrar.playToClient(Placares.TYPE, Placares.CODEC, (pacote, contexto) -> {
             if (FMLEnvironment.dist.isClient()) net.mirai.ranking.cliente.Cliente.chegou(pacote.tabelas());
         });
+        registrar.optional().playToClient(Reinados.TYPE, Reinados.CODEC, (pacote, contexto) -> {
+            if (FMLEnvironment.dist.isClient()) net.mirai.ranking.cliente.Cliente.reinados = Map.copyOf(pacote.reinados());
+        });
         registrar.playToClient(Abrir.TYPE, Abrir.CODEC, (pacote, contexto) -> {
             if (FMLEnvironment.dist.isClient()) net.mirai.ranking.cliente.Cliente.abrir();
         });
         registrar.playToServer(Pedir.TYPE, Pedir.CODEC, (pacote, contexto) -> {
-            if (contexto.player() instanceof ServerPlayer player) Ranking.enviar(player);
+            if (contexto.player() instanceof ServerPlayer player) Ranking.pediu(player);
         });
     }
 }

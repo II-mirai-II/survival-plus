@@ -12,6 +12,8 @@ import net.minecraft.nbt.StringTag;
 import net.minecraft.nbt.Tag;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.world.level.saveddata.SavedData;
+import net.mirai.ranking.Campeao;
+import net.mirai.ranking.Ranking;
 
 /**
  * Títulos de cada jogador, guardados no mundo ({@code world/data/titulos.dat}). Um id que deixou de existir fica
@@ -23,6 +25,8 @@ public final class Dados extends SavedData {
     /** Quem já passou pelo mod; a ordem é a da conquista. */
     final Map<UUID, Set<String>> titulos = new HashMap<>();
     final Map<UUID, String> ativo = new HashMap<>();
+    /** O placar cujo título de campeão a pessoa quer mostrar. Vazio: já foi avisada, mas não escolheu nenhum. */
+    final Map<UUID, String> coroa = new HashMap<>();
 
     public static Dados de(MinecraftServer server) {
         return server.overworld().getDataStorage().computeIfAbsent(FABRICA, "titulos");
@@ -43,6 +47,7 @@ public final class Dados extends SavedData {
             for (Tag t : jogador.getList("titulos", Tag.TAG_STRING)) conquistados.add(t.getAsString());
             dados.titulos.put(uuid, conquistados);
             if (jogador.contains("ativo")) dados.ativo.put(uuid, jogador.getString("ativo"));
+            if (jogador.contains("coroa")) dados.coroa.put(uuid, jogador.getString("coroa"));
         }
         return dados;
     }
@@ -57,6 +62,8 @@ public final class Dados extends SavedData {
             jogador.put("titulos", lista);
             String emUso = ativo.get(uuid);
             if (emUso != null) jogador.putString("ativo", emUso);
+            String mostrada = coroa.get(uuid);
+            if (mostrada != null) jogador.putString("coroa", mostrada);
             jogadores.put(uuid.toString(), jogador);
         });
         tag.put("jogadores", jogadores);
@@ -66,6 +73,17 @@ public final class Dados extends SavedData {
     /** Quantos títulos o jogador conquistou (o ranking usa). */
     public int quantos(UUID uuid) {
         return (int) titulos.getOrDefault(uuid, Set.of()).stream().filter(id -> Titulo.porId(id) != null).count();
+    }
+
+    /**
+     * O título de campeão à mostra, ou {@code null}. A escolha fica guardada quando a pessoa perde o topo: se voltar a
+     * ele, o título volta sozinho.
+     */
+    public Campeao campeao(MinecraftServer server, UUID uuid) {
+        String placar = coroa.get(uuid);
+        if (placar == null || placar.isEmpty()) return null;
+        for (Campeao c : Ranking.coroas(server, uuid)) if (c.categoria().id.equals(placar)) return c;
+        return null;
     }
 
     /** O título em uso, ou {@code null} se o jogador ainda não passou pelo mod ou o título deixou de existir. */

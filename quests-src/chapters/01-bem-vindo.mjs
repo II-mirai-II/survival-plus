@@ -305,7 +305,9 @@ export default {
         '',
         'O &61º lugar&r de cada placar ganha um &aprêmio pequeno&r enquanto ficar no topo: um pouco mais de armadura, de velocidade, de XP... A tela mostra o prêmio de cada um. Só o de mortes não dá nada.',
         '',
-        'Vale tudo o que você já fez no servidor, desde o primeiro dia. Quando alguém toma a liderança, o chat avisa.'
+        'O líder também ganha um &6título de campeão&r, com uma coroa, para mostrar abaixo do nick (escolha no &e[Shift+L]&r). Ele evolui com 3 e com 7 dias seguidos no topo, e some quando outra pessoa assume.',
+        '',
+        'Vale tudo o que você já fez no servidor, desde o primeiro dia. Chefe derrotado conta para todos que ajudaram na luta.'
       ],
       tasks: [check()],
       rewards: [xp(50)]

@@ -32,6 +32,20 @@ public final class Rede {
         }
     }
 
+    /** Os títulos de campeão do jogador. Opcional: quem ainda está no pack 2.0.1 não conhece este pacote. */
+    public record Coroas(List<String> coroas, String mostrada) implements CustomPacketPayload {
+        public static final Type<Coroas> TYPE = new Type<>(Titulos.id("coroas"));
+        public static final StreamCodec<RegistryFriendlyByteBuf, Coroas> CODEC = StreamCodec.composite(
+                ByteBufCodecs.STRING_UTF8.apply(ByteBufCodecs.list()), Coroas::coroas,
+                ByteBufCodecs.STRING_UTF8, Coroas::mostrada,
+                Coroas::new);
+
+        @Override
+        public Type<Coroas> type() {
+            return TYPE;
+        }
+    }
+
     /** O título em uso de cada jogador online, para desenhar abaixo do nick. */
     public record Ativos(Map<UUID, String> ativos) implements CustomPacketPayload {
         public static final Type<Ativos> TYPE = new Type<>(Titulos.id("ativos"));
@@ -73,6 +87,11 @@ public final class Rede {
         registrar.playToClient(Meus.TYPE, Meus.CODEC, (pacote, contexto) -> {
             EstadoCliente.meus = List.copyOf(pacote.titulos());
             EstadoCliente.ativo = pacote.ativo();
+            if (FMLEnvironment.dist.isClient()) net.mirai.titulos.cliente.Cliente.atualizarTela();
+        });
+        registrar.optional().playToClient(Coroas.TYPE, Coroas.CODEC, (pacote, contexto) -> {
+            EstadoCliente.coroas = List.copyOf(pacote.coroas());
+            EstadoCliente.coroa = pacote.mostrada();
             if (FMLEnvironment.dist.isClient()) net.mirai.titulos.cliente.Cliente.atualizarTela();
         });
         registrar.playToClient(Ativos.TYPE, Ativos.CODEC, (pacote, contexto) -> EstadoCliente.ativos = Map.copyOf(pacote.ativos()));

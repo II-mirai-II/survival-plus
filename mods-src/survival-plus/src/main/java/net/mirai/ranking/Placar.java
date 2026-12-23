@@ -14,8 +14,10 @@ import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.EnumMap;
 import java.util.HashMap;
+import java.util.IdentityHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Optional;
 import java.util.UUID;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -42,6 +44,9 @@ final class Placar {
 
     /** A última leitura de cada jogador, online ou não. */
     private final Map<UUID, EnumMap<Categoria, Long>> valores = new HashMap<>();
+
+    /** O placar de cada estatística já vista. São milhares por jogador, lidas a cada 2 s: descobrir de novo custaria caro. */
+    private final Map<Stat<?>, Optional<Categoria>> tipos = new IdentityHashMap<>();
 
     record Posicao(UUID uuid, String nome, long valor) {}
 
@@ -70,7 +75,8 @@ final class Placar {
         if (!raiz.has("stats")) return v;
         for (Map.Entry<String, JsonElement> tipo : raiz.getAsJsonObject("stats").entrySet()) {
             for (Map.Entry<String, JsonElement> e : tipo.getValue().getAsJsonObject().entrySet()) {
-                somar(v, tipo.getKey(), e.getKey(), e.getValue().getAsLong());
+                Categoria c = categoria(tipo.getKey(), e.getKey());
+                if (c != null) v.merge(c, e.getValue().getAsLong(), Long::sum);
             }
         }
         return v;
@@ -80,27 +86,31 @@ final class Placar {
     void atualizar(ServerPlayer player) {
         EnumMap<Categoria, Long> v = new EnumMap<>(Categoria.class);
         for (Object2IntMap.Entry<Stat<?>> e : ((StatsCounterAccessor) player.getStats()).survivalplus$stats().object2IntEntrySet()) {
-            somarStat(v, e.getKey(), e.getIntValue());
+            Optional<Categoria> c = tipos.computeIfAbsent(e.getKey(), Placar::doStat);
+            if (c.isPresent() && e.getIntValue() > 0) v.merge(c.get(), (long) e.getIntValue(), Long::sum);
         }
         valores.put(player.getUUID(), v);
     }
 
-    private static <T> void somarStat(EnumMap<Categoria, Long> v, Stat<T> stat, long quanto) {
-        ResourceLocation tipo = BuiltInRegistries.STAT_TYPE.getKey(stat.getType());
-        ResourceLocation chave = stat.getType().getRegistry().getKey(stat.getValue());
-        if (tipo != null && chave != null) somar(v, tipo.toString(), chave.toString(), quanto);
+    /** A lista de chefes é uma tag, que pode mudar com {@code /reload}. */
+    void esquecerTipos() {
+        tipos.clear();
     }
 
-    private static void somar(EnumMap<Categoria, Long> v, String tipo, String chave, long quanto) {
-        if (quanto <= 0) return;
-        Categoria c = switch (tipo) {
+    private static <T> Optional<Categoria> doStat(Stat<T> stat) {
+        ResourceLocation tipo = BuiltInRegistries.STAT_TYPE.getKey(stat.getType());
+        ResourceLocation chave = stat.getType().getRegistry().getKey(stat.getValue());
+        return tipo == null || chave == null ? Optional.empty() : Optional.ofNullable(categoria(tipo.toString(), chave.toString()));
+    }
+
+    private static Categoria categoria(String tipo, String chave) {
+        return switch (tipo) {
             case "minecraft:mined" -> Categoria.MINERACAO;
             case "minecraft:crafted" -> Categoria.FABRICACAO;
             case "minecraft:killed" -> ehChefe(chave) ? Categoria.CHEFES : null;
             case "minecraft:custom" -> personalizada(chave);
             default -> null;
         };
-        if (c != null) v.merge(c, quanto, Long::sum);
     }
 
     private static Categoria personalizada(String chave) {

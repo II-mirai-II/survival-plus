@@ -20,6 +20,7 @@ import net.minecraft.network.chat.CommonComponents;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.entity.SkullBlockEntity;
+import net.mirai.ranking.Campeao;
 import net.mirai.ranking.Categoria;
 import net.mirai.ranking.Rede;
 import net.neoforged.neoforge.network.PacketDistributor;
@@ -29,7 +30,7 @@ final class TelaRanking extends Screen {
     private static final int LARGURA = 340;
     private static final int ALTURA = 190;
     private static final int MENU = 122;
-    private static final int LINHA = 13;
+    private static final int LINHA = 12;
     /** A tela aberta pede os números de novo a cada 5 s. */
     private static final int REFRESCO = 100;
 
@@ -108,7 +109,16 @@ final class TelaRanking extends Screen {
         }
 
         UUID eu = minecraft.player.getUUID();
-        int y = topo + 35;
+        // O título de campeão, no nível de quem lidera agora.
+        long reinado = Cliente.reinados.getOrDefault(escolhida.id, 0L);
+        Component campeao = Brilho.texto(Campeao.de(escolhida, reinado));
+        g.drawString(font, campeao, x, topo + 31, 0xFFFFFF);
+        g.drawString(font, haQuanto(reinado), x + font.width(campeao) + 5, topo + 31, 0x777777);
+        if (mouseX >= x && mouseX < x + font.width(campeao) && mouseY >= topo + 30 && mouseY < topo + 41) {
+            setTooltipForNextRenderPass(font.split(Campeao.de(escolhida, reinado).niveis(), 260));
+        }
+
+        int y = topo + 46;
         for (int i = 0; i < tabela.topo().size(); i++) {
             Rede.Linha linha = tabela.topo().get(i);
             boolean minha = linha.uuid().equals(eu);
@@ -135,6 +145,13 @@ final class TelaRanking extends Screen {
                         ? Component.translatable("ranking.tela.lidera").withStyle(ChatFormatting.GOLD)
                         : Component.translatable("ranking.tela.posicao", tabela.minhaPosicao(), valor(tabela.meuValor()));
         g.drawString(font, rodape, x, topo + ALTURA - 14, 0xAAAAAA);
+    }
+
+    private static Component haQuanto(long ms) {
+        long minutos = ms / 60_000;
+        if (minutos < 1) return Component.translatable("ranking.tela.ha.agora");
+        if (minutos < 120) return Component.translatable("ranking.tela.ha.minutos", minutos);
+        return minutos < 2_880 ? Component.translatable("ranking.tela.ha.horas", minutos / 60) : Component.translatable("ranking.tela.ha.dias", minutos / 1_440);
     }
 
     private static String valor(long v) {
