@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "name": "Survival Plus",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
@@ -13,7 +13,7 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha1": "88fcb1e32085e3b831e771836b852b51e57d5beb",
+      "sha1": "979f163e58443c760c4847fa5f15b8964123cf20",
       "size": 393
     },
     {
@@ -1197,9 +1197,9 @@
       "url": "https://cdn.modrinth.com/data/guitPqEi/versions/px0CCB06/StorageDrawers-neoforge-1.21.1-13.11.4.jar"
     },
     {
-      "path": "mods/survivalplus-1.1.0.jar",
-      "sha1": "e6acf481dd689c8ced37afdfe62539adaf89d385",
-      "size": 114812
+      "path": "mods/survivalplus-1.1.1.jar",
+      "sha1": "02114586e0e7bdb80a5b141836f0b2840f2d745b",
+      "size": 115799
     },
     {
       "path": "mods/toms_storage-1.21-2.4.2.jar",

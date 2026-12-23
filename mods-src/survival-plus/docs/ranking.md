@@ -28,4 +28,5 @@ Parte do mod único do grupo ([README](../README.md)).
 - `Categoria.java` tem a lista, com o ícone e o prêmio. Os textos ficam em `assets/survivalplus/lang/`. **O id de uma categoria publicada não muda.**
 - A tag dos chefes está em `data/survivalplus/tags/entity_type/chefes.json`: `c:bosses` mais os que os mods não marcam.
 - O jogador só recebe os placares quando abre a tela (de novo a cada 5 s com ela aberta).
+- A skin de quem está offline é buscada uma vez por abertura da tela. **Teste sempre com perfis de verdade e abrindo a tela mais de uma vez:** na 2.0.0, a segunda abertura derrubava o jogo, porque a skin já no cache chegava no meio de um `computeIfAbsent`.
 - A tecla fica em Controles > Survival Plus. Quem joga pela Steam pode ter o Shift+Tab ocupado pelo painel dela: troque uma das duas.

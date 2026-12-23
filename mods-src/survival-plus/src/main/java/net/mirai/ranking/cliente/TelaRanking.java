@@ -5,6 +5,7 @@ import java.util.HashMap;
 import java.util.Locale;
 import java.util.Map;
 import java.util.UUID;
+import java.util.concurrent.CompletableFuture;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.AbstractButton;
@@ -149,11 +150,22 @@ final class TelaRanking extends Screen {
     private PlayerSkin skin(Rede.Linha linha) {
         PlayerInfo online = minecraft.getConnection() == null ? null : minecraft.getConnection().getPlayerInfo(linha.uuid());
         if (online != null) return online.getSkin();
-        return skins.computeIfAbsent(linha.uuid(), uuid -> {
-            SkullBlockEntity.fetchGameProfile(uuid).thenAcceptAsync(perfil -> perfil
-                    .ifPresent(p -> minecraft.getSkinManager().getOrLoad(p).thenAcceptAsync(s -> skins.put(uuid, s), minecraft)), minecraft);
-            return DefaultPlayerSkin.get(new GameProfile(uuid, linha.nome()));
-        });
+        if (!skins.containsKey(linha.uuid())) {
+            // A padrão entra antes da busca. Com o perfil e a skin já no cache do jogo, a resposta vem na hora, dentro de
+            // buscarSkin: um computeIfAbsent aqui derrubava o jogo na segunda vez que a tela era aberta.
+            skins.put(linha.uuid(), DefaultPlayerSkin.get(new GameProfile(linha.uuid(), linha.nome())));
+            buscarSkin(linha.uuid());
+        }
+        return skins.get(linha.uuid());
+    }
+
+    private void buscarSkin(UUID uuid) {
+        SkullBlockEntity.fetchGameProfile(uuid)
+                .thenComposeAsync(perfil -> perfil.map(minecraft.getSkinManager()::getOrLoad)
+                        .orElseGet(() -> CompletableFuture.completedFuture(null)), minecraft)
+                .thenAcceptAsync(skin -> {
+                    if (skin != null) skins.put(uuid, skin);
+                }, minecraft);
     }
 
     /** Uma categoria no menu: ícone e nome. */
