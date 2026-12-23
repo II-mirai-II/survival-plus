@@ -1,5 +1,5 @@
 <!--
-Canal 👾・confiabilidade do Discord. GERADO por "node tools/virustotal.mjs" em 23/12/2026, 02:23:42: não edite à mão.
+Canal 👾・confiabilidade do Discord. GERADO por "node tools/virustotal.mjs" em 23/12/2026, 03:07:26: não edite à mão.
 Para mudar os textos, mude a ferramenta. As fotos ficam em .cache/virustotal/fotos (fora do git).
 Publicar: node tools/virustotal.mjs --publicar (ou node tools/discord.mjs confiabilidade --publicar).
 -->
@@ -45,24 +45,24 @@ Kaspersky, BitDefender, ESET, Avast e Malwarebytes não encontraram nada.
 
 ---
 
-# 📦 Survival Plus 2.0.1
+# 📦 Survival Plus 2.0.2
 Modpack para Prism e Modrinth App · `Survival-Plus.mrpack`
 
-✅ **Nenhum dos 59 antivírus encontrou nada**
+✅ **Nenhum dos 64 antivírus encontrou nada**
 
-🔗 <https://www.virustotal.com/gui/file/a7bf1afe13e9959cbf50b824893d8636dc717d407189a7ad9053ff8bd008194b>
--# Analisado em 23/12/2026 · SHA-256: `a7bf1afe13e9959cbf50b824893d8636dc717d407189a7ad9053ff8bd008194b`
+🔗 <https://www.virustotal.com/gui/file/f3105ad930bd60f991026832af9062445978e3cb812e7aace8ef0ec8ff6390bc>
+-# Analisado em 23/12/2026 · SHA-256: `f3105ad930bd60f991026832af9062445978e3cb812e7aace8ef0ec8ff6390bc`
 [anexo: .cache/virustotal/fotos/mrpack.png]
 
 ---
 
-# 🗜️ Survival Plus 2.0.1 completo
+# 🗜️ Survival Plus 2.0.2 completo
 Zip com todos os arquivos, mods do grupo inclusos · `Survival-Plus-Completo.zip`
 
-✅ **Nenhum dos 33 antivírus encontrou nada**
+✅ **Nenhum dos 34 antivírus encontrou nada**
 
-🔗 <https://www.virustotal.com/gui/file/522dec9edc02ae5969613b33ae8ba389f432b7e95ca321fb4b54e622acb97488>
--# Analisado em 23/12/2026 · SHA-256: `522dec9edc02ae5969613b33ae8ba389f432b7e95ca321fb4b54e622acb97488`
+🔗 <https://www.virustotal.com/gui/file/551be3174857cc81ab09355e8be8517f2a10d7b324af29120705b4ea7ed02643>
+-# Analisado em 23/12/2026 · SHA-256: `551be3174857cc81ab09355e8be8517f2a10d7b324af29120705b4ea7ed02643`
 [anexo: .cache/virustotal/fotos/zip.png]
 
 ---
