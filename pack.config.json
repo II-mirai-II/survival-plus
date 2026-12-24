@@ -1,6 +1,6 @@
 {
   "name": "Survival Plus",
-  "version": "2.0.2",
+  "version": "2.1.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "minCurseForgeDownloads": 1000000,
@@ -172,6 +172,7 @@
       "sound-physics-remastered",
       "itemphysic-lite",
       "wavey-capes",
+      "fusion-connected-textures",
       "beautiful-potions-mod-edition",
       "beautiful-enchanted-books-mod-edition"
     ],
@@ -183,7 +184,8 @@
       "simple-grass-flowers",
       "fresh-waystones-texture",
       "icon-xaeros",
-      "cataclysm-reimagined"
+      "cataclysm-reimagined",
+      "fusion-connected-glass"
     ],
     "shaders": [
       "complementary-reimagined"
@@ -218,6 +220,7 @@
       "fresh-waystones-texture",
       "icon-xaeros",
       "cataclysm-reimagined",
+      "fusion-connected-glass",
       "resourcepacks/Mirai Controles.zip",
       "resourcepacks/Mirai Livro.zip"
     ],
@@ -442,12 +445,13 @@
       "config/neoforge-server.toml",
       "config/structure_layout_optimizer.jsonc",
       "config/immersive_optimization.json",
-      "config/boasvindas.json"
+      "config/boasvindas.json",
+      "config/waystones-common.toml"
     ]
   },
   "resetOptionsInNotes": "Versão em que o options.txt do pack substitui o de todos os jogadores (teclas, vídeo e som voltam ao padrão do pack). Vale só para essa versão: nas seguintes o options.txt volta a ser só da primeira instalação.",
   "resetOptionsIn": "1.2.0",
-  "managedConfigsNotes": "Configs que o pack sempre regrava ao atualizar (os outros só entram na primeira instalação, para não apagar ajustes do jogador). O build mantém nome e versão do bcc-common.toml iguais aos deste arquivo. Dynamic Portals e os perfis de servidor do Xaero são regras do servidor: precisam chegar também ao servidor já instalado. O Watermedia (config/watermedia.toml: lista de sites das telas, qualidade e cache) e o WaterFrames (limites das telas) também são regras do servidor e valem para todos: a lista de sites é conferida por quem assiste. O livro de quests (config/ftbquests/quests/) é gerado pelo build a partir de quests-src/ e vale igual para todos. Os terrenos do Open Parties and Claims (config/openpartiesandclaims-server.toml: parties do FTB Teams, limites e exceções) também são regra do servidor. O volume dos instrumentos (config/immersive_melodies.json) só existe no jogo de cada um: precisa chegar a quem já joga. O do Ice and Fire (config/iceandfire/iaf-client.json) mantém o menu padrão do Minecraft. Os textos de entrada (config/boasvindas.json) só existem no servidor. O Ping Wheel (config/pingwheel.server.json) manda toda marcação para todos (GLOBAL): no AUTO ela só chegava a quem estava no mesmo grupo de voz ou na mesma party. O Mowzie's Mobs (config/mowziesmobs-common.toml) tem a Naga 30% mais rara.",
+  "managedConfigsNotes": "Configs que o pack sempre regrava ao atualizar (os outros só entram na primeira instalação, para não apagar ajustes do jogador). O build mantém nome e versão do bcc-common.toml iguais aos deste arquivo. Dynamic Portals e os perfis de servidor do Xaero são regras do servidor: precisam chegar também ao servidor já instalado. O Watermedia (config/watermedia.toml: lista de sites das telas, qualidade e cache) e o WaterFrames (limites das telas) também são regras do servidor e valem para todos: a lista de sites é conferida por quem assiste. O livro de quests (config/ftbquests/quests/) é gerado pelo build a partir de quests-src/ e vale igual para todos. Os terrenos do Open Parties and Claims (config/openpartiesandclaims-server.toml: parties do FTB Teams, limites e exceções) também são regra do servidor. O volume dos instrumentos (config/immersive_melodies.json) só existe no jogo de cada um: precisa chegar a quem já joga. O do Ice and Fire (config/iceandfire/iaf-client.json) mantém o menu padrão do Minecraft. Os textos de entrada (config/boasvindas.json) só existem no servidor. O Ping Wheel (config/pingwheel.server.json) manda toda marcação para todos (GLOBAL): no AUTO ela só chegava a quem estava no mesmo grupo de voz ou na mesma party. O Mowzie's Mobs (config/mowziesmobs-common.toml) tem a Naga 30% mais rara. O Waystones (config/waystones-common.toml) deixa os obeliscos de todos; vai só para o servidor, que manda a regra para quem entra.",
   "managedConfigs": [
     "config/bcc-common.toml",
     "config/dynamicportals-common.toml",
@@ -466,6 +470,7 @@
     "config/enhancedai/server.toml",
     "config/pingwheel.server.json",
     "config/mowziesmobs-common.toml",
+    "config/waystones-common.toml",
     "config/ftbquests/quests/**"
   ],
   "curseforgeManual": {},

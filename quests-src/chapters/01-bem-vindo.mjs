@@ -192,9 +192,11 @@ export default {
       icon: 'waystones:waystone',
       deps: ['mapa'],
       desc: [
-        'Os &6Obeliscos&r aparecem nas vilas e também podem ser fabricados. Clique com o botão direito num obelisco para ativá-lo; depois, de qualquer obelisco você viaja para os que já ativou.',
+        'Os &6Obeliscos&r aparecem nas vilas e também podem ser fabricados. Clique com o botão direito para ativar. &aObelisco ativado ou colocado por alguém entra na lista de todo mundo&r: de qualquer um você viaja para os outros, sem precisar ir até lá antes.',
         '',
-        'A viagem pode custar um pouco de experiência, conforme a distância.',
+        'A viagem custa um pouco de experiência, conforme a distância. Os do Nether e do End aparecem depois que você abre o portal deles.',
+        '',
+        'Quer um reservado? Use &eShift + clique direito&r no seu obelisco e troque &fVisível para Todos&r por &fVisível ao Ativar&r: ele só aparece para quem for até lá.',
         '',
         'O &6Pergaminho de Retorno&r leva você de volta ao último obelisco usado; o &6Pergaminho de Teletransporte&r abre a lista de destinos de qualquer lugar.'
       ],

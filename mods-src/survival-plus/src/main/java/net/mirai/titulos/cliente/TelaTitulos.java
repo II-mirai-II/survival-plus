@@ -12,6 +12,7 @@ import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.CommonComponents;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
+import net.minecraft.network.protocol.game.ServerboundClientCommandPacket;
 import net.mirai.ranking.Campeao;
 import net.mirai.ranking.cliente.Brilho;
 import net.mirai.titulos.EstadoCliente;
@@ -32,6 +33,7 @@ final class TelaTitulos extends Screen {
     private static final int RODAPE = 32;
 
     private int pagina;
+    private int horas = -1;
     private final Map<Button, Campeao> coroas = new LinkedHashMap<>();
 
     TelaTitulos() {
@@ -44,6 +46,8 @@ final class TelaTitulos extends Screen {
 
     @Override
     protected void init() {
+        if (horas < 0) minecraft.getConnection().send(new ServerboundClientCommandPacket(ServerboundClientCommandPacket.Action.REQUEST_STATS));
+        horas = Progresso.horasJogadas();
         Titulo[] todos = Titulo.values();
         int colunas = Math.max(1, Math.min(3, (width - 20 + ESPACO) / (LARGURA + ESPACO)));
         List<Campeao> minhas = EstadoCliente.coroas.stream().map(Campeao::ler).filter(Objects::nonNull).toList();
@@ -96,6 +100,12 @@ final class TelaTitulos extends Screen {
         addRenderableWidget(Button.builder(CommonComponents.GUI_DONE, b -> onClose()).bounds(width / 2 - 75, yRodape, 150, 20).build());
     }
 
+    /** As horas do Veterano vêm do servidor logo depois de a tela abrir. */
+    @Override
+    public void tick() {
+        if (horas != Progresso.horasJogadas()) rebuildWidgets();
+    }
+
     private void mudarPagina(int passo) {
         pagina += passo;
         rebuildWidgets();
@@ -109,8 +119,10 @@ final class TelaTitulos extends Screen {
     private static Component balao(Titulo t, boolean tem, boolean emUso) {
         MutableComponent texto = Component.empty().append(t.nome().withStyle(ChatFormatting.BOLD)).append("\n")
                 .append(t.descricaoEfeito().withStyle(ChatFormatting.GREEN)).append("\n")
-                .append(Component.translatable(tem ? "titulos.tela.conquistado" : "titulos.tela.como", t.descricaoOrigem())
+                .append(Component.translatable(tem ? "titulos.tela.conquistado" : "titulos.tela.como", Progresso.comoConquistar(t))
                         .withStyle(ChatFormatting.GRAY));
+        Component falta = tem ? null : Progresso.falta(t);
+        if (falta != null) texto.append("\n").append(falta);
         if (emUso) texto.append("\n").append(Component.translatable("titulos.tela.em_uso").withStyle(ChatFormatting.YELLOW));
         else if (tem) texto.append("\n").append(Component.translatable("titulos.tela.clique").withStyle(ChatFormatting.YELLOW));
         return texto;

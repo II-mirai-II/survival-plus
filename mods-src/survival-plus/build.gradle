@@ -18,6 +18,10 @@ dependencies {
     compileOnly files("../../.cache/jars/${lockJar('architectury-api')}", "../../.cache/jars/${lockJar('open-parties-and-claims')}")
     // Correções: o Create é alvo de um mixin.
     compileOnly files("../../.cache/jars/${lockJar('create')}")
+    // Escavar: as travas do modo escavar são mixins no Effortless Building.
+    compileOnly files("../../.cache/jars/${lockJar('effortless-building')}")
+    // Obeliscos: a API e o índice do Waystones, com os eventos do Balm.
+    compileOnly files("../../.cache/jars/${lockJar('waystones')}", "../../.cache/jars/${lockJar('balm')}")
 }
 
 /** O cache do pack guarda os jars pelo SHA-1; o nome do arquivo está no mods.lock.json. */

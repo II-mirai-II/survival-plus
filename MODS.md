@@ -1,6 +1,6 @@
-# Survival Plus 2.0.2
+# Survival Plus 2.1.0
 
-Minecraft 1.21.1 · NeoForge 21.1.268 · 233 projetos (190 escolhidos + 43 dependências)
+Minecraft 1.21.1 · NeoForge 21.1.268 · 235 projetos (192 escolhidos + 43 dependências)
 
 > Gerado por `node tools/build.mjs`. Não edite à mão.
 
@@ -8,10 +8,10 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · 233 projetos (190 escolhidos + 43 depen
 
 | Manifesto | Quem usa | Mods | Download |
 |---|---|---|---|
-| `mirai-pack.json` | Jogadores (launcher) | 167 | 563 MB |
+| `mirai-pack.json` | Jogadores (launcher) | 168 | 564 MB |
 | `mirai-server.json` | Servidor dedicado (`node tools/server-pack.mjs`) | 179 | 399 MB |
 
-Lado: **ambos** (122) vai nos dois; **cliente** (54) só nos jogadores (visual, interface, som); **servidor** (57) só no servidor (geração de mundo, IA, otimização do servidor). Os mods de servidor não precisam estar no jogador: não registram blocos nem itens e seus canais de rede são opcionais.
+Lado: **ambos** (122) vai nos dois; **cliente** (56) só nos jogadores (visual, interface, som); **servidor** (57) só no servidor (geração de mundo, IA, otimização do servidor). Os mods de servidor não precisam estar no jogador: não registram blocos nem itens e seus canais de rede são opcionais.
 
 ## Performance (34)
 
@@ -200,26 +200,28 @@ Lado: **ambos** (122) vai nos dois; **cliente** (54) só nos jogadores (visual, 
 | [YUNG's Bridges](https://modrinth.com/mod/yungs-bridges) | 1.21.1-NeoForge-5.1.1 | servidor | ? |
 | [YUNG's Extras](https://modrinth.com/mod/yungs-extras) | 1.21.1-NeoForge-5.1.1 | servidor | 69,5 mi |
 
-## Visual e som (8)
+## Visual e som (9)
 
 | Projeto | Versão | Lado | Downloads CF |
 |---|---|---|---|
 | [3D Skin Layers](https://modrinth.com/mod/3dskinlayers) | 1.12.0 | cliente | ? |
 | [Beautiful Enchanted Books [MOD EDITION]](https://modrinth.com/mod/beautiful-enchanted-books-mod-edition) | 7.0.0 | cliente | 15,3 mi |
 | [Beautiful Potions [MOD EDITION]](https://modrinth.com/mod/beautiful-potions-mod-edition) | 2.0.1 | cliente | 4,9 mi |
+| [Fusion (Connected Textures)](https://modrinth.com/mod/fusion-connected-textures) | 1.3.18.1-neoforge-mc1.21.1 | cliente | 116,2 mi |
 | [ItemPhysic Lite](https://modrinth.com/mod/itemphysic-lite) | 1.6.13 | cliente | 30,3 mi |
 | [Not Enough Animations](https://modrinth.com/mod/not-enough-animations) | 1.12.8 | cliente | ? |
 | [Sodium Dynamic Lights](https://modrinth.com/mod/sodium-dynamic-lights) | 2.0.2+1.21.1-neoforge | cliente | ? |
 | [Sound Physics Remastered](https://modrinth.com/mod/sound-physics-remastered) | neoforge-1.21.1-1.5.5 | cliente | 161,6 mi |
 | [Wavey Capes](https://modrinth.com/mod/wavey-capes) | 1.11.4 | cliente | ? |
 
-## Texture packs (8)
+## Texture packs (9)
 
 | Projeto | Versão | Lado | Downloads CF |
 |---|---|---|---|
 | [L_Ender 's Cataclysm Reimagined](https://modrinth.com/resourcepack/cataclysm-reimagined) | v1.3.5 | cliente | 2,4 mi |
 | [(Bee's) Fancy Crops](https://modrinth.com/resourcepack/fancy-crops) | 1.3 | cliente | 19,2 mi |
 | [Fresh Waystones Texture](https://modrinth.com/resourcepack/fresh-waystones-texture) | 3.4 | cliente | 30,8 mi |
+| [Fusion Connected Glass](https://modrinth.com/resourcepack/fusion-connected-glass) | 1.0.1-mc1.20-26.4 | cliente | 1,2 mi |
 | [Icon Xaero's](https://modrinth.com/resourcepack/icon-xaeros) | 1.23 | cliente | 24,2 mi |
 | [Low On Fire](https://modrinth.com/resourcepack/low-on-fire) | 26.4 | cliente | 20,7 mi |
 | [Low Shield](https://modrinth.com/resourcepack/low-shield-pack) | 3.0.0 | cliente | ? |
@@ -314,14 +316,14 @@ Lado: **ambos** (122) vai nos dois; **cliente** (54) só nos jogadores (visual, 
 | [Uranus](https://www.curseforge.com/minecraft/mc-mods/uranus) | uranus-3.0-1.21.1-neoforge.jar | chefes e criaturas | ambos | 12,6 mi |
 | [Jupiter](https://www.curseforge.com/minecraft/mc-mods/jupiter) | jupiter-2.3.7-1.21.1-neoforge.jar | chefes e criaturas | ambos | 15,1 mi |
 | [AllTheLeaks](https://www.curseforge.com/minecraft/mc-mods/alltheleaks) | alltheleaks-1.1.16-1.21.1-neoforge.jar | performance | ambos | 86,4 mi |
-| [FTB Quests](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge) | ftb-quests-neoforge-2101.1.42.jar | interface | ambos | 236,7 mi |
-| [FTB Library](https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge) | ftb-library-neoforge-2101.1.41.jar | interface | ambos | 260,8 mi |
-| [FTB Teams](https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge) | ftb-teams-neoforge-2101.1.12.jar | interface | ambos | 232,7 mi |
-| [FTB XMod Compat](https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat) | ftb-xmod-compat-neoforge-21.1.15.jar | interface | ambos | 142,2 mi |
+| [FTB Quests](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge) | ftb-quests-neoforge-2101.1.42.jar | interface | ambos | 237,9 mi |
+| [FTB Library](https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge) | ftb-library-neoforge-2101.1.41.jar | interface | ambos | 262,2 mi |
+| [FTB Teams](https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge) | ftb-teams-neoforge-2101.1.12.jar | interface | ambos | 233,8 mi |
+| [FTB XMod Compat](https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat) | ftb-xmod-compat-neoforge-21.1.15.jar | interface | ambos | 143,2 mi |
 | [Soul Debt](https://github.com/II-mirai-II/Soul-Debt-v4) | souldebt-4.2.0.jar | qualidade de vida | ambos | mod do grupo |
 | [Dynamic Portals](https://github.com/II-mirai-II/Dynamic-Portals) | dynamicportals-3.1.1.jar | chefes e criaturas | ambos | mod do grupo |
-| [Survival Plus (mod do grupo)](https://github.com/II-mirai-II/survival-plus/tree/main/mods-src/survival-plus) | survivalplus-1.1.2.jar | servidor | ambos | mod do grupo |
+| [Survival Plus (mod do grupo)](https://github.com/II-mirai-II/survival-plus/tree/main/mods-src/survival-plus) | survivalplus-1.2.0.jar | servidor | ambos | mod do grupo |
 | [Cosmetic Armor Reworked](https://www.curseforge.com/minecraft/mc-mods/cosmetic-armor-reworked) | cosmeticarmorreworked-1.21.1-v1-neoforge.jar | qualidade de vida | ambos | 210,3 mi |
 | [YDM's Weapon Master](https://www.curseforge.com/minecraft/mc-mods/ydms-weapon-master) | weaponmaster_ydm-1.21.1-neoforge-4.2.7.jar | qualidade de vida | ambos | 32,2 mi |
-| [Smooth Chunk Save](https://www.curseforge.com/minecraft/mc-mods/smooth-chunk-save) | smoothchunk-1.21-4.4.jar | performance | servidor | 129,9 mi |
-| [Cupboard](https://www.curseforge.com/minecraft/mc-mods/cupboard) | cupboard-1.21.1-4.4.jar | performance | servidor | 223,9 mi |
+| [Smooth Chunk Save](https://www.curseforge.com/minecraft/mc-mods/smooth-chunk-save) | smoothchunk-1.21-4.4.jar | performance | servidor | 130,6 mi |
+| [Cupboard](https://www.curseforge.com/minecraft/mc-mods/cupboard) | cupboard-1.21.1-4.4.jar | performance | servidor | 225,6 mi |

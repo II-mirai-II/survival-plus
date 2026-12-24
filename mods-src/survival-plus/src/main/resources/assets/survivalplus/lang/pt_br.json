@@ -67,5 +67,7 @@
   "ranking.campeao.titulos.3": "Lenda das Lendas",
   "ranking.campeao.mortes.1": "VIP do Cemitério",
   "ranking.campeao.mortes.2": "Amizade com a Morte",
-  "ranking.campeao.mortes.3": "Morada no Além"
+  "ranking.campeao.mortes.3": "Morada no Além",
+
+  "survivalplus.escavar.protegido": "Terreno protegido: %s blocos ficaram como estavam"
 }

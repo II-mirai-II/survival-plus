@@ -139,6 +139,8 @@ export default {
       desc: [
         '&e[G]&r &b[Radial › Construção]&r abre a roda do &6Effortless Building&r: linhas, paredes, pisos, cubos e espelhamento, colocando muitos blocos de uma vez. &eCtrl+Z&r desfaz e &eCtrl+Y&r refaz.',
         '',
+        'Com uma forma escolhida, o &ebotão esquerdo&r (&b[RT]&r) &6escava&r do mesmo jeito, em qualquer bloco. Precisa da ferramenta certa, gasta a durabilidade dela e não funciona no terreno protegido de outra pessoa.',
+        '',
         '&e[,]&r (vírgula) liga o modo de ponte do &6Bridging Mod&r: dá para colocar bloco na frente do bloco em que você está pisando, sem agachar na beirada.'
       ],
       tasks: [check()],

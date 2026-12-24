@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "name": "Survival Plus",
-  "version": "2.0.2",
+  "version": "2.1.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
@@ -13,7 +13,7 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha1": "3b3347cb66231f93111a0dbc928e7711e0c05b2d",
+      "sha1": "049ffe05c050a53b1c18b1967a02cbf87949ab8f",
       "size": 393
     },
     {
@@ -34,8 +34,8 @@
     },
     {
       "path": "config/enhancedai/server.toml",
-      "sha1": "995069915c4c7702689086e943c90e04a1507e0f",
-      "size": 76288
+      "sha1": "2083048d9fc88f19e063473202a6d450b52be795",
+      "size": 76289
     },
     {
       "path": "config/fml.toml",
@@ -190,8 +190,8 @@
     },
     {
       "path": "config/ftbquests/quests/lang/pt_br.snbt",
-      "sha1": "39f626f7e5eabf24c6c3a46c66490662945ca68f",
-      "size": 196500
+      "sha1": "397b56a577b6dd4db1a7c32f8a65ac81108b0fa9",
+      "size": 197030
     },
     {
       "path": "config/guardvillagers-common.toml",
@@ -710,6 +710,12 @@
       "size": 156168
     },
     {
+      "path": "mods/fusion-1.3.18.1-neoforge-mc1.21.1.jar",
+      "sha1": "1a5718e18098e87f33956828f818d12c062ecca4",
+      "size": 952690,
+      "url": "https://cdn.modrinth.com/data/p19vrgc2/versions/nSvATzNI/fusion-1.3.18.1-neoforge-mc1.21.1.jar"
+    },
+    {
       "path": "mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
       "sha1": "aa04a2ddbce2f50b21d667d2f3e589f9e043e472",
       "size": 2392720,
@@ -1197,9 +1203,9 @@
       "url": "https://cdn.modrinth.com/data/guitPqEi/versions/px0CCB06/StorageDrawers-neoforge-1.21.1-13.11.4.jar"
     },
     {
-      "path": "mods/survivalplus-1.1.2.jar",
-      "sha1": "9fda8c05d55586fb9583e1e14869493429f0d7d4",
-      "size": 135341
+      "path": "mods/survivalplus-1.2.0.jar",
+      "sha1": "bed4eda5ed3d823cf60044b0a51aa03c5bce2cb4",
+      "size": 155998
     },
     {
       "path": "mods/toms_storage-1.21-2.4.2.jar",
@@ -1327,8 +1333,8 @@
     },
     {
       "path": "options.txt",
-      "sha1": "6cfd4e6836df37d1d3ff47f5c9f3f9020c083d55",
-      "size": 11693,
+      "sha1": "26210a4137c5966ecb794dcd41ae450c55867fc9",
+      "size": 11827,
       "overwrite": false
     },
     {
@@ -1342,6 +1348,12 @@
       "sha1": "788e5169eb064b696b2e20d4c5d998cceb387a2e",
       "size": 92779,
       "url": "https://cdn.modrinth.com/data/UGEVQ6t9/versions/ZJEBZjg6/Fancy%20Crops%20v1.3.zip"
+    },
+    {
+      "path": "resourcepacks/Fusion Connected Glass v1.0.1 for Minecraft 1.20-1.21.8.zip",
+      "sha1": "48210e165b4df035509c2cdaba654afdb0ad27b3",
+      "size": 191578,
+      "url": "https://cdn.modrinth.com/data/xuN3KzPl/versions/oYKivjVk/Fusion%20Connected%20Glass%20v1.0.1%20for%20Minecraft%201.20-1.21.8.zip"
     },
     {
       "path": "resourcepacks/Icon Xaero's 1.23.zip",
@@ -1412,6 +1424,7 @@
       "resourcepacks/waystones_update_7.zip",
       "resourcepacks/Icon Xaero's 1.23.zip",
       "resourcepacks/Cataclysm Reimagined v1.3.5 for NeoForge.zip",
+      "resourcepacks/Fusion Connected Glass v1.0.1 for Minecraft 1.20-1.21.8.zip",
       "resourcepacks/Mirai Controles.zip",
       "resourcepacks/Mirai Livro.zip"
     ],

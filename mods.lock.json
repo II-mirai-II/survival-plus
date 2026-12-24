@@ -808,6 +808,7 @@
       "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/U8IXsFNj/collective-1.21.1-9.7.jar",
       "sha1": "ccf9e3ee999610e4aa74e633791215a366e5345b",
       "size": 1801799,
+      "latest": "1.21.1-9.8-fabric+forge+neo",
       "requiredBy": [
         "followers-teleport-too",
         "stack-refill"
@@ -1696,6 +1697,54 @@
       }
     },
     {
+      "slug": "fusion-connected-glass",
+      "title": "Fusion Connected Glass",
+      "projectId": "xuN3KzPl",
+      "type": "resourcepack",
+      "category": "texture packs",
+      "explicit": true,
+      "versionId": "oYKivjVk",
+      "versionNumber": "1.0.1-mc1.20-26.4",
+      "versionType": "release",
+      "published": "2025-09-30",
+      "path": "resourcepacks/Fusion Connected Glass v1.0.1 for Minecraft 1.20-1.21.8.zip",
+      "url": "https://cdn.modrinth.com/data/xuN3KzPl/versions/oYKivjVk/Fusion%20Connected%20Glass%20v1.0.1%20for%20Minecraft%201.20-1.21.8.zip",
+      "sha1": "48210e165b4df035509c2cdaba654afdb0ad27b3",
+      "size": 191578,
+      "requiredBy": [],
+      "side": "cliente",
+      "curseforge": {
+        "slug": "fusion-connected-glass",
+        "title": "Fusion Connected Glass",
+        "downloads": 1158038
+      }
+    },
+    {
+      "slug": "fusion-connected-textures",
+      "title": "Fusion (Connected Textures)",
+      "projectId": "p19vrgc2",
+      "type": "mod",
+      "category": "visual e som",
+      "explicit": true,
+      "versionId": "nSvATzNI",
+      "versionNumber": "1.3.18.1-neoforge-mc1.21.1",
+      "versionType": "release",
+      "published": "2026-12-23",
+      "path": "mods/fusion-1.3.18.1-neoforge-mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/p19vrgc2/versions/nSvATzNI/fusion-1.3.18.1-neoforge-mc1.21.1.jar",
+      "sha1": "1a5718e18098e87f33956828f818d12c062ecca4",
+      "size": 952690,
+      "requiredBy": [
+        "fusion-connected-glass"
+      ],
+      "side": "cliente",
+      "curseforge": {
+        "slug": "fusion-connected-textures",
+        "title": "Fusion (Connected Textures)",
+        "downloads": 116183223
+      }
+    },
+    {
       "slug": "fzzy-config",
       "title": "Fzzy Config",
       "projectId": "hYykXjDp",
@@ -2120,6 +2169,7 @@
       "url": "https://cdn.modrinth.com/data/6txNkua3/versions/8fksg6yl/immersive_paintings-neoforge-1.21.1-0.8.2.jar",
       "sha1": "b3e38ffcba8c639c2ac08074b6ddf7698f26cba4",
       "size": 5562421,
+      "latest": "0.8.3+1.21.1",
       "requiredBy": [],
       "side": "ambos",
       "curseforge": {
@@ -2843,6 +2893,7 @@
       "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/LNWemKr5/modernfix-neoforge-5.29.0%2Bmc1.21.1.jar",
       "sha1": "f73bb3a14c24d90977e63e47c69e50d068b116a6",
       "size": 633020,
+      "latest": "5.29.1+mc1.21.1",
       "requiredBy": [],
       "side": "ambos",
       "curseforge": {
@@ -2887,6 +2938,7 @@
       "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/RPo9xKin/moonlight-1.21.1-3.9.6-neoforge.jar",
       "sha1": "4b60db30bca9e3d032146256ba7553834997ec32",
       "size": 2394413,
+      "latest": "1.21.1-3.9.7",
       "requiredBy": [
         "mmmmmmmmmmmm",
         "smarter-farmers-farmers-replant"

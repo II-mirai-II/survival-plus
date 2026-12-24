@@ -26,7 +26,7 @@ O launcher e o pack são projetos separados. O pack decide o conteúdo, as confi
 | **Armazenamento** | Sophisticated Backpacks, Storage Drawers, Tom's Simple Storage (rede e terminal sem fio) |
 | **Qualidade de vida** | Waystones, Carry On, Effortless Building, Ore Excavation, RightClickHarvest, Easy Anvils, Easy Magic, Elytra Slot, Wall-Jump, Cosmetic Armor Reworked, YDM's Weapon Master e outros |
 | **Interface** | JEI, Jade, Xaero's Minimap e World Map, Ping Wheel, Chat Heads, F3 organizado (BetterF3), Tab com ping em número e o título de cada um, ranking do servidor (Shift+Tab), Inventory Sorter; jogo completo no controle (Controlify, com os botões do resource pack **Mirai Controles**) |
-| **Visual e som** | Iris com Complementary Reimagined, Sodium Dynamic Lights, 3D Skin Layers, Not Enough Animations, Sound Physics Remastered e texture packs |
+| **Visual e som** | Iris com Complementary Reimagined, Sodium Dynamic Lights, 3D Skin Layers, Not Enough Animations, Sound Physics Remastered, vidros conectados (Fusion) e texture packs |
 | **Decoração** | Handcrafted, Immersive Paintings, WaterFrames (imagens e vídeos em telas) |
 | **Voz** | Simple Voice Chat, por proximidade |
 | **Desempenho** | 34 mods, entre eles Sodium, Lithium, ModernFix, FerriteCore, ScalableLux, Entity Culling e ImmediatelyFast; só no servidor, C2ME, Noisium, Smooth Chunk Save e Get It Together, Drops! |

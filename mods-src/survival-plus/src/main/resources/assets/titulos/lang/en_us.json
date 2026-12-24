@@ -10,6 +10,12 @@
   "titulos.tela.em_uso": "In use now",
   "titulos.tela.clique": "Click to use",
 
+  "titulos.progresso.capitulo": "complete the required quests of the \"%s\" chapter (%s group) in the Quest Book (%s key)",
+  "titulos.progresso.missoes": "%s of %s required quests",
+  "titulos.progresso.capitulos": "%s of %s chapters",
+  "titulos.progresso.horas": "%s of %s hours played",
+  "titulos.progresso.mais": "and %s more",
+
   "titulos.ganhou": "New title: %s (%s).",
   "titulos.ganhou.todos": "%s earned the title %s",
   "titulos.usar": "[Use now]",
@@ -25,114 +31,114 @@
 
   "titulos.titulo.aprendiz": "Apprentice",
   "titulos.efeito.aprendiz": "+0.5 block reach on creatures",
-  "titulos.origem.aprendiz": "complete the Welcome to Survival Plus chapter",
+  "titulos.origem.aprendiz": "complete the required quests of the \"Bem-vindo ao Survival Plus\" chapter in the Quest Book (%s key)",
 
   "titulos.titulo.engenhoso": "Resourceful",
   "titulos.efeito.engenhoso": "+5% attack speed",
-  "titulos.origem.engenhoso": "complete the Quality of life chapter",
+  "titulos.origem.engenhoso": "complete the required quests of the \"Qualidade de vida\" chapter in the Quest Book (%s key)",
 
   "titulos.titulo.desbravador": "Pathfinder",
   "titulos.efeito.desbravador": "+4% walking speed",
-  "titulos.origem.desbravador": "complete the Overworld Age chapter",
+  "titulos.origem.desbravador": "complete the required quests of the \"Era do Overworld\" chapter in the Quest Book (%s key)",
 
   "titulos.titulo.quebra_selos": "Sealbreaker",
   "titulos.efeito.quebra_selos": "−25% time on fire",
-  "titulos.origem.quebra_selos": "complete the Nether Portal chapter",
+  "titulos.origem.quebra_selos": "complete the required quests of the \"Portal do Nether\" chapter in the Quest Book (%s key)",
 
   "titulos.titulo.filho_das_chamas": "Child of Flames",
   "titulos.efeito.filho_das_chamas": "−10% fire and lava damage",
-  "titulos.origem.filho_das_chamas": "complete the Nether Age chapter",
+  "titulos.origem.filho_das_chamas": "complete the required quests of the \"Era do Nether\" chapter in the Quest Book (%s key)",
 
   "titulos.titulo.vencedor_dos_sete": "Victor of the Seven",
   "titulos.efeito.vencedor_dos_sete": "+1 armor",
-  "titulos.origem.vencedor_dos_sete": "complete the End Portal chapter",
+  "titulos.origem.vencedor_dos_sete": "complete the required quests of the \"Portal do End\" chapter in the Quest Book (%s key)",
 
   "titulos.titulo.andarilho_do_vazio": "Void Walker",
   "titulos.efeito.andarilho_do_vazio": "falls 2 more blocks without damage",
-  "titulos.origem.andarilho_do_vazio": "complete the End Age chapter",
+  "titulos.origem.andarilho_do_vazio": "complete the required quests of the \"Era do End\" chapter in the Quest Book (%s key)",
 
   "titulos.titulo.lenda": "Legend of Survival Plus",
   "titulos.efeito.lenda": "+1 heart",
-  "titulos.origem.lenda": "complete the Beyond the End chapter",
+  "titulos.origem.lenda": "complete the required quests of the \"Além do End\" chapter in the Quest Book (%s key)",
 
   "titulos.titulo.chef": "Chef",
   "titulos.efeito.chef": "food keeps you full 20% longer (saturation)",
-  "titulos.origem.chef": "complete the Kitchen chapter",
+  "titulos.origem.chef": "complete the required quests of the \"Cozinha\" chapter in the Quest Book (%s key)",
 
   "titulos.titulo.intendente": "Quartermaster",
   "titulos.efeito.intendente": "+15% sneaking speed",
-  "titulos.origem.intendente": "complete the Storage chapter",
+  "titulos.origem.intendente": "complete the required quests of the \"Armazenamento\" chapter in the Quest Book (%s key)",
 
   "titulos.titulo.arquiteto": "Architect",
   "titulos.efeito.arquiteto": "+1 block reach to place and break",
-  "titulos.origem.arquiteto": "complete the Decoration and music chapter",
+  "titulos.origem.arquiteto": "complete the required quests of the \"Decoração e música\" chapter in the Quest Book (%s key)",
 
   "titulos.titulo.engenheiro": "Engineer",
   "titulos.efeito.engenheiro": "+10% block breaking speed",
-  "titulos.origem.engenheiro": "complete the Create: andesite and copper chapter",
+  "titulos.origem.engenheiro": "complete the required quests of the \"Create: andesito e cobre\" chapter in the Quest Book (%s key), from Andesite Alloy to the Copper Backtank: windmill, press, mixer, belts, pipes and the steam engine",
 
   "titulos.titulo.maquinista": "Train Driver",
   "titulos.efeito.maquinista": "steps up 1-block ledges without jumping",
-  "titulos.origem.maquinista": "complete the Create: brass and trains chapter",
+  "titulos.origem.maquinista": "complete the required quests of the \"Create: latão e trens\" chapter in the Quest Book (%s key)",
 
   "titulos.titulo.arcanista": "Industrial Arcanist",
   "titulos.efeito.arcanista": "−10% magic damage (potions and spells)",
-  "titulos.origem.arcanista": "complete the Create: power and magic chapter",
+  "titulos.origem.arcanista": "complete the required quests of the \"Create: energia e magia\" chapter in the Quest Book (%s key)",
 
   "titulos.titulo.as_dos_ceus": "Sky Ace",
   "titulos.efeito.as_dos_ceus": "−20% fall damage",
-  "titulos.origem.as_dos_ceus": "complete the Aviation chapter",
+  "titulos.origem.as_dos_ceus": "complete the required quests of the \"Aviação\" chapter in the Quest Book (%s key)",
 
   "titulos.titulo.astronauta": "Astronaut",
   "titulos.efeito.astronauta": "−10% gravity: lighter jumps and falls",
-  "titulos.origem.astronauta": "complete the Ad Astra chapter",
+  "titulos.origem.astronauta": "complete the required quests of the \"Ad Astra\" chapter in the Quest Book (%s key)",
 
   "titulos.titulo.lobo_do_mar": "Old Salt",
   "titulos.efeito.lobo_do_mar": "longer breath underwater",
-  "titulos.origem.lobo_do_mar": "complete the Oceans chapter",
+  "titulos.origem.lobo_do_mar": "complete the required quests of the \"Oceanos\" chapter in the Quest Book (%s key)",
 
   "titulos.titulo.naturalista": "Naturalist",
   "titulos.efeito.naturalista": "+10% swimming speed",
-  "titulos.origem.naturalista": "complete the Fauna chapter",
+  "titulos.origem.naturalista": "complete the required quests of the \"Fauna\" chapter in the Quest Book (%s key)",
 
   "titulos.titulo.cacador_de_reliquias": "Relic Hunter",
   "titulos.efeito.cacador_de_reliquias": "+1 Luck (better chests and fishing)",
-  "titulos.origem.cacador_de_reliquias": "complete the World structures chapter",
+  "titulos.origem.cacador_de_reliquias": "complete the required quests of the \"Estruturas do mundo\" chapter in the Quest Book (%s key)",
 
   "titulos.titulo.algoz_dos_covis": "Lairbane",
   "titulos.efeito.algoz_dos_covis": "+5% damage against bosses",
-  "titulos.origem.algoz_dos_covis": "complete the Cataclysm lairs chapter",
+  "titulos.origem.algoz_dos_covis": "complete the required quests of the \"L_Ender's Cataclysm\" chapter in the Quest Book (%s key)",
 
   "titulos.titulo.discipulo_do_sol": "Disciple of the Sun",
   "titulos.efeito.discipulo_do_sol": "+5% damage by day, under open sky",
-  "titulos.origem.discipulo_do_sol": "complete the Sculptor and Sun chapter (Mowzie's Mobs)",
+  "titulos.origem.discipulo_do_sol": "complete the required quests of the \"Mowzie's Mobs\" chapter in the Quest Book (%s key)",
 
   "titulos.titulo.cacador_de_lendas": "Legend Hunter",
   "titulos.efeito.cacador_de_lendas": "+0.5 damage per hit",
-  "titulos.origem.cacador_de_lendas": "complete the Legendary Monsters chapter",
+  "titulos.origem.cacador_de_lendas": "complete the required quests of the \"Legendary Monsters\" chapter in the Quest Book (%s key)",
 
   "titulos.titulo.inabalavel": "Unshakable",
   "titulos.efeito.inabalavel": "+10% knockback resistance",
-  "titulos.origem.inabalavel": "complete the Skor, Sirok, Helvar, Nerakyss and Ashlord chapter",
+  "titulos.origem.inabalavel": "complete the required quests of the \"Bosses'Rise\" chapter in the Quest Book (%s key)",
 
   "titulos.titulo.flagelo_dos_ilagers": "Illager Scourge",
   "titulos.efeito.flagelo_dos_ilagers": "−10% damage from illagers and raiders",
-  "titulos.origem.flagelo_dos_ilagers": "complete the Illagers and mutants chapter",
+  "titulos.origem.flagelo_dos_ilagers": "complete the required quests of the \"Ilagers e mutantes\" chapter in the Quest Book (%s key)",
 
   "titulos.titulo.domador_de_dragoes": "Dragon Tamer",
   "titulos.efeito.domador_de_dragoes": "+1 armor toughness",
-  "titulos.origem.domador_de_dragoes": "complete the Ice and Fire chapter",
+  "titulos.origem.domador_de_dragoes": "complete the required quests of the \"Ice and Fire\" chapter in the Quest Book (%s key)",
   "titulos.titulo.portador_de_reliquias": "Relic Bearer",
   "titulos.efeito.portador_de_reliquias": "5% stronger jump",
-  "titulos.origem.portador_de_reliquias": "complete the Relics chapter",
+  "titulos.origem.portador_de_reliquias": "complete the required quests of the \"Relíquias\" chapter in the Quest Book (%s key)",
 
   "titulos.titulo.mestre_do_livro": "Master of the Book",
   "titulos.efeito.mestre_do_livro": "heals half a heart every 30 s",
-  "titulos.origem.mestre_do_livro": "complete every chapter of the Quest Book",
+  "titulos.origem.mestre_do_livro": "complete the required quests of every chapter in the Quest Book (%s key)",
 
   "titulos.titulo.matador_de_dragoes": "Dragonslayer",
   "titulos.efeito.matador_de_dragoes": "+10% XP from creatures you defeat",
-  "titulos.origem.matador_de_dragoes": "defeat the Ender Dragon",
+  "titulos.origem.matador_de_dragoes": "land the final blow on the Ender Dragon",
 
   "titulos.titulo.veterano": "Veteran",
   "titulos.efeito.veterano": "−10% explosion damage",

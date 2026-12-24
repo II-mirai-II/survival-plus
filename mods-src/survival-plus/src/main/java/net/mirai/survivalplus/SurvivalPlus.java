@@ -2,6 +2,8 @@ package net.mirai.survivalplus;
 
 import net.mirai.boasvindas.BoasVindas;
 import net.mirai.claimguard.ClaimGuard;
+import net.mirai.escavar.Escavar;
+import net.mirai.obeliscos.Obeliscos;
 import net.mirai.ranking.Ranking;
 import net.mirai.titulos.Titulos;
 import net.neoforged.api.distmarker.Dist;
@@ -24,6 +26,8 @@ public final class SurvivalPlus {
         if (FMLEnvironment.dist == Dist.DEDICATED_SERVER) {
             new ClaimGuard();
             new BoasVindas();
+            new Escavar();
+            new Obeliscos();
         }
     }
 }

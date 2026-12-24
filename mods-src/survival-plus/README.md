@@ -7,10 +7,12 @@ Um mod só, nos dois lados, com tudo o que o grupo fez para o servidor. **Tudo o
 | [Títulos](docs/titulos.md) | `net.mirai.titulos` | ambos | Título abaixo do nick e no Tab, com um efeito pequeno, e o ping do Tab a cada 2 s |
 | [Ranking](docs/ranking.md) | `net.mirai.ranking` | ambos | Placares do servidor (Shift+Tab), com um prêmio pequeno e um título de campeão para o 1º lugar de cada um |
 | [Claim Guard](docs/claim-guard.md) | `net.mirai.claimguard` | servidor | Os monstros do Ice and Fire não quebram blocos dentro de um terreno |
+| [Escavar](docs/escavar.md) | `net.mirai.escavar` | servidor | O modo de quebrar do Effortless Building vale para qualquer bloco, respeitando terrenos e ferramentas |
+| [Obeliscos](docs/obeliscos.md) | `net.mirai.obeliscos` | servidor, e uma tela no cliente | O obelisco (Waystones) que alguém coloca ou ativa entra na lista de viagem de todos |
 | [Boas-vindas](docs/boas-vindas.md) | `net.mirai.boasvindas` | servidor | Mensagem no chat de quem entra (`config/boasvindas.json`) |
 | Correções | `net.mirai.correcoes` | ambos | Falhas de outros mods, corrigidas por mixin (tabela abaixo) |
 
-Até o pack 1.9.0, os três primeiros eram mods separados (`titulos`, `claimguard` e `boasvindas`). Os ids que já estão no mundo e na rede não mudaram: `titulos.dat`, os pacotes e a tecla `titulos:`, e a tag `claimguard:guarded`. **Não os renomeie:** os jogadores perderiam os títulos e a tecla.
+Até o pack 1.9.0, Títulos, Claim Guard e Boas-vindas eram mods separados (`titulos`, `claimguard` e `boasvindas`). Os ids que já estão no mundo e na rede não mudaram: `titulos.dat`, os pacotes e a tecla `titulos:`, e a tag `claimguard:guarded`. **Não os renomeie:** os jogadores perderiam os títulos e a tecla.
 
 ## Correções
 

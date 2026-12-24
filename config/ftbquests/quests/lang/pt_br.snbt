@@ -1611,9 +1611,11 @@
 	quest.3F4BB95D839BA3F7.quest_desc: ["Minério fundo, na altura do ouro. A &6Espada de Prata&r machuca mais os mortos-vivos e é a certa contra fantasmas."]
 	quest.3F4BB95D839BA3F7.title: "Prata"
 	quest.3F5CDDD75A34FD0D.quest_desc: [
-		"Os &6Obeliscos&r aparecem nas vilas e também podem ser fabricados. Clique com o botão direito num obelisco para ativá-lo; depois, de qualquer obelisco você viaja para os que já ativou."
+		"Os &6Obeliscos&r aparecem nas vilas e também podem ser fabricados. Clique com o botão direito para ativar. &aObelisco ativado ou colocado por alguém entra na lista de todo mundo&r: de qualquer um você viaja para os outros, sem precisar ir até lá antes."
 		""
-		"A viagem pode custar um pouco de experiência, conforme a distância."
+		"A viagem custa um pouco de experiência, conforme a distância. Os do Nether e do End aparecem depois que você abre o portal deles."
+		""
+		"Quer um reservado? Use &eShift + clique direito&r no seu obelisco e troque &fVisível para Todos&r por &fVisível ao Ativar&r: ele só aparece para quem for até lá."
 		""
 		"O &6Pergaminho de Retorno&r leva você de volta ao último obelisco usado; o &6Pergaminho de Teletransporte&r abre a lista de destinos de qualquer lugar."
 	]
@@ -2785,6 +2787,8 @@
 	quest.75179DBC9EC6081E.title: "Acumulador"
 	quest.75B683A825E940DA.quest_desc: [
 		"&e[G]&r &b[Radial › Construção]&r abre a roda do &6Effortless Building&r: linhas, paredes, pisos, cubos e espelhamento, colocando muitos blocos de uma vez. &eCtrl+Z&r desfaz e &eCtrl+Y&r refaz."
+		""
+		"Com uma forma escolhida, o &ebotão esquerdo&r (&b[RT]&r) &6escava&r do mesmo jeito, em qualquer bloco. Precisa da ferramenta certa, gasta a durabilidade dela e não funciona no terreno protegido de outra pessoa."
 		""
 		"&e[,]&r (vírgula) liga o modo de ponte do &6Bridging Mod&r: dá para colocar bloco na frente do bloco em que você está pisando, sem agachar na beirada."
 	]

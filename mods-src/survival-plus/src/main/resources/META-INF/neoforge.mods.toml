@@ -21,6 +21,12 @@ config = "correcoes.mixins.json"
 [[mixins]]
 config = "ranking.mixins.json"
 
+[[mixins]]
+config = "escavar.mixins.json"
+
+[[mixins]]
+config = "obeliscos.mixins.json"
+
 [[dependencies.survivalplus]]
 modId = "neoforge"
 type = "required"
@@ -53,6 +59,20 @@ side = "BOTH"
 modId = "openpartiesandclaims"
 type = "required"
 versionRange = "[0.34,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.survivalplus]]
+modId = "effortlessbuilding"
+type = "required"
+versionRange = "[4.2,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.survivalplus]]
+modId = "waystones"
+type = "required"
+versionRange = "[21.1,)"
 ordering = "AFTER"
 side = "BOTH"
 

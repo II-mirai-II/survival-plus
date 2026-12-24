@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "name": "Survival Plus",
-  "version": "2.0.2",
+  "version": "2.1.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
@@ -13,13 +13,13 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha1": "3b3347cb66231f93111a0dbc928e7711e0c05b2d",
+      "sha1": "049ffe05c050a53b1c18b1967a02cbf87949ab8f",
       "size": 393
     },
     {
       "path": "config/boasvindas.json",
-      "sha1": "1a3fbe6fb13f8478746ae3106f0c575dc4d10a64",
-      "size": 4144
+      "sha1": "d4f61f2aed0874ee7b1c382648ae6012bf4cfc62",
+      "size": 4170
     },
     {
       "path": "config/carryon-common.toml",
@@ -33,8 +33,8 @@
     },
     {
       "path": "config/enhancedai/server.toml",
-      "sha1": "995069915c4c7702689086e943c90e04a1507e0f",
-      "size": 76288
+      "sha1": "2083048d9fc88f19e063473202a6d450b52be795",
+      "size": 76289
     },
     {
       "path": "config/fml.toml",
@@ -189,8 +189,8 @@
     },
     {
       "path": "config/ftbquests/quests/lang/pt_br.snbt",
-      "sha1": "39f626f7e5eabf24c6c3a46c66490662945ca68f",
-      "size": 196500
+      "sha1": "397b56a577b6dd4db1a7c32f8a65ac81108b0fa9",
+      "size": 197030
     },
     {
       "path": "config/guardvillagers-common.toml",
@@ -266,6 +266,11 @@
       "path": "config/watermedia.toml",
       "sha1": "717411dc5ab0495643bd0d39f82937f924232b64",
       "size": 10211
+    },
+    {
+      "path": "config/waystones-common.toml",
+      "sha1": "ca600a7f4ba45deedf6fbf353cc696b7f04f5a8f",
+      "size": 6354
     },
     {
       "path": "config/xaero/lib/common.cfg",
@@ -1169,9 +1174,9 @@
       "url": "https://cdn.modrinth.com/data/ayPU0OHc/versions/aLLYkEeX/structure_layout_optimizer-neoforge-1.0.14.jar"
     },
     {
-      "path": "mods/survivalplus-1.1.2.jar",
-      "sha1": "9fda8c05d55586fb9583e1e14869493429f0d7d4",
-      "size": 135341
+      "path": "mods/survivalplus-1.2.0.jar",
+      "sha1": "bed4eda5ed3d823cf60044b0a51aa03c5bce2cb4",
+      "size": 155998
     },
     {
       "path": "mods/t_and_t-fabric-neoforge-1.13.11.jar",

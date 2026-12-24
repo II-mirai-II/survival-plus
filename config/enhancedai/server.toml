@@ -318,7 +318,7 @@
 
 [Mobs]
 	#Makes mobs pick up targets to drown them. Only entity types in the enhancedai:mobs/drowning_targets tag are affected by this feature.
-	"Enable Drowning targets" = true
+	"Enable Drowning targets" = false
 	#Only entity types in the enhancedai:mobs/air_stealer tag are affected by this feature.
 	"Enable Air steal" = true
 	#Increases the distance of the leap based off the current delta movement.

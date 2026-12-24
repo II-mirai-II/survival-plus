@@ -106,7 +106,12 @@ public enum Titulo {
     }
 
     public MutableComponent descricaoOrigem() {
-        return Component.translatable("titulos.origem." + id);
+        return Component.translatable("titulos.origem." + id, teclaDoLivro());
+    }
+
+    /** A tecla do Livro de Missões do próprio jogador. */
+    public static Component teclaDoLivro() {
+        return Component.keybind("key.ftbquests.quests");
     }
 
     /** Como o título se conquista. {@code valor} é o arquivo do capítulo, o avanço ou as horas. */
