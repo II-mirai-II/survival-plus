@@ -1,5 +1,5 @@
 <!--
-Canal 👾・confiabilidade do Discord. GERADO por "node tools/virustotal.mjs" em 23/12/2026, 03:07:26: não edite à mão.
+Canal 👾・confiabilidade do Discord. GERADO por "node tools/virustotal.mjs" em 24/12/2026, 02:48:48: não edite à mão.
 Para mudar os textos, mude a ferramenta. As fotos ficam em .cache/virustotal/fotos (fora do git).
 Publicar: node tools/virustotal.mjs --publicar (ou node tools/discord.mjs confiabilidade --publicar).
 -->
@@ -11,7 +11,7 @@ A cada versão nova, tudo o que você baixa para jogar passa pelo **VirusTotal**
 O Mirai Launcher e o Updater ainda não têm certificado digital, que é pago e caro. Por isso o Windows avisa na primeira vez: o aviso quer dizer que o programa é novo e pouco baixado, não que achou vírus. Clique em **Mais informações > Executar assim mesmo**.
 
 ## 🤔 E quando 1 ou 2 antivírus apontam algo?
-Às vezes um antivírus acusa por palpite automático (nomes com "ML", "Generic" ou "Heur"), principalmente em programa novo e sem certificado. O que vale é o conjunto, e o que dizem os grandes.
+Às vezes um antivírus acusa por palpite automático (nomes com "ML", "Generic" ou "Heur"), principalmente em programa novo e sem certificado. Até o instalador oficial do Tailscale, assinado por uma empresa grande, tem 1 aviso assim (veja no fim do canal). O que vale é o conjunto, e o que dizem os grandes.
 
 ## 🔎 Confira você mesmo
 Não precisa acreditar só na gente:
@@ -34,35 +34,32 @@ Instalador · `Mirai-Launcher-Setup.exe`
 # 🔄 Survival Plus Updater 1.0.0
 Programa · `Survival-Plus-Updater.exe`
 
-⚠️ **1 de 70 antivírus apontou algo:** Microsoft (`Trojan:Win32/Wacatac.B!ml`)
-Kaspersky, BitDefender, ESET, Avast e Malwarebytes não encontraram nada.
-
-ℹ️ O "!ml" no nome quer dizer palpite automático (inteligência artificial) da Microsoft, comum em programa novo, pequeno e sem certificado. O Microsoft Defender do próprio Windows, atualizado e com a proteção na nuvem ligada, não acusa nada nele (testado em 22/12/2026). O código do Updater é aberto: <https://github.com/II-mirai-II/survival-plus/tree/main/updater-src>
+✅ **Nenhum dos 62 antivírus encontrou nada**
 
 🔗 <https://www.virustotal.com/gui/file/c1f738d9bfc64f477462e3d294eba0be0076c91999c1311142d17ef683104052>
--# Analisado em 22/12/2026 · SHA-256: `c1f738d9bfc64f477462e3d294eba0be0076c91999c1311142d17ef683104052`
+-# Analisado em 23/12/2026 · SHA-256: `c1f738d9bfc64f477462e3d294eba0be0076c91999c1311142d17ef683104052`
 [anexo: .cache/virustotal/fotos/updater.png]
 
 ---
 
-# 📦 Survival Plus 2.0.2
+# 📦 Survival Plus 2.1.0
 Modpack para Prism e Modrinth App · `Survival-Plus.mrpack`
 
-✅ **Nenhum dos 64 antivírus encontrou nada**
+✅ **Nenhum dos 65 antivírus encontrou nada**
 
-🔗 <https://www.virustotal.com/gui/file/f3105ad930bd60f991026832af9062445978e3cb812e7aace8ef0ec8ff6390bc>
--# Analisado em 23/12/2026 · SHA-256: `f3105ad930bd60f991026832af9062445978e3cb812e7aace8ef0ec8ff6390bc`
+🔗 <https://www.virustotal.com/gui/file/a5e546189257b2c7500606784d6e87bcd547a96667a03a33bf93f6a271a03b87>
+-# Analisado em 24/12/2026 · SHA-256: `a5e546189257b2c7500606784d6e87bcd547a96667a03a33bf93f6a271a03b87`
 [anexo: .cache/virustotal/fotos/mrpack.png]
 
 ---
 
-# 🗜️ Survival Plus 2.0.2 completo
+# 🗜️ Survival Plus 2.1.0 completo
 Zip com todos os arquivos, mods do grupo inclusos · `Survival-Plus-Completo.zip`
 
 ✅ **Nenhum dos 34 antivírus encontrou nada**
 
-🔗 <https://www.virustotal.com/gui/file/551be3174857cc81ab09355e8be8517f2a10d7b324af29120705b4ea7ed02643>
--# Analisado em 23/12/2026 · SHA-256: `551be3174857cc81ab09355e8be8517f2a10d7b324af29120705b4ea7ed02643`
+🔗 <https://www.virustotal.com/gui/file/bb72237735563b1d44411c68375da84c920e32804907ead4c75d3e248ed248f2>
+-# Analisado em 24/12/2026 · SHA-256: `bb72237735563b1d44411c68375da84c920e32804907ead4c75d3e248ed248f2`
 [anexo: .cache/virustotal/fotos/zip.png]
 
 ---
@@ -77,10 +74,11 @@ Zip com todos os arquivos, mods do grupo inclusos · `Survival-Plus-Completo.zip
 ## 🔐 Tailscale 1.106.6
 Instalador oficial · `tailscale-setup-1.106.6.exe`
 
-✅ **Nenhum dos 69 antivírus encontrou nada**
+⚠️ **1 de 70 antivírus apontou algo:** Zillya (`Trojan.Shellcode.Win32.2882`)
+Microsoft Defender, Kaspersky, BitDefender, ESET, Avast e Malwarebytes não encontraram nada.
 
 ℹ️ O instalador é assinado digitalmente pela Tailscale Inc. (assinatura conferida em 22/12/2026), e o Microsoft Defender do próprio Windows, atualizado e com a proteção na nuvem ligada, não acusa nada nele (testado em 22/12/2026).
 
 🔗 <https://www.virustotal.com/gui/file/91d41e542cf8869f071e3c7cc6d4b932fc7003d32d23e61a092cfcddea047045>
--# Analisado em 22/12/2026 · SHA-256: `91d41e542cf8869f071e3c7cc6d4b932fc7003d32d23e61a092cfcddea047045`
+-# Analisado em 23/12/2026 · SHA-256: `91d41e542cf8869f071e3c7cc6d4b932fc7003d32d23e61a092cfcddea047045`
 [anexo: .cache/virustotal/fotos/tailscale.png]
