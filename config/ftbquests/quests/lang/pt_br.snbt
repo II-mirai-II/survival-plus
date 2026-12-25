@@ -459,7 +459,9 @@
 	quest.07716FF50FF29FD7.quest_desc: [
 		"Ao morrer, &ao inventário não cai no chão&r: você renasce com tudo."
 		""
-		"Em troca, você paga uma &cdívida&r: uma tela mostra duas pilhas sorteadas do seu inventário, e você escolhe uma delas para perder. Cada tipo de item entra uma vez só no sorteio, e alguns itens importantes são protegidos e nunca entram."
+		"Em troca, você paga uma &cdívida&r: uma tela mostra duas pilhas sorteadas do seu inventário, e você escolhe uma delas para perder. Cada tipo de item entra uma vez só no sorteio."
+		""
+		"&aNunca entram no sorteio:&r mochilas, veículos, netherita, relíquias e o que vem de chefes, dragões e criaturas raras. O resto, até o equipamento de diamante, pode ser cobrado."
 		""
 		"Moral da história: carregar muita coisa valiosa diferente aumenta o que está em jogo. Guarde o que não precisa no baú (ou na mochila)."
 	]
@@ -476,7 +478,7 @@
 		""
 		"O &61º lugar&r de cada placar ganha um &aprêmio pequeno&r enquanto ficar no topo: um pouco mais de armadura, de velocidade, de XP... A tela mostra o prêmio de cada um. Só o de mortes não dá nada."
 		""
-		"O líder também ganha um &6título de campeão&r, com uma coroa, para mostrar abaixo do nick (escolha no &e[Shift+L]&r). Ele evolui com 3 e com 7 dias seguidos no topo, e some quando outra pessoa assume."
+		"O líder também ganha um &6título de campeão&r, com uma coroa, para mostrar abaixo do nick (escolha no &e[Shift+L]&r). Ele também tem três inscrições, que abrem com 3 e com 7 dias seguidos no topo, e some quando outra pessoa assume."
 		""
 		"Vale tudo o que você já fez no servidor, desde o primeiro dia. Chefe derrotado conta para todos que ajudaram na luta."
 	]
@@ -724,7 +726,7 @@
 	quest.11634120014B4293.quest_desc: [
 		"&e[K]&r liga e desliga o shader. Se o jogo ficar pesado numa luta, desligar o shader é o jeito mais rápido de ganhar FPS."
 		""
-		"No Mirai Launcher, a tela de gráficos tem níveis prontos para cada tipo de PC. O shader do pack é o &6Complementary&r; se você escolher outro, ele fica."
+		"No Mirai Launcher, a página &eShaders&r tem oito shaders com fotos para comparar e o nível certo para o seu PC. Em &eConfigurações&r, dá para ligar um medidor de FPS no canto da tela."
 		""
 		"Tocha na mão ilumina o caminho, e o som ecoa nas cavernas. &e[F3]&r mostra FPS e coordenadas, em português."
 		""
@@ -807,6 +809,13 @@
 		"A &6Bússola do Explorador&r acha a estrutura para você: clique com o botão direito (&b[LT]&r), escolha a estrutura na lista e siga a agulha."
 	]
 	quest.150D39201AC8F883.title: "Encontre um Monumento Oceânico"
+	quest.157A1FCBFA3B6A59.quest_desc: [
+		"Feita com couro, pena e linha. Na mão, o &ebotão direito&r (&b[LT]&r) &6veste a aljava&r no espaço de acessório dela. Vestida, o arco e a besta usam primeiro as flechas dela, e as que você pega do chão já vão para lá."
+		""
+		"No inventário, o &ebotão direito&r na aljava abre os 9 espaços. A flecha mais à esquerda sai primeiro."
+	]
+	quest.157A1FCBFA3B6A59.quest_subtitle: "Aljava"
+	quest.157A1FCBFA3B6A59.title: "Flechas fora do inventário"
 	quest.1591EB8CF4673857.quest_desc: [
 		"O Paladino deixa a &6Grande Espada das Almas&r (segure o botão direito para a Fúria da Alma: mais velocidade de ataque e armadura por 10 segundos) e uma &6Alma Corrompida&r."
 		""
@@ -1017,6 +1026,8 @@
 		"&e[Shift+L]&r ou &e/titulo&r abre a tela de títulos. Escolha qual usar: ele aparece abaixo do seu nick para quem estiver perto, e no &e[Tab]&r para todo mundo."
 		""
 		"Cada título dá um &aefeito pequeno&r enquanto está em uso (um pouco mais de alcance, de armadura, de fôlego...). Só vale o título em uso, então escolha o que combina com o que você vai fazer."
+		""
+		"Cada título tem &6três inscrições&r: a segunda abre com 3 dias de uso, e a terceira, com 7. Escolha qual mostrar nos três botões do alto da tela."
 		""
 		"Na tela, passe o mouse num título para ver o efeito e como conquistá-lo."
 	]
@@ -2765,6 +2776,8 @@
 		"O &6Packager Connector&r liga uma empacotadora à outra: o pacote que uma recusa segue pela linha até achar a certa. Acerte a direção com a &6Chave Inglesa&r."
 		""
 		"A &6Package Shelf&r junta os pacotes de um pedido grande que vêm de lugares diferentes e só solta quando chegar tudo. O &6Ponder&r (&e[W]&r) mostra as duas funcionando."
+		""
+		"O &6Connection Brush&r liga medidores, links e blocos sem abrir menu: clique no primeiro, desenhe o caminho e clique no que recebe."
 	]
 	quest.740E5C5EB9273FF8.quest_subtitle: "Create: Repackaged"
 	quest.740E5C5EB9273FF8.title: "Cada pacote no seu lugar"
@@ -2785,10 +2798,19 @@
 	quest.746E348A33F4EAA2.title: "Intocável"
 	quest.75179DBC9EC6081E.quest_desc: ["O &6Acumulador Modular&r guarda energia. Encoste vários para formar um banco maior."]
 	quest.75179DBC9EC6081E.title: "Acumulador"
+	quest.754F808349E8A3CD.quest_desc: [
+		"O &6Upgrader&r aposta materiais: você põe um item, escolhe o que quer no lugar e gira. Se ganhar, leva; &cse perder, a aposta some&r. Quanto mais ela vale perto do prêmio, maior a chance, que vai até 80%."
+		""
+		"São &68 giros por hora&r, e cada um aproveita no máximo o valor de 5 diamantes. O que passar disso volta para você. Itens do Nether e do End só aparecem depois que você abre o portal; itens de chefe, relíquias e máquinas não entram."
+		""
+		"Alguns prêmios a bancada não faz: &6discos de música&r, &6moldes de enfeite de armadura&r, fragmentos de cerâmica e cabeças. Bom destino para a sobra da sua fazenda de ferro. E, se você ganhar algo caro com pouca chance, o servidor inteiro fica sabendo."
+	]
+	quest.754F808349E8A3CD.quest_subtitle: "Upgrader"
+	quest.754F808349E8A3CD.title: "Dobro ou nada"
 	quest.75B683A825E940DA.quest_desc: [
 		"&e[G]&r &b[Radial › Construção]&r abre a roda do &6Effortless Building&r: linhas, paredes, pisos, cubos e espelhamento, colocando muitos blocos de uma vez. &eCtrl+Z&r desfaz e &eCtrl+Y&r refaz."
 		""
-		"Com uma forma escolhida, o &ebotão esquerdo&r (&b[RT]&r) &6escava&r do mesmo jeito, em qualquer bloco. Precisa da ferramenta certa, gasta a durabilidade dela e não funciona no terreno protegido de outra pessoa."
+		"Com uma forma escolhida, o &ebotão esquerdo&r (&b[RT]&r) &6escava&r do mesmo jeito, em qualquer bloco. Quanto melhor a ferramenta na mão, mais sai por vez: 256 blocos com ferro, 512 com diamante, 1.024 com netherita. Sem a ferramenta certa, só 16. Gasta durabilidade e fome, para antes de a ferramenta quebrar e não funciona no terreno protegido de outra pessoa."
 		""
 		"&e[,]&r (vírgula) liga o modo de ponte do &6Bridging Mod&r: dá para colocar bloco na frente do bloco em que você está pisando, sem agachar na beirada."
 	]

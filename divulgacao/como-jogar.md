@@ -78,7 +78,7 @@ Todos os arquivos do pack (550 MB), para extrair na pasta do jogo, com um LEIA-M
 - **Versão diferente da do servidor ou mods incompatíveis:** no Mirai Launcher, feche o jogo e clique em **Jogar** de novo. Nos outros launchers, abra o Updater e clique em **Atualizar**.
 - **O antivírus ou o Windows reclamou:** veja as análises e o porquê do aviso em <#1585055319770276153>.
 - **O Updater não achou o meu launcher** (portátil ou noutra pasta): **Procurar pasta…** e escolha a pasta da instância.
-- **Jogo pesado:** a tecla **K** liga e desliga o shader, e **Opções > Vídeo** tem a distância de renderização. No Mirai Launcher, **Configurações > Gráficos** mostra o nível recomendado para o seu PC.
+- **Jogo pesado:** a tecla **K** liga e desliga o shader, e **Opções > Vídeo** tem a distância de renderização. No Mirai Launcher, a página **Shaders** tem níveis prontos e mostra o recomendado para o seu PC.
 Ainda travou? Mande um print para o <@293809450790420480>.
 
 **📎 Links úteis**

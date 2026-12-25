@@ -299,7 +299,9 @@ export default {
       desc: [
         'O &6Packager Connector&r liga uma empacotadora à outra: o pacote que uma recusa segue pela linha até achar a certa. Acerte a direção com a &6Chave Inglesa&r.',
         '',
-        'A &6Package Shelf&r junta os pacotes de um pedido grande que vêm de lugares diferentes e só solta quando chegar tudo. O &6Ponder&r (&e[W]&r) mostra as duas funcionando.'
+        'A &6Package Shelf&r junta os pacotes de um pedido grande que vêm de lugares diferentes e só solta quando chegar tudo. O &6Ponder&r (&e[W]&r) mostra as duas funcionando.',
+        '',
+        'O &6Connection Brush&r liga medidores, links e blocos sem abrir menu: clique no primeiro, desenhe o caminho e clique no que recebe.'
       ],
       tasks: [item('repackaged:packager_connector'), item('repackaged:package_shelf')],
       rewards: [xp(200)]

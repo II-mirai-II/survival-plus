@@ -3,6 +3,8 @@
   "package": "net.mirai.escavar.mixin",
   "compatibilityLevel": "JAVA_21",
   "minVersion": "0.8",
-  "server": ["ConstraintSystemMixin", "PacketHandlerMixin", "UndoManagerMixin"],
+  "mixins": ["ConstraintSystemMixin", "InventoryHelperMixin"],
+  "client": ["CliqueRecusadoMixin"],
+  "server": ["PacketHandlerMixin", "UndoManagerMixin"],
   "injectors": { "defaultRequire": 1 }
 }

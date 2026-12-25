@@ -8,7 +8,9 @@
  *   node tools/pack-completo.mjs --mrpack=<arquivo|url>   a partir de outro .mrpack (o publicado:
  *                                                         https://github.com/II-mirai-II/survival-plus/releases/latest/download/Survival-Plus.mrpack)
  *
- * O conteúdo é exatamente o que o .mrpack instala (os mesmos arquivos, conferidos pelo SHA-512), mais um LEIA-ME.
+ * O conteúdo é o que o .mrpack instala (os mesmos arquivos, conferidos pelo SHA-512), mais um LEIA-ME. Só ficam de fora
+ * os shaders cujo autor não deixa ninguém hospedar o arquivo (no shaders.json, os que não têm "zip": true): o LEIA-ME
+ * traz o link oficial de cada um. Nos outros canais eles vêm do Modrinth, o que os autores permitem.
  * Os jars saem da instância do test-client (.cache/client/instance) quando o hash bate; os outros são baixados.
  *
  * Publique no mesmo Release vX.Y.Z do .mrpack, sempre com este nome: o link fixo do Discord é
@@ -63,6 +65,21 @@ async function pool(items, fn, n = 8) {
     while (queue.length) await fn(queue.shift())
   }))
 }
+
+// Shaders: só entra no zip (que nós hospedamos) o que o autor deixa redistribuir.
+const catalog = JSON.parse(readFileSync(join(ROOT, 'shaders.json'), 'utf8')).shaders
+const packShaders = JSON.parse(readFileSync(join(ROOT, 'mirai-pack.json'), 'utf8')).client?.shaders ?? []
+const mayHost = new Set(catalog.filter((s) => s.zip === true).map((s) => packShaders.find((p) => p.id === s.id)?.file).filter(Boolean))
+const isShaderZip = (path) => /^shaderpacks\/.*\.zip$/i.test(path)
+const linkOnly = index.files.filter((f) => isShaderZip(f.path) && !mayHost.has(f.path))
+index.files = index.files.filter((f) => !linkOnly.includes(f))
+// O shader do iris.properties é o primeiro da lista: sem ele, o jogo abre com o visual comum do Minecraft.
+const defaultShader = /^shaderPack=(.+?)\s*$/m.exec(pack.read('overrides/config/iris.properties')?.toString('utf8') ?? '')?.[1]
+const shaderLinks = linkOnly
+  .map((f) => ({ f, file: f.path.slice('shaderpacks/'.length), s: packShaders.find((p) => p.file === f.path) }))
+  .sort((a, b) => (b.file === defaultShader) - (a.file === defaultShader))
+  .map(({ f, file, s }) => `- ${s?.name ?? file}${file === defaultShader ? ' (o recomendado)' : ''}\n  arquivo: ${file}\n  baixar:  ${f.downloads[0]}${s ? `\n  página:  ${s.page}` : ''}`)
+const defaultMissing = linkOnly.some((f) => f.path === `shaderpacks/${defaultShader}`)
 
 let local = 0
 let downloaded = 0
@@ -119,7 +136,15 @@ PRIMEIRA INSTALAÇÃO
 4. Abra o jogo. O servidor Survival Plus já aparece em Multijogador. Na primeira vez a
    entrada é recusada até o mirai liberar o seu nick: é normal.
 
-ATUALIZAR PARA UMA VERSÃO NOVA
+${shaderLinks.length ? `SHADERS (opcional)
+Shader é o visual com luz, sombra e água melhores. Os autores destes só deixam baixar da
+página deles, então eles não vêm no zip. Baixe o .zip e ponha na pasta shaderpacks, sem
+extrair e sem mudar o nome:
+${shaderLinks.join('\n')}
+O pack já traz os ajustes de cada um.${defaultMissing ? ' O recomendado liga sozinho na próxima vez que o jogo\nabrir; sem ele, o jogo abre com o visual comum do Minecraft.' : ''} Para trocar:
+Opções > Vídeo > Shaders. Em PC mais fraco, jogue sem shader.
+
+` : ''}ATUALIZAR PARA UMA VERSÃO NOVA
 1. Baixe o zip novo: o link do Discord entrega sempre a versão mais recente.
 2. APAGUE a pasta mods da instância. Mod velho junto com o novo impede o jogo de abrir.
 3. Extraia o zip novo por cima, substituindo os arquivos. Para manter as suas teclas e
@@ -215,3 +240,4 @@ const mb = (statSync(OUT).size / 1024 / 1024).toFixed(0)
 console.log(`OK: ${OUT}`)
 console.log(`  Survival Plus ${version}, Minecraft ${minecraft}, NeoForge ${neoforge}: ${gameFiles} arquivos do jogo e o LEIA-ME, ${mb} MB`)
 console.log(`  ${local} jars da instância do test-client, ${downloaded} baixados; tudo conferido pelo SHA-512 e relido do zip`)
+if (linkOnly.length) console.log(`  fora do zip, com o link oficial no LEIA-ME (o autor não deixa hospedar): ${linkOnly.map((f) => f.path.slice('shaderpacks/'.length)).join(', ')}`)

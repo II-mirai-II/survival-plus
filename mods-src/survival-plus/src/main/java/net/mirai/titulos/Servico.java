@@ -54,7 +54,8 @@ final class Servico {
                 novos.add(t);
             }
         }
-        if (primeiraVez) dados.ativo.put(uuid, Titulo.NOVATO.id);
+        if (primeiraVez) dados.usar(uuid, Titulo.NOVATO);
+        conferirInscricao(player, dados);
         if (novos.isEmpty() && !primeiraVez) return;
         dados.setDirty();
 
@@ -67,6 +68,33 @@ final class Servico {
             for (Titulo t : novos) anunciar(player, t);
         }
         enviarMeus(player);
+    }
+
+    /** Três ou sete dias com o mesmo título abrem mais uma inscrição dele. */
+    private static void conferirInscricao(ServerPlayer player, Dados dados) {
+        Titulo t = dados.emUso(player.getUUID());
+        int nivel = t == null ? 0 : dados.evoluiu(player.getUUID(), t);
+        if (nivel == 0) return;
+        Inscricao nova = new Inscricao(t, nivel);
+        avisarInscricao(player, Component.translatable("titulos.inscricao.nova", t.nome(), Inscricao.dias(nivel), nova.texto()),
+                nova.id(), dados.mostrada(player.getUUID(), t.id, nivel) == nivel);
+        enviarMeus(player);
+        enviarAtivos(player.server);
+    }
+
+    /** Quem deixou no automático já a vê; quem escolheu uma anterior decide no botão. */
+    private static void avisarInscricao(ServerPlayer player, MutableComponent texto, String id, boolean jaAparece) {
+        player.sendSystemMessage(texto.withStyle(ChatFormatting.GRAY).append(" ").append(jaAparece
+                ? Component.translatable("titulos.inscricao.a_mostra", atalho())
+                : botaoUsar(id, Component.translatable("titulos.inscricao.escolher"))));
+    }
+
+    /** O título de campeão subiu de nível. O anúncio para todos é do ranking; aqui só fala com quem prefere uma anterior. */
+    static void evoluiu(ServerPlayer player, Campeao campeao) {
+        Dados dados = Dados.de(player.server);
+        if (!campeao.categoria().id.equals(dados.coroa.get(player.getUUID()))
+                || dados.mostrada(player.getUUID(), campeao.chave(), campeao.nivel()) == campeao.nivel()) return;
+        avisarInscricao(player, Component.translatable("titulos.inscricao.coroa", campeao.texto()), campeao.id(), false);
     }
 
     private static boolean cumpriu(ServerPlayer player, Titulo t, Set<String> capitulos) {
@@ -108,7 +136,11 @@ final class Servico {
 
     /** O nome do título com o efeito no balão do mouse. */
     private static MutableComponent nomeComEfeito(Titulo t) {
-        return t.nome().withStyle(style -> style.withHoverEvent(new HoverEvent(HoverEvent.Action.SHOW_TEXT, t.descricaoEfeito())));
+        return comEfeito(t.nome(), t);
+    }
+
+    private static MutableComponent comEfeito(MutableComponent nome, Titulo t) {
+        return nome.withStyle(style -> style.withHoverEvent(new HoverEvent(HoverEvent.Action.SHOW_TEXT, t.descricaoEfeito())));
     }
 
     /** A tecla que o próprio jogador usa, mais o comando. */
@@ -119,19 +151,31 @@ final class Servico {
     /** Troca o título em uso. {@code forcar} vale para op, que pode usar qualquer título. */
     static boolean escolher(ServerPlayer player, String id, boolean forcar) {
         if (id.equals(SEM_COROA) || id.startsWith(Campeao.PREFIXO)) return mostrarCoroa(player, id);
-        Titulo t = Titulo.porId(id);
+        Inscricao pedida = Inscricao.ler(id);
+        Titulo t = pedida == null ? null : pedida.titulo();
         Dados dados = Dados.de(player.server);
         Set<String> meus = dados.titulos.get(player.getUUID());
         if (t == null || (!forcar && (meus == null || !meus.contains(t.id)))) {
             player.sendSystemMessage(Component.translatable("titulos.nao_tem").withStyle(ChatFormatting.RED));
             return false;
         }
-        dados.ativo.put(player.getUUID(), t.id);
-        dados.setDirty();
+        // Sem o nível no pedido, fica a inscrição que já estava escolhida.
+        if (Inscricao.nivelNoId(id, 1) > 0 && !escolherInscricao(player, dados, t.id, pedida.nivel(), dados.nivel(player.getUUID(), t))) return false;
+        dados.usar(player.getUUID(), t);
         Efeitos.aplicar(player, t);
-        player.sendSystemMessage(Component.translatable("titulos.trocou", nomeComEfeito(t), t.descricaoEfeito()).withStyle(ChatFormatting.GRAY));
+        player.sendSystemMessage(Component.translatable("titulos.trocou", comEfeito(dados.inscricao(player.getUUID()).texto(), t), t.descricaoEfeito())
+                .withStyle(ChatFormatting.GRAY));
         enviarMeus(player);
         enviarAtivos(player.server);
+        return true;
+    }
+
+    private static boolean escolherInscricao(ServerPlayer player, Dados dados, String chave, int nivel, int abertas) {
+        if (nivel > abertas) {
+            player.sendSystemMessage(Component.translatable("titulos.inscricao.fechada", Inscricao.dias(nivel)).withStyle(ChatFormatting.RED));
+            return false;
+        }
+        dados.escolher(player.getUUID(), chave, nivel, abertas);
         return true;
     }
 
@@ -145,10 +189,13 @@ final class Servico {
             player.sendSystemMessage(Component.translatable("titulos.coroa.nao_tem").withStyle(ChatFormatting.RED));
             return false;
         }
+        if (meu != null && Inscricao.nivelNoId(id, 2) > 0) {
+            if (!escolherInscricao(player, dados, meu.chave(), pedido.nivel(), meu.nivel())) return false;
+        }
         dados.coroa.put(player.getUUID(), meu == null ? "" : meu.categoria().id);
         dados.setDirty();
         player.sendSystemMessage((meu == null ? Component.translatable("titulos.coroa.tirou")
-                : Component.translatable("titulos.coroa.usando", meu.texto())).withStyle(ChatFormatting.GRAY));
+                : Component.translatable("titulos.coroa.usando", dados.campeao(player.server, player.getUUID()).texto())).withStyle(ChatFormatting.GRAY));
         enviarMeus(player);
         enviarAtivos(player.server);
         return true;
@@ -191,8 +238,8 @@ final class Servico {
         Dados dados = Dados.de(player.server);
         Set<String> meus = dados.titulos.get(player.getUUID());
         if (meus == null || !meus.remove(t.id)) return;
-        if (t.id.equals(dados.ativo.get(player.getUUID()))) {
-            dados.ativo.put(player.getUUID(), Titulo.NOVATO.id);
+        if (t == dados.emUso(player.getUUID())) {
+            dados.usar(player.getUUID(), Titulo.NOVATO);
             Efeitos.aplicar(player, Titulo.NOVATO);
             enviarAtivos(player.server);
         }
@@ -200,15 +247,29 @@ final class Servico {
         enviarMeus(player);
     }
 
+    /** Põe o tempo de uso de um título (comando de op). */
+    static void porTempo(ServerPlayer player, Titulo t, long ms) {
+        Dados.de(player.server).porTempo(player.getUUID(), t, ms);
+        conferirInscricao(player, Dados.de(player.server));
+        enviarMeus(player);
+        enviarAtivos(player.server);
+    }
+
     static void enviarMeus(ServerPlayer player) {
         Dados dados = Dados.de(player.server);
-        List<String> meus = List.copyOf(dados.titulos.getOrDefault(player.getUUID(), Set.of()));
-        String ativo = dados.ativo.getOrDefault(player.getUUID(), "");
-        PacketDistributor.sendToPlayer(player, new Rede.Meus(meus, ativo));
-        if (!player.connection.hasChannel(Rede.Coroas.TYPE)) return;
-        Campeao mostrado = dados.campeao(player.server, player.getUUID());
-        PacketDistributor.sendToPlayer(player, new Rede.Coroas(
-                Ranking.coroas(player.server, player.getUUID()).stream().map(Campeao::id).toList(), mostrado == null ? "" : mostrado.categoria().id));
+        UUID uuid = player.getUUID();
+        List<Rede.Meu> meus = new ArrayList<>();
+        for (String id : dados.titulos.getOrDefault(uuid, Set.of())) {
+            Titulo t = Titulo.porId(id);
+            if (t == null) continue;
+            int nivel = dados.nivel(uuid, t);
+            meus.add(new Rede.Meu(id, nivel, dados.mostrada(uuid, id, nivel), dados.tempo(uuid, t)));
+        }
+        Titulo ativo = dados.emUso(uuid);
+        PacketDistributor.sendToPlayer(player, new Rede.Meus(meus, ativo == null ? "" : ativo.id));
+        Campeao mostrado = dados.campeao(player.server, uuid);
+        PacketDistributor.sendToPlayer(player, new Rede.Coroas(Ranking.coroas(player.server, uuid).stream()
+                .map(c -> new Rede.Coroa(c.id(), dados.mostrada(uuid, c.chave(), c.nivel()))).toList(), mostrado == null ? "" : mostrado.categoria().id));
     }
 
     static void enviarAtivos(MinecraftServer server) {
@@ -216,8 +277,9 @@ final class Servico {
         Map<UUID, String> ativos = new HashMap<>();
         for (ServerPlayer p : server.getPlayerList().getPlayers()) {
             Campeao campeao = dados.campeao(server, p.getUUID());
-            String id = campeao != null ? campeao.id() : dados.ativo.get(p.getUUID());
-            if (campeao != null || Titulo.porId(id) != null) ativos.put(p.getUUID(), id);
+            Inscricao inscricao = dados.inscricao(p.getUUID());
+            if (campeao != null) ativos.put(p.getUUID(), campeao.id());
+            else if (inscricao != null) ativos.put(p.getUUID(), inscricao.id());
         }
         PacketDistributor.sendToAllPlayers(new Rede.Ativos(ativos));
         // Só vai para os outros o nome que mudou.

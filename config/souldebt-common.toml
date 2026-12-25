@@ -1,0 +1,113 @@
+#Items that are never offered as the price of a rebirth.
+[protected_items]
+	#Item ids ("minecraft:elytra"), item tags ("#c:tools") or patterns with * ("mymod:*", "*:netherite_*").
+	#Changes apply on save, without restarting.
+	ids = [
+		# Guardam outros itens, criaturas ou experiência: perder um seria perder tudo o que está dentro.
+		"minecraft:*shulker_box", "sophisticatedbackpacks:*backpack", "survivalplus:aljava", "create:*_toolbox", "create:cardboard_package_*",
+		"create:rare_*_package", "create_dragons_plus:rare_*_package", "storagedrawers:*_drawers_*",
+		"storagedrawers:detached_drawer_full", "repackaged:*_bottle", "repackaged:copper_bottle_*", "repackaged:brass_battery_*",
+		"xpbook:xp_book", "xpbook:xp_tome", "sophisticatedbackpacks:*mob_catcher_upgrade", "horseman:copper_horn",
+		"minecraft:axolotl_bucket", "cataclysm:*_bucket", "iceandfire:summoning_crystal_*", "iceandfire:pixie_jar_*",
+		"minecraft:written_book", "minecraft:filled_map",
+		# Viagem, veículos e foguetes.
+		"waystones:*stone", "waystones:warp_plate", "immersive_aircraft:airship", "immersive_aircraft:cargo_airship",
+		"immersive_aircraft:biplane", "immersive_aircraft:gyrodyne", "immersive_aircraft:quadrocopter", "immersive_aircraft:warship",
+		"ad_astra:tier_*_rocket", "ad_astra:tier_1_rover", "ad_astra:*_engine", "ad_astra:*_globe", "ad_astra:space_helmet",
+		"ad_astra:space_suit", "ad_astra:space_pants", "ad_astra:space_boots", "ad_astra:jet_suit*",
+		# Netherita e equipamento de fim de jogo, em todos os mods.
+		"*:*netherite*", "minecraft:ancient_debris", "*:*elytra*", "minecraft:mace", "minecraft:heavy_core", "minecraft:trident",
+		"minecraft:conduit", "minecraft:recovery_compass", "minecraft:echo_shard",
+		# Únicos ou muito raros do Minecraft.
+		"minecraft:nether_star", "minecraft:beacon", "minecraft:dragon_egg", "minecraft:end_crystal", "minecraft:dragon_breath",
+		"minecraft:enchanted_golden_apple", "minecraft:totem_of_undying", "minecraft:heart_of_the_sea",
+		"minecraft:wither_skeleton_skull", "minecraft:*_head", "minecraft:*sponge", "*:*_smithing_template", "*:*music_disc_*",
+		"minecraft:disc_fragment_5",
+		# Create e máquinas caras.
+		"create:wand_of_symmetry", "create:extendo_grip", "create:potato_cannon", "create_enchantment_industry:*enchanting_template",
+		"create_enchantment_industry:super_experience_*", "toms_storage:wireless_terminal", "toms_storage:adv_wireless_terminal",
+		"sophisticatedbackpacks:stack_upgrade_tier_3", "sophisticatedbackpacks:stack_upgrade_tier_4",
+		"sophisticatedbackpacks:stack_upgrade_omega_tier", "sophisticatedbackpacks:inception_upgrade",
+		"sophisticatedbackpacks:everlasting_upgrade", "ironfurnaces:million_furnace", "ironfurnaces:rainbow_*",
+		# Relíquias (guardam nível e pontos).
+		"relics:*",
+		# L_Ender's Cataclysm: chefes, o que eles soltam e o que se faz com isso.
+		"cataclysm:witherite_*", "cataclysm:enderite_*", "cataclysm:ignitium_*", "cataclysm:cursium_*", "cataclysm:ancient_metal_*",
+		"cataclysm:essence_of_the_storm", "cataclysm:lacrima", "cataclysm:chain_of_soul_binding", "cataclysm:bulwark_of_the_flame",
+		"cataclysm:gauntlet_of_*", "cataclysm:the_*", "cataclysm:belt_of_monstrosity", "cataclysm:blazing_grips",
+		"cataclysm:chitin_claw", "cataclysm:cursed_bow", "cataclysm:wrath_of_the_desert", "cataclysm:soul_render", "cataclysm:astrape",
+		"cataclysm:ceraunus", "cataclysm:brontes", "cataclysm:meat_shredder", "cataclysm:laser_gatling", "cataclysm:*_shoulder_weapon",
+		"cataclysm:*_forge", "cataclysm:tidal_claws", "cataclysm:sandstorm_in_a_bottle", "cataclysm:*_skull", "cataclysm:*_head",
+		"cataclysm:void_core", "cataclysm:void_shard", "cataclysm:crystallized_coral*", "cataclysm:coral_chunk",
+		"cataclysm:coral_spear", "cataclysm:coral_bardiche", "cataclysm:khopesh", "cataclysm:ancient_spear", "cataclysm:abyssal_*",
+		"cataclysm:strange_key", "cataclysm:bone_reptile_*", "cataclysm:monstrous_*", "cataclysm:lava_power_cell",
+		"cataclysm:burning_ashes", "cataclysm:dying_ember", "cataclysm:blessed_amethyst_crab_meat", "cataclysm:bloom_stone_pauldrons",
+		"cataclysm:necklace_of_the_desert", "cataclysm:ring_of_grudged", "cataclysm:berserker_soul_amulet", "cataclysm:vitality_ankh",
+		"cataclysm:sturdy_boots", "cataclysm:mechanical_fusion_anvil", "cataclysm:emp", "cataclysm:altar_of_*",
+		# Legendary Monsters.
+		"legendary_monsters:chorus_*", "legendary_monsters:dinosaur_bone*", "legendary_monsters:withered_*",
+		"legendary_monsters:infected_chorus_fruit", "legendary_monsters:frozen_rune", "legendary_monsters:the_*",
+		"legendary_monsters:large_shulker_shell", "legendary_monsters:shulker_shield", "legendary_monsters:shulker_helmet",
+		"legendary_monsters:lava_eaters_skin", "legendary_monsters:*entity_warper", "legendary_monsters:nature_crystal",
+		"legendary_monsters:void_*", "legendary_monsters:frostbitten_shield", "legendary_monsters:mossy_hammer",
+		"legendary_monsters:mossy_chestplate", "legendary_monsters:fiery_*", "legendary_monsters:warped_mushroom_cap_part",
+		"legendary_monsters:spiky_shield", "legendary_monsters:monstrous_anchor", "legendary_monsters:ancient_spike",
+		"legendary_monsters:anchor_handle", "legendary_monsters:air_rune", "legendary_monsters:wand_of_clouds",
+		"legendary_monsters:axe_of_lightning", "legendary_monsters:molten_metal_ingot", "legendary_monsters:atmospheric_boots",
+		"legendary_monsters:soul_great_sword", "legendary_monsters:corrupted_soul", "legendary_monsters:knights_sword*",
+		"legendary_monsters:*knight_summoner", "legendary_monsters:*guard_summoner", "legendary_monsters:primal_ice_shard",
+		"legendary_monsters:chiseled_ancient_dripstone_shard", "legendary_monsters:ancient_sandstone_shard",
+		"legendary_monsters:sand_cannon", "legendary_monsters:crystal_of_sandstorm", "legendary_monsters:blastproof_helmet",
+		"legendary_monsters:totem_of_moss", "legendary_monsters:portal_shard", "legendary_monsters:sharp_battle_axe",
+		"legendary_monsters:golden_halbert", "legendary_monsters:atom_splitter", "legendary_monsters:buckler_of_annihilation",
+		"legendary_monsters:bottle_of_annihilation", "legendary_monsters:eye_crystal", "legendary_monsters:annihilator_*",
+		"legendary_monsters:enderitium_*", "legendary_monsters:somber_key*", "legendary_monsters:shattered_greatsword",
+		"legendary_monsters:resurrected_javelin", "legendary_monsters:metal_debris", "legendary_monsters:skeletosaurus_egg",
+		# Bosses'Rise.
+		"block_factorys_bosses:dragon_*", "block_factorys_bosses:kraken_*", "block_factorys_bosses:knight_*",
+		"block_factorys_bosses:*_gauntlet", "block_factorys_bosses:enhanced_shield", "block_factorys_bosses:large_sword",
+		"block_factorys_bosses:warrior_sword", "block_factorys_bosses:dagger", "block_factorys_bosses:undying_tentacle",
+		"block_factorys_bosses:anchor", "block_factorys_bosses:*_key",
+		# Mowzie's Mobs e Mutant Monsters.
+		"mowziesmobs:wrought_*", "mowziesmobs:sol_visage", "mowziesmobs:ice_crystal", "mowziesmobs:captured_grottol",
+		"mowziesmobs:naga_fang*", "mowziesmobs:earthrend_gauntlet", "mowziesmobs:sculptor_staff", "mowziesmobs:geomancer_*",
+		"mutantmonsters:*",
+		# Ice and Fire: dragões e criaturas lendárias.
+		"iceandfire:dragonegg_*", "iceandfire:dragonscale*", "iceandfire:dragon_skull_*", "iceandfire:*_skull",
+		"iceandfire:*_dragon_heart", "iceandfire:*_dragon_blood", "iceandfire:*_dragon_flesh", "iceandfire:dragonsteel_*",
+		"iceandfire:dragonarmor_dragon_steel_*", "iceandfire:dragonforge_*", "iceandfire:dragonbone_*", "iceandfire:dragon_stick",
+		"iceandfire:*dragon_seeker", "iceandfire:armor_red_*", "iceandfire:armor_green_*", "iceandfire:armor_bronze_*",
+		"iceandfire:armor_gray_*", "iceandfire:armor_blue_*", "iceandfire:armor_white_*", "iceandfire:armor_sapphire_*",
+		"iceandfire:armor_silver_helmet", "iceandfire:armor_silver_chestplate", "iceandfire:armor_silver_leggings",
+		"iceandfire:armor_silver_boots", "iceandfire:armor_electric_*", "iceandfire:armor_amethyst_*",
+		"iceandfire:armor_copper_helmet", "iceandfire:armor_copper_chestplate", "iceandfire:armor_copper_leggings",
+		"iceandfire:armor_copper_boots", "iceandfire:armor_black_*", "iceandfire:sea_serpent_scale*", "iceandfire:sea_serpent_fang",
+		"iceandfire:tide_*", "iceandfire:hydra_fang", "iceandfire:hydra_heart", "iceandfire:gorgon_head", "iceandfire:cyclops_eye",
+		"iceandfire:cockatrice_eye", "iceandfire:cockatrice_scepter", "iceandfire:hippogryph_egg", "iceandfire:hippogryph_talon",
+		"iceandfire:hippogryph_sword", "iceandfire:hippocampus_fin", "iceandfire:hippocampus_slapper", "iceandfire:pixie_wings",
+		"iceandfire:pixie_wand", "iceandfire:siren_tear", "iceandfire:siren_flute", "iceandfire:ghost_ingot", "iceandfire:ghost_sword",
+		"iceandfire:deathworm_egg*", "iceandfire:deathworm_tounge", "iceandfire:deathworm_gauntlet_*", "iceandfire:deathworm_*_helmet",
+		"iceandfire:deathworm_*_chestplate", "iceandfire:deathworm_*_leggings", "iceandfire:deathworm_*_boots",
+		"iceandfire:amphithere_macuahuitl", "iceandfire:stymphalian_bird_dagger", "iceandfire:troll_weapon_*", "iceandfire:dread_key",
+		"iceandfire:dread_sword", "iceandfire:dread_knight_sword", "iceandfire:dread_queen_*", "iceandfire:lich_staff",
+		"iceandfire:weezer_blue_album", "iceandfire:cannoli",
+		# Deeper and Darker.
+		"deeperdarker:heart_of_the_deep", "deeperdarker:warden_*", "deeperdarker:reinforced_echo_shard", "deeperdarker:soul_crystal",
+		"deeperdarker:resonarium_*", "deeperdarker:sonorous_staff", "deeperdarker:*sculk_transmitter",
+		# Illager Invasion, Hybrid Aquatic e My Nether's Delight.
+		"illagerinvasion:primal_essence", "illagerinvasion:platinum_infused_hatchet", "illagerinvasion:hallowed_gem",
+		"illagerinvasion:lost_candle", "illagerinvasion:imbuing_table", "hybrid_aquatic:karkinos_claw", "hybrid_aquatic:ominous_conch",
+		"hybrid_aquatic:argonaut", "hybrid_aquatic:black_pearl*", "hybrid_aquatic:*_diving_*", "hybrid_aquatic:*_template",
+		"hybrid_aquatic:comically_large_nautilus_shell", "hybrid_aquatic:coral_blade", "hybrid_aquatic:coral_pickaxe",
+		"hybrid_aquatic:coral_axe", "hybrid_aquatic:coral_shovel", "hybrid_aquatic:coral_hoe", "hybrid_aquatic:*_hatxolotl",
+		"hybrid_aquatic:*eel_scarf", "hybrid_aquatic:moon_jellyfish_hat", "hybrid_aquatic:manglerfish_*", "hybrid_aquatic:*_plushie",
+		"mynethersdelight:enchanted_golden_egg"
+	]
+	#Also protect any item that is carrying other items (filled bundles, shulker boxes, chests picked with their contents, ...).
+	protect_filled_containers = true
+
+#How the price of a rebirth is rolled.
+[roll]
+	#Each item type counts as a single candidate, however many stacks of it the player carries.
+	#Stops players from filling their inventory with junk so valuable items are never picked.
+	count_each_item_once = true

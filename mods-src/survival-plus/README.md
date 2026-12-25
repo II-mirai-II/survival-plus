@@ -4,10 +4,13 @@ Um mod só, nos dois lados, com tudo o que o grupo fez para o servidor. **Tudo o
 
 | Parte | Pacote | Lado | O que faz |
 |---|---|---|---|
-| [Títulos](docs/titulos.md) | `net.mirai.titulos` | ambos | Título abaixo do nick e no Tab, com um efeito pequeno, e o ping do Tab a cada 2 s |
+| [Títulos](docs/titulos.md) | `net.mirai.titulos` | ambos | Título abaixo do nick e no Tab, com um efeito pequeno e três inscrições que abrem com o tempo de uso, e o ping do Tab a cada 2 s |
 | [Ranking](docs/ranking.md) | `net.mirai.ranking` | ambos | Placares do servidor (Shift+Tab), com um prêmio pequeno e um título de campeão para o 1º lugar de cada um |
 | [Claim Guard](docs/claim-guard.md) | `net.mirai.claimguard` | servidor | Os monstros do Ice and Fire não quebram blocos dentro de um terreno |
-| [Escavar](docs/escavar.md) | `net.mirai.escavar` | servidor | O modo de quebrar do Effortless Building vale para qualquer bloco, respeitando terrenos e ferramentas |
+| [Escavar](docs/escavar.md) | `net.mirai.escavar` | ambos | O modo de quebrar do Effortless Building vale para qualquer bloco, respeitando terrenos, com limite, durabilidade e fome conforme a ferramenta |
+| [Aljava](docs/aljava.md) | `net.mirai.aljava` | ambos | Guarda as flechas num espaço de acessório próprio; o arco e a besta usam primeiro as dela |
+| [Upgrader](docs/upgrader.md) | `net.mirai.upgrader` | ambos | Os preços, a lista e as regras do mod Upgrader (aposta de itens), para ele não furar os portais, os chefes nem as máquinas |
+| [Medidor de FPS](docs/medidor.md) | `net.mirai.medidor` | cliente | FPS, uso e temperatura do processador e da placa de vídeo num canto da tela; quem configura é o Mirai Launcher |
 | [Obeliscos](docs/obeliscos.md) | `net.mirai.obeliscos` | servidor, e uma tela no cliente | O obelisco (Waystones) que alguém coloca ou ativa entra na lista de viagem de todos |
 | [Boas-vindas](docs/boas-vindas.md) | `net.mirai.boasvindas` | servidor | Mensagem no chat de quem entra (`config/boasvindas.json`) |
 | Correções | `net.mirai.correcoes` | ambos | Falhas de outros mods, corrigidas por mixin (tabela abaixo) |
@@ -22,9 +25,12 @@ Até o pack 1.9.0, Títulos, Claim Guard e Boas-vindas eram mods separados (`tit
 | Create 6.0.10 | O servidor abria a tela errada nos pedidos do Painel de Estoque, com um espaço a mais que a do jogador: itens apareciam duplicados e quem tinha no 9º espaço um item que muda (uma relíquia, por exemplo) caía. | `StockKeeperMenuMixin`: abre a tela certa, como o Create já faz na branch de desenvolvimento. Apague quando sair a versão com isso. |
 | Relics 0.10.7.8 | Ler a descrição de qualquer item no servidor (busca, filtro) derrubava o servidor (issue 252). | `ItemTooltipMixin`, só no servidor. |
 | Relics 0.10.7.8 | Um esporo sem item de origem não podia ser salvo (issue 263). | `SporeEntityMixin` |
+| Sodium 0.8.15 com Iris 1.8.14 | Com shader ligado, toda criatura era desenhada pelo caminho lento. O Sodium só usa o rápido no formato de vértices do Minecraft, e o Iris troca esse formato. Numa base cheia de animais, isso tomava cerca de um terço do processador (24/12/2026). | `CriaturasRapidasMixin`, só no jogador: o Sodium aceita também o formato do Iris e usa o conversor que o próprio Iris registra. Medido com o Complementary no Médio: de 80–96 para 94–101 FPS na base do mirai. Se o Sodium ou o Iris mudarem, a correção se desliga sozinha e avisa no log. Para desligar à mão: `-Dsurvivalplus.criaturasRapidas=false`. |
+| Minecraft 1.21.1 | A cada tick, o jogo do jogador procurava o bioma de até 1.334 blocos em volta, só para saber se ele solta partículas no ar (cinzas e esporos do Nether). Era um quinto do tick, e os quadros mais lentos são os que têm tick (25/12/2026). | `AmbienteLeveMixin`, só no jogador: se nenhum bioma por perto solta partículas, as buscas são puladas. O que aparece na tela é igual. Medido: o tick foi de 3,44 para 3,23 ms, e o 1% mais lento, de 56 para 57 FPS. |
+| Sodium Dynamic Lights 2.0.2 | A cada tick, passava por todas as máquinas e baús procurando blocos com luz dinâmica, e nenhum mod do pack registra um: 3 a 4% do tick do jogador à toa | `LuzesDeBlocos` (não é mixin): ao abrir o jogo, desliga essa busca se ninguém a usa |
 | WaterFrames 3.0.0-alpha.2 | O som das telas era alto demais, mesmo sem defeito (pedido do mirai em 23/12/2026). | `VolumeTelaMixin`, só no jogador: 60% da força, então o 100% da tela vale o antigo 60%. Para mudar, troque `FATOR`. O `maxVolume` do mod só corta o topo. |
 
-Se uma versão nova do mod mudar o método corrigido, o jogo não abre. Veja se o autor resolveu a falha: se resolveu, apague o mixin. As outras falhas do Relics foram conferidas uma a uma em 23/12/2026 (veja *Relics* no `CONFIGS.md` do pack).
+Se uma versão nova do mod mudar o método corrigido, o jogo não abre (as exceções são o `CriaturasRapidasMixin` e o `AmbienteLeveMixin`, que só se desligam). Veja se o autor resolveu a falha: se resolveu, apague o mixin. As outras falhas do Relics foram conferidas uma a uma em 23/12/2026 (veja *Relics* no `CONFIGS.md` do pack).
 
 ## Acrescentar uma parte
 

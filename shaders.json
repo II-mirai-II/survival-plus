@@ -1,0 +1,128 @@
+{
+  "_notas": "Catálogo de shaders do Mirai Launcher (página Shaders). Vai no mirai-pack.json como client.shaders. slug = shader do Modrinth que faz parte do pack; download = arquivo oficial que o launcher baixa só para quem escolhe; page = o autor só libera o download no site dele, e o launcher abre a página e reconhece o arquivo baixado. levels: perfil do próprio shader (shaders.properties) mais as opções por cima; zip = o autor deixa redistribuir o arquivo, então ele vai também no pack completo em zip; gpuMs = tempo da placa por quadro (mediana, no mais pesado dos lugares medidos numa base grande) numa GTX 1660 em 1080p, a base da recomendação e da estimativa de FPS. As opções de vídeo do jogo por nível (distância, nuvens...) continuam em client.presets do pack.config.json. O nível mínimo nunca tem shader.",
+  "referencia": { "gpu": "GTX 1660", "nota": 112, "resolucao": "1920x1080", "medido": "2026-12-25" },
+  "shaders": [
+    {
+      "id": "complementary",
+      "name": "Complementary Reimagined",
+      "author": "EminGT",
+      "page": "https://modrinth.com/shader/complementary-reimagined",
+      "about": { "pt": "Mantém o jeito do Minecraft e melhora a luz, a água e o céu. É o mais leve desta lista e o mais testado com os mods do pack.", "en": "Keeps the Minecraft look and improves light, water and sky. The lightest on this list and the most tested with the pack's mods." },
+      "slug": "complementary-reimagined",
+      "presets": true,
+      "levels": {
+        "ultra": { "gpuMs": 11.4 },
+        "alto": { "gpuMs": 9.2 },
+        "medio": { "gpuMs": 7.8 },
+        "baixo": { "gpuMs": 6.5 },
+        "muito-baixo": { "gpuMs": 6.2 }
+      }
+    },
+    {
+      "id": "photon",
+      "name": "Photon",
+      "author": "SixthSurge",
+      "page": "https://modrinth.com/shader/photon-shader",
+      "about": { "pt": "Realista e equilibrado: nuvens volumosas, água que reflete e fins de tarde dourados. É um dos realistas mais leves.", "en": "Realistic and balanced: full clouds, reflective water and golden sunsets. One of the lighter realistic ones." },
+      "slug": "photon-shader",
+      "zip": true,
+      "levels": {
+        "ultra": { "profile": "ultra", "gpuMs": 11.8 },
+        "alto": { "profile": "high", "gpuMs": 9.9 },
+        "medio": { "profile": "medium", "gpuMs": 9.0 },
+        "baixo": { "profile": "low", "gpuMs": 8.2 },
+        "muito-baixo": { "profile": "low", "shaderOptions": { "TAAU": "true", "TAAU_RENDER_SCALE": "0.65", "shadowDistance": "80.0" }, "gpuMs": 7.3 }
+      }
+    },
+    {
+      "id": "bliss",
+      "name": "Bliss",
+      "author": "Xonk",
+      "page": "https://modrinth.com/shader/bliss-shader",
+      "about": { "pt": "Natural e calmo, com o céu cheio de nuvens e a água escura e ondulada. No Muito baixo, as nuvens somem.", "en": "Natural and calm, with a cloudy sky and dark, rippling water. At Very low, the clouds are gone." },
+      "slug": "bliss-shader",
+      "levels": {
+        "ultra": { "shaderOptions": { "shadowMapResolution": "4096", "shadowDistance": "160.0", "indirect_effect": "2", "VL_RENDER_RESOLUTION": "1.0", "VL_SAMPLES": "10", "CLOUDS_QUALITY": "0.75", "TAA_UPSCALING": "false" }, "gpuMs": 16.2 },
+        "alto": { "shaderOptions": { "shadowMapResolution": "2048", "shadowDistance": "128.0", "indirect_effect": "1", "VL_RENDER_RESOLUTION": "0.5", "VL_SAMPLES": "8", "CLOUDS_QUALITY": "0.5", "TAA_UPSCALING": "false" }, "gpuMs": 10.0 },
+        "medio": { "shaderOptions": { "shadowMapResolution": "1536", "shadowDistance": "112.0", "indirect_effect": "1", "VL_RENDER_RESOLUTION": "0.25", "VL_SAMPLES": "6", "CLOUDS_QUALITY": "0.35", "TAA_UPSCALING": "true", "SCALE_FACTOR": "0.85" }, "gpuMs": 9.8 },
+        "baixo": { "shaderOptions": { "shadowMapResolution": "1024", "shadowDistance": "96.0", "indirect_effect": "0", "VL_RENDER_RESOLUTION": "0.25", "VL_SAMPLES": "4", "CLOUDS_QUALITY": "0.25", "TAA_UPSCALING": "true", "SCALE_FACTOR": "0.75" }, "gpuMs": 8.9 },
+        "muito-baixo": { "shaderOptions": { "shadowMapResolution": "512", "shadowDistance": "64.0", "indirect_effect": "0", "VL_RENDER_RESOLUTION": "0.25", "VL_SAMPLES": "4", "VOLUMETRIC_CLOUDS": "false", "TAA_UPSCALING": "true", "SCALE_FACTOR": "0.6" }, "gpuMs": 8.9 }
+      }
+    },
+    {
+      "id": "eclipse",
+      "name": "Eclipse",
+      "author": "Merlin1809",
+      "page": "https://github.com/Merlin1809/Eclipse-Shader",
+      "about": { "pt": "Feito a partir do Bliss, com mais efeitos: luz que se espalha na neblina, poças na chuva e tempestades de neve e de areia. É o mais pesado: o Ultra pede uma placa muito forte.", "en": "Built from Bliss, with more effects: light spreading through fog, rain puddles, snow and sand storms. The heaviest one: Ultra needs a very strong graphics card." },
+      "download": { "file": "Eclipse-Shader.zip", "url": "https://github.com/Merlin1809/Eclipse-Shader/archive/e89e6c6eda248ae946480bd131db1b2a0a0f5c9e.zip", "sha1": "a3aa12d857e16621fe5db07c0a83bc396e250ab3", "size": 47155645 },
+      "levels": {
+        "ultra": { "profile": "ULTRA", "gpuMs": 41.1 },
+        "alto": { "profile": "HIGH", "gpuMs": 14.1 },
+        "medio": { "profile": "MEDIUM", "gpuMs": 12.7 },
+        "baixo": { "profile": "LOW", "gpuMs": 10.3 },
+        "muito-baixo": { "profile": "POTATO", "gpuMs": 9.2 }
+      }
+    },
+    {
+      "id": "solas",
+      "name": "Solas",
+      "author": "Septonious",
+      "page": "https://modrinth.com/shader/solas-shader",
+      "about": { "pt": "Cores suaves, fins de tarde rosados e noites cheias de estrelas. Do Médio para baixo fica bem mais leve, sem as nuvens volumosas e a aurora.", "en": "Soft colors, pink sunsets and starry nights. From Medium down it gets much lighter, without the full clouds and the aurora." },
+      "slug": "solas-shader",
+      "levels": {
+        "ultra": { "profile": "ULTRA", "shaderOptions": { "shadowDistance": "256.0" }, "gpuMs": 17.7 },
+        "alto": { "profile": "HIGH", "gpuMs": 14.8 },
+        "medio": { "profile": "MEDIUM", "gpuMs": 8.7 },
+        "baixo": { "profile": "LOW", "gpuMs": 7.6 },
+        "muito-baixo": { "profile": "LOW", "shaderOptions": { "shadowDistance": "96.0" }, "gpuMs": 7.6 }
+      }
+    },
+    {
+      "id": "hysteria",
+      "name": "Hysteria",
+      "author": "Elocin",
+      "page": "https://modrinth.com/shader/hysteria-shaders",
+      "about": { "pt": "Clima de terror: neblina, cores apagadas e noites muito escuras. Ótimo para explorar com medo, ruim para construir à noite.", "en": "A horror mood: fog, faded colors and very dark nights. Great for scary exploring, bad for building at night." },
+      "slug": "hysteria-shaders",
+      "levels": {
+        "ultra": { "profile": "ultra", "shaderOptions": { "MOTION_BLUR": "false", "shadowDistance": "192.0" }, "gpuMs": 17.4 },
+        "alto": { "profile": "high", "shaderOptions": { "MOTION_BLUR": "false", "shadowDistance": "160.0" }, "gpuMs": 11.5 },
+        "medio": { "profile": "medium", "shaderOptions": { "MOTION_BLUR": "false", "shadowDistance": "128.0" }, "gpuMs": 10.0 },
+        "baixo": { "profile": "low", "shaderOptions": { "MOTION_BLUR": "false", "shadowDistance": "112.0" }, "gpuMs": 7.9 },
+        "muito-baixo": { "profile": "lowest", "shaderOptions": { "MOTION_BLUR": "false", "shadowDistance": "80.0" }, "gpuMs": 7.7 }
+      }
+    },
+    {
+      "id": "derivative",
+      "name": "Derivative",
+      "author": "Skeeder461",
+      "page": "https://www.curseforge.com/minecraft/shaders/derivative-remastered",
+      "about": { "pt": "Contraste de cinema: sombras marcadas, sol brilhando na água e noites escuras. As nuvens volumosas aparecem só no Ultra e no Alto.", "en": "Movie-like contrast: strong shadows, sun glare on the water and dark nights. The full clouds only show at Ultra and High." },
+      "download": { "file": "Derivative-Remastered_26.5.zip", "url": "https://mediafilez.forgecdn.net/files/10283/166/4lDerivative_26.5.zip", "sha1": "48bbd7178eeed247fddff190334655d23922978d", "size": 18401718 },
+      "levels": {
+        "ultra": { "profile": "Default", "shaderOptions": { "DOF_ENABLED": "false" }, "gpuMs": 12.6 },
+        "alto": { "profile": "Minimal", "gpuMs": 10.9 },
+        "medio": { "profile": "Medium", "shaderOptions": { "DOF_ENABLED": "false" }, "gpuMs": 10.5 },
+        "baixo": { "profile": "Low", "gpuMs": 10.1 },
+        "muito-baixo": { "profile": "Potato", "gpuMs": 9.5 }
+      }
+    },
+    {
+      "id": "iterationt",
+      "name": "iterationT",
+      "author": "Tahnass",
+      "page": "https://www.minegraph.cn/shaderpacks/12",
+      "about": { "pt": "Realista, com foco na luz do sol e na água.", "en": "Realistic, focused on sunlight and water." },
+      "match": "iterationT",
+      "levels": {
+        "ultra": { "profile": "Extreme" },
+        "alto": { "profile": "Ultra" },
+        "medio": { "profile": "High" },
+        "baixo": { "profile": "Medium" },
+        "muito-baixo": { "profile": "Low" }
+      }
+    }
+  ]
+}

@@ -5,6 +5,7 @@ import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 import com.llamalad7.mixinextras.sugar.Local;
 import java.util.List;
 import neoforge.nl.requios.effortlessbuilding.buildmode.BuildSettings;
+import neoforge.nl.requios.effortlessbuilding.network.BreakBuildModePacket;
 import neoforge.nl.requios.effortlessbuilding.network.PacketHandler;
 import net.mirai.escavar.Escavar;
 import net.minecraft.core.BlockPos;
@@ -18,14 +19,26 @@ import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(value = PacketHandler.class, remap = false)
 abstract class PacketHandlerMixin {
+    @Inject(method = "handleBreakBuildMode", at = @At("HEAD"))
+    private static void escavar$comecar(BreakBuildModePacket pedido, ServerPlayer jogador, CallbackInfo ci) {
+        Escavar.comecar();
+    }
+
+    @Inject(method = "handleBreakBuildMode", at = @At("RETURN"))
+    private static void escavar$terminar(BreakBuildModePacket pedido, ServerPlayer jogador, CallbackInfo ci) {
+        Escavar.terminar(jogador);
+    }
+
     /** O mod pula o que é ar: o bloco sem ferramenta passa pelo mesmo caminho. */
     @WrapOperation(method = "handleBreakBuildMode", at = @At(value = "INVOKE",
             target = "Lnet/minecraft/world/level/block/state/BlockState;isAir()Z"))
     private static boolean escavar$quebrar(BlockState estado, Operation<Boolean> original, @Local(argsOnly = true) ServerPlayer jogador) {
-        return original.call(estado) || Escavar.semFerramenta(jogador, estado);
+        return original.call(estado) || Escavar.parou(jogador, estado);
     }
 
     @WrapOperation(method = "handlePlaceBuildMode", at = @At(value = "INVOKE",

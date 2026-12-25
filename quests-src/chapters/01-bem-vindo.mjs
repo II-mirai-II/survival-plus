@@ -76,7 +76,9 @@ export default {
       desc: [
         'Ao morrer, &ao inventário não cai no chão&r: você renasce com tudo.',
         '',
-        'Em troca, você paga uma &cdívida&r: uma tela mostra duas pilhas sorteadas do seu inventário, e você escolhe uma delas para perder. Cada tipo de item entra uma vez só no sorteio, e alguns itens importantes são protegidos e nunca entram.',
+        'Em troca, você paga uma &cdívida&r: uma tela mostra duas pilhas sorteadas do seu inventário, e você escolhe uma delas para perder. Cada tipo de item entra uma vez só no sorteio.',
+        '',
+        '&aNunca entram no sorteio:&r mochilas, veículos, netherita, relíquias e o que vem de chefes, dragões e criaturas raras. O resto, até o equipamento de diamante, pode ser cobrado.',
         '',
         'Moral da história: carregar muita coisa valiosa diferente aumenta o que está em jogo. Guarde o que não precisa no baú (ou na mochila).'
       ],
@@ -246,7 +248,7 @@ export default {
       desc: [
         '&e[K]&r liga e desliga o shader. Se o jogo ficar pesado numa luta, desligar o shader é o jeito mais rápido de ganhar FPS.',
         '',
-        'No Mirai Launcher, a tela de gráficos tem níveis prontos para cada tipo de PC. O shader do pack é o &6Complementary&r; se você escolher outro, ele fica.',
+        'No Mirai Launcher, a página &eShaders&r tem oito shaders com fotos para comparar e o nível certo para o seu PC. Em &eConfigurações&r, dá para ligar um medidor de FPS no canto da tela.',
         '',
         'Tocha na mão ilumina o caminho, e o som ecoa nas cavernas. &e[F3]&r mostra FPS e coordenadas, em português.',
         '',
@@ -290,6 +292,8 @@ export default {
         '',
         'Cada título dá um &aefeito pequeno&r enquanto está em uso (um pouco mais de alcance, de armadura, de fôlego...). Só vale o título em uso, então escolha o que combina com o que você vai fazer.',
         '',
+        'Cada título tem &6três inscrições&r: a segunda abre com 3 dias de uso, e a terceira, com 7. Escolha qual mostrar nos três botões do alto da tela.',
+        '',
         'Na tela, passe o mouse num título para ver o efeito e como conquistá-lo.'
       ],
       tasks: [check()],
@@ -307,7 +311,7 @@ export default {
         '',
         'O &61º lugar&r de cada placar ganha um &aprêmio pequeno&r enquanto ficar no topo: um pouco mais de armadura, de velocidade, de XP... A tela mostra o prêmio de cada um. Só o de mortes não dá nada.',
         '',
-        'O líder também ganha um &6título de campeão&r, com uma coroa, para mostrar abaixo do nick (escolha no &e[Shift+L]&r). Ele evolui com 3 e com 7 dias seguidos no topo, e some quando outra pessoa assume.',
+        'O líder também ganha um &6título de campeão&r, com uma coroa, para mostrar abaixo do nick (escolha no &e[Shift+L]&r). Ele também tem três inscrições, que abrem com 3 e com 7 dias seguidos no topo, e some quando outra pessoa assume.',
         '',
         'Vale tudo o que você já fez no servidor, desde o primeiro dia. Chefe derrotado conta para todos que ajudaram na luta.'
       ],

@@ -1,0 +1,5 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": { "layer0": "survivalplus:item/aljava" },
+  "overrides": [{ "predicate": { "survivalplus:cheia": 1 }, "model": "survivalplus:item/aljava_cheia" }]
+}

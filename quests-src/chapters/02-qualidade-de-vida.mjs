@@ -22,11 +22,13 @@ export default {
     guardas: [3.75, 3],
     organizar: [-2.25, -3],
     curios: [-2.25, -1.5],
+    aljava: [-3.75, -1.5],
     movimento: [-2.25, 0],
     fazenda: [-2.25, 1.5],
     detalhes: [-2.25, 3],
     aparencia: [-0.75, -3],
-    cavalo: [-0.75, 3]
+    cavalo: [-0.75, 3],
+    upgrader: [0.75, 3]
   },
   quests: [
     quest('intro', {
@@ -117,6 +119,21 @@ export default {
       rewards: [xp(50)]
     }),
 
+    quest('aljava', {
+      title: 'Flechas fora do inventário',
+      subtitle: 'Aljava',
+      icon: 'survivalplus:aljava',
+      optional: true,
+      deps: ['curios'],
+      desc: [
+        'Feita com couro, pena e linha. Na mão, o &ebotão direito&r (&b[LT]&r) &6veste a aljava&r no espaço de acessório dela. Vestida, o arco e a besta usam primeiro as flechas dela, e as que você pega do chão já vão para lá.',
+        '',
+        'No inventário, o &ebotão direito&r na aljava abre os 9 espaços. A flecha mais à esquerda sai primeiro.'
+      ],
+      tasks: [item('survivalplus:aljava')],
+      rewards: [xp(50), give('minecraft:arrow', 32)]
+    }),
+
     /* mineração e construção */
     quest('ore_excavation', {
       title: 'Minerar o veio inteiro',
@@ -139,7 +156,7 @@ export default {
       desc: [
         '&e[G]&r &b[Radial › Construção]&r abre a roda do &6Effortless Building&r: linhas, paredes, pisos, cubos e espelhamento, colocando muitos blocos de uma vez. &eCtrl+Z&r desfaz e &eCtrl+Y&r refaz.',
         '',
-        'Com uma forma escolhida, o &ebotão esquerdo&r (&b[RT]&r) &6escava&r do mesmo jeito, em qualquer bloco. Precisa da ferramenta certa, gasta a durabilidade dela e não funciona no terreno protegido de outra pessoa.',
+        'Com uma forma escolhida, o &ebotão esquerdo&r (&b[RT]&r) &6escava&r do mesmo jeito, em qualquer bloco. Quanto melhor a ferramenta na mão, mais sai por vez: 256 blocos com ferro, 512 com diamante, 1.024 com netherita. Sem a ferramenta certa, só 16. Gasta durabilidade e fome, para antes de a ferramenta quebrar e não funciona no terreno protegido de outra pessoa.',
         '',
         '&e[,]&r (vírgula) liga o modo de ponte do &6Bridging Mod&r: dá para colocar bloco na frente do bloco em que você está pisando, sem agachar na beirada.'
       ],
@@ -260,6 +277,24 @@ export default {
         'Animais de estimação que te seguem (cachorro, gato, cavalo na guia) acompanham você nos teletransportes dos obeliscos e dos portais.'
       ],
       tasks: [item('horseman:copper_horn')],
+      rewards: [xp(100)]
+    }),
+
+    /* aposta */
+    quest('upgrader', {
+      title: 'Dobro ou nada',
+      subtitle: 'Upgrader',
+      icon: 'upgrader:upgrader',
+      optional: true,
+      deps: ['intro'],
+      desc: [
+        'O &6Upgrader&r aposta materiais: você põe um item, escolhe o que quer no lugar e gira. Se ganhar, leva; &cse perder, a aposta some&r. Quanto mais ela vale perto do prêmio, maior a chance, que vai até 80%.',
+        '',
+        'São &68 giros por hora&r, e cada um aproveita no máximo o valor de 5 diamantes. O que passar disso volta para você. Itens do Nether e do End só aparecem depois que você abre o portal; itens de chefe, relíquias e máquinas não entram.',
+        '',
+        'Alguns prêmios a bancada não faz: &6discos de música&r, &6moldes de enfeite de armadura&r, fragmentos de cerâmica e cabeças. Bom destino para a sobra da sua fazenda de ferro. E, se você ganhar algo caro com pouca chance, o servidor inteiro fica sabendo.'
+      ],
+      tasks: [item('upgrader:upgrader')],
       rewards: [xp(100)]
     }),
 

@@ -1,0 +1,24 @@
+{
+  "itemGroup.upgrader.main": "Upgrader",
+
+  "item.upgrader.upgrader": "Upgrader",
+  "item.upgrader.upgrader.desc": "Botão direito: apostar um item por outro melhor",
+
+  "menu.upgrader.title": "UPGRADER",
+
+  "gui.upgrader.upgrade": "GIRAR",
+  "gui.upgrader.cooldown": "ESPERE %ss",
+  "gui.upgrader.amount": "Quantidade",
+  "gui.upgrader.search": "Procurar item...",
+  "gui.upgrader.chance": "de chance",
+  "gui.upgrader.spinning": "girando...",
+  "gui.upgrader.success": "GANHOU!",
+  "gui.upgrader.failure": "PERDEU",
+  "gui.upgrader.pick_input": "O que você aposta",
+  "gui.upgrader.pick_input_hint": "Arraste do inventário",
+  "gui.upgrader.pick_target": "O que você quer",
+  "gui.upgrader.pick_target_hint": "Clique para ver a lista",
+  "gui.upgrader.value": "Valor: %s",
+  "gui.upgrader.estimate": "≈ %s de chance",
+  "gui.upgrader.picker_footer": "%s itens · linha %s de %s"
+}

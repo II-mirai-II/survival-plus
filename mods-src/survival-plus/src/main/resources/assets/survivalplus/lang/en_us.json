@@ -69,5 +69,21 @@
   "ranking.campeao.mortes.2": "Friends with Death",
   "ranking.campeao.mortes.3": "Home in the Beyond",
 
-  "survivalplus.escavar.protegido": "Protected land: %s blocks were left as they were"
+  "survivalplus.escavar.protegido": "Protected land: %s blocks were left as they were",
+
+  "item.survivalplus.aljava": "Quiver",
+  "item.survivalplus.aljava.flechas": "%sx %s",
+  "item.survivalplus.aljava.uso": "While worn, bows and crossbows use these arrows first",
+  "item.survivalplus.aljava.abrir": "Right click: wear or open",
+  "curios.identifier.aljava": "Quiver",
+  "survivalplus.escavar.limite": "This tool's limit: %s blocks at a time (%s left)",
+  "survivalplus.escavar.sem_ferramenta": "Without the right tool: %s blocks at a time (%s left)",
+  "survivalplus.escavar.fim": "Stopped before breaking your tool: %s blocks left",
+
+  "survivalplus.upgrader.risco": "If you lose, whatever you bet is gone",
+  "survivalplus.upgrader.limite": "%s spins per hour, and any excess bet is returned",
+  "survivalplus.upgrader.portais": "Nether and End items: only once the portal is open",
+  "survivalplus.upgrader.comum": "No enchanted items, boss loot, relics or machines",
+  "survivalplus.upgrader.sorte_grande": "★ %s hit the jackpot on the Upgrader: %s, at %s%% odds!",
+  "survivalplus.upgrader.espera": "BACK IN %s"
 }

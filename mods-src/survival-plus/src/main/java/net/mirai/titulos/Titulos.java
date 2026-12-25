@@ -1,6 +1,7 @@
 package net.mirai.titulos;
 
 import com.mojang.brigadier.CommandDispatcher;
+import com.mojang.brigadier.arguments.DoubleArgumentType;
 import com.mojang.brigadier.arguments.StringArgumentType;
 import com.mojang.brigadier.context.CommandContext;
 import com.mojang.brigadier.exceptions.CommandSyntaxException;
@@ -95,10 +96,10 @@ public final class Titulos {
         if (!(event.getEntity() instanceof ServerPlayer player)) return;
         Dados dados = Dados.de(player.server);
         Campeao campeao = dados.campeao(player.server, player.getUUID());
-        Titulo titulo = dados.emUso(player.getUUID());
-        if (campeao == null && titulo == null) return;
+        Inscricao inscricao = dados.inscricao(player.getUUID());
+        if (campeao == null && inscricao == null) return;
         Component nome = event.getDisplayName() != null ? event.getDisplayName() : PlayerTeam.formatNameForTeam(player.getTeam(), player.getName());
-        event.setDisplayName(Component.empty().append(nome).append(Component.literal(" · ").withStyle(ChatFormatting.DARK_GRAY)).append(campeao != null ? campeao.texto() : titulo.nome()));
+        event.setDisplayName(Component.empty().append(nome).append(Component.literal(" · ").withStyle(ChatFormatting.DARK_GRAY)).append(campeao != null ? campeao.texto() : inscricao.texto()));
     }
 
     /** O 1º lugar de algum placar mudou de dono, ou um título de campeão subiu de nível. */
@@ -109,6 +110,11 @@ public final class Titulos {
 
     public static void coroou(ServerPlayer player, Campeao campeao, boolean silencio) {
         Servico.coroou(player, campeao, silencio);
+    }
+
+    /** Abriu mais uma inscrição do título de campeão. */
+    public static void evoluiu(ServerPlayer player, Campeao campeao) {
+        Servico.evoluiu(player, campeao);
     }
 
     private void entrou(ServerPlayer player) {
@@ -151,8 +157,13 @@ public final class Titulos {
         SuggestionProvider<CommandSourceStack> meus = (ctx, builder) -> {
             ServerPlayer player = ctx.getSource().getPlayer();
             if (player == null) return builder.buildFuture();
-            List<String> ids = new ArrayList<>(Dados.de(player.server).titulos.getOrDefault(player.getUUID(), Set.of()));
-            for (Campeao c : Ranking.coroas(player.server, player.getUUID())) ids.add(Campeao.PREFIXO + c.categoria().id);
+            Dados dados = Dados.de(player.server);
+            List<String> ids = new ArrayList<>();
+            for (String id : dados.titulos.getOrDefault(player.getUUID(), Set.of())) {
+                Titulo t = Titulo.porId(id);
+                if (t != null) sugerir(ids, id, dados.nivel(player.getUUID(), t));
+            }
+            for (Campeao c : Ranking.coroas(player.server, player.getUUID())) sugerir(ids, c.chave(), c.nivel());
             return SharedSuggestionProvider.suggest(ids, builder);
         };
         SuggestionProvider<CommandSourceStack> todos = (ctx, builder) ->
@@ -171,6 +182,11 @@ public final class Titulos {
                         .then(Commands.argument("jogador", EntityArgument.player())
                                 .then(Commands.argument("titulo", StringArgumentType.word()).suggests(todos)
                                         .executes(ctx -> op(ctx, true)))))
+                .then(Commands.literal("tempo").requires(s -> s.hasPermission(2))
+                        .then(Commands.argument("jogador", EntityArgument.player())
+                                .then(Commands.argument("titulo", StringArgumentType.word()).suggests(todos)
+                                        .then(Commands.argument("dias", DoubleArgumentType.doubleArg(0, 3650))
+                                                .executes(Titulos::porTempo)))))
                 .then(Commands.literal("tirar").requires(s -> s.hasPermission(2))
                         .then(Commands.argument("jogador", EntityArgument.player())
                                 .then(Commands.argument("titulo", StringArgumentType.word()).suggests(todos)
@@ -180,6 +196,25 @@ public final class Titulos {
                     PacketDistributor.sendToPlayer(ctx.getSource().getPlayerOrException(), new Rede.Abrir());
                     return 1;
                 }));
+    }
+
+    /** O título e, se já houver mais de uma aberta, cada inscrição dele. */
+    private static void sugerir(List<String> ids, String id, int abertas) {
+        ids.add(id);
+        for (int n = 1; abertas > 1 && n <= abertas; n++) ids.add(id + "." + n);
+    }
+
+    private static int porTempo(CommandContext<CommandSourceStack> ctx) throws CommandSyntaxException {
+        ServerPlayer alvo = EntityArgument.getPlayer(ctx, "jogador");
+        Titulo t = Titulo.porId(StringArgumentType.getString(ctx, "titulo"));
+        if (t == null) {
+            ctx.getSource().sendFailure(Component.translatable("titulos.nao_existe"));
+            return 0;
+        }
+        double dias = DoubleArgumentType.getDouble(ctx, "dias");
+        Servico.porTempo(alvo, t, (long) (dias * Campeao.DIA));
+        ctx.getSource().sendSuccess(() -> Component.literal(t.id + " = " + dias + " d → " + alvo.getGameProfile().getName()), true);
+        return 1;
     }
 
     private static int op(CommandContext<CommandSourceStack> ctx, boolean dar) throws CommandSyntaxException {

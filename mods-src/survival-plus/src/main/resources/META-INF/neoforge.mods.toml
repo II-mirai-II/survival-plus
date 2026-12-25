@@ -7,7 +7,7 @@ modId = "survivalplus"
 version = "${version}"
 displayName = "Survival Plus"
 authors = "Mirai"
-description = "O mod do servidor Survival Plus: títulos abaixo do nick, ranking com prêmios, ping do Tab quase em tempo real, terrenos protegidos dos dragões, mensagem de boas-vindas e correções de falhas de outros mods."
+description = "O mod do servidor Survival Plus: títulos abaixo do nick, ranking com prêmios, ping do Tab quase em tempo real, aljava, regras do Upgrader, terrenos protegidos dos dragões, mensagem de boas-vindas e correções de falhas de outros mods."
 
 [[mixins]]
 config = "titulos.mixins.json"
@@ -26,6 +26,12 @@ config = "escavar.mixins.json"
 
 [[mixins]]
 config = "obeliscos.mixins.json"
+
+[[mixins]]
+config = "aljava.mixins.json"
+
+[[mixins]]
+config = "upgrader.mixins.json"
 
 [[dependencies.survivalplus]]
 modId = "neoforge"
@@ -73,6 +79,20 @@ side = "BOTH"
 modId = "waystones"
 type = "required"
 versionRange = "[21.1,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.survivalplus]]
+modId = "curios"
+type = "required"
+versionRange = "[9.5,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.survivalplus]]
+modId = "upgrader"
+type = "required"
+versionRange = "[1.2.1,1.3)"
 ordering = "AFTER"
 side = "BOTH"
 

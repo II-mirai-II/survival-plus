@@ -15,7 +15,7 @@
  * options.txt, servers.dat e os arquivos de gráficos.
  *
  * O que o launcher faz por máquina vira um padrão fixo: gráficos no nível "medio" (shader Complementary no
- * perfil LOW), teclas do keybinds.json (o build já as grava no options.txt) e os resource packs ligados.
+ * perfil LOW, e os outros shaders do pack já ajustados para o mesmo nível), teclas do keybinds.json (o build já as grava no options.txt) e os resource packs ligados.
  * Só no .mrpack: CustomSkinLoader, para ver as skins de quem usa o launcher (servidor de sessão, rota /csl/).
  *
  * Também vai na raiz do zip o survival-plus.json, lido pelo Survival Plus Updater (updater-src/): a regra de cada
@@ -200,18 +200,28 @@ for (const [k, v] of Object.entries(preset?.options ?? {})) options = setOption(
 }
 overrides.set('options.txt', Buffer.from(options))
 
-// Shader do nível: o perfil do Complementary no .txt do Iris, e o shader escolhido no iris.properties.
-if (preset?.shader) {
-  const shaderPath = manifest.client?.graphics?.[PRESET]?.shader ?? manifest.files.find((x) => x.path.startsWith('shaderpacks/'))?.path
+// Um .txt do Iris para cada shader do pack, no nível fixo: quem trocar de shader no jogo já o encontra no ponto certo.
+async function shaderSettings(shaderPath, { profile, shaderOptions }) {
   const sf = manifest.files.find((x) => x.path === shaderPath)
-  const props = sf ? openZip(await content(sf)).read('shaders/shaders.properties') : null
-  const prof = props ? profileOptions(props.toString('utf8'), preset.profile) : null
-  if (!prof) errors.push(`Shader: perfil ${preset.profile} não encontrado em ${shaderPath}.`)
-  else {
+  let prof = {}
+  if (profile) {
+    const props = sf ? openZip(await content(sf)).read('shaders/shaders.properties') : null
+    prof = props ? profileOptions(props.toString('utf8'), profile) : null
+  }
+  if (!sf || !prof) return void errors.push(`Shader: perfil ${profile} não encontrado em ${shaderPath}.`)
+  const values = { ...prof, ...(shaderOptions ?? {}) }
+  const txt = [`# ${profile ? `Perfil ${profile}` : 'Ajustes'} do Survival Plus (nivel ${PRESET})`, ...Object.entries(values).map(([k, v]) => `${k}=${v}`)].join('\n')
+  overrides.set(`shaderpacks/${base(shaderPath)}.txt`, Buffer.from(`${txt}\n`))
+}
+const defaultShader = manifest.client?.presets?.[PRESET]?.shader
+for (const s of manifest.client?.shaders ?? []) if (s.source.type === 'pack' && s.file !== defaultShader) await shaderSettings(s.file, s.levels[PRESET])
+
+// Shader do nível: o perfil do Complementary, e o shader escolhido no iris.properties.
+if (preset?.shader) {
+  const shaderPath = defaultShader ?? manifest.client?.graphics?.[PRESET]?.shader ?? manifest.files.find((x) => x.path.startsWith('shaderpacks/'))?.path
+  await shaderSettings(shaderPath, preset)
+  if (shaderPath) {
     const name = base(shaderPath)
-    const values = { ...prof, ...(preset.shaderOptions ?? {}) }
-    const txt = [`# Perfil ${preset.profile} do Survival Plus (nivel ${PRESET})`, ...Object.entries(values).map(([k, v]) => `${k}=${v}`)].join('\n')
-    overrides.set(`shaderpacks/${name}.txt`, Buffer.from(`${txt}\n`))
     const iris = readFileSync(join(ROOT, 'config/iris.properties'), 'utf8')
       .replace(/^shaderPack=.*$/m, `shaderPack=${name}`)
       .replace(/^enableShaders=.*$/m, 'enableShaders=true')

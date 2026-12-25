@@ -553,6 +553,40 @@ function loadKeybinds() {
 }
 
 /**
+ * Catálogo da página Shaders do launcher (shaders.json na raiz). O shader marcado com "presets" é o dos níveis do pack
+ * (client.presets): os perfis dele saem de lá, e aqui só entra o peso medido.
+ */
+function shaderCatalog(ref, presets, fileOf) {
+  const { shaders } = JSON.parse(readFileSync(join(ROOT, ref), 'utf8'))
+  const ids = new Set()
+  return shaders.map((s) => {
+    const fail = (text) => errors.push(`${ref}: ${s.id}: ${text}`)
+    if (!/^[a-z0-9-]+$/.test(s.id) || ids.has(s.id)) fail('id inválido ou repetido.')
+    ids.add(s.id)
+    const kinds = ['slug', 'download', 'match'].filter((k) => s[k])
+    if (kinds.length !== 1) fail('use um só: slug (no pack), download (arquivo oficial) ou match (baixado pelo jogador).')
+    if (!s.about?.pt || !s.about?.en) fail('falta a descrição (about) em pt e en.')
+    const out = { id: s.id, name: s.name, author: s.author, page: s.page }
+    if (s.slug) Object.assign(out, { file: fileOf(s.slug, 'shader'), source: { type: 'pack' } })
+    else if (s.download) {
+      const { file, url, sha1: hash, size } = s.download
+      if (!/^https:/.test(url ?? '') || !/^[0-9a-f]{40}$/.test(hash ?? '') || !(size > 0) || !/\.zip$/.test(file ?? '')) fail('download precisa de file (.zip), url, sha1 e size.')
+      Object.assign(out, { file: `shaderpacks/${file}`, source: { type: 'download', url, sha1: hash, size } })
+    } else out.source = { type: 'page', match: s.match }
+    if (s.about) out.about = s.about
+    out.levels = {}
+    for (const name of GRAPHICS_PRESETS.filter((p) => p !== 'minimo')) {
+      const level = s.levels?.[name]
+      const base = s.presets ? presets?.[name] : level
+      if (!base?.profile && !base?.shaderOptions) fail(`falta o nível "${name}".`)
+      if (!level?.gpuMs && !s.match) warnings.push(`${ref}: ${s.id}.${name} sem gpuMs: o launcher não estima o FPS nem recomenda pelo peso.`)
+      out.levels[name] = { ...(base?.profile ? { profile: base.profile } : {}), ...(base?.shaderOptions ? { shaderOptions: base.shaderOptions } : {}), ...(level?.gpuMs ? { gpuMs: level.gpuMs } : {}) }
+    }
+    return out
+  })
+}
+
+/**
  * Bloco "client" do mirai-pack.json (lido pelo launcher): troca os slugs de pack.config.json pelo caminho
  * do arquivo no pack. Assim, quando um shader ou texture pack muda de versão (e de nome de arquivo),
  * o manifesto acompanha sozinho.
@@ -613,6 +647,7 @@ function clientDefaults(mods) {
       if (!(k in (cfg.client.videoBaseline ?? {}))) warnings.push(`client.videoBaseline: falta "${k}" (sem ela, o launcher não sabe se o jogador mudou essa opção na primeira vez).`)
     }
   }
+  if (cfg.client.shaders) client.shaders = shaderCatalog(cfg.client.shaders, client.presets, fileOf)
   if (cfg.client.videoBaseline) client.videoBaseline = cfg.client.videoBaseline
   const keybinds = loadKeybinds()
   if (keybinds) {

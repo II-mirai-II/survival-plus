@@ -48,6 +48,7 @@ Quem está em 1º lugar num placar ganha um título emprestado, com uma coroa e 
 
 - **Não dá efeito:** a vantagem de liderar já é o prêmio do placar. O título comum escolhido no Shift+L continua dando o efeito dele.
 - Escolhe-se no Shift+L (a primeira linha, só para quem lidera), no "[Usar agora]" do aviso ou em `/titulo usar topo.<placar>`; `/titulo usar topo` volta ao título comum.
+- **A inscrição também se escolhe** (desde o pack 2.2.0): quem chegou à terceira pode mostrar a primeira ou a segunda, nos três botões do alto da tela ou com `/titulo usar topo.<placar>.<n>`. Sem escolha, aparece sempre a mais nova. Os títulos comuns funcionam igual, com 3 e 7 dias de uso ([titulos.md](titulos.md)).
 - Quem perde o topo volta a mostrar o título comum. A escolha fica guardada: se a pessoa retomar o placar, o título reaparece sozinho, de volta ao primeiro nível.
 - A data em que cada um assumiu fica no `survivalplus_ranking.dat` (`desde`), pelo relógio do servidor. Para quem já liderava antes do pack 2.0.2, conta da primeira abertura com ele.
 - `Campeao.java` tem os níveis e as cores, e `cliente/Brilho.java` faz a animação.

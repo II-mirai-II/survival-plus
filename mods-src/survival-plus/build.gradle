@@ -22,6 +22,12 @@ dependencies {
     compileOnly files("../../.cache/jars/${lockJar('effortless-building')}")
     // Obeliscos: a API e o índice do Waystones, com os eventos do Balm.
     compileOnly files("../../.cache/jars/${lockJar('waystones')}", "../../.cache/jars/${lockJar('balm')}")
+    // Aljava: o espaço de acessório é do Curios.
+    compileOnly files("../../.cache/jars/${lockJar('curios')}")
+    // Correções: a opção das luzes dinâmicas que ninguém usa.
+    compileOnly files("../../.cache/jars/${lockJar('sodium-dynamic-lights')}")
+    // Upgrader: os preços e as regras do grupo são mixins nele.
+    compileOnly files("../../.cache/jars/${lockJar('upgrade-items')}")
 }
 
 /** O cache do pack guarda os jars pelo SHA-1; o nome do arquivo está no mods.lock.json. */

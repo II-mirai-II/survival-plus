@@ -18,11 +18,18 @@ import net.neoforged.neoforge.network.registration.PayloadRegistrar;
 public final class Rede {
     private Rede() {}
 
+    /** Um título do jogador: quantas inscrições o uso já abriu, qual está escolhida e o tempo de uso (ms). */
+    public record Meu(String id, int nivel, int mostrada, long uso) {
+        static final StreamCodec<RegistryFriendlyByteBuf, Meu> CODEC = StreamCodec.composite(
+                ByteBufCodecs.STRING_UTF8, Meu::id, ByteBufCodecs.VAR_INT, Meu::nivel, ByteBufCodecs.VAR_INT, Meu::mostrada,
+                ByteBufCodecs.VAR_LONG, Meu::uso, Meu::new);
+    }
+
     /** Os títulos do próprio jogador e o que está em uso. */
-    public record Meus(List<String> titulos, String ativo) implements CustomPacketPayload {
+    public record Meus(List<Meu> titulos, String ativo) implements CustomPacketPayload {
         public static final Type<Meus> TYPE = new Type<>(Titulos.id("meus"));
         public static final StreamCodec<RegistryFriendlyByteBuf, Meus> CODEC = StreamCodec.composite(
-                ByteBufCodecs.STRING_UTF8.apply(ByteBufCodecs.list()), Meus::titulos,
+                Meu.CODEC.apply(ByteBufCodecs.list()), Meus::titulos,
                 ByteBufCodecs.STRING_UTF8, Meus::ativo,
                 Meus::new);
 
@@ -32,11 +39,17 @@ public final class Rede {
         }
     }
 
-    /** Os títulos de campeão do jogador. Opcional: quem ainda está no pack 2.0.1 não conhece este pacote. */
-    public record Coroas(List<String> coroas, String mostrada) implements CustomPacketPayload {
+    /** Um título de campeão do jogador ({@code topo.<placar>.<nível>}, com o nível mais alto) e a inscrição escolhida. */
+    public record Coroa(String id, int mostrada) {
+        static final StreamCodec<RegistryFriendlyByteBuf, Coroa> CODEC = StreamCodec.composite(
+                ByteBufCodecs.STRING_UTF8, Coroa::id, ByteBufCodecs.VAR_INT, Coroa::mostrada, Coroa::new);
+    }
+
+    /** Os títulos de campeão do jogador e o placar do que está à mostra. */
+    public record Coroas(List<Coroa> coroas, String mostrada) implements CustomPacketPayload {
         public static final Type<Coroas> TYPE = new Type<>(Titulos.id("coroas"));
         public static final StreamCodec<RegistryFriendlyByteBuf, Coroas> CODEC = StreamCodec.composite(
-                ByteBufCodecs.STRING_UTF8.apply(ByteBufCodecs.list()), Coroas::coroas,
+                Coroa.CODEC.apply(ByteBufCodecs.list()), Coroas::coroas,
                 ByteBufCodecs.STRING_UTF8, Coroas::mostrada,
                 Coroas::new);
 
@@ -46,7 +59,7 @@ public final class Rede {
         }
     }
 
-    /** O título em uso de cada jogador online, para desenhar abaixo do nick. */
+    /** A inscrição à mostra de cada jogador online, para desenhar abaixo do nick. */
     public record Ativos(Map<UUID, String> ativos) implements CustomPacketPayload {
         public static final Type<Ativos> TYPE = new Type<>(Titulos.id("ativos"));
         public static final StreamCodec<RegistryFriendlyByteBuf, Ativos> CODEC = StreamCodec.composite(
@@ -83,13 +96,14 @@ public final class Rede {
     }
 
     static void registrar(RegisterPayloadHandlersEvent event) {
-        PayloadRegistrar registrar = event.registrar("1");
+        PayloadRegistrar registrar = event.registrar("2"); // 2: as inscrições (pack 2.2.0)
         registrar.playToClient(Meus.TYPE, Meus.CODEC, (pacote, contexto) -> {
             EstadoCliente.meus = List.copyOf(pacote.titulos());
+            EstadoCliente.recebido = System.currentTimeMillis();
             EstadoCliente.ativo = pacote.ativo();
             if (FMLEnvironment.dist.isClient()) net.mirai.titulos.cliente.Cliente.atualizarTela();
         });
-        registrar.optional().playToClient(Coroas.TYPE, Coroas.CODEC, (pacote, contexto) -> {
+        registrar.playToClient(Coroas.TYPE, Coroas.CODEC, (pacote, contexto) -> {
             EstadoCliente.coroas = List.copyOf(pacote.coroas());
             EstadoCliente.coroa = pacote.mostrada();
             if (FMLEnvironment.dist.isClient()) net.mirai.titulos.cliente.Cliente.atualizarTela();

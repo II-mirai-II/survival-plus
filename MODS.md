@@ -1,6 +1,6 @@
-# Survival Plus 2.1.0
+# Survival Plus 2.2.0
 
-Minecraft 1.21.1 · NeoForge 21.1.268 · 235 projetos (192 escolhidos + 43 dependências)
+Minecraft 1.21.1 · NeoForge 21.1.268 · 240 projetos (197 escolhidos + 43 dependências)
 
 > Gerado por `node tools/build.mjs`. Não edite à mão.
 
@@ -8,10 +8,10 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · 235 projetos (192 escolhidos + 43 depen
 
 | Manifesto | Quem usa | Mods | Download |
 |---|---|---|---|
-| `mirai-pack.json` | Jogadores (launcher) | 168 | 564 MB |
-| `mirai-server.json` | Servidor dedicado (`node tools/server-pack.mjs`) | 179 | 399 MB |
+| `mirai-pack.json` | Jogadores (launcher) | 169 | 572 MB |
+| `mirai-server.json` | Servidor dedicado (`node tools/server-pack.mjs`) | 180 | 399 MB |
 
-Lado: **ambos** (122) vai nos dois; **cliente** (56) só nos jogadores (visual, interface, som); **servidor** (57) só no servidor (geração de mundo, IA, otimização do servidor). Os mods de servidor não precisam estar no jogador: não registram blocos nem itens e seus canais de rede são opcionais.
+Lado: **ambos** (123) vai nos dois; **cliente** (60) só nos jogadores (visual, interface, som); **servidor** (57) só no servidor (geração de mundo, IA, otimização do servidor). Os mods de servidor não precisam estar no jogador: não registram blocos nem itens e seus canais de rede são opcionais.
 
 ## Performance (34)
 
@@ -21,7 +21,7 @@ Lado: **ambos** (122) vai nos dois; **cliente** (56) só nos jogadores (visual, 
 | [Alternate Current](https://modrinth.com/mod/alternate-current) | neoforge-mc1.21-1.9.0 | servidor | 81,8 mi |
 | [AttributeFix](https://modrinth.com/mod/attributefix) | 21.1.3 | ambos | 242,4 mi |
 | [BadOptimizations](https://modrinth.com/mod/badoptimizations) | 3.0.1 | cliente | 87,2 mi |
-| [Better Block Entities](https://modrinth.com/mod/better-block-entities) | 1.3.4+mc1.21.1 | cliente | 2,4 mi |
+| [Better Block Entities](https://modrinth.com/mod/better-block-entities) | 1.3.5+mc1.21.1 | cliente | 2,4 mi |
 | [Concurrent Chunk Management Engine (NeoForge)](https://modrinth.com/mod/c2me-neoforge) | 0.4.0-alpha.0.124+1.21.1 | servidor | ? |
 | [Cerulean](https://modrinth.com/mod/cerulean-advancements) | 2.0.0+1.21.1-neoforge | servidor | 16,1 mi |
 | [Clumps](https://modrinth.com/mod/clumps) | 19.0.0.1 | servidor | 384,8 mi |
@@ -31,13 +31,13 @@ Lado: **ambos** (122) vai nos dois; **cliente** (56) só nos jogadores (visual, 
 | [FastSuite](https://modrinth.com/mod/fastsuite) | 1.21.1-6.0.7 | ambos | ? |
 | [FerriteCore](https://modrinth.com/mod/ferrite-core) | 7.0.3-neoforge | ambos | ? |
 | [ImmediatelyFast](https://modrinth.com/mod/immediatelyfast) | 1.6.15+1.21.1-neoforge | cliente | 205,5 mi |
-| [Immersive Optimization](https://modrinth.com/mod/immersive-optimization) | 0.3.0+1.21.1 | servidor | 18,7 mi |
+| [Immersive Optimization](https://modrinth.com/mod/immersive-optimization) | 0.3.1+1.21.1 | servidor | 18,7 mi |
 | [Iris Shaders](https://modrinth.com/mod/iris) | 1.8.14-beta.1+1.21.1-neoforge | cliente | ? |
 | [Ksyxis](https://modrinth.com/mod/ksyxis) | 1.4.6 | servidor | 11,9 mi |
 | [Lithium](https://modrinth.com/mod/lithium) | mc1.21.1-0.15.4-neoforge | ambos | 106,6 mi |
 | [Let Me Despawn](https://modrinth.com/mod/lmd) | 1.26.11.1 | servidor | 78,2 mi |
 | [Load My F***ing Tags](https://modrinth.com/mod/lmft) | 1.1.1+1.21.9 | servidor | 79,7 mi |
-| [ModernFix](https://modrinth.com/mod/modernfix) | 5.29.0+mc1.21.1 | ambos | 265,4 mi |
+| [ModernFix](https://modrinth.com/mod/modernfix) | 5.29.1+mc1.21.1 | ambos | 265,4 mi |
 | [More Culling](https://modrinth.com/mod/moreculling) | 1.0.11 | cliente | 31,5 mi |
 | [Neruina - Ticking Entity Fixer](https://modrinth.com/mod/neruina) | 3.3.5 | servidor | 64,0 mi |
 | [Noisium](https://modrinth.com/mod/noisium) | 2.3.0+mc1.21-1.21.1 | servidor | 45,5 mi |
@@ -81,7 +81,7 @@ Lado: **ambos** (122) vai nos dois; **cliente** (56) só nos jogadores (visual, 
 | [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap) | neoforge-1.21.1-26.6.0 | ambos | 267,7 mi |
 | [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map) | neoforge-1.21.1-1.47.0 | ambos | 235,2 mi |
 
-## Qualidade de vida (28)
+## Qualidade de vida (29)
 
 | Projeto | Versão | Lado | Downloads CF |
 |---|---|---|---|
@@ -109,6 +109,7 @@ Lado: **ambos** (122) vai nos dois; **cliente** (56) só nos jogadores (visual, 
 | [Trade Cycling](https://modrinth.com/mod/trade-cycling) | neoforge-1.21.1-1.0.23 | ambos | 35,6 mi |
 | [TrashSlot](https://modrinth.com/mod/trashslot) | 21.1.11+neoforge-1.21.1 | ambos | 134,3 mi |
 | [Universal Bone Meal](https://modrinth.com/mod/universal-bone-meal) | v21.1.0-1.21.1-NeoForge | ambos | 18,8 mi |
+| [Upgrader items](https://modrinth.com/mod/upgrade-items) | 1.2.1 | ambos | 899 mil |
 | [Visual Workbench](https://modrinth.com/mod/visual-workbench) | 21.1.2 | ambos | 97,9 mi |
 | [Wall-Jump TXF](https://modrinth.com/mod/wall-jump-txf) | 1.21.1-1.3.8-neoforge | ambos | 5,2 mi |
 | [Waystones](https://modrinth.com/mod/waystones) | 21.1.48+neoforge-1.21.1 | ambos | 337,9 mi |
@@ -228,18 +229,22 @@ Lado: **ambos** (122) vai nos dois; **cliente** (56) só nos jogadores (visual, 
 | [Simple Grass Flowers](https://modrinth.com/resourcepack/simple-grass-flowers) | 2.0.0 | cliente | 5,9 mi |
 | [Translations for Sodium](https://modrinth.com/resourcepack/translations-for-sodium) | v9.5.0 | cliente | 9,0 mi |
 
-## Shaders (1)
+## Shaders (5)
 
 | Projeto | Versão | Lado | Downloads CF |
 |---|---|---|---|
+| [Bliss Shaders](https://modrinth.com/shader/bliss-shader) | 2.1.2 | cliente | 34,5 mi |
 | [Complementary Shaders - Reimagined](https://modrinth.com/shader/complementary-reimagined) | r5.10.1 | cliente | 190,4 mi |
+| [Hysteria Shaders](https://modrinth.com/shader/hysteria-shaders) | 1.2.1 | cliente | 20,6 mi |
+| [Photon Shaders](https://modrinth.com/shader/photon-shader) | v1.4 | cliente | 11,7 mi |
+| [Solas Shader](https://modrinth.com/shader/solas-shader) | 3.10 | cliente | 34,9 mi |
 
 ## Decoração (3)
 
 | Projeto | Versão | Lado | Downloads CF |
 |---|---|---|---|
 | [Handcrafted](https://modrinth.com/mod/handcrafted) | 4.0.3 | ambos | 118,4 mi |
-| [Immersive Paintings](https://modrinth.com/mod/immersive-paintings) | 0.8.2+1.21.1 | ambos | 22,4 mi |
+| [Immersive Paintings](https://modrinth.com/mod/immersive-paintings) | 0.8.3+1.21.1 | ambos | 22,4 mi |
 | [WATERFrAMES: Multimedia Displays](https://modrinth.com/mod/waterframes) | NEOFORGE-mc1.21.1-v3.0.0-alpha.2 | ambos | 7,6 mi |
 
 ## Servidor (11)
@@ -269,7 +274,7 @@ Lado: **ambos** (122) vai nos dois; **cliente** (56) só nos jogadores (visual, 
 | [Bookshelf](https://modrinth.com/mod/bookshelf-lib) | 21.1.81 | ambos | attributefix, enchantment-descriptions |
 | [Caelus API](https://modrinth.com/mod/caelus) | 7.0.1+1.21.1 | ambos | elytra-slot |
 | [Cloth Config API](https://modrinth.com/mod/cloth-config) | 15.0.166+neoforge | ambos | betterf3, cristel-lib, enhanced-boss-bars-mod, moreculling |
-| [Collective](https://modrinth.com/mod/collective) | 1.21.1-9.7-fabric+forge+neo | ambos | followers-teleport-too, stack-refill |
+| [Collective](https://modrinth.com/mod/collective) | 1.21.1-9.8-fabric+forge+neo | ambos | followers-teleport-too, stack-refill |
 | [Common Storage Lib](https://modrinth.com/mod/common-storage-lib) | 0.0.10 | ambos | ad-astra |
 | [Configurable](https://modrinth.com/mod/configurable) | 3.5.3 | servidor | neruina |
 | [CoroUtil](https://modrinth.com/mod/coroutil) | 1.21.0-1.3.8 | ambos | what-are-they-up-to |
@@ -278,11 +283,11 @@ Lado: **ambos** (122) vai nos dois; **cliente** (56) só nos jogadores (visual, 
 | [CreativeCore](https://modrinth.com/mod/creativecore) | 2.13.59 | cliente | itemphysic-lite |
 | [Cristel Lib](https://modrinth.com/mod/cristel-lib) | neoforge-1.21.1-3.1.7 | servidor | towns-and-towers |
 | [Curios API](https://modrinth.com/mod/curios) | 9.6.1+1.21.1 | ambos | charm-of-undying, elytra-slot, l_enders-cataclysm |
-| [Create: Deployer API](https://modrinth.com/mod/deployer) | 1.3.0 | ambos | repackaged |
+| [Create: Deployer API](https://modrinth.com/mod/deployer) | 1.4.0 | ambos | repackaged |
 | [Fzzy Config](https://modrinth.com/mod/fzzy-config) | 0.7.7+fix1+1.21+neoforge | ambos | immersive-paintings, particle-core |
 | [Geckolib](https://modrinth.com/mod/geckolib) | 4.9.6 | ambos | bossesrise, hybrid-api, hybrid-aquatic, mowzies-mobs |
 | [Hybrid API [HAPI]](https://modrinth.com/mod/hybrid-api) | mc1.21.1-1.2.1-neoforge | ambos | hybrid-aquatic |
-| [InsaneLib](https://modrinth.com/mod/insanelib) | 2.5.10.1 | ambos | enhanced-ai |
+| [InsaneLib](https://modrinth.com/mod/insanelib) | 2.5.11.0 | ambos | enhanced-ai |
 | [JamLib](https://modrinth.com/mod/jamlib) | 1.3.6+1.21.1 | servidor | rightclickharvest |
 | [Konkrete](https://modrinth.com/mod/konkrete) | 1.9.9-1.21-neoforge | cliente | just-zoom |
 | [Kotlin for Forge](https://modrinth.com/mod/kotlin-for-forge) | 5.13.0 | ambos | fzzy-config, hybrid-api, hybrid-aquatic, particle-core |
@@ -290,7 +295,7 @@ Lado: **ambos** (122) vai nos dois; **cliente** (56) só nos jogadores (visual, 
 | [Lithostitched](https://modrinth.com/mod/lithostitched) | 1.8.1-neoforge-21.1 | ambos | hybrid-aquatic, tectonic |
 | [MezzConfig](https://modrinth.com/mod/mezzconfig) | 0.7.6 | ambos | jei |
 | [Moog's Structure Lib (moogs_structures)](https://modrinth.com/mod/moogs-structure-lib) | 4.1.1-neoforge-1.21.1 | servidor | mes-moogs-end-structures, mns-moogs-nether-structures |
-| [Moonlight Lib](https://modrinth.com/mod/moonlight) | 1.21.1-3.9.6 | ambos | mmmmmmmmmmmm, smarter-farmers-farmers-replant |
+| [Moonlight Lib](https://modrinth.com/mod/moonlight) | 1.21.1-3.9.7 | ambos | mmmmmmmmmmmm, smarter-farmers-farmers-replant |
 | [Placebo](https://modrinth.com/mod/placebo) | 1.21.1-9.9.4 | ambos | fastsuite |
 | [Prickle](https://modrinth.com/mod/prickle) | 21.1.11 | ambos | attributefix, enchantment-descriptions |
 | [Puzzles Lib](https://modrinth.com/mod/puzzles-lib) | 21.1.66 | ambos | cut-through, easy-anvils, easy-magic, illager-invasion, leaves-be-gone, mindful-darkness, mutant-monsters, universal-bone-meal, visual-workbench |
@@ -322,7 +327,7 @@ Lado: **ambos** (122) vai nos dois; **cliente** (56) só nos jogadores (visual, 
 | [FTB XMod Compat](https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat) | ftb-xmod-compat-neoforge-21.1.15.jar | interface | ambos | 143,2 mi |
 | [Soul Debt](https://github.com/II-mirai-II/Soul-Debt-v4) | souldebt-4.2.0.jar | qualidade de vida | ambos | mod do grupo |
 | [Dynamic Portals](https://github.com/II-mirai-II/Dynamic-Portals) | dynamicportals-3.1.1.jar | chefes e criaturas | ambos | mod do grupo |
-| [Survival Plus (mod do grupo)](https://github.com/II-mirai-II/survival-plus/tree/main/mods-src/survival-plus) | survivalplus-1.2.0.jar | servidor | ambos | mod do grupo |
+| [Survival Plus (mod do grupo)](https://github.com/II-mirai-II/survival-plus/tree/main/mods-src/survival-plus) | survivalplus-1.3.0.jar | servidor | ambos | mod do grupo |
 | [Cosmetic Armor Reworked](https://www.curseforge.com/minecraft/mc-mods/cosmetic-armor-reworked) | cosmeticarmorreworked-1.21.1-v1-neoforge.jar | qualidade de vida | ambos | 210,3 mi |
 | [YDM's Weapon Master](https://www.curseforge.com/minecraft/mc-mods/ydms-weapon-master) | weaponmaster_ydm-1.21.1-neoforge-4.2.7.jar | qualidade de vida | ambos | 32,2 mi |
 | [Smooth Chunk Save](https://www.curseforge.com/minecraft/mc-mods/smooth-chunk-save) | smoothchunk-1.21-4.4.jar | performance | servidor | 130,6 mi |

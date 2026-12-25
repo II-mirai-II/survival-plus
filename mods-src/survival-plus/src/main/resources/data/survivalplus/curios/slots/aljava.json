@@ -1,0 +1,5 @@
+{
+  "order": 85,
+  "icon": "survivalplus:slot/empty_aljava_slot",
+  "validators": ["curios:tag"]
+}

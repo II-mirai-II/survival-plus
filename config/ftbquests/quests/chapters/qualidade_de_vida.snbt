@@ -141,6 +141,42 @@
 			y: -3.0d
 		}
 		{
+			dependencies: ["3B709F1B896F2F22"]
+			icon: {
+				id: "survivalplus:aljava"
+			}
+			id: "157A1FCBFA3B6A59"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0BB163C417ECC35F"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 32
+					exclude_from_claim_all: true
+					id: "389EA952E5CC0C38"
+					item: {
+						count: 1
+						id: "minecraft:arrow"
+					}
+					type: "item"
+				}
+			]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "16A6254FF4FAD477"
+				item: { count: 1, id: "survivalplus:aljava" }
+				type: "item"
+			}]
+			x: -3.75d
+			y: -1.5d
+		}
+		{
 			dependencies: ["0D1CE8929EAC08AD"]
 			icon: {
 				id: "minecraft:iron_pickaxe"
@@ -355,6 +391,30 @@
 				type: "item"
 			}]
 			x: -0.75d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0D1CE8929EAC08AD"]
+			icon: {
+				id: "upgrader:upgrader"
+			}
+			id: "754F808349E8A3CD"
+			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "01605CAF950EE746"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "4C2136F6E80EFBCD"
+				item: { count: 1, id: "upgrader:upgrader" }
+				type: "item"
+			}]
+			x: 0.75d
 			y: 3.0d
 		}
 		{

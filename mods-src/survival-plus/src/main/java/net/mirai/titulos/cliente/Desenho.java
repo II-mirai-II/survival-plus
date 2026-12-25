@@ -13,7 +13,7 @@ import net.minecraft.world.phys.Vec3;
 import net.mirai.ranking.Campeao;
 import net.mirai.ranking.cliente.Brilho;
 import net.mirai.titulos.EstadoCliente;
-import net.mirai.titulos.Titulo;
+import net.mirai.titulos.Inscricao;
 import net.neoforged.neoforge.client.ClientHooks;
 import org.joml.Matrix4f;
 
@@ -28,14 +28,14 @@ public final class Desenho {
             float parcial) {
         String id = EstadoCliente.ativos.get(player.getUUID());
         Campeao campeao = Campeao.ler(id);
-        Titulo titulo = Titulo.porId(id);
-        if (campeao == null && titulo == null) return;
+        Inscricao inscricao = campeao == null ? Inscricao.ler(id) : null;
+        if (campeao == null && inscricao == null) return;
         EntityRenderDispatcher dispatcher = Minecraft.getInstance().getEntityRenderDispatcher();
         if (!ClientHooks.isNameplateInRenderDistance(player, dispatcher.distanceToSqr(player))) return;
         Vec3 ponto = player.getAttachments().getNullable(EntityAttachment.NAME_TAG, 0, player.getViewYRot(parcial));
         if (ponto == null) return;
 
-        Component texto = campeao != null ? Brilho.texto(campeao) : titulo.nome();
+        Component texto = campeao != null ? Brilho.texto(campeao) : inscricao.texto();
         boolean atravessa = !player.isDiscrete();
         pose.pushPose();
         pose.translate(ponto.x, ponto.y + 0.5, ponto.z);

@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "net.mirai.upgrader.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "mixins": ["ItemValuesMixin", "UpgraderMenuMixin"],
+  "client": ["UpgraderItemMixin", "UpgraderScreenMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

@@ -1,0 +1,40 @@
+# Survival Plus: as chances e o limite do Upgrader. Os preços dos materiais estão em upgrader-materiais.json, e as regras
+# (o que entra na lista, os portais, o que se aceita como aposta) são da parte Upgrader do mod do grupo.
+#A casa fica com 20%: apostar o mesmo valor do prêmio dá 80% de chance.
+# Default: 0.9
+# Range: 0.01 ~ 1.0
+houseEdge = 0.8
+#Sem chance mínima: com ela, um bloco de terra teria 0,1% de chance em qualquer coisa.
+# Default: 0.001
+# Range: 0.0 ~ 1.0
+minChance = 0.0
+#Highest possible success chance. Keeps 'downgrades' from being a free win.
+# Default: 0.9
+# Range: 0.01 ~ 1.0
+maxChance = 0.8
+#How long the wheel spins before the result is applied, in ticks (20 = 1 second).
+# Default: 70
+# Range: 20 ~ 600
+spinDurationTicks = 70
+#Não use: quem dá os preços é o upgrader-materiais.json.
+valueOverrides = []
+#Multiplies every item's price, valueOverrides included. 1.0 leaves them alone, 2.0 doubles every number the mod shows or rolls against.
+# Default: 1.0
+# Range: 0.01 ~ 1000.0
+globalValueMultiplier = 1.0
+#Per-item multipliers on top of globalValueMultiplier, format 'modid:item=factor'. 2.0 makes that one item's price twice what the rest of the config would give it.
+valueMultipliers = []
+#Não use: o que fica de fora também vai no upgrader-materiais.json ("fora").
+blacklist = []
+#Most target items one upgrade may ask for. The item's own stack size still applies.
+# Default: 64
+# Range: 1 ~ 64
+maxTargetCount = 64
+#8 giros por hora para cada jogador. Cada giro volta uma hora depois de usado.
+# Default: 0
+# Range: 0 ~ 10000
+attemptLimit = 8
+#Length of that window in seconds. 0 removes the limit.
+# Default: 0
+# Range: 0 ~ 86400
+attemptWindowSeconds = 3600

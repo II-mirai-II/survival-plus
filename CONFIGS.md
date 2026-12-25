@@ -2,7 +2,7 @@
 
 O pack só distribui os arquivos de `config/` que ele muda. Os outros o jogo gera sozinho, com o padrão de cada mod. Cada arquivo é uma cópia do que o mod gera na versão do pack, com as linhas abaixo trocadas; os comentários originais continuam lá.
 
-- **Quando entram:** na primeira instalação. Depois disso o launcher não sobrescreve um config que o jogador ajustou. A exceção são os arquivos de `managedConfigs` no `pack.config.json` (`bcc-common.toml`, `dynamicportals-common.toml`, `openpartiesandclaims-server.toml`, `iceandfire/iaf-common.json`, `immersive_melodies.json`, `carryon-common.toml`, `immersive_optimization.json`, `enhancedai/server.toml`, `dimensionviewer-common.toml`, `walljump.json5`, `waterframes-server.toml`, `watermedia.toml`, os perfis de servidor do Xaero e o livro de missões em `ftbquests/quests/`), que são sempre regravados. São regras do servidor: precisam chegar também a quem já tem o pack instalado.
+- **Quando entram:** na primeira instalação. Depois disso o launcher não sobrescreve um config que o jogador ajustou. A exceção são os arquivos de `managedConfigs` no `pack.config.json` (`bcc-common.toml`, `dynamicportals-common.toml`, `souldebt-common.toml`, `upgrader-common.toml`, `upgrader-materiais.json`, `openpartiesandclaims-server.toml`, `iceandfire/iaf-common.json`, `immersive_melodies.json`, `carryon-common.toml`, `immersive_optimization.json`, `enhancedai/server.toml`, `dimensionviewer-common.toml`, `walljump.json5`, `waterframes-server.toml`, `watermedia.toml`, os perfis de servidor do Xaero e o livro de missões em `ftbquests/quests/`), que são sempre regravados. São regras do servidor: precisam chegar também a quem já tem o pack instalado.
 - **Para quem vão:** a coluna *Lado* diz quem recebe cada arquivo. A regra fica no README, em *Cliente e servidor*.
 - **Critério:** custo-benefício. O que pesa no FPS ou no TPS e quase não aparece sai. O que aparece e custa pouco fica. O que é jogabilidade escolhida pelo grupo fica com o padrão do mod.
 
@@ -10,7 +10,7 @@ O pack só distribui os arquivos de `config/` que ele muda. Os outros o jogo ger
 
 | Arquivo | Mudança | Por quê |
 |---|---|---|
-| `sodiumdynamiclights-client.toml` | `entities = true`, `tnt = "FANCY"`, `creeper = "FANCY"` (o modo já é `REALTIME`) | É o "fancy" do Dynamic Lights: tocha na mão de outros jogadores e mobs, blaze, item no chão, creeper e TNT acendendo ao explodir. O cálculo é por fonte de luz próxima, barato num Ryzen 5 / GTX 1660. |
+| `sodiumdynamiclights-client.toml` | `entities = true`, `tnt = "FANCY"`, `creeper = "FANCY"` (o modo já é `REALTIME`) | É o "fancy" do Dynamic Lights: tocha na mão de outros jogadores e mobs, blaze, item no chão, creeper e TNT acendendo ao explodir. O cálculo é por fonte de luz próxima, barato num Ryzen 5 / GTX 1660. O `block_entities` quem desliga é o mod do grupo ao abrir o jogo (`LuzesDeBlocos`), se nenhum bloco usar: o mod passava por todas as máquinas e baús a cada tick (3 a 4% do tick do jogador) à toa. Não está neste arquivo porque ele é do jogador, e o pack não o troca em quem já joga. |
 | `moreculling.toml` | `leavesCullingMode = "DEPTH"` | Esconde as folhas internas das copas e mantém 2 camadas visíveis: florestas continuam cheias e o FPS sobe bastante. O modo padrão só esconde faces totalmente cobertas. |
 | `particle_core_config.toml` | `maxParticlesPerSheet = 8192`, `turnOffPotionParticlesV2 = ["SELF"]` | O teto pela metade só aparece em explosões e máquinas em massa, que são justamente os picos de lag. As partículas da sua própria poção atrapalham a visão em primeira pessoa; as dos outros continuam visíveis. |
 | `waveycapes.json` | `windMode = "WAVES"` | A capa balança com o vento. O custo é desprezível. |
@@ -71,12 +71,12 @@ O tema do FTB Quests vem no resource pack **Mirai Livro**, ligado por padrão. A
 
 ## Gráficos por PC (só jogadores)
 
-O Mirai Launcher (2.4+) mede o PC e escolhe um nível de `client.presets` (em `pack.config.json`). O único shader é o **Complementary Reimagined**: o MakeUp saiu, e quem estava com ele passa para o Complementary do nível.
+O Mirai Launcher (2.4+) mede o PC e escolhe um nível de `client.presets` (em `pack.config.json`). O shader recomendado é o **Complementary Reimagined**; os outros sete estão em [Shaders para escolher](#shaders-para-escolher-só-jogadores).
 
 | Nível | Complementary | Distância | Entidades | Outros |
 |---|---|---|---|---|
 | Ultra | HIGH | 12 | 100% | Fancy, mipmap 4 |
-| Alto | MEDIUM, com sombra de entidades | 12 | 100% | Fancy, mipmap 4 |
+| Alto | MEDIUM, com sombra de entidades e sem FXAA | 12 | 100% | Fancy, mipmap 4 |
 | Médio | LOW, com sombra de entidades | 10 | 90% | Fancy, mipmap 4 |
 | Baixo | VERYLOW | 10 | 75% | Partículas reduzidas, folhas Fast |
 | Muito baixo | POTATO | 8 | 60% | Mipmap 2, mistura de bioma 1, nuvens Fast, folhas e chuva Fast |
@@ -84,13 +84,49 @@ O Mirai Launcher (2.4+) mede o PC e escolhe um nível de `client.presets` (em `p
 
 - **Como o launcher escolhe:** cada placa de vídeo tem uma nota (GTX 1060 = 100) numa tabela de NVIDIA, AMD, Intel e Apple, com desconto para notebook e para o OpenGL das AMD antigas e das Intel Arc. A nota é dividida pelo peso do monitor (1440p pesa ~1,5×, 4K ~2,8×) e cai 5% com monitor de 120 Hz ou mais (10% até o launcher 2.5.3) e 10% em notebook com bateria. Faixas: 320 ultra, 175 alto, 105 médio, 70 baixo, 45 muito baixo.
 - **Sombra de entidades** (`ENTITY_SHADOW`): os perfis LOW e MEDIUM vêm sem ela, e as criaturas parecem flutuar. Numa GTX 1660 com Ryzen 5 3600 e 96 criaturas à vista, custou 0,1 ms na placa e 0,3 a 0,4 ms no processador.
+- **FXAA desligado no Alto** (`FXAA_DEFINE`): o perfil MEDIUM passa duas suavizações de bordas, o TAA e o FXAA. O TAA sozinho já cuida das bordas, e o LOW já vem assim. Numa GTX 1660 em 1080p, tirar o FXAA poupa de 0,65 a 0,75 ms por quadro (uns 7% do tempo da placa) e deixa as texturas um pouco mais nítidas (medido em 24/12/2026).
 - **Fila de quadros** (`advanced.cpu_render_ahead_limit` do Sodium): 1 em todos os níveis (o padrão é 3). Com a placa no limite, o atraso caiu de 24,5 para 16,2 ms e o FPS médio foi de 114 para 112. O Sodium desaconselha valores baixos, e só medimos em NVIDIA: se alguém reclamar de engasgo, comece por aqui.
 - **Limite de FPS:** quem cuida é o launcher (depois da 2.5.3), pelo monitor de cada jogador: o dobro dos Hz abaixo de 120 Hz, e um pouco abaixo dos Hz em monitor de 120 Hz ou mais com G-Sync ou FreeSync ligado. Não ponha `maxFps` nos níveis: os dois ajustes brigariam.
 - **Tetos:** pouca VRAM (menos de 7,5 GB tira o ultra, menos de 5,5 GB o alto...) e pouca RAM (menos de 11 GB: médio; com vídeo integrado, muito baixo). O processador limita a distância e as entidades, e o shader fica no máximo um nível acima do que ele segura.
-- **Placa fora da tabela:** estima pela VRAM e o launcher mede a placa uma vez (WebGL, alguns segundos, só em PC sem vídeo híbrido). O botão "Medir de novo" fica em Configurações › Gráficos.
+- **Placa fora da tabela:** estima pela VRAM e o launcher mede a placa uma vez (WebGL, alguns segundos, só em PC sem vídeo híbrido). O botão "Medir de novo" fica na página Shaders do launcher.
 - **Ajustes do jogador:** cada opção do shader, do vídeo e do Sodium que o jogador mudar no jogo continua dele, mesmo quando o nível muda. "Restaurar recomendado" volta tudo ao nível.
 - A distância não passa de 12: o servidor usa `view-distance=12`, e acima disso não aparece nada.
 - `client.graphics` (4 faixas, só Complementary) continua para o launcher antigo durante a atualização.
+
+## Shaders para escolher (só jogadores)
+
+Pedido do mirai em 25/12/2026. O launcher tem uma página **Shaders** com oito opções, fotos do mesmo lugar para comparar e um nível recomendado para cada um. Tudo sai do `shaders.json`, que o build copia para `client.shaders` no `mirai-pack.json`.
+
+| Shader | De onde vem | Ultra | Alto | Médio | Baixo | Muito baixo |
+|---|---|---|---|---|---|---|
+| [Complementary Reimagined](https://modrinth.com/shader/complementary-reimagined) | no pack (Modrinth) | 11,4 | 9,2 | 7,8 | 6,5 | 6,2 |
+| [Photon](https://modrinth.com/shader/photon-shader) | no pack (Modrinth) | 11,8 | 9,9 | 9,0 | 8,2 | 7,3 |
+| [Bliss](https://modrinth.com/shader/bliss-shader) | no pack (Modrinth) | 16,2 | 10,0 | 9,8 | 8,9 | 8,9 |
+| [Eclipse](https://github.com/Merlin1809/Eclipse-Shader) | baixado do autor, só para quem escolhe | 41,1 | 14,1 | 12,7 | 10,3 | 9,2 |
+| [Solas](https://modrinth.com/shader/solas-shader) | no pack (Modrinth) | 17,7 | 14,8 | 8,7 | 7,6 | 7,6 |
+| [Hysteria](https://modrinth.com/shader/hysteria-shaders) | no pack (Modrinth) | 17,4 | 11,5 | 10,0 | 7,9 | 7,7 |
+| [Derivative](https://www.curseforge.com/minecraft/shaders/derivative-remastered) | baixado do autor, só para quem escolhe | 12,6 | 10,9 | 10,5 | 10,1 | 9,5 |
+| [iterationT](https://www.minegraph.cn/shaderpacks/12) | o jogador baixa no site do autor | não medido | não medido | não medido | não medido | não medido |
+
+Os números são milissegundos da placa por quadro numa GTX 1660 em 1080p, na base do mirai, no mais pesado de dois pontos (sem shader: 3,9). O launcher parte deles para recomendar o nível e estimar o FPS.
+
+- **As opções de vídeo do jogo** (distância, entidades, nuvens) são as mesmas para todos e continuam em `client.presets`. O `shaders.json` só muda o shader.
+- **Perfis do autor, com poucos ajustes nossos:**
+  - o **Bliss** não tem perfis: os cinco níveis são nossos (sombra, neblina, nuvens e resolução interna);
+  - o **Hysteria** usa a mesma distância de sombra em todos os perfis; aqui ela cai de 192 para 80 blocos conforme o nível. O borrão de movimento fica desligado;
+  - o **Derivative** vem com desfoque de fundo, que atrapalha o jogo: desligado;
+  - o **Photon** e o **Solas** não têm um quinto nível: o *Muito baixo* é o *Baixo* com sombra mais curta (e, no Photon, resolução interna de 65%).
+- **Licenças:**
+  - Complementary, Bliss, Solas e Hysteria ficam **fora** do `Survival-Plus-Completo.zip`, que nós hospedamos: os três últimos só podem ser baixados da página oficial, e a licença do Complementary só cita o Modrinth e o CurseForge (decisão do dono do servidor em 25/12/2026). O LEIA-ME traz o link de cada um, e o jogo abre sem shader até o jogador pôr o arquivo. Nos outros canais eles são links do Modrinth, o que os autores permitem.
+  - Quem pode ir no zip tem `"zip": true` no `shaders.json`. Hoje é só o Photon.
+  - Eclipse e Derivative não estão no Modrinth: o launcher baixa do GitHub e do CurseForge do autor, conferindo o SHA-1. Quem joga por outro launcher baixa à mão.
+  - iterationT: o autor proíbe redistribuir e só libera no site dele. O launcher abre a página e reconhece o arquivo baixado.
+- **Qual Eclipse e qual Derivative:** o Eclipse é o do Merlin1809 (feito a partir do Bliss), preso a um commit. O Derivative é o *Derivative Remastered*, do CurseForge: o original não está mais disponível.
+
+**Acrescentar ou trocar um shader:**
+1. Uma entrada no `shaders.json`: `slug` (e o slug em `mods.shaders` do `pack.config.json`), `download` ou `page` com `match`; `about` em pt e en; e os cinco níveis.
+2. Meça os cinco níveis e preencha `gpuMs`. Sem isso ele funciona, mas o launcher não estima o FPS.
+3. Fotos no launcher: `src/renderer/assets/shaders/<id>_<nível>_<cena>.avif`, 1280×720, nas cenas `dia` (2500), `tarde` (12350) e `noite` (15000), com a câmera em `-1258 70 -1440`, giro 75 e inclinação 4, no mundo de testes `estudio`. As ferramentas estão em `.cache/ajudantes-teste/shaders/` (`gera.py`, `roda.sh`, `tabela.py` e `converte.py`).
 
 ## Vidros conectados (só jogadores)
 
@@ -134,6 +170,9 @@ A `baseline` é o padrão de cada ação: o `options.txt` original do pack, o pa
 | `xaero/minimap/server_profiles/default.cfg`, `xaero/world-map/server_profiles/default.cfg` | Só o nome do perfil, sem impor nenhum valor (até 20/12/2026: `minimap_cave_mode_allowed = false` e `cave_mode_allowed = false`) | O Xaero aplica o perfil `default` do servidor a todos os jogadores, por cima do que cada um escolheu. Ele proibia o modo caverna, porque a troca de camada derrubava o FPS. Em 20/12/2026 o dono do servidor liberou: cada jogador escolhe no próprio minimapa. Os arquivos continuam gerenciados para a liberação chegar também ao servidor já instalado. Para mudar com o servidor ligado, sem reiniciar: um operador abre "Minimap Server Settings" e as configurações de servidor do World Map, de dentro do jogo. |
 | `dynamicportals-common.toml` | 12 requisitos (eram 32); `consumeBypassItems = []` | Lista fechada pelo dono do servidor: chefes de verdade (com barra de chefe ou marcados assim pelo mod), espalhados por biomas diferentes, com um do Minecraft puro em cada portal (Guardião-Mestre e Wither); os outros chefes viraram desafio por curiosidade no livro de missões. **Nether (5):** Guardião-Mestre (Elder Guardian), Frostmaw, Sirok (Sandworm), Colosso do Musgo (Overgrown Colossus) e Cobóleto Gladiador (Kobolediator). **End (7):** Wither, Monstruosidade de Netherita, Ignis, Nerakyss (Kraken), Fóssil Ancestral (Ancient Remnant), Wither Robô-Mecânico (The Harbinger) e Paladino Possuído (Possessed Paladin). Ficaram de fora por decisão: Warden (não é bem um chefe), dragões, Ciclope, Hidra, Umvuthi, Helvar, Invocador e Karkinos. A ordem da lista é a ordem no desenho do livro. Acrescentar um requisito depois que uma party abriu o portal tranca de novo para ela. Sem atalho por item: creme de magma e fruta do coro só existem nas próprias dimensões. Op destrava alguém com `/dp debug complete nether <jogadores>` (ou `end`). |
 | `ftbquests/quests/` | Livro de missões inteiro, gerado de `quests-src/` pelo build: `fallback_locale` pt_br, progressão `flexible` (o que for feito fora de ordem conta), recompensa individual (`default_reward_team = false`), sem resgate automático, sem caixas de saque e sem itens de emergência; desde a 1.9.0, nenhuma recompensa sai pelo "coletar todas" (`exclude_from_claim_all` em todas) | O pack tem mais de 150 mods e os jogadores se perdiam. O "coletar todas" despejava de uma vez as recompensas de capítulos inteiros; agora cada uma se pega na própria missão (pedido do dono do servidor, 21/12/2026). É regra do servidor (`managedConfigs`) e o servidor apaga a pasta antes de copiar, para não sobrar capítulo antigo. Como escrever e a regra dos IDs: [QUESTS.md](QUESTS.md). |
+| `souldebt-common.toml` | `protected_items.ids` com 301 regras, que cobrem 986 itens (o padrão do mod tem 34 e cobre 77) | Os itens que nunca entram na Dívida de Alma. O padrão do mod não cita os mods de chefe, então a arma de um chefe podia ser cobrada numa morte. Detalhes em *Itens protegidos da Dívida de Alma*. |
+| `upgrader-common.toml` | `houseEdge = 0.8` e `maxChance = 0.8` (eram 0.9); `minChance = 0` (era 0.001); `attemptLimit = 8` por `attemptWindowSeconds = 3600` (não havia limite) | A aposta de itens do Upgrader. A chance é 80% do valor apostado dividido pelo do prêmio, e no máximo 80%. Sem chance mínima, porque com ela um bloco de terra teria 0,1% de chance em qualquer coisa. Detalhes em *Upgrader*. |
+| `upgrader-materiais.json` | Arquivo nosso: o preço de 342 materiais e colecionáveis, o teto por giro (2.000) e as exceções | Substitui a tabela de preços do mod, que dava um ovo de dragão por 3 pedregulhos. |
 | `openpartiesandclaims-server.toml` | `primaryPartySystem = "ftb_teams"`; parties próprias do OPAC desligadas (`[serverConfig.parties] enabled = false`); `permissionSystem = "permission_api"`; `forcedBlockProtectionExceptionList` com `waystones:*`. O resto é o padrão do mod: até 500 chunks protegidos e 10 mantidos carregados (forceload) por jogador, só enquanto o dono está online (`offlineForceload` fica desligado e só op muda), proteção contra quem não é da party (baús, portas, fornalhas, quebrar e pôr blocos, animais), contra explosões, fogo, pistões, líquidos e as máquinas do Create; PvP continua valendo dentro do terreno; terreno de quem fica um ano sem entrar expira | Cada um protege a própria base (inclusive dos dragões: veja o Claim Guard, no mod do grupo: `mods-src/survival-plus/`): tecla `~`, ao lado do Ç (menu), ou botão direito no mapa do Xaero (M). Party é uma só, a do FTB Teams (a mesma das missões): quem é da party tem acesso total ao terreno do outro. As waystones continuam usáveis por todos dentro de terreno alheio (só usar, não quebrar). É regra do servidor (`managedConfigs`). O OPAC não tem tradução pt_br: a tela dele fica em inglês. Falha conhecida: com o Create Aeronautics (fora do pack), Honey Glue mais Physics Assembler levaria blocos de terreno alheio. |
 | `walljump.json5` | `enableDoubleJump = false`; `enableSpeedBoost = false` | O grupo pediu só o wall jump: agarrar, deslizar e pular de parede em parede (e de cercas). Pulo duplo e impulso de corrida mudariam a movimentação de tudo. |
 | `carryon-common.toml` | `pickupPlayers = false`; bloqueados: spawner, trial spawner, vault, ametista brotante e blocos do Cataclysm; nenhuma criatura do Ice and Fire | Carregar spawner, vault e ametista brotante quebra o equilíbrio (são blocos que não se movem no vanilla). Mexer nos altares do Cataclysm quebra as lutas. Carregar outro jogador é só convite a trollagem. Um dragão no colo também não. Waystones, Create e Farmer's Delight já vinham bloqueados. |
@@ -144,6 +183,35 @@ A `baseline` é o padrão de cada ação: o `options.txt` original do pack, o pa
 | `iceandfire/iaf-common.json` | `seaSerpent.spawnChance = 0.0004` (era 0.004); `troll.spawnWeight = 15` (era 60) | **Serpente Marinha dez vezes mais rara**, mas não removida: só ela dá as escamas da armadura da Maré e as presas do Tridente da Maré. O troll tinha 60 de peso, contra 95 do zumbi: de noite, metade do que aparecia nas florestas era troll. Os dragões seguem o padrão do mod, inclusive **quebrando blocos** (`griefing`, `tamedGriefing`), selvagens e domados. |
 | `iceandfire/iaf-client.json` (só jogadores) | `customMainMenu = false` | O mod troca a tela inicial do jogo pela dele. O arquivo é sempre regravado, então o menu fica fixo no padrão do Minecraft. |
 | `immersive_melodies.json` | `instrumentVolumeFactor = 0.4` (era 1.0) | Instrumentos 60% mais baixos. O volume é de quem ouve, e o servidor não manda nele; por isso o arquivo é sempre regravado. |
+
+### Itens protegidos da Dívida de Alma
+
+`config/souldebt-common.toml`, sempre regravado. Quem sorteia é o servidor. A lista foi refeita em 24/12/2026 a partir dos dados do próprio jogo: os 5.781 itens, as 6.737 receitas e as 3.983 tabelas de saque do pack.
+
+**Entra na lista o item que:**
+- guarda outras coisas dentro (mochilas, caixas de ferramentas e pacotes do Create, gavetas, cristal de invocação de dragão);
+- só sai de chefe ou de criatura rara, ou é feito com o que eles soltam;
+- só aparece em baús, com chance baixa, e não tem receita;
+- é veículo, foguete ou traje espacial (perder o traje em outro planeta mata de novo);
+- leva netherita ou é equipamento de fim de jogo.
+
+**Fica de fora, de propósito:** ferro, ouro, diamante e esmeralda, comida, blocos comuns, flechas e o equipamento de diamante, mesmo encantado. A morte precisa custar alguma coisa.
+
+**Ao atualizar ou acrescentar um mod de chefes, relíquias ou mochilas,** confira se os itens novos dele estão na lista. As regras aceitam `*`, então `cataclysm:ignitium_*` já cobre as peças novas de ignítio.
+
+### Upgrader
+
+Avaliado em 25/12/2026, a pedido do mirai. O mod tinha 899 mil downloads no CurseForge naquele dia, um pouco abaixo da regra de 1 milhão.
+
+**Como ele vem não serve para o pack.** Ele dá preço a todos os itens, e onde não acha receita chuta pela raridade: latão, mecanismo de precisão e ovo de dragão por 3 (o preço de 3 pedregulhos), armas do Cataclysm e motor criativo por uns 6 diamantes, e netherita antes de o Nether abrir. Fechar isso com a lista de bloqueio dele exigiria milhares de ids, refeitos a cada atualização.
+
+**Por isso a regra é a contrária:** só entra o que se faz na bancada, no forno ou no cortador de pedra com os materiais de `config/upgrader-materiais.json`. São cerca de 2.300 itens dos 5.300, quase todos blocos, mobília, ferramentas e materiais. A parte Upgrader do mod do grupo cuida disso, dos portais e do limite (`mods-src/survival-plus/docs/upgrader.md`).
+
+**Os colecionáveis são a graça da lista:** discos, moldes de enfeite de armadura, fragmentos de cerâmica, desenhos de estandarte e cabeças não se fazem na bancada e não deixam ninguém mais forte. Custam caro de propósito (de 16% a 53% de chance com a aposta cheia), e quem ganha algo de 1.000 ou mais com até 25% de chance aparece no chat.
+
+**Os números** (aprovados pelo dono do servidor em 25/12/2026): 1 diamante vale 400, 1 ferro 25, 1 ouro 50, 1 esmeralda 40 (os aldeões a dão fácil) e 1 lingote de netherita 10.200. Cada giro aproveita no máximo 2.000, e são 8 por hora: em média, no máximo 32 diamantes por hora, gastando 640 ferros.
+
+**Ao acrescentar um mod,** não é preciso fazer nada: item sem preço não entra. Para liberar os blocos dele, ponha o material de partida em `livre`, `nether` ou `end`.
 
 ### Guard Villagers: vilas protegidas de verdade
 
@@ -193,7 +261,7 @@ O Guard Villagers tinha um conserto parecido, só abaixo de 60 de vida e 3 vezes
 | (gamerule, no mundo) | `playersSleepingPercentage = 25` (era 50) | Basta 1 em cada 4 jogadores online dormir para pular a noite. Não é arquivo do pack: fica gravada no `level.dat` do mundo e foi aplicada pelo console em 21/12/2026. Mundo novo precisa de `gamerule playersSleepingPercentage 25` de novo. |
 | `boasvindas.json` | Textos da parte Boas-vindas do mod do grupo | O que cada jogador lê no chat ao entrar, conforme a situação dele: o Livro de Missões, quantos chefes faltam para o próximo portal, o convite para a party aberta do mirai no Dynamic Portals e uma dica sorteada. O convite some para quem já tem party, e para todos quando ela lota (20 pessoas) ou acaba. Se o código da party mudar, troque `party.codigo`. Detalhes em `mods-src/survival-plus/docs/boas-vindas.md`. |
 | `waystones-common.toml` (só no servidor) | `defaultVisibility = "GLOBAL"` (era `ACTIVATION`); `warpRequirements` sem o `[target_is_global] multiply_xp_cost(0)` (desde a 2.1.0) | O obelisco que alguém coloca ou ativa entra na lista de viagem de todos (pedido de 24/12/2026). A segunda mantém o custo de experiência: no padrão do mod, viajar para um obelisco de todos é grátis. O resto fica no mod do grupo: `mods-src/survival-plus/docs/obeliscos.md`. |
-| `world/effortlessbuilding/server_config.json` (na pasta do mundo, fora do pack) | `showWelcomeMessage = false` | O Effortless Building dava boas-vindas em inglês a cada jogador novo. A dica dele entrou no Boas-vindas. As regras de escavar (`survivalOnlyPlacedBlocks`, `survivalRequireTools` e `survivalUseDurability`) **não valem por este arquivo** desde a 2.1.0: a parte Escavar do mod do grupo as define a cada abertura do servidor (`mods-src/survival-plus/docs/escavar.md`). |
+| `world/effortlessbuilding/server_config.json` (na pasta do mundo, fora do pack) | `showWelcomeMessage = false` | O Effortless Building dava boas-vindas em inglês a cada jogador novo. A dica dele entrou no Boas-vindas. As regras de escavar (`survivalOnlyPlacedBlocks`, `survivalRequireTools`, `survivalUseDurability` e `survivalMaxHardness`) **não valem por este arquivo** desde a 2.1.0: a parte Escavar do mod do grupo as define a cada abertura do servidor. Desde a 2.2.0, ela também limita o tamanho da escavação pela ferramenta na mão (de 64 a 1.024 blocos, e só 16 sem a ferramenta certa), cobra fome e nunca deixa a ferramenta quebrar (`mods-src/survival-plus/docs/escavar.md`). |
 
 ### Relics
 

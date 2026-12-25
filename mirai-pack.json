@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "name": "Survival Plus",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
@@ -13,7 +13,7 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha1": "049ffe05c050a53b1c18b1967a02cbf87949ab8f",
+      "sha1": "f99bd84e29ce407eef4060ca3151526b989efde2",
       "size": 393
     },
     {
@@ -175,8 +175,8 @@
     },
     {
       "path": "config/ftbquests/quests/chapters/qualidade_de_vida.snbt",
-      "sha1": "772b7baf1ce320afd564d0bf498d413ef9cdd9fd",
-      "size": 6614
+      "sha1": "b3c17ab77d719af808527222141542d7b3bedbe7",
+      "size": 7665
     },
     {
       "path": "config/ftbquests/quests/chapters/relics.snbt",
@@ -190,8 +190,8 @@
     },
     {
       "path": "config/ftbquests/quests/lang/pt_br.snbt",
-      "sha1": "397b56a577b6dd4db1a7c32f8a65ac81108b0fa9",
-      "size": 197030
+      "sha1": "eddf668a19aedb5fbf87c8b61e7c901f45a0f503",
+      "size": 199054
     },
     {
       "path": "config/guardvillagers-common.toml",
@@ -270,6 +270,21 @@
       "sha1": "e82d11e39fdd6695e5802e3c57710c661e0ab637",
       "size": 637,
       "overwrite": false
+    },
+    {
+      "path": "config/souldebt-common.toml",
+      "sha1": "9faa0a27034745f472b66fe17a9969d089c47c54",
+      "size": 10675
+    },
+    {
+      "path": "config/upgrader-common.toml",
+      "sha1": "87ed1b655bbcb5e7352bef6da243a5109abf30b7",
+      "size": 1702
+    },
+    {
+      "path": "config/upgrader-materiais.json",
+      "sha1": "be443ed5090d69d13efa29c096645a31ded45af9",
+      "size": 11880
     },
     {
       "path": "config/walljump.json5",
@@ -386,10 +401,10 @@
       "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/b9HO7oBA/balm-neoforge-1.21.1-21.0.68.jar"
     },
     {
-      "path": "mods/bbe-neoforge-1.3.4+mc1.21.1.jar",
-      "sha1": "9841095912d06defa96584b4f0c708ce720b6853",
-      "size": 177265,
-      "url": "https://cdn.modrinth.com/data/ONZm0H7Y/versions/JgYqDEaQ/bbe-neoforge-1.3.4%2Bmc1.21.1.jar"
+      "path": "mods/bbe-neoforge-1.3.5+mc1.21.1.jar",
+      "sha1": "50b60086fc88014f62c854b7ece99ca6c9da7078",
+      "size": 184268,
+      "url": "https://cdn.modrinth.com/data/ONZm0H7Y/versions/5hkRUsQV/bbe-neoforge-1.3.5%2Bmc1.21.1.jar"
     },
     {
       "path": "mods/BEB-NeoForge-1.21-7.0.0.jar",
@@ -488,10 +503,10 @@
       "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/hKRoaPL6/cloth-config-15.0.166-neoforge.jar"
     },
     {
-      "path": "mods/collective-1.21.1-9.7.jar",
-      "sha1": "ccf9e3ee999610e4aa74e633791215a366e5345b",
-      "size": 1801799,
-      "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/U8IXsFNj/collective-1.21.1-9.7.jar"
+      "path": "mods/collective-1.21.1-9.8.jar",
+      "sha1": "0ed375bfb67957a7b1f0717fe4243100b7ec9242",
+      "size": 1807740,
+      "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/KbNtpjar/collective-1.21.1-9.8.jar"
     },
     {
       "path": "mods/colorwheel-neoforge-1.3.3+mc1.21.1.jar",
@@ -589,10 +604,10 @@
       "url": "https://cdn.modrinth.com/data/fnAffV0n/versions/TuD0Zvi3/deeperdarker-neoforge-1.21.1-1.4.1.jar"
     },
     {
-      "path": "mods/deployer-1.3.0.jar",
-      "sha1": "037cc0516f239a02a2bad0237d51b4582667c8cd",
-      "size": 2147549,
-      "url": "https://cdn.modrinth.com/data/OZhUIuou/versions/sJV60roi/deployer-1.3.0.jar"
+      "path": "mods/deployer-1.4.0.jar",
+      "sha1": "39316243af4b4fea410d4688f1a3e2c888ee0723",
+      "size": 2212799,
+      "url": "https://cdn.modrinth.com/data/OZhUIuou/versions/U1gvTCze/deployer-1.4.0.jar"
     },
     {
       "path": "mods/dummmmmmy-1.21-2.1.2-neoforge.jar",
@@ -793,10 +808,10 @@
       "url": "https://cdn.modrinth.com/data/TaSmHw8V/versions/crGElCJr/immersive_melodies-neoforge-0.8.6%2B1.21.1.jar"
     },
     {
-      "path": "mods/immersive_paintings-neoforge-1.21.1-0.8.2.jar",
-      "sha1": "b3e38ffcba8c639c2ac08074b6ddf7698f26cba4",
-      "size": 5562421,
-      "url": "https://cdn.modrinth.com/data/6txNkua3/versions/8fksg6yl/immersive_paintings-neoforge-1.21.1-0.8.2.jar"
+      "path": "mods/immersive_paintings-neoforge-1.21.1-0.8.3.jar",
+      "sha1": "59a45abd8eb61d6eb3588388be5fd8c7dddc13c9",
+      "size": 5572515,
+      "url": "https://cdn.modrinth.com/data/6txNkua3/versions/lVLFoDNI/immersive_paintings-neoforge-1.21.1-0.8.3.jar"
     },
     {
       "path": "mods/immersivearmorhud-2.0.0+1.21.1-neoforge.jar",
@@ -811,10 +826,10 @@
       "url": "https://cdn.modrinth.com/data/9wv7LuMc/versions/wtmSnIFo/ImmersiveUI-NEOFORGE-0.3.3%2B1.21.1.jar"
     },
     {
-      "path": "mods/insanelib-2.5.10.1.jar",
-      "sha1": "4c74273c706cf58ce8d91ee7a8a41216a9d33230",
-      "size": 1321538,
-      "url": "https://cdn.modrinth.com/data/USZyvOJq/versions/sJIUKPw2/insanelib-2.5.10.1.jar"
+      "path": "mods/insanelib-2.5.11.0.jar",
+      "sha1": "4585f4669bf7be92d630a677e30f8250c9574ad1",
+      "size": 1324067,
+      "url": "https://cdn.modrinth.com/data/USZyvOJq/versions/JqtvNR8y/insanelib-2.5.11.0.jar"
     },
     {
       "path": "mods/inventorysorter-1.21.1-24.0.24.jar",
@@ -923,16 +938,16 @@
       "url": "https://cdn.modrinth.com/data/pzCY6C3e/versions/sGVDl8zH/MindfulDarkness-v21.1.0-1.21.1-NeoForge.jar"
     },
     {
-      "path": "mods/modernfix-neoforge-5.29.0+mc1.21.1.jar",
-      "sha1": "f73bb3a14c24d90977e63e47c69e50d068b116a6",
-      "size": 633020,
-      "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/LNWemKr5/modernfix-neoforge-5.29.0%2Bmc1.21.1.jar"
+      "path": "mods/modernfix-neoforge-5.29.1+mc1.21.1.jar",
+      "sha1": "43820cc4c44b75bd3b932adb8452ae4d553a29c0",
+      "size": 633064,
+      "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/ujMe59ec/modernfix-neoforge-5.29.1%2Bmc1.21.1.jar"
     },
     {
-      "path": "mods/moonlight-1.21.1-3.9.6-neoforge.jar",
-      "sha1": "4b60db30bca9e3d032146256ba7553834997ec32",
-      "size": 2394413,
-      "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/RPo9xKin/moonlight-1.21.1-3.9.6-neoforge.jar"
+      "path": "mods/moonlight-1.21.1-3.9.7-neoforge.jar",
+      "sha1": "54524dfe517241d70a1702b39c1da881cfc3cdc4",
+      "size": 2394080,
+      "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/Knz2URAH/moonlight-1.21.1-3.9.7-neoforge.jar"
     },
     {
       "path": "mods/moreculling-neoforge-1.21.1-1.0.11.jar",
@@ -1203,9 +1218,9 @@
       "url": "https://cdn.modrinth.com/data/guitPqEi/versions/px0CCB06/StorageDrawers-neoforge-1.21.1-13.11.4.jar"
     },
     {
-      "path": "mods/survivalplus-1.2.0.jar",
-      "sha1": "bed4eda5ed3d823cf60044b0a51aa03c5bce2cb4",
-      "size": 155998
+      "path": "mods/survivalplus-1.3.0.jar",
+      "sha1": "7b13283376c6f3cb7c2aa61ec64f427431f0d99c",
+      "size": 264110
     },
     {
       "path": "mods/toms_storage-1.21-2.4.2.jar",
@@ -1236,6 +1251,12 @@
       "sha1": "bdf3f78f90b94e7557421421721d1ae5d355f689",
       "size": 88949,
       "url": "https://cdn.modrinth.com/data/66VIiT1y/versions/5g9aZDW0/UniversalBoneMeal-v21.1.0-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/upgrader-neoforge-1.2.1+1.21.1.jar",
+      "sha1": "c08acda11a8df871365f3bfabadf150689d922cc",
+      "size": 106926,
+      "url": "https://cdn.modrinth.com/data/UQgc9Wcb/versions/n86zXbJ7/upgrader-neoforge-1.2.1%2B1.21.1.jar"
     },
     {
       "path": "mods/uranus-3.0-1.21.1-neoforge.jar",
@@ -1408,10 +1429,34 @@
       "overwrite": false
     },
     {
+      "path": "shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
+      "sha1": "ded6c8a98305f8aff90ef781e7585b33b8452cfd",
+      "size": 1791406,
+      "url": "https://cdn.modrinth.com/data/ZvMtQlho/versions/kC2Y8q1P/Bliss_v2.1.2_%28Chocapic13_Shaders_edit%29.zip"
+    },
+    {
       "path": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
       "sha1": "7fc947d1e7032616e39d6adf8a7c5e6fc171b807",
       "size": 567666,
       "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip"
+    },
+    {
+      "path": "shaderpacks/Hysteria-Shaders-Universal-v1.2.1.zip",
+      "sha1": "9831e55480e806139b316701abfbecab517fdc95",
+      "size": 1578052,
+      "url": "https://cdn.modrinth.com/data/iHC8BZn4/versions/u7oNAXa5/Hysteria-Shaders-Universal-v1.2.1.zip"
+    },
+    {
+      "path": "shaderpacks/photon_v1.4.zip",
+      "sha1": "96c7730f5891a42e39bbf1f0f5a98fa99628a7fe",
+      "size": 3857333,
+      "url": "https://cdn.modrinth.com/data/lLqFfGNs/versions/BnGklH5y/photon_v1.4.zip"
+    },
+    {
+      "path": "shaderpacks/Solas Shader V3.10.zip",
+      "sha1": "534929871c21c286619e15e3eecc5b6a8ebcd8ce",
+      "size": 1274622,
+      "url": "https://cdn.modrinth.com/data/EpQFjzrQ/versions/wRYuBRyE/Solas%20Shader%20V3.10.zip"
     }
   ],
   "client": {
@@ -1473,7 +1518,8 @@
         "shader": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
         "profile": "MEDIUM",
         "shaderOptions": {
-          "ENTITY_SHADOW": "1"
+          "ENTITY_SHADOW": "1",
+          "FXAA_DEFINE": "-1"
         },
         "options": {
           "renderDistance": "12",
@@ -1572,6 +1618,384 @@
         }
       }
     },
+    "shaders": [
+      {
+        "id": "complementary",
+        "name": "Complementary Reimagined",
+        "author": "EminGT",
+        "page": "https://modrinth.com/shader/complementary-reimagined",
+        "file": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
+        "source": {
+          "type": "pack"
+        },
+        "about": {
+          "pt": "Mantém o jeito do Minecraft e melhora a luz, a água e o céu. É o mais leve desta lista e o mais testado com os mods do pack.",
+          "en": "Keeps the Minecraft look and improves light, water and sky. The lightest on this list and the most tested with the pack's mods."
+        },
+        "levels": {
+          "ultra": {
+            "profile": "HIGH",
+            "gpuMs": 11.4
+          },
+          "alto": {
+            "profile": "MEDIUM",
+            "shaderOptions": {
+              "ENTITY_SHADOW": "1",
+              "FXAA_DEFINE": "-1"
+            },
+            "gpuMs": 9.2
+          },
+          "medio": {
+            "profile": "LOW",
+            "shaderOptions": {
+              "ENTITY_SHADOW": "1"
+            },
+            "gpuMs": 7.8
+          },
+          "baixo": {
+            "profile": "VERYLOW",
+            "gpuMs": 6.5
+          },
+          "muito-baixo": {
+            "profile": "POTATO",
+            "gpuMs": 6.2
+          }
+        }
+      },
+      {
+        "id": "photon",
+        "name": "Photon",
+        "author": "SixthSurge",
+        "page": "https://modrinth.com/shader/photon-shader",
+        "file": "shaderpacks/photon_v1.4.zip",
+        "source": {
+          "type": "pack"
+        },
+        "about": {
+          "pt": "Realista e equilibrado: nuvens volumosas, água que reflete e fins de tarde dourados. É um dos realistas mais leves.",
+          "en": "Realistic and balanced: full clouds, reflective water and golden sunsets. One of the lighter realistic ones."
+        },
+        "levels": {
+          "ultra": {
+            "profile": "ultra",
+            "gpuMs": 11.8
+          },
+          "alto": {
+            "profile": "high",
+            "gpuMs": 9.9
+          },
+          "medio": {
+            "profile": "medium",
+            "gpuMs": 9
+          },
+          "baixo": {
+            "profile": "low",
+            "gpuMs": 8.2
+          },
+          "muito-baixo": {
+            "profile": "low",
+            "shaderOptions": {
+              "TAAU": "true",
+              "TAAU_RENDER_SCALE": "0.65",
+              "shadowDistance": "80.0"
+            },
+            "gpuMs": 7.3
+          }
+        }
+      },
+      {
+        "id": "bliss",
+        "name": "Bliss",
+        "author": "Xonk",
+        "page": "https://modrinth.com/shader/bliss-shader",
+        "file": "shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
+        "source": {
+          "type": "pack"
+        },
+        "about": {
+          "pt": "Natural e calmo, com o céu cheio de nuvens e a água escura e ondulada. No Muito baixo, as nuvens somem.",
+          "en": "Natural and calm, with a cloudy sky and dark, rippling water. At Very low, the clouds are gone."
+        },
+        "levels": {
+          "ultra": {
+            "shaderOptions": {
+              "shadowMapResolution": "4096",
+              "shadowDistance": "160.0",
+              "indirect_effect": "2",
+              "VL_RENDER_RESOLUTION": "1.0",
+              "VL_SAMPLES": "10",
+              "CLOUDS_QUALITY": "0.75",
+              "TAA_UPSCALING": "false"
+            },
+            "gpuMs": 16.2
+          },
+          "alto": {
+            "shaderOptions": {
+              "shadowMapResolution": "2048",
+              "shadowDistance": "128.0",
+              "indirect_effect": "1",
+              "VL_RENDER_RESOLUTION": "0.5",
+              "VL_SAMPLES": "8",
+              "CLOUDS_QUALITY": "0.5",
+              "TAA_UPSCALING": "false"
+            },
+            "gpuMs": 10
+          },
+          "medio": {
+            "shaderOptions": {
+              "shadowMapResolution": "1536",
+              "shadowDistance": "112.0",
+              "indirect_effect": "1",
+              "VL_RENDER_RESOLUTION": "0.25",
+              "VL_SAMPLES": "6",
+              "CLOUDS_QUALITY": "0.35",
+              "TAA_UPSCALING": "true",
+              "SCALE_FACTOR": "0.85"
+            },
+            "gpuMs": 9.8
+          },
+          "baixo": {
+            "shaderOptions": {
+              "shadowMapResolution": "1024",
+              "shadowDistance": "96.0",
+              "indirect_effect": "0",
+              "VL_RENDER_RESOLUTION": "0.25",
+              "VL_SAMPLES": "4",
+              "CLOUDS_QUALITY": "0.25",
+              "TAA_UPSCALING": "true",
+              "SCALE_FACTOR": "0.75"
+            },
+            "gpuMs": 8.9
+          },
+          "muito-baixo": {
+            "shaderOptions": {
+              "shadowMapResolution": "512",
+              "shadowDistance": "64.0",
+              "indirect_effect": "0",
+              "VL_RENDER_RESOLUTION": "0.25",
+              "VL_SAMPLES": "4",
+              "VOLUMETRIC_CLOUDS": "false",
+              "TAA_UPSCALING": "true",
+              "SCALE_FACTOR": "0.6"
+            },
+            "gpuMs": 8.9
+          }
+        }
+      },
+      {
+        "id": "eclipse",
+        "name": "Eclipse",
+        "author": "Merlin1809",
+        "page": "https://github.com/Merlin1809/Eclipse-Shader",
+        "file": "shaderpacks/Eclipse-Shader.zip",
+        "source": {
+          "type": "download",
+          "url": "https://github.com/Merlin1809/Eclipse-Shader/archive/e89e6c6eda248ae946480bd131db1b2a0a0f5c9e.zip",
+          "sha1": "a3aa12d857e16621fe5db07c0a83bc396e250ab3",
+          "size": 47155645
+        },
+        "about": {
+          "pt": "Feito a partir do Bliss, com mais efeitos: luz que se espalha na neblina, poças na chuva e tempestades de neve e de areia. É o mais pesado: o Ultra pede uma placa muito forte.",
+          "en": "Built from Bliss, with more effects: light spreading through fog, rain puddles, snow and sand storms. The heaviest one: Ultra needs a very strong graphics card."
+        },
+        "levels": {
+          "ultra": {
+            "profile": "ULTRA",
+            "gpuMs": 41.1
+          },
+          "alto": {
+            "profile": "HIGH",
+            "gpuMs": 14.1
+          },
+          "medio": {
+            "profile": "MEDIUM",
+            "gpuMs": 12.7
+          },
+          "baixo": {
+            "profile": "LOW",
+            "gpuMs": 10.3
+          },
+          "muito-baixo": {
+            "profile": "POTATO",
+            "gpuMs": 9.2
+          }
+        }
+      },
+      {
+        "id": "solas",
+        "name": "Solas",
+        "author": "Septonious",
+        "page": "https://modrinth.com/shader/solas-shader",
+        "file": "shaderpacks/Solas Shader V3.10.zip",
+        "source": {
+          "type": "pack"
+        },
+        "about": {
+          "pt": "Cores suaves, fins de tarde rosados e noites cheias de estrelas. Do Médio para baixo fica bem mais leve, sem as nuvens volumosas e a aurora.",
+          "en": "Soft colors, pink sunsets and starry nights. From Medium down it gets much lighter, without the full clouds and the aurora."
+        },
+        "levels": {
+          "ultra": {
+            "profile": "ULTRA",
+            "shaderOptions": {
+              "shadowDistance": "256.0"
+            },
+            "gpuMs": 17.7
+          },
+          "alto": {
+            "profile": "HIGH",
+            "gpuMs": 14.8
+          },
+          "medio": {
+            "profile": "MEDIUM",
+            "gpuMs": 8.7
+          },
+          "baixo": {
+            "profile": "LOW",
+            "gpuMs": 7.6
+          },
+          "muito-baixo": {
+            "profile": "LOW",
+            "shaderOptions": {
+              "shadowDistance": "96.0"
+            },
+            "gpuMs": 7.6
+          }
+        }
+      },
+      {
+        "id": "hysteria",
+        "name": "Hysteria",
+        "author": "Elocin",
+        "page": "https://modrinth.com/shader/hysteria-shaders",
+        "file": "shaderpacks/Hysteria-Shaders-Universal-v1.2.1.zip",
+        "source": {
+          "type": "pack"
+        },
+        "about": {
+          "pt": "Clima de terror: neblina, cores apagadas e noites muito escuras. Ótimo para explorar com medo, ruim para construir à noite.",
+          "en": "A horror mood: fog, faded colors and very dark nights. Great for scary exploring, bad for building at night."
+        },
+        "levels": {
+          "ultra": {
+            "profile": "ultra",
+            "shaderOptions": {
+              "MOTION_BLUR": "false",
+              "shadowDistance": "192.0"
+            },
+            "gpuMs": 17.4
+          },
+          "alto": {
+            "profile": "high",
+            "shaderOptions": {
+              "MOTION_BLUR": "false",
+              "shadowDistance": "160.0"
+            },
+            "gpuMs": 11.5
+          },
+          "medio": {
+            "profile": "medium",
+            "shaderOptions": {
+              "MOTION_BLUR": "false",
+              "shadowDistance": "128.0"
+            },
+            "gpuMs": 10
+          },
+          "baixo": {
+            "profile": "low",
+            "shaderOptions": {
+              "MOTION_BLUR": "false",
+              "shadowDistance": "112.0"
+            },
+            "gpuMs": 7.9
+          },
+          "muito-baixo": {
+            "profile": "lowest",
+            "shaderOptions": {
+              "MOTION_BLUR": "false",
+              "shadowDistance": "80.0"
+            },
+            "gpuMs": 7.7
+          }
+        }
+      },
+      {
+        "id": "derivative",
+        "name": "Derivative",
+        "author": "Skeeder461",
+        "page": "https://www.curseforge.com/minecraft/shaders/derivative-remastered",
+        "file": "shaderpacks/Derivative-Remastered_26.5.zip",
+        "source": {
+          "type": "download",
+          "url": "https://mediafilez.forgecdn.net/files/10283/166/4lDerivative_26.5.zip",
+          "sha1": "48bbd7178eeed247fddff190334655d23922978d",
+          "size": 18401718
+        },
+        "about": {
+          "pt": "Contraste de cinema: sombras marcadas, sol brilhando na água e noites escuras. As nuvens volumosas aparecem só no Ultra e no Alto.",
+          "en": "Movie-like contrast: strong shadows, sun glare on the water and dark nights. The full clouds only show at Ultra and High."
+        },
+        "levels": {
+          "ultra": {
+            "profile": "Default",
+            "shaderOptions": {
+              "DOF_ENABLED": "false"
+            },
+            "gpuMs": 12.6
+          },
+          "alto": {
+            "profile": "Minimal",
+            "gpuMs": 10.9
+          },
+          "medio": {
+            "profile": "Medium",
+            "shaderOptions": {
+              "DOF_ENABLED": "false"
+            },
+            "gpuMs": 10.5
+          },
+          "baixo": {
+            "profile": "Low",
+            "gpuMs": 10.1
+          },
+          "muito-baixo": {
+            "profile": "Potato",
+            "gpuMs": 9.5
+          }
+        }
+      },
+      {
+        "id": "iterationt",
+        "name": "iterationT",
+        "author": "Tahnass",
+        "page": "https://www.minegraph.cn/shaderpacks/12",
+        "source": {
+          "type": "page",
+          "match": "iterationT"
+        },
+        "about": {
+          "pt": "Realista, com foco na luz do sol e na água.",
+          "en": "Realistic, focused on sunlight and water."
+        },
+        "levels": {
+          "ultra": {
+            "profile": "Extreme"
+          },
+          "alto": {
+            "profile": "Ultra"
+          },
+          "medio": {
+            "profile": "High"
+          },
+          "baixo": {
+            "profile": "Medium"
+          },
+          "muito-baixo": {
+            "profile": "Low"
+          }
+        }
+      }
+    ],
     "videoBaseline": {
       "options:renderDistance": "12",
       "options:entityDistanceScaling": "1.0",

@@ -26,7 +26,7 @@ O launcher e o pack são projetos separados. O pack decide o conteúdo, as confi
 | **Armazenamento** | Sophisticated Backpacks, Storage Drawers, Tom's Simple Storage (rede e terminal sem fio) |
 | **Qualidade de vida** | Waystones, Carry On, Effortless Building, Ore Excavation, RightClickHarvest, Easy Anvils, Easy Magic, Elytra Slot, Wall-Jump, Cosmetic Armor Reworked, YDM's Weapon Master e outros |
 | **Interface** | JEI, Jade, Xaero's Minimap e World Map, Ping Wheel, Chat Heads, F3 organizado (BetterF3), Tab com ping em número e o título de cada um, ranking do servidor (Shift+Tab), Inventory Sorter; jogo completo no controle (Controlify, com os botões do resource pack **Mirai Controles**) |
-| **Visual e som** | Iris com Complementary Reimagined, Sodium Dynamic Lights, 3D Skin Layers, Not Enough Animations, Sound Physics Remastered, vidros conectados (Fusion) e texture packs |
+| **Visual e som** | Iris com oito shaders para escolher (o padrão é o Complementary Reimagined), Sodium Dynamic Lights, 3D Skin Layers, Not Enough Animations, Sound Physics Remastered, vidros conectados (Fusion) e texture packs |
 | **Decoração** | Handcrafted, Immersive Paintings, WaterFrames (imagens e vídeos em telas) |
 | **Voz** | Simple Voice Chat, por proximidade |
 | **Desempenho** | 34 mods, entre eles Sodium, Lithium, ModernFix, FerriteCore, ScalableLux, Entity Culling e ImmediatelyFast; só no servidor, C2ME, Noisium, Smooth Chunk Save e Get It Together, Drops! |
@@ -58,6 +58,7 @@ Pronto: os jogadores recebem a versão nova na próxima vez que abrirem o launch
 | `MODS.md` | Lista legível do pack | Não (gerado) |
 | `options.txt` | Padrões do jogador: gráficos, idioma e teclas (só na primeira instalação, ou para todos na versão de `resetOptionsIn`) | Sim |
 | `keybinds.json` | Mapa de teclas do pack. O build grava as linhas `key_` do `options.txt` e copia o mapa para o `mirai-pack.json`; o launcher aplica em quem já joga sem apagar as teclas do jogador | **Sim** (suba `revision`) |
+| `shaders.json` | Catálogo de shaders da página Shaders do launcher: de onde vem cada um, o perfil de cada nível e o peso medido (como acrescentar: [CONFIGS.md](CONFIGS.md)) | **Sim** |
 | `servers.dat` | Lista de Multijogador com o servidor do grupo (só na primeira instalação) | Raramente |
 | `servidor-linux/` | Cópia da configuração do servidor dedicado do grupo (não vai para os jogadores) | Sim, junto com o servidor |
 | `config/`, `defaultconfigs/` | Configs distribuídas, só os arquivos que o pack muda (o que e por quê: [CONFIGS.md](CONFIGS.md)) | Sim |
@@ -187,7 +188,7 @@ Parcial de propósito: só o que muda. O jogo completa o resto com os próprios 
 
 - `servers.dat` (também só na primeira instalação): a lista de Multijogador já traz o **Survival Plus** (`100.96.77.4`, o IP do servidor no Tailscale).
 - Português, interface em escala 2 (em 1080p o automático daria 4, grande demais; o 2 deixa a tela livre e o texto ainda legível), distância de renderização 12, simulação 8, gráficos Fancy, VSync desligado (com ele, qualquer queda abaixo da taxa do monitor vira metade do FPS, e o atraso do mouse aumenta).
-- Vídeo por PC: o Mirai Launcher (2.4+) escolhe um dos seis níveis de `client.presets` pela placa de vídeo, processador, RAM e monitor, e ajusta o Complementary Reimagined, a distância, entidades, partículas, nuvens, folhas e chuva. O que o jogador mudar no jogo continua dele. `client.videoBaseline` são os valores deste `options.txt`: é a referência para saber, na primeira vez, o que o jogador já tinha mudado.
+- Vídeo por PC: o Mirai Launcher (2.4+) escolhe um dos seis níveis de `client.presets` pela placa de vídeo, processador, RAM e monitor, e ajusta o shader escolhido (o padrão é o Complementary Reimagined), a distância, entidades, partículas, nuvens, folhas e chuva. O que o jogador mudar no jogo continua dele. `client.videoBaseline` são os valores deste `options.txt`: é a referência para saber, na primeira vez, o que o jogador já tinha mudado.
 - Sem tutorial, sem a tela de acessibilidade da primeira vez, sem aviso de multijogador e sem notificações do Realms. Atalho do narrador (Ctrl+B) desligado.
 
 ### Teclas

@@ -9,7 +9,8 @@ Nos dois lados: um título escrito abaixo do nick de cada jogador, com um efeito
 - Alguns títulos vêm de fora do livro: matar o Dragão do End, 100 horas de jogo e ter entrado até 31/12/2026.
 - Na tela, o balão de cada título que falta mostra o que o livro pede agora: o nome do capítulo, "X de Y missões obrigatórias" e as três primeiras que faltam. O Mestre do Livro mostra os capítulos, e o Veterano, as horas. Isso sai do livro carregado no jogo, então acompanha as mudanças dele sozinho. As missões opcionais não contam.
 - O jogador escolhe o título em uso na tela (Shift+L ou `/titulo`). **Só o efeito do título em uso vale**, e nenhum passa de um ajuste pequeno.
-- No Tab, o título em uso vem depois do nick.
+- Cada título tem **três inscrições**: a do nome e as que abrem com 3 e com 7 dias de uso. O jogador escolhe qual mostrar (veja *Inscrições*).
+- No Tab, a inscrição à mostra vem depois do nick.
 - Quem lidera um placar do ranking pode mostrar o **título de campeão** no lugar do comum. É só exibição: o efeito continua sendo o do título em uso. Detalhes em [ranking.md](ranking.md).
 - Quem ganha um título recebe o aviso com um "[Usar agora]" clicável, e os outros jogadores veem uma linha no chat.
 
@@ -59,21 +60,69 @@ O capítulo-mapa não dá título. Um capítulo vazio também não conta para o 
 
 **Nunca mude o id de um título publicado:** os títulos ganhos ficam salvos por id em `world/data/titulos.dat`.
 
+## Inscrições
+
+Desde o pack 2.2.0, o título evolui com o tempo de uso, como o de campeão evolui com o tempo no topo. O efeito é o mesmo nas três.
+
+- **Conta o tempo com o título escolhido,** no relógio de verdade, inclusive com a pessoa fora do servidor. É a mesma conta do ranking. Trocar de título para a contagem, e voltar a ele continua de onde parou.
+- **Com um título de campeão à mostra, o comum continua contando,** porque segue em uso e dando o efeito.
+- **A inscrição nova entra sozinha.** Quem escolheu uma anterior continua nela e recebe um aviso com "[Usar agora]". Escolher a mais nova volta ao modo automático.
+- **Onde se escolhe:** nos três botões do alto da tela (Shift+L), que também mostram quanto falta, ou em `/titulo usar engenheiro.2`. Vale igual para os títulos de campeão (`/titulo usar topo.horas.1`).
+- No nick, no Tab e no chat, a segunda leva uma estrela e a terceira, duas. Nos botões da tela, quem mostra o nível são os três pontos embaixo do nome.
+- Para quem já jogava antes da 2.2.0, o tempo conta da primeira abertura com ela: o jogo nunca guardou quando cada um escolheu o título.
+
+| Título | 3 dias (✦) | 7 dias (✦ ✦) |
+|---|---|---|
+| Novato | Novato de Estimação | Eterno Novato |
+| Aprendiz | Nota Dez | Orgulho do Mestre |
+| Engenhoso | Mestre dos Atalhos | Lei do Menor Esforço |
+| Desbravador | Mapa Ambulante | Terras Sem Fim |
+| Quebra-Selos | Chave das Chamas | Arrombador de Mundos |
+| Filho das Chamas | Sangue de Lava | Senhor do Nether |
+| Vencedor dos Sete | Sete Coroas | O Oitavo Chefe |
+| Andarilho do Vazio | Passo Sem Chão | Voz do Vazio |
+| Lenda do Survival Plus | Mito do Survival Plus | Créditos Finais |
+| Chef | Chef Estrelado | Banquete dos Deuses |
+| Intendente | Tudo no Lugar | Baú Sem Fundo |
+| Arquiteto | Olhar de Artista | Obra-Prima |
+| Engenheiro | Engrenagem Mestra | Coração da Usina |
+| Maquinista | Expresso de Latão | Senhor dos Trilhos |
+| Arcanista Industrial | Alta Tensão | Magia em Série |
+| Ás dos Céus | Acima das Nuvens | Dono do Céu |
+| Astronauta | Passo na Lua | Filho das Estrelas |
+| Lobo do Mar | Sangue Salgado | Rei das Marés |
+| Naturalista | Voz da Floresta | Arca Viva |
+| Caçador de Relíquias | Faro de Tesouro | Saqueador de Eras |
+| Algoz dos Covis | Sombra nos Covis | Cataclismo Vivo |
+| Discípulo do Sol | Punho Solar | Sol em Pessoa |
+| Caçador de Lendas | Troféu Lendário | Onde Lendas Morrem |
+| Inabalável | Muralha de Pé | Rocha Eterna |
+| Flagelo dos Ilagers | Fim das Invasões | Guerra de Um Só |
+| Domador de Dragões | Laço de Fogo e Gelo | Senhor dos Dragões |
+| Portador de Relíquias | Relicário Vivo | Herdeiro dos Antigos |
+| Mestre do Livro | Sabe o Livro de Cor | Autor do Livro |
+| Matador de Dragões | Ruína do Ender | O Fim do Fim |
+| Veterano | Velha Guarda | Patrimônio da Casa |
+| Pioneiro | Raiz do Servidor | Aqui Desde o Começo |
+
+Os textos ficam em `titulos.titulo.<id>.2` e `.3`, nos dois idiomas. Título novo precisa das duas.
+
 ## Comandos
 
 | Comando | Quem | O que faz |
 |---|---|---|
 | `/titulo` (ou `/titulos`) | todos | Abre a tela |
-| `/titulo usar <id>` | todos | Troca o título em uso (só um que a pessoa tem) |
+| `/titulo usar <id>` | todos | Troca o título em uso (só um que a pessoa tem). Com `.1`, `.2` ou `.3` no fim, escolhe também a inscrição |
 | `/titulo dar <jogador> <id>` | op | Dá um título |
 | `/titulo tirar <jogador> <id>` | op | Tira um título. Se era o ativo, volta ao Novato |
+| `/titulo tempo <jogador> <id> <dias>` | op | Muda o tempo de uso de um título (para testes ou para corrigir) |
 
 O servidor confere os títulos de quem está online na entrada e a cada 10 s.
 
 ## Como funciona
 
-- **Servidor:** `Servico` (conquista e escolha), `Dados` (o `SavedData`), `Livro` (lê o FTB Quests) e `Efeitos`. Os efeitos de atributo usam um modificador de id `titulos:efeito`, que não é salvo e é reaplicado na entrada, no respawn e a cada troca. Os outros (XP, saturação, dano por tipo, regeneração) são eventos da NeoForge.
-- **Rede:** `Rede` registra os pacotes: os títulos do jogador, os de campeão (`coroas`, opcional, porque nasceu no pack 2.0.2), o título em uso de cada jogador online, o pedido para abrir a tela e o pedido de troca (conferido no servidor).
+- **Servidor:** `Servico` (conquista e escolha), `Dados` (o `SavedData`, com o tempo e a inscrição escolhida de cada título), `Inscricao` (os três níveis), `Livro` (lê o FTB Quests) e `Efeitos`. Os efeitos de atributo usam um modificador de id `titulos:efeito`, que não é salvo e é reaplicado na entrada, no respawn e a cada troca. Os outros (XP, saturação, dano por tipo, regeneração) são eventos da NeoForge.
+- **Rede:** `Rede` registra os pacotes: os títulos do jogador, os de campeão (`coroas`), o título em uso de cada jogador online, o pedido para abrir a tela e o pedido de troca (conferido no servidor).
 - **Jogador:** `cliente/Desenho` escreve o título no lugar do nick e sobe o nick uma linha, do mesmo jeito que o placar `belowName` do vanilla. Some junto com o nick (agachado, invisível ou longe). `cliente/TelaTitulos` é a tela, e `cliente/Progresso` lê no livro o que falta.
 - **Mixins:** `KeepAliveMixin` e `PlayerListMixin` (ping, só servidor) e `PlayerRendererMixin` (desenho, só jogador).
 

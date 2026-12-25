@@ -1,6 +1,6 @@
 {
   "name": "Survival Plus",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "minCurseForgeDownloads": 1000000,
@@ -95,7 +95,8 @@
       "crops-love-rain",
       "armor-stand-arms",
       "wall-jump-txf",
-      "responsiveshields"
+      "responsiveshields",
+      "upgrade-items"
     ],
     "armazenamento": [
       "toms-storage",
@@ -188,7 +189,11 @@
       "fusion-connected-glass"
     ],
     "shaders": [
-      "complementary-reimagined"
+      "complementary-reimagined",
+      "photon-shader",
+      "bliss-shader",
+      "solas-shader",
+      "hysteria-shaders"
     ],
     "decoração": [
       "handcrafted",
@@ -209,7 +214,7 @@
       "open-parties-and-claims"
     ]
   },
-  "clientNotes": "Só para o launcher (vai no mirai-pack.json). resourcePacks: texture packs ligados por padrão, na ordem (o último fica por cima); o launcher liga cada um uma vez só e respeita quem desligar. graphics: o que cada faixa de PC usa (o launcher detecta a placa de vídeo, a RAM e o processador). shader = slug do shader no pack, profile = perfil do próprio shader (shaders.properties), enabled:false = shader escolhido mas desligado, renderDistance = só na primeira instalação.",
+  "clientNotes": "Só para o launcher (vai no mirai-pack.json). resourcePacks: texture packs ligados por padrão, na ordem (o último fica por cima); o launcher liga cada um uma vez só e respeita quem desligar. graphics: o que cada faixa de PC usa (o launcher detecta a placa de vídeo, a RAM e o processador). shader = slug do shader no pack, profile = perfil do próprio shader (shaders.properties), enabled:false = shader escolhido mas desligado, renderDistance = só na primeira instalação. shaders = catálogo da página Shaders do launcher (shaders.json).",
   "client": {
     "resourcePacks": [
       "translations-for-sodium",
@@ -269,7 +274,8 @@
         "shader": "complementary-reimagined",
         "profile": "MEDIUM",
         "shaderOptions": {
-          "ENTITY_SHADOW": "1"
+          "ENTITY_SHADOW": "1",
+          "FXAA_DEFINE": "-1"
         },
         "options": {
           "renderDistance": "12",
@@ -381,6 +387,7 @@
       "sodium:quality.weather_quality": "DEFAULT",
       "sodium:advanced.cpu_render_ahead_limit": "3"
     },
+    "shaders": "shaders.json",
     "keybinds": "keybinds.json"
   },
   "curseforgeSlugs": {
@@ -399,15 +406,17 @@
     "cerulean-advancements": "cerulean",
     "enhanced-boss-bars-mod": "enhanced-boss-bars",
     "responsiveshields": "responsive-shields",
-    "dungeons-and-taverns-ancient-city-overhaul": "dnt-ancient-city-overhaul"
+    "dungeons-and-taverns-ancient-city-overhaul": "dnt-ancient-city-overhaul",
+    "upgrade-items": "upgrader-items"
   },
-  "pinsNotes": "Versões fixadas. Watermedia e os binários andam juntos (o Watermedia 3.0.4 aceita só binários 3.0.4 ou mais novos). O WaterFrames 3 ainda é alfa no Modrinth, e sem pin o build pegaria a 2.1.23 (release), que não aceita o Watermedia 3. Relics: a última versão estável. As 0.11 e 0.12 são beta, com falhas abertas que pesam aqui (duplicação com o Stock Keeper, mortes em série e queda com o Sodium), e trocam as relíquias por outras: não suba sem olhar.",
+  "pinsNotes": "Versões fixadas. Watermedia e os binários andam juntos (o Watermedia 3.0.4 aceita só binários 3.0.4 ou mais novos). O WaterFrames 3 ainda é alfa no Modrinth, e sem pin o build pegaria a 2.1.23 (release), que não aceita o Watermedia 3. Relics: a última versão estável. As 0.11 e 0.12 são beta, com falhas abertas que pesam aqui (duplicação com o Stock Keeper, mortes em série e queda com o Sodium), e trocam as relíquias por outras: não suba sem olhar. Upgrader: a parte Upgrader do mod do grupo troca os preços dele por mixins feitos para a 1.2.1.",
   "pins": {
     "ping-wheel": "1.12.2",
     "watermedia": "3.0.4",
     "watermedia-binaries": "3.0.4",
     "waterframes": "NEOFORGE-mc1.21.1-v3.0.0-alpha.2",
-    "relics-mod": "0.10.7.8"
+    "relics-mod": "0.10.7.8",
+    "upgrade-items": "1.2.1"
   },
   "sidesNotes": "Corrige o lado que o autor declara no Modrinth. ambos = jogadores e servidor; cliente = só jogadores; servidor = só servidor dedicado. Motivos em tools/review/notes.json (sides).",
   "sides": {
@@ -451,7 +460,7 @@
   },
   "resetOptionsInNotes": "Versão em que o options.txt do pack substitui o de todos os jogadores (teclas, vídeo e som voltam ao padrão do pack). Vale só para essa versão: nas seguintes o options.txt volta a ser só da primeira instalação.",
   "resetOptionsIn": "1.2.0",
-  "managedConfigsNotes": "Configs que o pack sempre regrava ao atualizar (os outros só entram na primeira instalação, para não apagar ajustes do jogador). O build mantém nome e versão do bcc-common.toml iguais aos deste arquivo. Dynamic Portals e os perfis de servidor do Xaero são regras do servidor: precisam chegar também ao servidor já instalado. O Watermedia (config/watermedia.toml: lista de sites das telas, qualidade e cache) e o WaterFrames (limites das telas) também são regras do servidor e valem para todos: a lista de sites é conferida por quem assiste. O livro de quests (config/ftbquests/quests/) é gerado pelo build a partir de quests-src/ e vale igual para todos. Os terrenos do Open Parties and Claims (config/openpartiesandclaims-server.toml: parties do FTB Teams, limites e exceções) também são regra do servidor. O volume dos instrumentos (config/immersive_melodies.json) só existe no jogo de cada um: precisa chegar a quem já joga. O do Ice and Fire (config/iceandfire/iaf-client.json) mantém o menu padrão do Minecraft. Os textos de entrada (config/boasvindas.json) só existem no servidor. O Ping Wheel (config/pingwheel.server.json) manda toda marcação para todos (GLOBAL): no AUTO ela só chegava a quem estava no mesmo grupo de voz ou na mesma party. O Mowzie's Mobs (config/mowziesmobs-common.toml) tem a Naga 30% mais rara. O Waystones (config/waystones-common.toml) deixa os obeliscos de todos; vai só para o servidor, que manda a regra para quem entra.",
+  "managedConfigsNotes": "Configs que o pack sempre regrava ao atualizar (os outros só entram na primeira instalação, para não apagar ajustes do jogador). O build mantém nome e versão do bcc-common.toml iguais aos deste arquivo. Dynamic Portals e os perfis de servidor do Xaero são regras do servidor: precisam chegar também ao servidor já instalado. O Watermedia (config/watermedia.toml: lista de sites das telas, qualidade e cache) e o WaterFrames (limites das telas) também são regras do servidor e valem para todos: a lista de sites é conferida por quem assiste. O livro de quests (config/ftbquests/quests/) é gerado pelo build a partir de quests-src/ e vale igual para todos. Os terrenos do Open Parties and Claims (config/openpartiesandclaims-server.toml: parties do FTB Teams, limites e exceções) também são regra do servidor. O volume dos instrumentos (config/immersive_melodies.json) só existe no jogo de cada um: precisa chegar a quem já joga. O do Ice and Fire (config/iceandfire/iaf-client.json) mantém o menu padrão do Minecraft. Os textos de entrada (config/boasvindas.json) só existem no servidor. O Ping Wheel (config/pingwheel.server.json) manda toda marcação para todos (GLOBAL): no AUTO ela só chegava a quem estava no mesmo grupo de voz ou na mesma party. O Mowzie's Mobs (config/mowziesmobs-common.toml) tem a Naga 30% mais rara. O Waystones (config/waystones-common.toml) deixa os obeliscos de todos; vai só para o servidor, que manda a regra para quem entra. O Soul Debt (config/souldebt-common.toml) traz a lista de itens que nunca entram na Dívida de Alma: quem sorteia é o servidor. O Upgrader (config/upgrader-common.toml e config/upgrader-materiais.json) traz as chances, o limite de giros e o preço dos materiais: são regra do servidor, e o jogo de cada um as usa para a tela.",
   "managedConfigs": [
     "config/bcc-common.toml",
     "config/dynamicportals-common.toml",
@@ -471,6 +480,9 @@
     "config/pingwheel.server.json",
     "config/mowziesmobs-common.toml",
     "config/waystones-common.toml",
+    "config/souldebt-common.toml",
+    "config/upgrader-common.toml",
+    "config/upgrader-materiais.json",
     "config/ftbquests/quests/**"
   ],
   "curseforgeManual": {},

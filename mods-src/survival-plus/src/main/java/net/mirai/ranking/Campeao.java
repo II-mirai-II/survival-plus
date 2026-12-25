@@ -18,7 +18,8 @@ public record Campeao(Categoria categoria, int nivel) {
     public static final int NIVEIS = 3;
     public static final long DIA = 86_400_000L;
 
-    static int nivel(long reinadoMs) {
+    /** Vale também para o tempo de uso dos títulos comuns. */
+    public static int nivel(long reinadoMs) {
         return reinadoMs >= 7 * DIA ? 3 : reinadoMs >= 3 * DIA ? 2 : 1;
     }
 
@@ -28,7 +29,17 @@ public record Campeao(Categoria categoria, int nivel) {
 
     /** {@code topo.<placar>.<nível>}, como vai pela rede. */
     public String id() {
-        return PREFIXO + categoria.id + "." + nivel;
+        return chave() + "." + nivel;
+    }
+
+    /** {@code topo.<placar>}, sem o nível. */
+    public String chave() {
+        return PREFIXO + categoria.id;
+    }
+
+    /** O mesmo placar com outra das três inscrições. */
+    public Campeao com(int outroNivel) {
+        return outroNivel == nivel ? this : new Campeao(categoria, outroNivel);
     }
 
     /** Lê {@code topo.<placar>} ou {@code topo.<placar>.<nível>}; {@code null} se não for um título de campeão. */

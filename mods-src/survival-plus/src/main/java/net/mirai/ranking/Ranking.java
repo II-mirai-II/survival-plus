@@ -128,6 +128,8 @@ public final class Ranking {
             // Na primeira vez depois de abrir o servidor ainda não há com o que comparar.
             if (antes == null || antes >= campeao.nivel()) continue;
             mudou = true;
+            ServerPlayer lider = server.getPlayerList().getPlayer(e.getValue());
+            if (lider != null) Titulos.evoluiu(lider, campeao);
             String nome = UsernameCache.getLastKnownUsername(e.getValue());
             if (nome != null) anunciar(server, Component.translatable("ranking.evoluiu", Component.literal(nome).withStyle(ChatFormatting.WHITE),
                     dados.reinado(c) / Campeao.DIA, c.nome().withStyle(ChatFormatting.YELLOW), campeao.texto()));
