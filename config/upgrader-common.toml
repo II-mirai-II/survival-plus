@@ -30,11 +30,11 @@ blacklist = []
 # Default: 64
 # Range: 1 ~ 64
 maxTargetCount = 64
-#8 giros por hora para cada jogador. Cada giro volta uma hora depois de usado.
+#Sem limite de giros (0), a pedido do mirai em 25/12/2026. Para voltar a limitar, ponha aqui os giros por janela.
 # Default: 0
 # Range: 0 ~ 10000
-attemptLimit = 8
-#Length of that window in seconds. 0 removes the limit.
+attemptLimit = 0
+#Tamanho da janela, em segundos. Só vale com attemptLimit acima de 0.
 # Default: 0
 # Range: 0 ~ 86400
 attemptWindowSeconds = 3600

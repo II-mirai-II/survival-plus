@@ -19,7 +19,9 @@ abstract class UpgraderItemMixin {
     @Inject(method = "appendHoverText", at = @At("RETURN"))
     private void upgrader$regras(ItemStack pilha, Item.TooltipContext contexto, List<Component> linhas, TooltipFlag flag, CallbackInfo ci) {
         linhas.add(Component.translatable("survivalplus.upgrader.risco").withStyle(ChatFormatting.RED));
-        linhas.add(Component.translatable("survivalplus.upgrader.limite", UpgraderConfig.attemptLimit).withStyle(ChatFormatting.GRAY));
+        boolean limitado = UpgraderConfig.attemptLimit > 0 && UpgraderConfig.attemptWindowSeconds > 0;
+        linhas.add((limitado ? Component.translatable("survivalplus.upgrader.limite", UpgraderConfig.attemptLimit)
+                : Component.translatable("survivalplus.upgrader.sobra")).withStyle(ChatFormatting.GRAY));
         linhas.add(Component.translatable("survivalplus.upgrader.portais").withStyle(ChatFormatting.GRAY));
         linhas.add(Component.translatable("survivalplus.upgrader.comum").withStyle(ChatFormatting.GRAY));
     }

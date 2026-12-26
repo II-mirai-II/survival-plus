@@ -82,6 +82,7 @@
 
   "survivalplus.upgrader.risco": "Se perder, o que você apostou some",
   "survivalplus.upgrader.limite": "%s giros por hora, e a sobra da aposta volta",
+  "survivalplus.upgrader.sobra": "A sobra da aposta volta",
   "survivalplus.upgrader.portais": "Itens do Nether e do End: só com o portal aberto",
   "survivalplus.upgrader.comum": "Encantados, chefes, relíquias e máquinas não entram",
   "survivalplus.upgrader.sorte_grande": "★ %s tirou a sorte grande no Upgrader: %s, com %s%% de chance!",

@@ -82,6 +82,7 @@
 
   "survivalplus.upgrader.risco": "If you lose, whatever you bet is gone",
   "survivalplus.upgrader.limite": "%s spins per hour, and any excess bet is returned",
+  "survivalplus.upgrader.sobra": "Any excess bet is returned",
   "survivalplus.upgrader.portais": "Nether and End items: only once the portal is open",
   "survivalplus.upgrader.comum": "No enchanted items, boss loot, relics or machines",
   "survivalplus.upgrader.sorte_grande": "★ %s hit the jackpot on the Upgrader: %s, at %s%% odds!",

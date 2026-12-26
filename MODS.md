@@ -1,4 +1,4 @@
-# Survival Plus 2.2.0
+# Survival Plus 2.2.1
 
 Minecraft 1.21.1 · NeoForge 21.1.268 · 240 projetos (197 escolhidos + 43 dependências)
 
@@ -327,7 +327,7 @@ Lado: **ambos** (123) vai nos dois; **cliente** (60) só nos jogadores (visual, 
 | [FTB XMod Compat](https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat) | ftb-xmod-compat-neoforge-21.1.15.jar | interface | ambos | 143,2 mi |
 | [Soul Debt](https://github.com/II-mirai-II/Soul-Debt-v4) | souldebt-4.2.0.jar | qualidade de vida | ambos | mod do grupo |
 | [Dynamic Portals](https://github.com/II-mirai-II/Dynamic-Portals) | dynamicportals-3.1.1.jar | chefes e criaturas | ambos | mod do grupo |
-| [Survival Plus (mod do grupo)](https://github.com/II-mirai-II/survival-plus/tree/main/mods-src/survival-plus) | survivalplus-1.3.0.jar | servidor | ambos | mod do grupo |
+| [Survival Plus (mod do grupo)](https://github.com/II-mirai-II/survival-plus/tree/main/mods-src/survival-plus) | survivalplus-1.3.1.jar | servidor | ambos | mod do grupo |
 | [Cosmetic Armor Reworked](https://www.curseforge.com/minecraft/mc-mods/cosmetic-armor-reworked) | cosmeticarmorreworked-1.21.1-v1-neoforge.jar | qualidade de vida | ambos | 210,3 mi |
 | [YDM's Weapon Master](https://www.curseforge.com/minecraft/mc-mods/ydms-weapon-master) | weaponmaster_ydm-1.21.1-neoforge-4.2.7.jar | qualidade de vida | ambos | 32,2 mi |
 | [Smooth Chunk Save](https://www.curseforge.com/minecraft/mc-mods/smooth-chunk-save) | smoothchunk-1.21-4.4.jar | performance | servidor | 130,6 mi |

@@ -73,6 +73,13 @@ abstract class UpgraderMenuMixin {
         if (pendingWin && player instanceof ServerPlayer jogador && input.getItem(0).is(target)) Regras.anunciar(jogador, input.getItem(0), upgrader$chance);
     }
 
+    /** O som do resultado, que toca no mundo e chega a quem está perto. */
+    @ModifyArg(method = "applyResult", index = 4, at = @At(value = "INVOKE",
+            target = "Lnet/minecraft/world/level/Level;playSound(Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/core/BlockPos;Lnet/minecraft/sounds/SoundEvent;Lnet/minecraft/sounds/SoundSource;FF)V"))
+    private float upgrader$volumeNoMundo(float volume) {
+        return volume * Regras.VOLUME;
+    }
+
     /** Só no fim normal do giro: ao fechar a tela no meio, quem devolve o que está no espaço é o próprio jogo. */
     @Inject(method = "broadcastChanges", at = @At(value = "INVOKE", shift = At.Shift.AFTER,
             target = "Lnet/execheinz/upgrader/menu/UpgraderMenu;applyResult()V"))

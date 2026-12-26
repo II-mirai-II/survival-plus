@@ -21,10 +21,11 @@ O mod dá um preço a todo item registrado. O que não tem receita comum recebe 
 - **A sorte grande vai para o chat.** Prêmio de 1.000 ou mais (2,5 diamantes) com até 25% de chance é anunciado a todos.
 - **Portais do Dynamic Portals.** O que leva material do Nether ou do End só aparece para quem abriu aquele portal (sozinho ou pela party).
 - **Chance:** 80% do valor apostado dividido pelo valor do prêmio, no máximo 80%. Na média, a casa fica com um quinto: fabricar sai sempre mais barato que apostar.
-- **8 giros por hora** para cada jogador. O giro usado volta uma hora depois. Reiniciar o servidor zera a conta.
-- **Teto de 2.000 por giro** (5 diamantes, ou 80 ferros). É o que segura as fazendas: no máximo, os 8 giros rendem em média 32 diamantes por hora, por 640 ferros. Um lingote de netherita (10.200) sai em 16% dos giros cheios.
+- **Sem limite de giros** desde 25/12/2026, a pedido do mirai (eram 8 por hora). Para voltar a limitar, mude `attemptLimit` no `config/upgrader-common.toml`: vale na hora, sem reiniciar o servidor.
+- **Teto de 2.000 por giro** (5 diamantes, ou 80 ferros). Cada giro cheio rende em média 4 diamantes, por 80 ferros. Sem o limite de giros, uma fazenda de ferro grande vira diamante no ritmo em que produz. Um lingote de netherita (10.200) sai em 16% dos giros cheios.
 - **A sobra volta.** O mod gastava a pilha inteira, mesmo com a chance no máximo. Agora só vai o que aumenta a chance.
 - **O prêmio vai para o inventário.** No mod, ele ficava no espaço da aposta, e outro clique em girar o apostaria. Com o inventário cheio, ele espera ali.
+- **Som a 40% do original** (desde a 1.3.1 do mod, a pedido do mirai). O mod toca o resultado duas vezes: na tela de quem gira (0,35, igual à roleta e aos cliques) e no mundo, para quem está perto (0,7). As duas baixam juntas, pelo `VOLUME` em `Regras.java`. O volume fica no código: mudar pede uma versão nova do pack.
 - **Só item comum.** Encantado, com nome ou com algo guardado dentro não entra na aposta. Ferramenta gasta entra, valendo menos.
 
 ## Ajustar
@@ -32,7 +33,9 @@ O mod dá um preço a todo item registrado. O que não tem receita comum recebe 
 - **Chances e limite:** `config/upgrader-common.toml`.
 - **Preços, teto e exceções:** `config/upgrader-materiais.json`. Basta mexer nos materiais: o resto se recalcula ao abrir o servidor ou com `/reload`. O log diz `Upgrader: N itens na lista`.
 - **Material novo:** ponha-o em `livre`, `nether` ou `end`, e tudo o que se faz com ele na bancada entra junto. Confira a lista antes: um lingote liberado leva as armas que se fazem com ele.
-- **Cuidado com o que se compra:** um item de aldeão ou de mercador não pode valer mais do que as esmeraldas que custa (40 cada), senão vira lucro certo. Por isso o desenho de globo vale 300, e não 1.500 como os outros.
+- **Cuidado com o que existe pronto no mundo:** um bloco natural com receita cara recebe o preço da receita. O bloco de magma valia 168 (4 cremes de magma), e com 12 deles se fazia um giro cheio. Desde 25/12/2026 ele é material, a 2.
+- **O preço é o do jeito mais fácil de conseguir o item.** A revisão de 26/12/2026 conferiu os preços contra as receitas de todas as máquinas, as estruturas do mundo, os monstros e as trocas dos aldeões. Baixaram: esmeralda (40 para 10), enxada de diamante (802 para 40), sela, relógio, bússola, armadura de ferro, prismarinho, lanterna do mar, quartzo, pérola do End, vara de blaze, concha de shulker e outros. Cobre encerado ou oxidado saiu da lista, porque as câmaras de desafio são feitas dele. Para repetir: `PROVAS=auditoria` em `.cache/ajudantes-teste/provas/` e depois `python audita.py <upgrader-materiais.json>` em `.cache/ajudantes-teste/upgrader-auditoria/`.
+- **Cuidado com o que se compra:** o que o aldeão vende não pode valer muito mais do que as esmeraldas que custa (10 cada), já contando o desconto do aldeão curado. Por isso o desenho de globo vale 60, e não 1.500 como os outros.
 
 Os dois arquivos são regravados a cada versão do pack.
 

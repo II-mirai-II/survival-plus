@@ -241,7 +241,8 @@ Portais trancados (Dynamic Portals 3.1, config servidor/config/dynamicportals-co
 
 Criaturas e spawn (desde o pack 1.8.0)
   Datapack do pack: servidor/global_packs/required_data/survival-plus/ (o atualizar-pack.sh regrava). Tem o
-  limite de Afogados. Outros datapacks na pasta required_data/ ficam como estao.
+  limite de Afogados e o Piglin Zumbificado fora do "pegar e arremessar" (Enhanced AI). Outros datapacks na pasta
+  required_data/ ficam como estao.
   Proibir uma criatura de vez: Bad Mobs, servidor/config/badmobs-common.toml (allowNormalSpawning = false) e
   reiniciar. O arquivo e do servidor: o pack nao mexe nele.
   Ice and Fire: servidor/config/iceandfire/iaf-common.json vem do pack (mude no repositorio). As estruturas dele

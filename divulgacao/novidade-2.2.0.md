@@ -16,7 +16,7 @@ Use um título por **3 dias** e depois por **7** para abrir outras duas inscriç
 Faça uma na bancada e ponha nos Acessórios: ela leva **9 pilhas de flechas**, e o arco e a besta usam direto dela.
 
 **🎰 Upgrader**
-Aposte o que sobra e tente ganhar algo melhor, até **discos e moldes de enfeite** raros. Se perder, a aposta some. São 8 giros por hora, e a sorte grande aparece no chat.
+Aposte o que sobra e tente ganhar algo melhor, até **discos e moldes de enfeite** raros. Se perder, a aposta some. Gire quantas vezes quiser: a sorte grande aparece no chat.
 
 **⛏️ Escavar mais justo**
 O tamanho da escavação agora depende da ferramenta: de 64 blocos com madeira a 1.024 com netherita. Gasta fome, e a ferramenta para antes de quebrar.

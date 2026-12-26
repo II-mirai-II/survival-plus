@@ -27,6 +27,8 @@ import net.neoforged.neoforge.event.server.ServerStoppedEvent;
  */
 public final class Regras {
     /** A sorte grande vai para o chat: prêmio de 2,5 diamantes ou mais, com no máximo uma chance em quatro. */
+    /** Quanto fica do volume original: a roleta, os cliques e o resultado eram altos demais. */
+    public static final float VOLUME = 0.4F;
     private static final double SORTE_GRANDE = 0.25;
     private static final double PREMIO_GRANDE = 1000;
 

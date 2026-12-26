@@ -290,7 +290,7 @@ export default {
       desc: [
         'O &6Upgrader&r aposta materiais: você põe um item, escolhe o que quer no lugar e gira. Se ganhar, leva; &cse perder, a aposta some&r. Quanto mais ela vale perto do prêmio, maior a chance, que vai até 80%.',
         '',
-        'São &68 giros por hora&r, e cada um aproveita no máximo o valor de 5 diamantes. O que passar disso volta para você. Itens do Nether e do End só aparecem depois que você abre o portal; itens de chefe, relíquias e máquinas não entram.',
+        'Gire &6quantas vezes quiser&r: cada giro aproveita no máximo o valor de 5 diamantes. O que passar disso volta para você. Itens do Nether e do End só aparecem depois que você abre o portal; itens de chefe, relíquias e máquinas não entram.',
         '',
         'Alguns prêmios a bancada não faz: &6discos de música&r, &6moldes de enfeite de armadura&r, fragmentos de cerâmica e cabeças. Bom destino para a sobra da sua fazenda de ferro. E, se você ganhar algo caro com pouca chance, o servidor inteiro fica sabendo.'
       ],
