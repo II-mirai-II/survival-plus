@@ -57,9 +57,9 @@ Ao abrir, ele mostra os launchers do seu PC:
 # 🧰 Outras formas de baixar
 Também para quem tem Minecraft original.
 
-**CurseForge:** perfil do Survival Plus 2.1.0, válido até **31/12**
-<https://www.curseforge.com/minecraft/share/pWTrjByi>
-No app: **Import > Use Profile Code** > `pWTrjByi`. Depois, o **Atualizar** no Updater (mensagem acima), senão o servidor recusa a entrada.
+**CurseForge:** perfil do Survival Plus 2.2.0, válido até **01/01**
+<https://www.curseforge.com/minecraft/share/agZVcCYE>
+No app: **Import > Use Profile Code** > `agZVcCYE`. Depois, o **Atualizar** no Updater (mensagem acima), senão o servidor recusa a entrada.
 -# Código vencido? Crie no CurseForge um perfil vazio (**Minecraft 1.21.1** e **NeoForge 21.1.268**) e, no Updater, use **Instalar aqui > Usar este perfil**.
 
 **.mrpack (Prism e Modrinth App, sem o Updater)**
@@ -68,7 +68,7 @@ No Prism: **Adicionar instância > Importar** e marque **I trust this modpack**.
 
 **Pack completo em zip, a última opção**
 <https://github.com/II-mirai-II/survival-plus/releases/latest/download/Survival-Plus-Completo.zip>
-Todos os arquivos do pack (550 MB), para extrair na pasta do jogo, com um LEIA-ME que ensina a instalar e a atualizar à mão.
+Os arquivos do pack (570 MB), para extrair na pasta do jogo, com um LEIA-ME que ensina a instalar, a atualizar à mão e onde baixar os shaders.
 -# Os links do Updater, do .mrpack e do zip entregam sempre a versão mais nova.
 
 ---
