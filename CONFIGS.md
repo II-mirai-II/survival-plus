@@ -106,7 +106,7 @@ Pedido do mirai em 25/12/2026. O launcher tem uma página **Shaders** com oito o
 | [Solas](https://modrinth.com/shader/solas-shader) | no pack (Modrinth) | 17,7 | 14,8 | 8,7 | 7,6 | 7,6 |
 | [Hysteria](https://modrinth.com/shader/hysteria-shaders) | no pack (Modrinth) | 17,4 | 11,5 | 10,0 | 7,9 | 7,7 |
 | [Derivative](https://www.curseforge.com/minecraft/shaders/derivative-remastered) | baixado do autor, só para quem escolhe | 12,6 | 10,9 | 10,5 | 10,1 | 9,5 |
-| [iterationT](https://www.minegraph.cn/shaderpacks/12) | o jogador baixa no site do autor | não medido | não medido | não medido | não medido | não medido |
+| [iterationT](https://www.minegraph.cn/shaderpacks/12) | o jogador baixa no site do autor | 24,3 | 19,5 | 15,9 | 11,7 | 11,0 |
 
 Os números são milissegundos da placa por quadro numa GTX 1660 em 1080p, na base do mirai, no mais pesado de dois pontos (sem shader: 3,9). O launcher parte deles para recomendar o nível e estimar o FPS.
 
@@ -115,12 +115,14 @@ Os números são milissegundos da placa por quadro numa GTX 1660 em 1080p, na ba
   - o **Bliss** não tem perfis: os cinco níveis são nossos (sombra, neblina, nuvens e resolução interna);
   - o **Hysteria** usa a mesma distância de sombra em todos os perfis; aqui ela cai de 192 para 80 blocos conforme o nível. O borrão de movimento fica desligado;
   - o **Derivative** vem com desfoque de fundo, que atrapalha o jogo: desligado;
+  - o **iterationT** vem com borrão de movimento e, nos dois níveis de cima, com desfoque de fundo: os dois desligados;
   - o **Photon** e o **Solas** não têm um quinto nível: o *Muito baixo* é o *Baixo* com sombra mais curta (e, no Photon, resolução interna de 65%).
 - **Licenças:**
   - Complementary, Bliss, Solas e Hysteria ficam **fora** do `Survival-Plus-Completo.zip`, que nós hospedamos: os três últimos só podem ser baixados da página oficial, e a licença do Complementary só cita o Modrinth e o CurseForge (decisão do dono do servidor em 25/12/2026). O LEIA-ME traz o link de cada um, e o jogo abre sem shader até o jogador pôr o arquivo. Nos outros canais eles são links do Modrinth, o que os autores permitem.
   - Quem pode ir no zip tem `"zip": true` no `shaders.json`. Hoje é só o Photon.
   - Eclipse e Derivative não estão no Modrinth: o launcher baixa do GitHub e do CurseForge do autor, conferindo o SHA-1. Quem joga por outro launcher baixa à mão.
-  - iterationT: o autor proíbe redistribuir e só libera no site dele. O launcher abre a página e reconhece o arquivo baixado.
+  - iterationT: não vai no pack, no zip nem dentro do launcher. O autor não autoriza republicar (o manual da versão 2.0.0 pede para não espalhar o arquivo em plataformas de fora da China) e só libera no site dele. O launcher abre a página numa janela própria, mostra onde clicar e instala o que for baixado. Se um dia o autor autorizar, ele vira `download` ou `slug`, como os outros.
+- **iterationT com o Create (medido na 3.2.0):** as peças que giram aparecem, mas não fazem sombra, e o Colorwheel avisa no chat que o shader tem partes quebradas. É do shader: na sombra, ele cria uma variável com o mesmo nome da textura do jogo (`tex`), e a adaptação do Colorwheel não compila. O jogo segue normal.
 - **Qual Eclipse e qual Derivative:** o Eclipse é o do Merlin1809 (feito a partir do Bliss), preso a um commit. O Derivative é o *Derivative Remastered*, do CurseForge: o original não está mais disponível.
 
 **Acrescentar ou trocar um shader:**

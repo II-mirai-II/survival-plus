@@ -1974,24 +1974,46 @@
           "match": "iterationT"
         },
         "about": {
-          "pt": "Realista, com foco na luz do sol e na água.",
-          "en": "Realistic, focused on sunlight and water."
+          "pt": "Realista, com raios de sol no fim da tarde e casas bem iluminadas à noite. Pesado: as nuvens volumosas só aparecem do Médio para cima. As peças do Create que giram ficam sem sombra.",
+          "en": "Realistic, with sun rays at sunset and warmly lit houses at night. Heavy: the full clouds only show from Medium up. Spinning Create parts have no shadow."
         },
         "levels": {
           "ultra": {
-            "profile": "Extreme"
+            "profile": "Extreme",
+            "shaderOptions": {
+              "DOF": "false",
+              "MOTION_BLUR": "false"
+            },
+            "gpuMs": 24.3
           },
           "alto": {
-            "profile": "Ultra"
+            "profile": "Ultra",
+            "shaderOptions": {
+              "DOF": "false",
+              "MOTION_BLUR": "false"
+            },
+            "gpuMs": 19.5
           },
           "medio": {
-            "profile": "High"
+            "profile": "High",
+            "shaderOptions": {
+              "MOTION_BLUR": "false"
+            },
+            "gpuMs": 15.9
           },
           "baixo": {
-            "profile": "Medium"
+            "profile": "Medium",
+            "shaderOptions": {
+              "MOTION_BLUR": "false"
+            },
+            "gpuMs": 11.7
           },
           "muito-baixo": {
-            "profile": "Low"
+            "profile": "Low",
+            "shaderOptions": {
+              "MOTION_BLUR": "false"
+            },
+            "gpuMs": 11
           }
         }
       }

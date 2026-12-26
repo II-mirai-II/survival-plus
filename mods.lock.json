@@ -4098,6 +4098,7 @@
       "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/1LO8b7wj/sophisticatedcore-1.21.1-1.5.52.2544.jar",
       "sha1": "9a05a777a9132dd56791c0d92c1ff70e4d525d77",
       "size": 1888177,
+      "latest": "1.21.1-1.5.53.2551",
       "requiredBy": [
         "sophisticated-backpacks"
       ],

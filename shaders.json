@@ -1,5 +1,5 @@
 {
-  "_notas": "Catálogo de shaders do Mirai Launcher (página Shaders). Vai no mirai-pack.json como client.shaders. slug = shader do Modrinth que faz parte do pack; download = arquivo oficial que o launcher baixa só para quem escolhe; page = o autor só libera o download no site dele, e o launcher abre a página e reconhece o arquivo baixado. levels: perfil do próprio shader (shaders.properties) mais as opções por cima; zip = o autor deixa redistribuir o arquivo, então ele vai também no pack completo em zip; gpuMs = tempo da placa por quadro (mediana, no mais pesado dos lugares medidos numa base grande) numa GTX 1660 em 1080p, a base da recomendação e da estimativa de FPS. As opções de vídeo do jogo por nível (distância, nuvens...) continuam em client.presets do pack.config.json. O nível mínimo nunca tem shader.",
+  "_notas": "Catálogo de shaders do Mirai Launcher (página Shaders). Vai no mirai-pack.json como client.shaders. slug = shader do Modrinth que faz parte do pack; download = arquivo oficial que o launcher baixa só para quem escolhe; page = o autor só libera o download no site dele, e o launcher abre a página numa janela, recebe o download do jogador e instala. levels: perfil do próprio shader (shaders.properties) mais as opções por cima; zip = o autor deixa redistribuir o arquivo, então ele vai também no pack completo em zip; gpuMs = tempo da placa por quadro (mediana, no mais pesado dos lugares medidos numa base grande) numa GTX 1660 em 1080p, a base da recomendação e da estimativa de FPS. As opções de vídeo do jogo por nível (distância, nuvens...) continuam em client.presets do pack.config.json. O nível mínimo nunca tem shader.",
   "referencia": { "gpu": "GTX 1660", "nota": 112, "resolucao": "1920x1080", "medido": "2026-12-25" },
   "shaders": [
     {
@@ -114,14 +114,14 @@
       "name": "iterationT",
       "author": "Tahnass",
       "page": "https://www.minegraph.cn/shaderpacks/12",
-      "about": { "pt": "Realista, com foco na luz do sol e na água.", "en": "Realistic, focused on sunlight and water." },
+      "about": { "pt": "Realista, com raios de sol no fim da tarde e casas bem iluminadas à noite. Pesado: as nuvens volumosas só aparecem do Médio para cima. As peças do Create que giram ficam sem sombra.", "en": "Realistic, with sun rays at sunset and warmly lit houses at night. Heavy: the full clouds only show from Medium up. Spinning Create parts have no shadow." },
       "match": "iterationT",
       "levels": {
-        "ultra": { "profile": "Extreme" },
-        "alto": { "profile": "Ultra" },
-        "medio": { "profile": "High" },
-        "baixo": { "profile": "Medium" },
-        "muito-baixo": { "profile": "Low" }
+        "ultra": { "profile": "Extreme", "shaderOptions": { "DOF": "false", "MOTION_BLUR": "false" }, "gpuMs": 24.3 },
+        "alto": { "profile": "Ultra", "shaderOptions": { "DOF": "false", "MOTION_BLUR": "false" }, "gpuMs": 19.5 },
+        "medio": { "profile": "High", "shaderOptions": { "MOTION_BLUR": "false" }, "gpuMs": 15.9 },
+        "baixo": { "profile": "Medium", "shaderOptions": { "MOTION_BLUR": "false" }, "gpuMs": 11.7 },
+        "muito-baixo": { "profile": "Low", "shaderOptions": { "MOTION_BLUR": "false" }, "gpuMs": 11.0 }
       }
     }
   ]
