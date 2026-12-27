@@ -2,8 +2,8 @@
 Novidade do pack 2.3.0 (junto com a 2.2.1, que não teve mensagem) e do Mirai Launcher 2.5.8, para o 🔁・novidades.
 -->
 
-# ⛏️ Survival Plus 2.3
-**✨ O jogo ganhou movimento**
+# 🎬 Survival Plus v2.3 - O Jogo Ganhou Vida!
+**✨ Animações por toda parte**
 As telas abrem com animação, as mãos seguram de verdade os itens e se mexem ao andar, correr, nadar e comer, a câmera inclina de leve e o élitro balança como uma capa. As conquistas têm avisos novos, e os itens raros, uma moldura. Sol, lua, tochas, lanternas, mochilas e ícones de encantamento também mudaram de visual.
 -# Prefere sem? A câmera se ajusta em **Mods > Camera Overhaul**, e as texturas, em **Opções > Pacotes de recursos**.
 

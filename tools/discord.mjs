@@ -15,6 +15,7 @@
 //                                                   postar. O 🍀・dev é só dele: use só para os rascunhos de novidades
 //                                                   que ele pediu, nunca para teste, e nada de lá vai para outro canal
 //                                                   (no Discord: ⋯ na mensagem > Copiar texto, que leva a formatação)
+//       --editar=<id,...>                           troca o texto de rascunhos que o bot já postou, em vez de postar outros
 //   node tools/discord.mjs ler <canal|id> [n]       últimas n mensagens (padrão 10); canal: online, como-jogar,
 //                                                   world ou novidades (o 🍀・dev não: é particular)
 //
@@ -251,9 +252,11 @@ function rascunho(arquivo) {
   if (!conferir(mensagens)) process.exit(1)
   if (!('publicar' in flags)) return console.log('\nNada enviado. Com --publicar, posta no 🍀・dev.')
   const id = canal('dev')
-  const acoes = mensagens.map(({ texto, anexos }) => {
+  const postados = (flags.editar ?? '').split(',').filter(Boolean)
+  const acoes = mensagens.map(({ texto, anexos }, i) => {
     const arquivos = anexos.map((a) => ({ nome: basename(a), b64: readFileSync(a).toString('base64') }))
-    return arquivos.length ? { op: 'post', canal: id, texto, anexos: arquivos } : { op: 'post', canal: id, texto }
+    const acao = postados[i] ? { op: 'patch', canal: id, id: postados[i], texto } : { op: 'post', canal: id, texto }
+    return arquivos.length ? { ...acao, anexos: arquivos } : acao
   })
   if (!relatar(noServidor(acoes))) process.exit(1)
   console.log('\nNo Discord: ⋯ na mensagem > Copiar texto, e cole no canal de destino.')
