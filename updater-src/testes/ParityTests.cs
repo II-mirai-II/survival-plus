@@ -36,6 +36,18 @@ namespace SurvivalPlusUpdater.Tests
         }
 
         [Fact]
+        public void AutoMemory()
+        {
+            var cases = Cases("autoMemory");
+            Assert.NotEmpty(cases);
+            foreach (var c in cases)
+            {
+                long total = Json.Long(c, "totalMb").Value;
+                Assert.True(Json.Long(c, "result") == SystemInfo.AutoMemoryMb((ulong)total * 1024 * 1024), total + " MB");
+            }
+        }
+
+        [Fact]
         public void ReadKeybinds()
         {
             foreach (var c in Cases("readKeybinds"))

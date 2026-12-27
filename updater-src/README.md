@@ -161,7 +161,7 @@ As cópias nas instâncias se atualizam sozinhas: na hora, quando sai pack novo,
 
 **Nunca tire o `--autoteste`** do `App.xaml.cs` nem mude o que ele escreve (`SurvivalPlusUpdater <versão>`): é por ele que as cópias antigas aceitam a versão nova. Uma versão sem ele seria recusada por todas, depois de abrir a janela principal por 30 s.
 
-**Mudou alguma regra do launcher** (`planSync`, teclas, texture packs): rode `node updater-src/paridade/gerar.mjs` e os testes. Se a paridade quebrar, porte a mudança.
+**Mudou alguma regra do launcher** (`planSync`, teclas, texture packs, memória automática): rode `node updater-src/paridade/gerar.mjs` e os testes. Se a paridade quebrar, porte a mudança.
 
 ## Testar
 

@@ -56718,5 +56718,1003 @@
     ]
    }
   }
+ ],
+ "autoMemory": [
+  {
+   "totalMb": 2048,
+   "result": 3072
+  },
+  {
+   "totalMb": 2304,
+   "result": 3072
+  },
+  {
+   "totalMb": 2560,
+   "result": 3072
+  },
+  {
+   "totalMb": 2816,
+   "result": 3072
+  },
+  {
+   "totalMb": 3072,
+   "result": 3072
+  },
+  {
+   "totalMb": 3328,
+   "result": 3072
+  },
+  {
+   "totalMb": 3584,
+   "result": 3072
+  },
+  {
+   "totalMb": 3840,
+   "result": 3072
+  },
+  {
+   "totalMb": 4096,
+   "result": 3072
+  },
+  {
+   "totalMb": 4352,
+   "result": 3072
+  },
+  {
+   "totalMb": 4608,
+   "result": 3072
+  },
+  {
+   "totalMb": 4864,
+   "result": 3072
+  },
+  {
+   "totalMb": 5120,
+   "result": 3072
+  },
+  {
+   "totalMb": 5376,
+   "result": 3072
+  },
+  {
+   "totalMb": 5632,
+   "result": 3072
+  },
+  {
+   "totalMb": 5888,
+   "result": 3072
+  },
+  {
+   "totalMb": 6144,
+   "result": 3072
+  },
+  {
+   "totalMb": 6400,
+   "result": 3072
+  },
+  {
+   "totalMb": 6656,
+   "result": 3072
+  },
+  {
+   "totalMb": 6912,
+   "result": 3072
+  },
+  {
+   "totalMb": 7168,
+   "result": 4096
+  },
+  {
+   "totalMb": 7424,
+   "result": 4096
+  },
+  {
+   "totalMb": 7680,
+   "result": 4096
+  },
+  {
+   "totalMb": 7936,
+   "result": 4096
+  },
+  {
+   "totalMb": 8192,
+   "result": 4096
+  },
+  {
+   "totalMb": 8448,
+   "result": 4096
+  },
+  {
+   "totalMb": 8704,
+   "result": 4096
+  },
+  {
+   "totalMb": 8960,
+   "result": 4096
+  },
+  {
+   "totalMb": 9216,
+   "result": 4096
+  },
+  {
+   "totalMb": 9472,
+   "result": 4096
+  },
+  {
+   "totalMb": 9728,
+   "result": 4096
+  },
+  {
+   "totalMb": 9984,
+   "result": 4096
+  },
+  {
+   "totalMb": 10240,
+   "result": 4096
+  },
+  {
+   "totalMb": 10496,
+   "result": 4096
+  },
+  {
+   "totalMb": 10752,
+   "result": 4096
+  },
+  {
+   "totalMb": 11008,
+   "result": 4096
+  },
+  {
+   "totalMb": 11264,
+   "result": 5120
+  },
+  {
+   "totalMb": 11520,
+   "result": 5120
+  },
+  {
+   "totalMb": 11776,
+   "result": 5120
+  },
+  {
+   "totalMb": 12032,
+   "result": 5120
+  },
+  {
+   "totalMb": 12288,
+   "result": 5120
+  },
+  {
+   "totalMb": 12544,
+   "result": 5120
+  },
+  {
+   "totalMb": 12800,
+   "result": 5120
+  },
+  {
+   "totalMb": 13056,
+   "result": 5120
+  },
+  {
+   "totalMb": 13312,
+   "result": 5120
+  },
+  {
+   "totalMb": 13568,
+   "result": 5120
+  },
+  {
+   "totalMb": 13824,
+   "result": 5120
+  },
+  {
+   "totalMb": 14080,
+   "result": 5120
+  },
+  {
+   "totalMb": 14336,
+   "result": 5120
+  },
+  {
+   "totalMb": 14592,
+   "result": 5120
+  },
+  {
+   "totalMb": 14848,
+   "result": 5120
+  },
+  {
+   "totalMb": 15104,
+   "result": 5120
+  },
+  {
+   "totalMb": 15360,
+   "result": 6144
+  },
+  {
+   "totalMb": 15616,
+   "result": 6144
+  },
+  {
+   "totalMb": 15872,
+   "result": 6144
+  },
+  {
+   "totalMb": 16128,
+   "result": 6144
+  },
+  {
+   "totalMb": 16384,
+   "result": 6144
+  },
+  {
+   "totalMb": 16640,
+   "result": 6144
+  },
+  {
+   "totalMb": 16896,
+   "result": 6144
+  },
+  {
+   "totalMb": 17152,
+   "result": 6144
+  },
+  {
+   "totalMb": 17408,
+   "result": 6144
+  },
+  {
+   "totalMb": 17664,
+   "result": 6144
+  },
+  {
+   "totalMb": 17920,
+   "result": 6144
+  },
+  {
+   "totalMb": 18176,
+   "result": 6144
+  },
+  {
+   "totalMb": 18432,
+   "result": 6144
+  },
+  {
+   "totalMb": 18688,
+   "result": 6144
+  },
+  {
+   "totalMb": 18944,
+   "result": 6144
+  },
+  {
+   "totalMb": 19200,
+   "result": 6144
+  },
+  {
+   "totalMb": 19456,
+   "result": 6144
+  },
+  {
+   "totalMb": 19712,
+   "result": 6144
+  },
+  {
+   "totalMb": 19968,
+   "result": 6144
+  },
+  {
+   "totalMb": 20224,
+   "result": 6144
+  },
+  {
+   "totalMb": 20480,
+   "result": 6144
+  },
+  {
+   "totalMb": 20736,
+   "result": 6144
+  },
+  {
+   "totalMb": 20992,
+   "result": 6144
+  },
+  {
+   "totalMb": 21248,
+   "result": 6144
+  },
+  {
+   "totalMb": 21504,
+   "result": 6144
+  },
+  {
+   "totalMb": 21760,
+   "result": 6144
+  },
+  {
+   "totalMb": 22016,
+   "result": 6144
+  },
+  {
+   "totalMb": 22272,
+   "result": 6144
+  },
+  {
+   "totalMb": 22528,
+   "result": 6144
+  },
+  {
+   "totalMb": 22784,
+   "result": 6144
+  },
+  {
+   "totalMb": 23040,
+   "result": 6144
+  },
+  {
+   "totalMb": 23296,
+   "result": 6144
+  },
+  {
+   "totalMb": 23552,
+   "result": 6144
+  },
+  {
+   "totalMb": 23808,
+   "result": 6144
+  },
+  {
+   "totalMb": 24064,
+   "result": 6144
+  },
+  {
+   "totalMb": 24320,
+   "result": 6144
+  },
+  {
+   "totalMb": 24576,
+   "result": 6144
+  },
+  {
+   "totalMb": 24832,
+   "result": 6144
+  },
+  {
+   "totalMb": 25088,
+   "result": 6144
+  },
+  {
+   "totalMb": 25344,
+   "result": 6144
+  },
+  {
+   "totalMb": 25600,
+   "result": 6144
+  },
+  {
+   "totalMb": 25856,
+   "result": 6144
+  },
+  {
+   "totalMb": 26112,
+   "result": 6144
+  },
+  {
+   "totalMb": 26368,
+   "result": 6144
+  },
+  {
+   "totalMb": 26624,
+   "result": 6144
+  },
+  {
+   "totalMb": 26880,
+   "result": 6144
+  },
+  {
+   "totalMb": 27136,
+   "result": 6144
+  },
+  {
+   "totalMb": 27392,
+   "result": 6144
+  },
+  {
+   "totalMb": 27648,
+   "result": 6144
+  },
+  {
+   "totalMb": 27904,
+   "result": 6144
+  },
+  {
+   "totalMb": 28160,
+   "result": 6144
+  },
+  {
+   "totalMb": 28416,
+   "result": 6144
+  },
+  {
+   "totalMb": 28672,
+   "result": 6144
+  },
+  {
+   "totalMb": 28928,
+   "result": 6144
+  },
+  {
+   "totalMb": 29184,
+   "result": 6144
+  },
+  {
+   "totalMb": 29440,
+   "result": 6144
+  },
+  {
+   "totalMb": 29696,
+   "result": 6144
+  },
+  {
+   "totalMb": 29952,
+   "result": 6144
+  },
+  {
+   "totalMb": 30208,
+   "result": 6144
+  },
+  {
+   "totalMb": 30464,
+   "result": 6144
+  },
+  {
+   "totalMb": 30720,
+   "result": 6144
+  },
+  {
+   "totalMb": 30976,
+   "result": 6144
+  },
+  {
+   "totalMb": 31232,
+   "result": 6144
+  },
+  {
+   "totalMb": 31488,
+   "result": 6144
+  },
+  {
+   "totalMb": 31744,
+   "result": 6144
+  },
+  {
+   "totalMb": 32000,
+   "result": 6144
+  },
+  {
+   "totalMb": 32256,
+   "result": 6144
+  },
+  {
+   "totalMb": 32512,
+   "result": 6144
+  },
+  {
+   "totalMb": 32768,
+   "result": 6144
+  },
+  {
+   "totalMb": 33024,
+   "result": 6144
+  },
+  {
+   "totalMb": 33280,
+   "result": 6144
+  },
+  {
+   "totalMb": 33536,
+   "result": 6144
+  },
+  {
+   "totalMb": 33792,
+   "result": 6144
+  },
+  {
+   "totalMb": 34048,
+   "result": 6144
+  },
+  {
+   "totalMb": 34304,
+   "result": 6144
+  },
+  {
+   "totalMb": 34560,
+   "result": 6144
+  },
+  {
+   "totalMb": 34816,
+   "result": 6144
+  },
+  {
+   "totalMb": 35072,
+   "result": 6144
+  },
+  {
+   "totalMb": 35328,
+   "result": 6144
+  },
+  {
+   "totalMb": 35584,
+   "result": 6144
+  },
+  {
+   "totalMb": 35840,
+   "result": 6144
+  },
+  {
+   "totalMb": 36096,
+   "result": 6144
+  },
+  {
+   "totalMb": 36352,
+   "result": 6144
+  },
+  {
+   "totalMb": 36608,
+   "result": 6144
+  },
+  {
+   "totalMb": 36864,
+   "result": 6144
+  },
+  {
+   "totalMb": 37120,
+   "result": 6144
+  },
+  {
+   "totalMb": 37376,
+   "result": 6144
+  },
+  {
+   "totalMb": 37632,
+   "result": 6144
+  },
+  {
+   "totalMb": 37888,
+   "result": 6144
+  },
+  {
+   "totalMb": 38144,
+   "result": 6144
+  },
+  {
+   "totalMb": 38400,
+   "result": 6144
+  },
+  {
+   "totalMb": 38656,
+   "result": 6144
+  },
+  {
+   "totalMb": 38912,
+   "result": 6144
+  },
+  {
+   "totalMb": 39168,
+   "result": 6144
+  },
+  {
+   "totalMb": 39424,
+   "result": 6144
+  },
+  {
+   "totalMb": 39680,
+   "result": 6144
+  },
+  {
+   "totalMb": 39936,
+   "result": 6144
+  },
+  {
+   "totalMb": 40192,
+   "result": 6144
+  },
+  {
+   "totalMb": 40448,
+   "result": 6144
+  },
+  {
+   "totalMb": 40704,
+   "result": 6144
+  },
+  {
+   "totalMb": 40960,
+   "result": 6144
+  },
+  {
+   "totalMb": 41216,
+   "result": 6144
+  },
+  {
+   "totalMb": 41472,
+   "result": 6144
+  },
+  {
+   "totalMb": 41728,
+   "result": 6144
+  },
+  {
+   "totalMb": 41984,
+   "result": 6144
+  },
+  {
+   "totalMb": 42240,
+   "result": 6144
+  },
+  {
+   "totalMb": 42496,
+   "result": 6144
+  },
+  {
+   "totalMb": 42752,
+   "result": 6144
+  },
+  {
+   "totalMb": 43008,
+   "result": 6144
+  },
+  {
+   "totalMb": 43264,
+   "result": 6144
+  },
+  {
+   "totalMb": 43520,
+   "result": 6144
+  },
+  {
+   "totalMb": 43776,
+   "result": 6144
+  },
+  {
+   "totalMb": 44032,
+   "result": 6144
+  },
+  {
+   "totalMb": 44288,
+   "result": 6144
+  },
+  {
+   "totalMb": 44544,
+   "result": 6144
+  },
+  {
+   "totalMb": 44800,
+   "result": 6144
+  },
+  {
+   "totalMb": 45056,
+   "result": 6144
+  },
+  {
+   "totalMb": 45312,
+   "result": 6144
+  },
+  {
+   "totalMb": 45568,
+   "result": 6144
+  },
+  {
+   "totalMb": 45824,
+   "result": 6144
+  },
+  {
+   "totalMb": 46080,
+   "result": 6144
+  },
+  {
+   "totalMb": 46336,
+   "result": 6144
+  },
+  {
+   "totalMb": 46592,
+   "result": 6144
+  },
+  {
+   "totalMb": 46848,
+   "result": 6144
+  },
+  {
+   "totalMb": 47104,
+   "result": 6144
+  },
+  {
+   "totalMb": 47360,
+   "result": 6144
+  },
+  {
+   "totalMb": 47616,
+   "result": 6144
+  },
+  {
+   "totalMb": 47872,
+   "result": 6144
+  },
+  {
+   "totalMb": 48128,
+   "result": 6144
+  },
+  {
+   "totalMb": 48384,
+   "result": 6144
+  },
+  {
+   "totalMb": 48640,
+   "result": 6144
+  },
+  {
+   "totalMb": 48896,
+   "result": 6144
+  },
+  {
+   "totalMb": 49152,
+   "result": 6144
+  },
+  {
+   "totalMb": 49408,
+   "result": 6144
+  },
+  {
+   "totalMb": 49664,
+   "result": 6144
+  },
+  {
+   "totalMb": 49920,
+   "result": 6144
+  },
+  {
+   "totalMb": 50176,
+   "result": 6144
+  },
+  {
+   "totalMb": 50432,
+   "result": 6144
+  },
+  {
+   "totalMb": 50688,
+   "result": 6144
+  },
+  {
+   "totalMb": 50944,
+   "result": 6144
+  },
+  {
+   "totalMb": 51200,
+   "result": 6144
+  },
+  {
+   "totalMb": 51456,
+   "result": 6144
+  },
+  {
+   "totalMb": 51712,
+   "result": 6144
+  },
+  {
+   "totalMb": 51968,
+   "result": 6144
+  },
+  {
+   "totalMb": 52224,
+   "result": 6144
+  },
+  {
+   "totalMb": 52480,
+   "result": 6144
+  },
+  {
+   "totalMb": 52736,
+   "result": 6144
+  },
+  {
+   "totalMb": 52992,
+   "result": 6144
+  },
+  {
+   "totalMb": 53248,
+   "result": 6144
+  },
+  {
+   "totalMb": 53504,
+   "result": 6144
+  },
+  {
+   "totalMb": 53760,
+   "result": 6144
+  },
+  {
+   "totalMb": 54016,
+   "result": 6144
+  },
+  {
+   "totalMb": 54272,
+   "result": 6144
+  },
+  {
+   "totalMb": 54528,
+   "result": 6144
+  },
+  {
+   "totalMb": 54784,
+   "result": 6144
+  },
+  {
+   "totalMb": 55040,
+   "result": 6144
+  },
+  {
+   "totalMb": 55296,
+   "result": 6144
+  },
+  {
+   "totalMb": 55552,
+   "result": 6144
+  },
+  {
+   "totalMb": 55808,
+   "result": 6144
+  },
+  {
+   "totalMb": 56064,
+   "result": 6144
+  },
+  {
+   "totalMb": 56320,
+   "result": 6144
+  },
+  {
+   "totalMb": 56576,
+   "result": 6144
+  },
+  {
+   "totalMb": 56832,
+   "result": 6144
+  },
+  {
+   "totalMb": 57088,
+   "result": 6144
+  },
+  {
+   "totalMb": 57344,
+   "result": 6144
+  },
+  {
+   "totalMb": 57600,
+   "result": 6144
+  },
+  {
+   "totalMb": 57856,
+   "result": 6144
+  },
+  {
+   "totalMb": 58112,
+   "result": 6144
+  },
+  {
+   "totalMb": 58368,
+   "result": 6144
+  },
+  {
+   "totalMb": 58624,
+   "result": 6144
+  },
+  {
+   "totalMb": 58880,
+   "result": 6144
+  },
+  {
+   "totalMb": 59136,
+   "result": 6144
+  },
+  {
+   "totalMb": 59392,
+   "result": 6144
+  },
+  {
+   "totalMb": 59648,
+   "result": 6144
+  },
+  {
+   "totalMb": 59904,
+   "result": 6144
+  },
+  {
+   "totalMb": 60160,
+   "result": 6144
+  },
+  {
+   "totalMb": 60416,
+   "result": 6144
+  },
+  {
+   "totalMb": 60672,
+   "result": 6144
+  },
+  {
+   "totalMb": 60928,
+   "result": 6144
+  },
+  {
+   "totalMb": 61184,
+   "result": 6144
+  },
+  {
+   "totalMb": 61440,
+   "result": 6144
+  },
+  {
+   "totalMb": 61696,
+   "result": 6144
+  },
+  {
+   "totalMb": 61952,
+   "result": 6144
+  },
+  {
+   "totalMb": 62208,
+   "result": 6144
+  },
+  {
+   "totalMb": 62464,
+   "result": 6144
+  },
+  {
+   "totalMb": 62720,
+   "result": 6144
+  },
+  {
+   "totalMb": 62976,
+   "result": 6144
+  },
+  {
+   "totalMb": 63232,
+   "result": 6144
+  },
+  {
+   "totalMb": 63488,
+   "result": 6144
+  },
+  {
+   "totalMb": 63744,
+   "result": 6144
+  },
+  {
+   "totalMb": 64000,
+   "result": 6144
+  },
+  {
+   "totalMb": 64256,
+   "result": 6144
+  },
+  {
+   "totalMb": 64512,
+   "result": 6144
+  },
+  {
+   "totalMb": 64768,
+   "result": 6144
+  },
+  {
+   "totalMb": 65024,
+   "result": 6144
+  },
+  {
+   "totalMb": 65280,
+   "result": 6144
+  },
+  {
+   "totalMb": 65536,
+   "result": 6144
+  }
  ]
 }

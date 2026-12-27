@@ -3,7 +3,7 @@
  * Testes de paridade do Survival Plus Updater com o Mirai Launcher.
  *
  * Roda as funções TypeScript do próprio launcher (planSync, planKeybinds, readKeybinds, applyResourcePacks,
- * isPackCompatible, packBaseName, setOption) sobre centenas de casos e grava entradas e saídas em
+ * isPackCompatible, packBaseName, setOption, autoMemoryMb) sobre centenas de casos e grava entradas e saídas em
  * ../testes/paridade.json. Os testes C# (ParityTests.cs) exigem o mesmo resultado, letra por letra.
  *
  *   node updater-src/paridade/gerar.mjs [--launcher=<pasta do Mirai Launcher>]
@@ -31,6 +31,7 @@ const entry = join(tmp, 'entry.ts')
 writeFileSync(entry, [
   `export { planKeybinds, readKeybinds } from ${JSON.stringify(join(LAUNCHER, 'src/shared/keybinds.ts'))}`,
   `export { applyResourcePacks, isPackCompatible, packBaseName, setOption, readOption } from ${JSON.stringify(join(LAUNCHER, 'src/shared/graphics.ts'))}`,
+  `export { autoMemoryMb } from ${JSON.stringify(join(LAUNCHER, 'src/shared/memory.ts'))}`,
   `export { planSync } from ${JSON.stringify(join(LAUNCHER, 'src/main/modpack-core.ts'))}`
 ].join('\n'))
 const bundle = join(tmp, 'bundle.mjs')
@@ -158,6 +159,11 @@ for (let i = 0; i < 400; i++) {
   const r = L.planSync(manifest, state, new Map(Object.entries(local)))
   out.planSync.push({ files, state: state?.files ?? null, local, result: { download: r.download.map((f) => f.path), remove: r.remove, kept: r.kept } })
 }
+
+/* ------------------------------------------------------------------ memória do jogo */
+
+out.autoMemory = []
+for (let mb = 2048; mb <= 65536; mb += 256) out.autoMemory.push({ totalMb: mb, result: L.autoMemoryMb(mb * 1024 ** 2) })
 
 writeFileSync(OUT, `${JSON.stringify(out, null, 1)}\n`)
 console.log(`OK: ${OUT}`)

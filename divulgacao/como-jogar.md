@@ -47,7 +47,7 @@ Ao abrir, ele mostra os launchers do seu PC:
 - **Minecraft Launcher:** abra-o uma vez com a sua conta e feche. No Updater, **Instalar aqui** (ele instala o NeoForge e cria o perfil **Survival Plus**, numa pasta só dele). Depois, escolha o perfil ao lado do Jogar.
 - **Modrinth App:** **Instalar aqui** e confirme a importação no app. Para ligar a atualização automática, cole a linha que o Updater mostra em **⚙ da instância > Java e memória > Argumentos Java personalizados**.
 - **CurseForge:** importe o perfil pelo código da próxima mensagem e, no Updater, clique em **Atualizar** no perfil: ele completa os mods do grupo, que o CurseForge não leva. Antes de jogar, abra o atalho **Atualizar o Survival Plus** da Área de Trabalho. Nunca use o **Update all** do CurseForge.
--# No Modrinth App e no CurseForge, confira a memória: **6144 MB** (ou **5120 MB** com 8 GB de RAM).
+-# No Modrinth App e no CurseForge, confira a memória pela RAM do seu PC: **6144 MB** (16 GB ou mais), **5120 MB** (12 GB) ou **4096 MB** (8 GB).
 
 **Primeira entrada:** o servidor **Survival Plus** já aparece em **Multijogador**. Na primeira vez, a entrada é recusada e o pedido chega sozinho ao mirai no Discord. Quando ele liberar, entre de novo.
 -# O nick é o da sua conta Microsoft.

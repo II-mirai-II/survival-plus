@@ -118,7 +118,8 @@ fixada do Discord.
 O QUE PRECISA
 - Minecraft Java ${minecraft} com NeoForge ${neoforge}.
 - Conta original (Microsoft) para entrar no servidor por outro launcher.
-- Memória para o jogo: 6144 MB (5120 MB se o PC tiver 8 GB de RAM).
+- Memória para o jogo, pela RAM do PC: 6144 MB (16 GB ou mais), 5120 MB (12 GB) ou
+  4096 MB (8 GB).
 - Tailscale ligado, com o convite do mirai aceito.
 
 PRIMEIRA INSTALAÇÃO

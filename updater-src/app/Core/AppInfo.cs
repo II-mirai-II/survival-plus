@@ -93,9 +93,9 @@ namespace SurvivalPlusUpdater.Core
         /// <summary>RAM máxima do jogo (MB). Mesma regra do launcher (src/shared/memory.ts).</summary>
         public static int AutoMemoryMb(ulong totalBytes)
         {
-            if (totalBytes < 5 * GiB) return 3072;
-            if (totalBytes < 7 * GiB) return 4096;
-            if (totalBytes < 11 * GiB) return 5120;
+            if (totalBytes < 7 * GiB) return 3072;
+            if (totalBytes < 11 * GiB) return 4096;
+            if (totalBytes < 15 * GiB) return 5120;
             return 6144;
         }
 
