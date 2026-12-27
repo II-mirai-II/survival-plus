@@ -1,5 +1,6 @@
 package net.mirai.titulos;
 
+import it.unimi.dsi.fastutil.longs.LongSet;
 import java.util.List;
 import java.util.Map;
 import java.util.UUID;
@@ -15,6 +16,9 @@ public final class EstadoCliente {
     /** Os títulos de campeão do próprio jogador e o placar do que está à mostra. */
     public static volatile List<Rede.Coroa> coroas = List.of();
     public static volatile String coroa = "";
+
+    /** As missões do livro que a própria pessoa completou, ou nulo se o servidor não disse. */
+    public static volatile LongSet feitas;
 
     private EstadoCliente() {}
 
@@ -36,5 +40,6 @@ public final class EstadoCliente {
         ativos = Map.of();
         coroas = List.of();
         coroa = "";
+        feitas = null;
     }
 }

@@ -1,5 +1,7 @@
 package net.mirai.titulos;
 
+import it.unimi.dsi.fastutil.longs.LongOpenHashSet;
+import it.unimi.dsi.fastutil.longs.LongSet;
 import java.util.HashMap;
 import java.util.LinkedHashSet;
 import java.util.Map;
@@ -28,6 +30,10 @@ public final class Dados extends SavedData {
     /** O placar cujo título de campeão a pessoa quer mostrar. Vazio: já foi avisada, mas não escolheu nenhum. */
     final Map<UUID, String> coroa = new HashMap<>();
     private final Map<UUID, Uso> usos = new HashMap<>();
+    /** As tarefas do Livro de Missões que a própria pessoa cumpriu e as missões de leitura que abriu (veja {@link Individual}). */
+    final Map<UUID, LongSet> feitas = new HashMap<>();
+    /** Quando o progresso passou a ser individual (ms). O que o time fez antes disso tem uma regra de transição. */
+    private long corte;
 
     /** O tempo de uso de cada título, que abre as inscrições, e as escolhas do jogador. */
     private static final class Uso {
@@ -48,6 +54,7 @@ public final class Dados extends SavedData {
     private static Dados ler(CompoundTag tag, HolderLookup.Provider registros) {
         Dados dados = new Dados();
         CompoundTag jogadores = tag.getCompound("jogadores");
+        dados.corte = tag.getLong("individual");
         for (String chave : jogadores.getAllKeys()) {
             UUID uuid;
             try {
@@ -70,6 +77,7 @@ public final class Dados extends SavedData {
             for (String id : escolhida.getAllKeys()) uso.escolhida.put(id, escolhida.getInt(id));
             for (String id : avisado.getAllKeys()) uso.avisado.put(id, avisado.getInt(id));
             dados.usos.put(uuid, uso);
+            if (jogador.contains("feitas")) dados.feitas.put(uuid, new LongOpenHashSet(jogador.getLongArray("feitas")));
         }
         return dados;
     }
@@ -95,10 +103,21 @@ public final class Dados extends SavedData {
             jogador.put("uso", tempo);
             jogador.put("inscricao", escolhida);
             jogador.put("avisado", avisado);
+            LongSet tarefas = feitas.get(uuid);
+            if (tarefas != null) jogador.putLongArray("feitas", tarefas.toLongArray());
             jogadores.put(uuid.toString(), jogador);
         });
         tag.put("jogadores", jogadores);
+        tag.putLong("individual", corte);
         return tag;
+    }
+
+    long corte() {
+        if (corte == 0) {
+            corte = System.currentTimeMillis();
+            setDirty();
+        }
+        return corte;
     }
 
     private Uso uso(UUID uuid) {

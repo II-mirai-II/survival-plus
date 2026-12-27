@@ -15,6 +15,9 @@
   "titulos.progresso.capitulos": "%s of %s chapters",
   "titulos.progresso.horas": "%s of %s hours played",
   "titulos.progresso.mais": "and %s more",
+  "titulos.progresso.time_ja_fez": "%s (your team did it, you have not)",
+  "titulos.progresso.individual": "Only what you did yourself counts, even in a team.",
+  "titulos.progresso.do_time": "The whole team shares this progress.",
 
   "titulos.ganhou": "New title: %s (%s).",
   "titulos.ganhou.todos": "%s earned the title %s",

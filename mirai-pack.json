@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "name": "Survival Plus",
-  "version": "2.2.1",
+  "version": "2.3.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
@@ -12,9 +12,20 @@
       "overwrite": false
     },
     {
+      "path": "config/badoptimizations.txt",
+      "sha1": "8451233309824283f58aff654fb24b457fe6d352",
+      "size": 3541
+    },
+    {
       "path": "config/bcc-common.toml",
-      "sha1": "4211942c1cd8bad343ded75ae09ce077420e3939",
+      "sha1": "0d0cad35e79815fdaa6a8cf3df081e3fd0c7eea5",
       "size": 393
+    },
+    {
+      "path": "config/cameraoverhaul.toml",
+      "sha1": "8e9450d6fd9c26d0e55ab5703e8a5748ea263205",
+      "size": 6870,
+      "overwrite": false
     },
     {
       "path": "config/carryon-common.toml",
@@ -175,8 +186,8 @@
     },
     {
       "path": "config/ftbquests/quests/chapters/qualidade_de_vida.snbt",
-      "sha1": "b3c17ab77d719af808527222141542d7b3bedbe7",
-      "size": 7665
+      "sha1": "a2a3ba7c9415f017476619a27b4c5d8a38e1fe28",
+      "size": 8059
     },
     {
       "path": "config/ftbquests/quests/chapters/relics.snbt",
@@ -190,8 +201,8 @@
     },
     {
       "path": "config/ftbquests/quests/lang/pt_br.snbt",
-      "sha1": "1b948529209b57c7fa277739b4b0b1c492e81ca4",
-      "size": 199058
+      "sha1": "0552727b2f5ba05ec7dfbf8532e446fee1d8bdad",
+      "size": 199795
     },
     {
       "path": "config/guardvillagers-common.toml",
@@ -258,6 +269,12 @@
       "path": "config/pingwheel.server.json",
       "sha1": "4e74f2455226b6db82349f58d4981eef317934be",
       "size": 113
+    },
+    {
+      "path": "config/punchy/punchy_config.json",
+      "sha1": "bc8eb4d9320122bdc789d7414dc492de358114a9",
+      "size": 1492,
+      "overwrite": false
     },
     {
       "path": "config/serilum/collective.json",
@@ -467,6 +484,12 @@
       "url": "https://cdn.modrinth.com/data/40FYwb4z/versions/KsfI4QsR/caelus-neoforge-7.0.1%2B1.21.1.jar"
     },
     {
+      "path": "mods/CameraOverhaul-v2.1.2-neoforge+mc[1.21-1.21.1].jar",
+      "sha1": "bffa09a609a1c59efe976e00e8c83dd484fc7ba8",
+      "size": 139528,
+      "url": "https://cdn.modrinth.com/data/m0oRwcZx/versions/rZdpFGSR/CameraOverhaul-v2.1.2-neoforge%2Bmc%5B1.21-1.21.1%5D.jar"
+    },
+    {
       "path": "mods/carryon-neoforge-1.21.1-2.2.8.jar",
       "sha1": "8c82ba56cc0341633ecebde9480c69cc48d98ddf",
       "size": 370879,
@@ -542,6 +565,12 @@
       "path": "mods/cosmeticarmorreworked-1.21.1-v1-neoforge.jar",
       "sha1": "5f1e699cd0888b857ec63f01adaeb3571848bfea",
       "size": 92722
+    },
+    {
+      "path": "mods/crawlondemand-1.21-1.21.5-1.2.1+neoforge.jar",
+      "sha1": "4a7ba0c57de5766fb45a074076b14f308b7026a6",
+      "size": 26816,
+      "url": "https://cdn.modrinth.com/data/wcXLQVhg/versions/TTGD5iKj/crawlondemand-1.21-1.21.5-1.2.1%2Bneoforge.jar"
     },
     {
       "path": "mods/create_connected-1.3.4-mc1.21.1.jar",
@@ -639,6 +668,12 @@
       "url": "https://cdn.modrinth.com/data/DYtfQEYj/versions/YxnBXtLv/effortlessbuilding-4.2%2B1.21.1.jar"
     },
     {
+      "path": "mods/elytra_physics-neoforge-2.6.2_mc1.21.1.jar",
+      "sha1": "47ed706b9f0031f65482893ab9615b0d8ab20c0d",
+      "size": 479798,
+      "url": "https://cdn.modrinth.com/data/jfvCMH0K/versions/uoh62ttN/elytra_physics-neoforge-2.6.2_mc1.21.1.jar"
+    },
+    {
       "path": "mods/elytraslot-neoforge-9.0.2+1.21.1.jar",
       "sha1": "8ac6cf959fe66399aa7e86b6e6f933e07d155b7e",
       "size": 65086,
@@ -679,6 +714,12 @@
       "sha1": "9f62af344988a6e2d855b113e61cf0e1611c7e0f",
       "size": 174668,
       "url": "https://cdn.modrinth.com/data/RV1qfVQ8/versions/hIJ2Ev1Q/ExplorersCompass-1.21.1-3.4.0-neoforge.jar"
+    },
+    {
+      "path": "mods/fancytoasts-1.6.1-neoforge-1.21.1.jar",
+      "sha1": "185af92aced2bcdd9307a3146dd26718725347ae",
+      "size": 297713,
+      "url": "https://cdn.modrinth.com/data/eUziWqPC/versions/pcB0lYUK/fancytoasts-1.6.1-neoforge-1.21.1.jar"
     },
     {
       "path": "mods/FarmersDelight-1.21.1-1.3.4.jar",
@@ -782,6 +823,12 @@
       "path": "mods/IceAndFireCE-1.21.1-neoforge-2.2.3.jar",
       "sha1": "1f534ee99ddbad4e82fa44dadac25e1e726e0cc3",
       "size": 20964314
+    },
+    {
+      "path": "mods/Iceberg-1.21.1-neoforge-1.3.3.jar",
+      "sha1": "684ec83e3b13191d0b759d62135ade3e4deea99b",
+      "size": 212936,
+      "url": "https://cdn.modrinth.com/data/5faXoLqX/versions/fp4uVyPx/Iceberg-1.21.1-neoforge-1.3.3.jar"
     },
     {
       "path": "mods/IllagerInvasion-v21.1.6-1.21.1-NeoForge.jar",
@@ -902,6 +949,12 @@
       "url": "https://cdn.modrinth.com/data/9d9Bkqva/versions/zkH9rSlF/legendary_monsters-2.2.4%20MC%201.21.1.jar"
     },
     {
+      "path": "mods/LegendaryTooltips-1.21.1-neoforge-1.5.5.jar",
+      "sha1": "e7d3b66f3afe115c709749739f26f807ca8e827b",
+      "size": 81808,
+      "url": "https://cdn.modrinth.com/data/atHH8NyV/versions/BabRJO04/LegendaryTooltips-1.21.1-neoforge-1.5.5.jar"
+    },
+    {
       "path": "mods/lionfishapi-3.1.jar",
       "sha1": "353ca00ed118eb67cf11085abbbd699884722326",
       "size": 91596,
@@ -936,6 +989,12 @@
       "sha1": "19c5881ce70d60b897d453c66a04edddbb24507b",
       "size": 98913,
       "url": "https://cdn.modrinth.com/data/pzCY6C3e/versions/sGVDl8zH/MindfulDarkness-v21.1.0-1.21.1-NeoForge.jar"
+    },
+    {
+      "path": "mods/minecraft-cursor-neoforge-3.11.3+1.21.1.jar",
+      "sha1": "4bfe5b677b18bc610ff1e381f3abb4f5953b7eba",
+      "size": 289244,
+      "url": "https://cdn.modrinth.com/data/o5fhgLeQ/versions/hOGb4sKV/minecraft-cursor-neoforge-3.11.3%2B1.21.1.jar"
     },
     {
       "path": "mods/modernfix-neoforge-5.29.1+mc1.21.1.jar",
@@ -1075,6 +1134,18 @@
       "url": "https://cdn.modrinth.com/data/aaRl8GiW/versions/EE1FHDyD/prickle-neoforge-1.21.1-21.1.11.jar"
     },
     {
+      "path": "mods/Prism-1.21.1-neoforge-1.0.11.jar",
+      "sha1": "1ae6f7be2ba8f963344dbf27e552920a7bc7a35f",
+      "size": 62031,
+      "url": "https://cdn.modrinth.com/data/1OE8wbN0/versions/kMcz2lDj/Prism-1.21.1-neoforge-1.0.11.jar"
+    },
+    {
+      "path": "mods/punchy-3.2c-neoforge-1.21.1.jar",
+      "sha1": "531ec97da41bab8212ba3dbae4525bfea9e908be",
+      "size": 4196618,
+      "url": "https://cdn.modrinth.com/data/8aoMKplv/versions/UdhuOSin/punchy-3.2c-neoforge-1.21.1.jar"
+    },
+    {
       "path": "mods/puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
       "sha1": "fd584167f1277aef5411a98a22390c65cabe6e07",
       "size": 1451120,
@@ -1153,6 +1224,12 @@
       "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/OoBtZ9io/skinlayers3d-neoforge-1.12.0-mc1.21.1.jar"
     },
     {
+      "path": "mods/smoothgui-neoforge-2.1.1+mc1.21.jar",
+      "sha1": "9e9cce033e04b843f3a9e730efce74dd03def0ae",
+      "size": 723111,
+      "url": "https://cdn.modrinth.com/data/j6yrZogB/versions/9ZU08Cfw/smoothgui-neoforge-2.1.1%2Bmc1.21.jar"
+    },
+    {
       "path": "mods/smoothswapping-0.9.3.2-1.21.1-neoforge.jar",
       "sha1": "00338f16b360d6b24b53fc8f92b76256729aee75",
       "size": 62900,
@@ -1218,9 +1295,9 @@
       "url": "https://cdn.modrinth.com/data/guitPqEi/versions/px0CCB06/StorageDrawers-neoforge-1.21.1-13.11.4.jar"
     },
     {
-      "path": "mods/survivalplus-1.3.1.jar",
-      "sha1": "a50ccda9ff62f8a9a971763c14639c455b14d8b6",
-      "size": 264568
+      "path": "mods/survivalplus-1.4.0.jar",
+      "sha1": "bd9d71ef1c2a21e00a71156f1b6d96d8ca3c6e25",
+      "size": 286140
     },
     {
       "path": "mods/toms_storage-1.21-2.4.2.jar",
@@ -1354,15 +1431,45 @@
     },
     {
       "path": "options.txt",
-      "sha1": "26210a4137c5966ecb794dcd41ae450c55867fc9",
-      "size": 11827,
+      "sha1": "7c77174da19313453cdabbf829cbd9eda3e8c569",
+      "size": 12686,
       "overwrite": false
+    },
+    {
+      "path": "resourcepacks/§eTorches§8-§eReimagined§0_§8[v1.10]§0.zip",
+      "sha1": "ad11f146736e4cbecb427e87edb7770393382fc4",
+      "size": 191667,
+      "url": "https://cdn.modrinth.com/data/pfnQDIWs/versions/8LDDztpb/%C2%A7eTorches%C2%A78-%C2%A7eReimagined%C2%A70_%C2%A78%5Bv1.10%5D%C2%A70.zip"
+    },
+    {
+      "path": "resourcepacks/Better+Lanterns+v1.2(mc-1.21).zip",
+      "sha1": "fa1e0dc78b535df918dca5ba453ebbdb6415ce48",
+      "size": 51529,
+      "url": "https://cdn.modrinth.com/data/PGGrfcvL/versions/jRAsb6KQ/Better%2BLanterns%2Bv1.2%28mc-1.21%29.zip"
     },
     {
       "path": "resourcepacks/Cataclysm Reimagined v1.3.5 for NeoForge.zip",
       "sha1": "c7a6be4839445c1a494a9aa961bb3c512ab35c4b",
       "size": 161820,
       "url": "https://cdn.modrinth.com/data/jLzGG7fO/versions/8HKNWDJd/Cataclysm%20Reimagined%20v1.3.5%20for%20NeoForge.zip"
+    },
+    {
+      "path": "resourcepacks/CreateSophBackpacks.zip",
+      "sha1": "0c834a3a13d3d597b6d1273375d2bd049fc3d728",
+      "size": 557473,
+      "url": "https://cdn.modrinth.com/data/srJbhHkf/versions/3WMwR0Mh/CreateSophBackpacks.zip"
+    },
+    {
+      "path": "resourcepacks/cubic-sun-moon-v1.8.5.zip",
+      "sha1": "16c5dbbe6214e5f2d7560707afaca9c71a8107fe",
+      "size": 16194897,
+      "url": "https://cdn.modrinth.com/data/g4bSYbrU/versions/zHa4qeKn/cubic-sun-moon-v1.8.5.zip"
+    },
+    {
+      "path": "resourcepacks/enchant icons 1.21 v1.3.zip",
+      "sha1": "f6f810c40d178b636b36a24bce40e91be9afe8ce",
+      "size": 168408,
+      "url": "https://cdn.modrinth.com/data/6vhHOIKw/versions/L6NvKcZN/enchant%20icons%201.21%20v1.3.zip"
     },
     {
       "path": "resourcepacks/Fancy Crops v1.3.zip",
@@ -1470,6 +1577,11 @@
       "resourcepacks/Icon Xaero's 1.23.zip",
       "resourcepacks/Cataclysm Reimagined v1.3.5 for NeoForge.zip",
       "resourcepacks/Fusion Connected Glass v1.0.1 for Minecraft 1.20-1.21.8.zip",
+      "resourcepacks/cubic-sun-moon-v1.8.5.zip",
+      "resourcepacks/enchant icons 1.21 v1.3.zip",
+      "resourcepacks/CreateSophBackpacks.zip",
+      "resourcepacks/§eTorches§8-§eReimagined§0_§8[v1.10]§0.zip",
+      "resourcepacks/Better+Lanterns+v1.2(mc-1.21).zip",
       "resourcepacks/Mirai Controles.zip",
       "resourcepacks/Mirai Livro.zip"
     ],
@@ -2032,7 +2144,7 @@
       "sodium:advanced.cpu_render_ahead_limit": "3"
     },
     "keybinds": {
-      "revision": 7,
+      "revision": 8,
       "keys": {
         "key.dragon_fireAttack": "key.keyboard.r",
         "key.dragon_strike": "key.keyboard.v",
@@ -2247,9 +2359,25 @@
         "key.ad_astra.open_radio": "key.keyboard.r",
         "key.entityculling.toggle": "key.keyboard.unknown",
         "gui.xaero_pac_key_open_menu": "key.keyboard.apostrophe",
-        "gui.xaero_pac_key_open_party_screen": "key.keyboard.unknown"
+        "gui.xaero_pac_key_open_party_screen": "key.keyboard.unknown",
+        "key.crawlondemand.toggle_crawl": "key.keyboard.z:SHIFT",
+        "key.crawlondemand.crawl": "key.keyboard.unknown",
+        "key.punchy.open_main_menu": "key.keyboard.unknown",
+        "key.punchy.inspect": "key.keyboard.unknown",
+        "key.punchy.triggerable.punchy_sword_inspect_rework": "key.keyboard.unknown",
+        "key.punchy.triggerable.punchy_sword_inspect_old": "key.keyboard.unknown",
+        "key.fancytoasts.config_menu": "key.keyboard.unknown",
+        "legendarytooltips.key.scrollTooltips": "key.keyboard.left.shift"
       },
       "baseline": {
+        "key.crawlondemand.toggle_crawl": "key.keyboard.left.alt",
+        "key.crawlondemand.crawl": "key.keyboard.z",
+        "key.punchy.open_main_menu": "key.keyboard.f8",
+        "key.punchy.inspect": "key.keyboard.i",
+        "key.punchy.triggerable.punchy_sword_inspect_rework": "key.keyboard.g",
+        "key.punchy.triggerable.punchy_sword_inspect_old": "key.keyboard.j",
+        "key.fancytoasts.config_menu": "key.keyboard.k",
+        "legendarytooltips.key.scrollTooltips": "key.keyboard.left.shift",
         "key.titulos.abrir": "key.keyboard.l:SHIFT",
         "key.survivalplus.ranking": "key.keyboard.tab:SHIFT",
         "key.relics.active_abilities_list": "key.keyboard.left.alt",
@@ -2472,7 +2600,8 @@
         "key.trade_cycling.",
         "key.relics.research_relic",
         "key.ponder.",
-        "gui.xaero_quick_confirm"
+        "gui.xaero_quick_confirm",
+        "legendarytooltips.key."
       ],
       "vehicleOnly": [
         "key.immersive_aircraft.",

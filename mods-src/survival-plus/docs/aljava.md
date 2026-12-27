@@ -8,7 +8,9 @@ Um item novo, a **Aljava**, que guarda as flechas fora do inventário. Pedido do
 
 - **Receita:** 5 couros, 1 pena e 1 linha.
 - **9 espaços,** só para flechas (a tag `#minecraft:arrows` e as flechas dos outros mods).
-- **Veste no espaço de aljava,** um acessório novo do Curios. Na mão, o botão direito veste; se o espaço já estiver ocupado, abre.
+- **Basta estar com o jogador** (desde o pack 2.3.0, pedido do mirai): em qualquer lugar do inventário, na outra mão ou vestida, ela abastece o arco e a besta sozinha.
+- **Também veste no espaço de aljava,** um acessório novo do Curios: libera um espaço do inventário e aparece no corpo. Na mão, o botão direito veste; se o espaço já estiver ocupado, abre.
+- **Com mais de uma,** a vestida vem primeiro, depois as do inventário, na ordem dos espaços.
 - **O arco e a besta usam primeiro as flechas dela,** da esquerda para a direita. A flecha na outra mão continua na frente, porque foi escolhida na hora. Vale também para os arcos dos outros mods.
 - **As flechas pegas do chão vão para ela,** as soltas e as cravadas. O que não couber vai para o inventário.
 - **No inventário,** botão direito na aljava com flechas no cursor guarda; com o cursor vazio, abre a tela.
@@ -16,7 +18,7 @@ Um item novo, a **Aljava**, que guarda as flechas fora do inventário. Pedido do
 - **No corpo:** aparece no quadril direito, com mais flechas conforme enche. Nas costas ela brigaria com a mochila e a capa. O olho do espaço do Curios esconde.
 - Nunca entra na Dívida de Alma (`config/souldebt-common.toml`).
 
-Só funciona vestida: guardada no inventário, é só uma bolsa.
+Dentro de uma mochila ou de um baú ela não abastece nada: é só uma bolsa.
 
 ## Código
 

@@ -18,7 +18,7 @@ O pack só distribui os arquivos de `config/` que ele muda. Os outros o jogo ger
 | `cataclysm-client.toml` | `showLoginNotice = false` | Tira o aviso do Cataclysm no chat a cada login. |
 | `neoforge-client.toml` | `logUntranslatedConfigurationWarnings = false` | Só polui o log. |
 
-As configs de Sodium, Sodium Extra, ImmediatelyFast, Entity Culling, Better Block Entities, BadOptimizations, 3D Skin Layers, Not Enough Animations e Sound Physics foram revisadas e ficam no padrão: ele já é o melhor equilíbrio para o pack.
+As configs de Sodium, Sodium Extra, ImmediatelyFast, Entity Culling, Better Block Entities, 3D Skin Layers, Not Enough Animations e Sound Physics foram revisadas e ficam no padrão: ele já é o melhor equilíbrio para o pack.
 
 O resto do visual fica no `options.txt` (README, *Padrões do jogador*): Fancy, distância 12, simulação 8, escala 2, mipmap 4, mistura de bioma 2 e partículas no máximo. Esses são os valores de quem instala; o launcher ajusta o shader e o vídeo ao nível do PC (*Gráficos por PC*, abaixo).
 
@@ -138,6 +138,28 @@ Desde a 2.1.0, o mod **Fusion** com o resource pack **Fusion Connected Glass** t
 - Fica antes dos dois do Mirai na lista, para não cobrir nada deles.
 - Os vidros do Create já se conectavam sozinhos e não mudam.
 
+## Animações da tela, da mão e do corpo (só jogadores)
+
+Desde a 2.3.0, escolha do dono do servidor depois de testar no jogo (27/12/2026). A análise, com o que ficou de fora e as medições, é o `ESTUDO-MODS-VISUAIS.md`, na pasta de cima.
+
+| Mod | O que faz |
+|---|---|
+| Punchy | Mãos e itens animados em primeira pessoa: andar, correr, cair, nadar, comer, abrir portas |
+| Camera Overhaul | A câmera inclina de leve com o movimento |
+| Elytra Physics | O élitro balança como uma capa |
+| Smooth Gui | As telas abrem com movimento |
+| Fancy Toasts | Os avisos de conquista e de missão animados |
+| Legendary Tooltips | Moldura na descrição dos itens, pela raridade (traz o Iceberg e o Prism) |
+| Cursors Extended | O ponteiro do mouse muda conforme o que está embaixo |
+| Crawl on Demand | Rastejar (Shift+Z). Este fica também no servidor, que recusa quem não o tem: por isso a 2.3.0 obriga todo mundo a atualizar |
+
+Texturas, ligadas uma vez pelo launcher (quem desligar continua sem elas): Cubic Sun & Moon, Enchant Icons, Create Style Sophisticated Backpacks, Torches Reimagined e Better Lanterns.
+
+- **`config/cameraoverhaul.toml`:** o movimento a uns 65% do padrão do mod, a pedido. Não é gerenciado: quem quiser mais ou menos muda em *Mods → Camera Overhaul* e continua assim.
+- **`config/punchy/punchy_config.json`:** `itemBlacklist` com os instrumentos do Immersive Melodies, que têm a pose deles. O resto é o padrão.
+- **`config/badoptimizations.txt` (gerenciado):** `enable_toast_optimizations: false`. O ajuste do BadOptimizations pula o desenho dos avisos quando a lista do Minecraft está vazia, e o Fancy Toasts usa uma lista própria: os dele não apareciam.
+- **Custo medido** (GTX 1660): a média de FPS não muda, os quadros mais lentos pioram uns 6%, e o jogo usa perto de 0,9 GB a mais de memória, quase tudo do Punchy.
+
 ## Teclado (só jogadores)
 
 A `baseline` é o padrão de cada ação: o `options.txt` original do pack, o padrão do Minecraft e, para o resto, o padrão de cada mod lido no próprio jar. O `keys` só difere dela no que colide e no que não precisa de tecla (tabela abaixo). O mapa de teclas fica em `keybinds.json`, ligado em `pack.config.json` por `client.keybinds`. O build copia o mapa para o `mirai-pack.json` e para as linhas `key_` do `options.txt` do pack (instalação nova já nasce com ele). Quem já joga recebe uma mescla do Mirai Launcher (2.4+) na primeira abertura depois de cada `revision` nova:
@@ -156,10 +178,11 @@ A `baseline` é o padrão de cada ação: o `options.txt` original do pack, o pa
 | **V** | Transmissor do Deeper Darker. A "habilidade" do Cataclysm também fica no V, mas nenhum item do mod usa essa tecla nesta versão (conferido no jar); as armas dele funcionam pelo botão direito. | Sem mudança (é o que o `options.txt` do pack já fazia). |
 | **O** | Menu do Simple Voice Chat | O padrão do mod é o V, que no pack é da habilidade do item. O O fica junto dos outros menus (U, I, P). Na primeira entrada no servidor o mod avisa no chat "aperte O para configurar" e pergunta push-to-talk ou ativação por voz e a tecla de falar, por isso o pack não escolhe tecla de falar (o mod também vem sem). |
 | **R**, **'** (à esquerda do 1) | Escavar em veio (segurar), forma da escavação | Sem mudança. O rádio do Ad Astra também é R, mas só abre dentro do rover. |
+| **Shift+Z** | Deitar e levantar (Crawl on Demand) | Os padrões do mod batiam com o pack: o Alt esquerdo é do Create e da visão livre das aeronaves, e o Z é o rolamento do Bosses'Rise. A segunda tecla dele, de segurar, fica sem uso (`revision` 8). |
 | **G**, **Ctrl+G** | Menu radial e modificadores do Effortless Building | Sem mudança. |
 | **Z / C / B / Y / I / P / N / U / M** | Rolamento, zoom, mochila, terminal sem fio, acessórios, portais, novo waypoint, waypoints, mapa | Sem mudança. |
 | **~** (ao lado do Ç) | Menu de terrenos do Open Parties and Claims | O id é `key.keyboard.apostrophe`, a posição do apóstrofo no teclado americano; no ABNT2 essa tecla é o `~`. Sem mudança: é o padrão do mod e estava livre (`revision` 3). A tela de party dele (padrão G) fica sem tecla: o G é do Effortless Building e as parties do pack são as do FTB Teams. |
-| Sem tecla | Mutar, desligar o voice, grupos e esconder ícones (padrões M, N, G e H, que batiam com mapa, waypoint, Effortless e capacete); rastros e asas do Placebo (8 e 9 do teclado numérico); alternar upgrades da mochila (Alt+Z/X); escolher shader (O); teclas do Jade no teclado numérico; configurações do Xaero (]) e waypoint instantâneo (+ do teclado numérico) | Não é jogabilidade: tem botão no menu do próprio mod ou em *Vídeo*, ou é cosmético. Dá para ligar em *Opções → Controles*. |
+| Sem tecla | Mutar, desligar o voice, grupos e esconder ícones (padrões M, N, G e H, que batiam com mapa, waypoint, Effortless e capacete); rastros e asas do Placebo (8 e 9 do teclado numérico); alternar upgrades da mochila (Alt+Z/X); escolher shader (O); teclas do Jade no teclado numérico; configurações do Xaero (]) e waypoint instantâneo (+ do teclado numérico); menu, inspecionar e as duas animações de espada do Punchy (F8, I, G e J, que batiam com acessórios, Effortless e peitoral) e o menu do Fancy Toasts (K, que é do shader) (`revision` 8) | Não é jogabilidade: tem botão no menu do próprio mod ou em *Vídeo*, ou é cosmético. Dá para ligar em *Opções → Controles*. |
 
 ## Os dois lados
 

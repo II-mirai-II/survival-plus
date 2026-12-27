@@ -73,7 +73,7 @@
 
   "item.survivalplus.aljava": "Aljava",
   "item.survivalplus.aljava.flechas": "%sx %s",
-  "item.survivalplus.aljava.uso": "Vestida, o arco e a besta usam estas flechas primeiro",
+  "item.survivalplus.aljava.uso": "No inventário ou vestida, abastece o arco e a besta",
   "item.survivalplus.aljava.abrir": "Botão direito: vestir ou abrir",
   "curios.identifier.aljava": "Aljava",
   "survivalplus.escavar.limite": "Limite desta ferramenta: %s blocos por vez (%s ficaram)",

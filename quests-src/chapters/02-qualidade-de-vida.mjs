@@ -24,6 +24,7 @@ export default {
     curios: [-2.25, -1.5],
     aljava: [-3.75, -1.5],
     movimento: [-2.25, 0],
+    rastejar: [-3.75, 0],
     fazenda: [-2.25, 1.5],
     detalhes: [-2.25, 3],
     aparencia: [-0.75, -3],
@@ -126,7 +127,9 @@ export default {
       optional: true,
       deps: ['curios'],
       desc: [
-        'Feita com couro, pena e linha. Na mão, o &ebotão direito&r (&b[LT]&r) &6veste a aljava&r no espaço de acessório dela. Vestida, o arco e a besta usam primeiro as flechas dela, e as que você pega do chão já vão para lá.',
+        'Feita com couro, pena e linha. &6Basta estar no seu inventário&r: o arco e a besta puxam as flechas dela sozinhos, e as que você pega do chão já vão para lá.',
+        '',
+        'Na mão, o &ebotão direito&r (&b[LT]&r) a veste no espaço de acessório dela: libera o inventário, e ela aparece na sua cintura.',
         '',
         'No inventário, o &ebotão direito&r na aljava abre os 9 espaços. A flecha mais à esquerda sai primeiro.'
       ],
@@ -187,6 +190,20 @@ export default {
         'No ar, encostado numa parede, segure &e[Shift]&r &b[analógico direito]&r para se agarrar nela e deslizar devagar. Pule para saltar dela; dá para subir entre duas paredes.',
         '',
         'Escadas de mão e trepadeiras também ficam mais rápidas de subir.'
+      ],
+      tasks: [check()],
+      rewards: [xp(50)]
+    }),
+    quest('rastejar', {
+      title: 'De barriga no chão',
+      subtitle: 'Crawl on Demand',
+      icon: 'minecraft:leather_boots',
+      optional: true,
+      deps: ['movimento'],
+      desc: [
+        '&e[Shift+Z]&r deita e levanta. Deitado, você passa por um &6túnel de 1 bloco&r.',
+        '',
+        'Se levantar num lugar baixo, seu personagem continua deitado até ter espaço. No controle, ligue o botão em &eOpções > Controlify > Controles&r.'
       ],
       tasks: [check()],
       rewards: [xp(50)]

@@ -73,7 +73,7 @@
 
   "item.survivalplus.aljava": "Quiver",
   "item.survivalplus.aljava.flechas": "%sx %s",
-  "item.survivalplus.aljava.uso": "While worn, bows and crossbows use these arrows first",
+  "item.survivalplus.aljava.uso": "In your inventory or worn, it feeds bows and crossbows",
   "item.survivalplus.aljava.abrir": "Right click: wear or open",
   "curios.identifier.aljava": "Quiver",
   "survivalplus.escavar.limite": "This tool's limit: %s blocks at a time (%s left)",

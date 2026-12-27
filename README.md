@@ -24,9 +24,9 @@ O launcher e o pack são projetos separados. O pack decide o conteúdo, as confi
 | **Mundo** | Tectonic, 12 mods YUNG's, Towns and Towers, Villages&Pillages, Tidal Towns, Luki's Crazy Chambers, estruturas do Moog no Nether e no End |
 | **Culinária** | Farmer's Delight com Ocean's, My Nether's e Ender's Delight |
 | **Armazenamento** | Sophisticated Backpacks, Storage Drawers, Tom's Simple Storage (rede e terminal sem fio) |
-| **Qualidade de vida** | Waystones, Carry On, Effortless Building, Ore Excavation, RightClickHarvest, Easy Anvils, Easy Magic, Elytra Slot, Wall-Jump, Cosmetic Armor Reworked, YDM's Weapon Master e outros |
+| **Qualidade de vida** | Waystones, Carry On, Effortless Building, Ore Excavation, RightClickHarvest, Easy Anvils, Easy Magic, Elytra Slot, Wall-Jump, Cosmetic Armor Reworked, YDM's Weapon Master, Crawl on Demand (rastejar, Shift+Z) e outros |
 | **Interface** | JEI, Jade, Xaero's Minimap e World Map, Ping Wheel, Chat Heads, F3 organizado (BetterF3), Tab com ping em número e o título de cada um, ranking do servidor (Shift+Tab), Inventory Sorter; jogo completo no controle (Controlify, com os botões do resource pack **Mirai Controles**) |
-| **Visual e som** | Iris com oito shaders para escolher (o padrão é o Complementary Reimagined), Sodium Dynamic Lights, 3D Skin Layers, Not Enough Animations, Sound Physics Remastered, vidros conectados (Fusion) e texture packs |
+| **Visual e som** | Iris com oito shaders para escolher (o padrão é o Complementary Reimagined), Sodium Dynamic Lights, 3D Skin Layers, Not Enough Animations, Sound Physics Remastered, vidros conectados (Fusion) e texture packs. Animações: mãos e itens (Punchy), câmera (Camera Overhaul), élitro (Elytra Physics), telas (Smooth Gui), avisos (Fancy Toasts), descrições (Legendary Tooltips) e ponteiro do mouse (Cursors Extended) |
 | **Decoração** | Handcrafted, Immersive Paintings, WaterFrames (imagens e vídeos em telas) |
 | **Voz** | Simple Voice Chat, por proximidade |
 | **Desempenho** | 34 mods, entre eles Sodium, Lithium, ModernFix, FerriteCore, ScalableLux, Entity Culling e ImmediatelyFast; só no servidor, C2ME, Noisium, Smooth Chunk Save e Get It Together, Drops! |
@@ -175,6 +175,8 @@ O Ubuntu do grupo (`192.168.18.189` na rede de casa, `100.96.77.4` no Tailscale)
 3. Para desligar o servidor antes do prazo, crie o arquivo `.cache/stop-server`.
 
 Opções: `--fresh` (apaga `config/` e `options.txt` da instância, como numa primeira instalação), `--name=`, `--mem=` (MB), `--size=1600x900`, `--install-only`.
+
+O jogo de teste não aparece na tela e fica mudo: `tools/janela.mjs` o abre numa área de trabalho separada do Windows. Com `--visivel`, ele abre na tela, sem a música e com o mouse e o teclado do mirai; `--tela-cheia` começa em tela cheia.
 
 Para testar o `.mrpack` como o Prism o instala: `node tools/mrpack-export.mjs --install=<pasta>` e depois `node tools/test-client.mjs --instance=<pasta> --join=localhost:25599 --quit-after=60` (abre a pasta como está, sem sincronizar com o pack).
 

@@ -810,7 +810,9 @@
 	]
 	quest.150D39201AC8F883.title: "Encontre um Monumento Oceânico"
 	quest.157A1FCBFA3B6A59.quest_desc: [
-		"Feita com couro, pena e linha. Na mão, o &ebotão direito&r (&b[LT]&r) &6veste a aljava&r no espaço de acessório dela. Vestida, o arco e a besta usam primeiro as flechas dela, e as que você pega do chão já vão para lá."
+		"Feita com couro, pena e linha. &6Basta estar no seu inventário&r: o arco e a besta puxam as flechas dela sozinhos, e as que você pega do chão já vão para lá."
+		""
+		"Na mão, o &ebotão direito&r (&b[LT]&r) a veste no espaço de acessório dela: libera o inventário, e ela aparece na sua cintura."
 		""
 		"No inventário, o &ebotão direito&r na aljava abre os 9 espaços. A flecha mais à esquerda sai primeiro."
 	]
@@ -1023,13 +1025,15 @@
 	quest.20E8D27748E1D346.quest_desc: [
 		"Todo mundo começa como &7Novato&r. Cada capítulo completo deste livro dá um título novo, e alguns marcos também: derrotar o Dragão do Ender, 100 horas de jogo..."
 		""
-		"&e[Shift+L]&r ou &e/titulo&r abre a tela de títulos. Escolha qual usar: ele aparece abaixo do seu nick para quem estiver perto, e no &e[Tab]&r para todo mundo."
+		"O livro anda com o time inteiro, mas &6o título é só de quem fez&r: junte os itens, ajude a derrotar os chefes, entre nas estruturas e abra as missões de leitura você também. Só os dois capítulos de portal valem para o time todo."
 		""
+		"&e[Shift+L]&r ou &e/titulo&r abre a tela de títulos. Escolha qual usar: ele aparece abaixo do seu nick para quem estiver perto, e no &e[Tab]&r para todo mundo."
+		"{@pagebreak}"
 		"Cada título dá um &aefeito pequeno&r enquanto está em uso (um pouco mais de alcance, de armadura, de fôlego...). Só vale o título em uso, então escolha o que combina com o que você vai fazer."
 		""
 		"Cada título tem &6três inscrições&r: a segunda abre com 3 dias de uso, e a terceira, com 7. Escolha qual mostrar nos três botões do alto da tela."
 		""
-		"Na tela, passe o mouse num título para ver o efeito e como conquistá-lo."
+		"Na tela, passe o mouse num título para ver o efeito e o que falta para você."
 	]
 	quest.20E8D27748E1D346.quest_subtitle: "Um nome abaixo do seu nick"
 	quest.20E8D27748E1D346.title: "Títulos"
@@ -1497,6 +1501,13 @@
 		"A faca de pederneira sai no começo do jogo; as de metal duram mais."
 	]
 	quest.37AB2500AD3674D5.title: "A faca"
+	quest.37F99331644430F2.quest_desc: [
+		"&e[Shift+Z]&r deita e levanta. Deitado, você passa por um &6túnel de 1 bloco&r."
+		""
+		"Se levantar num lugar baixo, seu personagem continua deitado até ter espaço. No controle, ligue o botão em &eOpções > Controlify > Controles&r."
+	]
+	quest.37F99331644430F2.quest_subtitle: "Crawl on Demand"
+	quest.37F99331644430F2.title: "De barriga no chão"
 	quest.38241B6EE91F26A3.quest_desc: ["Vênus e Mercúrio queimam: o traje comum não aguenta. O &6Traje Espacial de Netherita&r (ostrum, peças de netherita do Nether e tanques maiores) protege do calor extremo."]
 	quest.38241B6EE91F26A3.title: "Traje de netherita"
 	quest.3870095EF2413C82.quest_desc: [

@@ -11,13 +11,15 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.stats.Stats;
+import net.mirai.titulos.EstadoCliente;
 import net.mirai.titulos.Livro;
 import net.mirai.titulos.Titulo;
 import org.jetbrains.annotations.Nullable;
 
 /**
  * O que ainda falta para um título, lido do Livro de Missões que o servidor mandou: o nome do capítulo, a conta e as
- * missões que faltam saem sempre do livro atual. Sem o livro carregado, a tela mostra só o texto fixo.
+ * missões que faltam saem sempre do livro atual. O que a própria pessoa já fez vem à parte, porque o livro só sabe do
+ * time. Sem o livro carregado, a tela mostra só o texto fixo.
  */
 final class Progresso {
     private static final int NA_LISTA = 3;
@@ -51,15 +53,20 @@ final class Progresso {
     private static @Nullable Component missoes(@Nullable Chapter capitulo) {
         TeamData time = time();
         if (capitulo == null || time == null) return null;
+        boolean doTime = doTime(capitulo);
         List<Component> prontas = new ArrayList<>(), depois = new ArrayList<>();
         int total = 0;
         for (Quest q : capitulo.getQuests()) {
             if (q.isOptionalForProgression(time)) continue;
             total++;
-            if (!time.isCompleted(q)) (time.canStartTasks(q) ? prontas : depois).add(limpo(q.getTitle()));
+            if (doTime ? time.isCompleted(q) : EstadoCliente.feitas.contains(q.id)) continue;
+            // O livro mostra como completa a missão que só um colega fez.
+            boolean soOTime = !doTime && time.isCompleted(q);
+            (time.areDependenciesComplete(q) ? prontas : depois).add(soOTime ? Component.translatable("titulos.progresso.time_ja_fez", limpo(q.getTitle())) : limpo(q.getTitle()));
         }
         prontas.addAll(depois);
-        return conta("titulos.progresso.missoes", total, prontas);
+        return conta("titulos.progresso.missoes", total, prontas).append("\n")
+                .append(Component.translatable(Livro.DO_TIME.contains(Livro.arquivo(capitulo)) ? "titulos.progresso.do_time" : "titulos.progresso.individual").withStyle(ChatFormatting.DARK_AQUA));
     }
 
     private static @Nullable Component capitulos() {
@@ -72,12 +79,22 @@ final class Progresso {
             Chapter capitulo = capitulo(t.origem.valor());
             if (capitulo == null) return null;
             total++;
-            if (!time.isCompleted(capitulo)) faltam.add(limpo(capitulo.getTitle()));
+            if (!completo(capitulo, time)) faltam.add(limpo(capitulo.getTitle()));
         }
         return conta("titulos.progresso.capitulos", total, faltam);
     }
 
-    private static Component conta(String chave, int total, List<Component> faltam) {
+    private static boolean doTime(Chapter capitulo) {
+        return EstadoCliente.feitas == null || Livro.DO_TIME.contains(Livro.arquivo(capitulo));
+    }
+
+    private static boolean completo(Chapter capitulo, TeamData time) {
+        if (doTime(capitulo)) return time.isCompleted(capitulo);
+        for (Quest q : capitulo.getQuests()) if (!q.isOptionalForProgression(time) && !EstadoCliente.feitas.contains(q.id)) return false;
+        return true;
+    }
+
+    private static MutableComponent conta(String chave, int total, List<Component> faltam) {
         MutableComponent texto = Component.translatable(chave, total - faltam.size(), total).withStyle(ChatFormatting.AQUA);
         for (Component nome : faltam.subList(0, Math.min(NA_LISTA, faltam.size()))) {
             texto.append(Component.literal("\n• ").append(nome).withStyle(ChatFormatting.GRAY));

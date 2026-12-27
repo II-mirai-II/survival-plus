@@ -1,5 +1,5 @@
 {
-  "revision": 7,
+  "revision": 8,
   "guiOnly": [
     "key.jei.",
     "key.trashslot.",
@@ -8,7 +8,8 @@
     "key.trade_cycling.",
     "key.relics.research_relic",
     "key.ponder.",
-    "gui.xaero_quick_confirm"
+    "gui.xaero_quick_confirm",
+    "legendarytooltips.key."
   ],
   "vehicleOnly": [
     "key.immersive_aircraft.",
@@ -235,9 +236,25 @@
     "key.ad_astra.open_radio": "key.keyboard.r",
     "key.entityculling.toggle": "key.keyboard.unknown",
     "gui.xaero_pac_key_open_menu": "key.keyboard.apostrophe",
-    "gui.xaero_pac_key_open_party_screen": "key.keyboard.unknown"
+    "gui.xaero_pac_key_open_party_screen": "key.keyboard.unknown",
+    "key.crawlondemand.toggle_crawl": "key.keyboard.z:SHIFT",
+    "key.crawlondemand.crawl": "key.keyboard.unknown",
+    "key.punchy.open_main_menu": "key.keyboard.unknown",
+    "key.punchy.inspect": "key.keyboard.unknown",
+    "key.punchy.triggerable.punchy_sword_inspect_rework": "key.keyboard.unknown",
+    "key.punchy.triggerable.punchy_sword_inspect_old": "key.keyboard.unknown",
+    "key.fancytoasts.config_menu": "key.keyboard.unknown",
+    "legendarytooltips.key.scrollTooltips": "key.keyboard.left.shift"
   },
   "baseline": {
+    "key.crawlondemand.toggle_crawl": "key.keyboard.left.alt",
+    "key.crawlondemand.crawl": "key.keyboard.z",
+    "key.punchy.open_main_menu": "key.keyboard.f8",
+    "key.punchy.inspect": "key.keyboard.i",
+    "key.punchy.triggerable.punchy_sword_inspect_rework": "key.keyboard.g",
+    "key.punchy.triggerable.punchy_sword_inspect_old": "key.keyboard.j",
+    "key.fancytoasts.config_menu": "key.keyboard.k",
+    "legendarytooltips.key.scrollTooltips": "key.keyboard.left.shift",
     "key.titulos.abrir": "key.keyboard.l:SHIFT",
     "key.survivalplus.ranking": "key.keyboard.tab:SHIFT",
     "key.relics.active_abilities_list": "key.keyboard.left.alt",

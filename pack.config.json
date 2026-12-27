@@ -1,6 +1,6 @@
 {
   "name": "Survival Plus",
-  "version": "2.2.1",
+  "version": "2.3.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "minCurseForgeDownloads": 1000000,
@@ -64,6 +64,10 @@
       "enhanced-boss-bars-mod",
       "smooth-swapping",
       "chatanimation",
+      "smooth-gui",
+      "fancy-toasts",
+      "legendary-tooltips",
+      "minecraft-cursor",
       "controlify",
       "simple-voice-chat"
     ],
@@ -96,7 +100,8 @@
       "armor-stand-arms",
       "wall-jump-txf",
       "responsiveshields",
-      "upgrade-items"
+      "upgrade-items",
+      "crawl-on-demand"
     ],
     "armazenamento": [
       "toms-storage",
@@ -173,6 +178,9 @@
       "sound-physics-remastered",
       "itemphysic-lite",
       "wavey-capes",
+      "punchy-fpa",
+      "cameraoverhaul",
+      "elytra-physics",
       "fusion-connected-textures",
       "beautiful-potions-mod-edition",
       "beautiful-enchanted-books-mod-edition"
@@ -186,7 +194,12 @@
       "fresh-waystones-texture",
       "icon-xaeros",
       "cataclysm-reimagined",
-      "fusion-connected-glass"
+      "fusion-connected-glass",
+      "cubic-sun-moon",
+      "enchant-icons-countxd",
+      "create-sophisticated-backpacks",
+      "torches-reimagined",
+      "better-lanterns"
     ],
     "shaders": [
       "complementary-reimagined",
@@ -226,6 +239,11 @@
       "icon-xaeros",
       "cataclysm-reimagined",
       "fusion-connected-glass",
+      "cubic-sun-moon",
+      "enchant-icons-countxd",
+      "create-sophisticated-backpacks",
+      "torches-reimagined",
+      "better-lanterns",
       "resourcepacks/Mirai Controles.zip",
       "resourcepacks/Mirai Livro.zip"
     ],
@@ -439,14 +457,18 @@
     "watermedia": "ambos",
     "watermedia-binaries": "cliente",
     "open-parties-and-claims": "ambos",
-    "bad-mobs": "servidor"
+    "bad-mobs": "servidor",
+    "iceberg": "cliente"
   },
   "configSidesNotes": "Lado dos arquivos de config/. Sem regra aqui: nome com client (ex.: x-client.toml, xaero/minimap/client.cfg) vai só para os jogadores; o resto vai para os dois lados, inclusive os *-server.toml, para o mundo single-player usar o mesmo ajuste. Use * para um trecho do nome e ** para pastas.",
   "configSides": {
     "cliente": [
+      "config/badoptimizations.txt",
+      "config/cameraoverhaul.toml",
       "config/iris.properties",
       "config/moreculling.toml",
       "config/particle_core_config.toml",
+      "config/punchy/**",
       "config/waveycapes.json",
       "config/xaero/*/profiles/**"
     ],
@@ -460,7 +482,7 @@
   },
   "resetOptionsInNotes": "Versão em que o options.txt do pack substitui o de todos os jogadores (teclas, vídeo e som voltam ao padrão do pack). Vale só para essa versão: nas seguintes o options.txt volta a ser só da primeira instalação.",
   "resetOptionsIn": "1.2.0",
-  "managedConfigsNotes": "Configs que o pack sempre regrava ao atualizar (os outros só entram na primeira instalação, para não apagar ajustes do jogador). O build mantém nome e versão do bcc-common.toml iguais aos deste arquivo. Dynamic Portals e os perfis de servidor do Xaero são regras do servidor: precisam chegar também ao servidor já instalado. O Watermedia (config/watermedia.toml: lista de sites das telas, qualidade e cache) e o WaterFrames (limites das telas) também são regras do servidor e valem para todos: a lista de sites é conferida por quem assiste. O livro de quests (config/ftbquests/quests/) é gerado pelo build a partir de quests-src/ e vale igual para todos. Os terrenos do Open Parties and Claims (config/openpartiesandclaims-server.toml: parties do FTB Teams, limites e exceções) também são regra do servidor. O volume dos instrumentos (config/immersive_melodies.json) só existe no jogo de cada um: precisa chegar a quem já joga. O do Ice and Fire (config/iceandfire/iaf-client.json) mantém o menu padrão do Minecraft. Os textos de entrada (config/boasvindas.json) só existem no servidor. O Ping Wheel (config/pingwheel.server.json) manda toda marcação para todos (GLOBAL): no AUTO ela só chegava a quem estava no mesmo grupo de voz ou na mesma party. O Mowzie's Mobs (config/mowziesmobs-common.toml) tem a Naga 30% mais rara. O Waystones (config/waystones-common.toml) deixa os obeliscos de todos; vai só para o servidor, que manda a regra para quem entra. O Soul Debt (config/souldebt-common.toml) traz a lista de itens que nunca entram na Dívida de Alma: quem sorteia é o servidor. O Upgrader (config/upgrader-common.toml e config/upgrader-materiais.json) traz as chances, o limite de giros e o preço dos materiais: são regra do servidor, e o jogo de cada um as usa para a tela.",
+  "managedConfigsNotes": "Configs que o pack sempre regrava ao atualizar (os outros só entram na primeira instalação, para não apagar ajustes do jogador). O build mantém nome e versão do bcc-common.toml iguais aos deste arquivo. Dynamic Portals e os perfis de servidor do Xaero são regras do servidor: precisam chegar também ao servidor já instalado. O Watermedia (config/watermedia.toml: lista de sites das telas, qualidade e cache) e o WaterFrames (limites das telas) também são regras do servidor e valem para todos: a lista de sites é conferida por quem assiste. O livro de quests (config/ftbquests/quests/) é gerado pelo build a partir de quests-src/ e vale igual para todos. Os terrenos do Open Parties and Claims (config/openpartiesandclaims-server.toml: parties do FTB Teams, limites e exceções) também são regra do servidor. O volume dos instrumentos (config/immersive_melodies.json) só existe no jogo de cada um: precisa chegar a quem já joga. O do Ice and Fire (config/iceandfire/iaf-client.json) mantém o menu padrão do Minecraft. Os textos de entrada (config/boasvindas.json) só existem no servidor. O Ping Wheel (config/pingwheel.server.json) manda toda marcação para todos (GLOBAL): no AUTO ela só chegava a quem estava no mesmo grupo de voz ou na mesma party. O Mowzie's Mobs (config/mowziesmobs-common.toml) tem a Naga 30% mais rara. O Waystones (config/waystones-common.toml) deixa os obeliscos de todos; vai só para o servidor, que manda a regra para quem entra. O Soul Debt (config/souldebt-common.toml) traz a lista de itens que nunca entram na Dívida de Alma: quem sorteia é o servidor. O Upgrader (config/upgrader-common.toml e config/upgrader-materiais.json) traz as chances, o limite de giros e o preço dos materiais: são regra do servidor, e o jogo de cada um as usa para a tela. O BadOptimizations (config/badoptimizations.txt) desliga só o ajuste dele nos avisos do canto da tela, que esconderia os do Fancy Toasts: precisa chegar a quem já joga.",
   "managedConfigs": [
     "config/bcc-common.toml",
     "config/dynamicportals-common.toml",
@@ -483,6 +505,7 @@
     "config/souldebt-common.toml",
     "config/upgrader-common.toml",
     "config/upgrader-materiais.json",
+    "config/badoptimizations.txt",
     "config/ftbquests/quests/**"
   ],
   "curseforgeManual": {},

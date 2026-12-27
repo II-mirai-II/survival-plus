@@ -4,7 +4,7 @@
   "compatibilityLevel": "JAVA_21",
   "minVersion": "0.8",
   "mixins": ["ElokosaFollowerMixin", "SporeEntityMixin", "StockKeeperMenuMixin"],
-  "client": ["AmbienteLeveMixin", "CriaturasRapidasMixin", "VolumeTelaMixin"],
+  "client": ["AmbienteLeveMixin", "CriaturasRapidasMixin", "TelaCheiaMixin", "VolumeTelaMixin"],
   "server": ["ItemTooltipMixin"],
   "injectors": { "defaultRequire": 1 }
 }

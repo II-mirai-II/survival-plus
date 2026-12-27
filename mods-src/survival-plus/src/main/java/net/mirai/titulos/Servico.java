@@ -1,5 +1,6 @@
 package net.mirai.titulos;
 
+import com.mojang.logging.LogUtils;
 import java.time.LocalDate;
 import java.time.ZoneId;
 import java.util.ArrayList;
@@ -22,6 +23,7 @@ import net.minecraft.stats.Stats;
 import net.mirai.ranking.Campeao;
 import net.mirai.ranking.Ranking;
 import net.neoforged.neoforge.network.PacketDistributor;
+import org.slf4j.Logger;
 
 /** Conquista, troca e avisos. Tudo roda na thread do servidor. */
 final class Servico {
@@ -33,6 +35,8 @@ final class Servico {
     /** Pedido para voltar a mostrar o título comum. */
     static final String SEM_COROA = "topo";
 
+    private static final Logger LOG = LogUtils.getLogger();
+
     private Servico() {}
 
     /**
@@ -43,10 +47,12 @@ final class Servico {
         MinecraftServer server = player.server;
         Dados dados = Dados.de(server);
         UUID uuid = player.getUUID();
-        boolean primeiraVez = !dados.titulos.containsKey(uuid);
+        boolean primeiraVez = !dados.titulos.containsKey(uuid), individualNovo = !dados.feitas.containsKey(uuid);
+        if (Individual.conferir(player)) enviarFeitas(player);
         Set<String> meus = dados.titulos.computeIfAbsent(uuid, k -> new LinkedHashSet<>());
 
         Set<String> capitulos = Livro.capitulosCompletos(player);
+        if (individualNovo) registrarHerdados(player, meus, capitulos);
         List<Titulo> novos = new ArrayList<>();
         for (Titulo t : Titulo.values()) {
             if (!meus.contains(t.id) && cumpriu(player, t, capitulos)) {
@@ -68,6 +74,20 @@ final class Servico {
             for (Titulo t : novos) anunciar(player, t);
         }
         enviarMeus(player);
+    }
+
+    /** Até o pack 2.2.1, o capítulo do time inteiro dava o título. Quem já tinha fica com ele; o log diz quais são. */
+    private static void registrarHerdados(ServerPlayer player, Set<String> meus, Set<String> capitulos) {
+        List<String> doTime = new ArrayList<>();
+        for (Titulo t : Titulo.values()) {
+            if (t.origem.tipo() == Titulo.Origem.Tipo.CAPITULO && meus.contains(t.id) && !capitulos.contains(t.origem.valor())) doTime.add(t.id);
+        }
+        LOG.info("Títulos: progresso individual de {}: capítulos {}; títulos que vieram só pelo time: {}", player.getGameProfile().getName(), capitulos, doTime);
+    }
+
+    /** O que falta na tela sai destas missões. */
+    static void enviarFeitas(ServerPlayer player) {
+        if (player.connection.hasChannel(Rede.Feitas.TYPE)) PacketDistributor.sendToPlayer(player, new Rede.Feitas(Individual.missoes(player)));
     }
 
     /** Três ou sete dias com o mesmo título abrem mais uma inscrição dele. */

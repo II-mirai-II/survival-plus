@@ -288,13 +288,15 @@ export default {
       desc: [
         'Todo mundo começa como &7Novato&r. Cada capítulo completo deste livro dá um título novo, e alguns marcos também: derrotar o Dragão do Ender, 100 horas de jogo...',
         '',
+        'O livro anda com o time inteiro, mas &6o título é só de quem fez&r: junte os itens, ajude a derrotar os chefes, entre nas estruturas e abra as missões de leitura você também. Só os dois capítulos de portal valem para o time todo.',
+        '',
         '&e[Shift+L]&r ou &e/titulo&r abre a tela de títulos. Escolha qual usar: ele aparece abaixo do seu nick para quem estiver perto, e no &e[Tab]&r para todo mundo.',
         '',
         'Cada título dá um &aefeito pequeno&r enquanto está em uso (um pouco mais de alcance, de armadura, de fôlego...). Só vale o título em uso, então escolha o que combina com o que você vai fazer.',
         '',
         'Cada título tem &6três inscrições&r: a segunda abre com 3 dias de uso, e a terceira, com 7. Escolha qual mostrar nos três botões do alto da tela.',
         '',
-        'Na tela, passe o mouse num título para ver o efeito e como conquistá-lo.'
+        'Na tela, passe o mouse num título para ver o efeito e o que falta para você.'
       ],
       tasks: [check()],
       rewards: [xp(50)]

@@ -230,7 +230,7 @@ Toda recompensa sai com `exclude_from_claim_all: true`: o botão "coletar todas"
 
 O progresso do livro é por equipe do FTB Teams (`/ftbteams party create <nome>`), e cada jogador resgata a própria recompensa (`default_reward_team: false`). Isso não tem relação com a party do Dynamic Portals (tecla P). O capítulo Bem-vindo explica as duas aos jogadores.
 
-Os títulos do mod do grupo (`mods-src/survival-plus/docs/titulos.md`) também saem desse progresso: completar um capítulo dá o título dele a todos do time, inclusive a quem entrar no time depois. A ligação é pela chave do capítulo, que também é o nome do `.snbt` em `config/ftbquests/quests/chapters/`. **Renomear a chave de um capítulo quebra o título dele**; o servidor avisa no log quando não acha um capítulo.
+Os títulos do mod do grupo (`mods-src/survival-plus/docs/titulos.md`) saem dos capítulos do livro, mas com o progresso **de cada pessoa** (desde a 2.3.0): só ganha quem fez as missões, e só os dois capítulos de portal valem para o time. Tarefa de um tipo que o livro ainda não usa: ensine-a ao `Individual.java`, senão ela conta para o time inteiro. A ligação é pela chave do capítulo, que também é o nome do `.snbt` em `config/ftbquests/quests/chapters/`. **Renomear a chave de um capítulo quebra o título dele**; o servidor avisa no log quando não acha um capítulo.
 
 ## Comandos de op úteis
 

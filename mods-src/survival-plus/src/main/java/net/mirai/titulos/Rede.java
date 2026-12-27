@@ -1,5 +1,7 @@
 package net.mirai.titulos;
 
+import io.netty.buffer.ByteBuf;
+import it.unimi.dsi.fastutil.longs.LongOpenHashSet;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
@@ -16,6 +18,9 @@ import net.neoforged.neoforge.network.registration.PayloadRegistrar;
 
 /** Pacotes entre servidor e jogador. O que é do jogador chega por {@link EstadoCliente}. */
 public final class Rede {
+    /** Os ids do livro usam os 64 bits: em tamanho variável, ficariam maiores. */
+    private static final StreamCodec<ByteBuf, Long> LONGO = StreamCodec.of(ByteBuf::writeLong, ByteBuf::readLong);
+
     private Rede() {}
 
     /** Um título do jogador: quantas inscrições o uso já abriu, qual está escolhida e o tempo de uso (ms). */
@@ -72,6 +77,29 @@ public final class Rede {
         }
     }
 
+    /** As missões do livro que o próprio jogador completou: o livro só mostra as do time. */
+    public record Feitas(List<Long> missoes) implements CustomPacketPayload {
+        public static final Type<Feitas> TYPE = new Type<>(Titulos.id("feitas"));
+        public static final StreamCodec<RegistryFriendlyByteBuf, Feitas> CODEC = StreamCodec.composite(
+                LONGO.apply(ByteBufCodecs.list()), Feitas::missoes, Feitas::new);
+
+        @Override
+        public Type<Feitas> type() {
+            return TYPE;
+        }
+    }
+
+    /** O jogador abriu no livro uma missão de leitura. */
+    public record Leu(long missao) implements CustomPacketPayload {
+        public static final Type<Leu> TYPE = new Type<>(Titulos.id("leu"));
+        public static final StreamCodec<RegistryFriendlyByteBuf, Leu> CODEC = StreamCodec.composite(LONGO, Leu::missao, Leu::new);
+
+        @Override
+        public Type<Leu> type() {
+            return TYPE;
+        }
+    }
+
     /** O servidor pede para abrir a tela (comando {@code /titulo}). */
     public record Abrir() implements CustomPacketPayload {
         public static final Type<Abrir> TYPE = new Type<>(Titulos.id("abrir"));
@@ -114,6 +142,15 @@ public final class Rede {
         });
         registrar.playToServer(Escolher.TYPE, Escolher.CODEC, (pacote, contexto) -> {
             if (contexto.player() instanceof ServerPlayer player) Servico.escolher(player, pacote.id(), false);
+        });
+        // Opcionais: quem está na versão anterior do mod continua entrando.
+        PayloadRegistrar opcional = registrar.optional();
+        opcional.playToClient(Feitas.TYPE, Feitas.CODEC, (pacote, contexto) -> {
+            EstadoCliente.feitas = new LongOpenHashSet(pacote.missoes());
+            if (FMLEnvironment.dist.isClient()) net.mirai.titulos.cliente.Cliente.atualizarTela();
+        });
+        opcional.playToServer(Leu.TYPE, Leu.CODEC, (pacote, contexto) -> {
+            if (contexto.player() instanceof ServerPlayer player) Individual.leu(player, pacote.missao());
         });
     }
 }

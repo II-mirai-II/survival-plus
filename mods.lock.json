@@ -44,7 +44,7 @@
       "curseforge": {
         "slug": "ad-astra",
         "title": "Ad Astra",
-        "downloads": 44313335
+        "downloads": 44612332
       }
     },
     {
@@ -87,7 +87,7 @@
       "curseforge": {
         "slug": "advanced-loot-info",
         "title": "Advanced Loot Info (ALI)",
-        "downloads": 17781506
+        "downloads": 18199052
       }
     },
     {
@@ -110,7 +110,7 @@
       "curseforge": {
         "slug": "ai-improvements",
         "title": "AI Improvements: Performance Tuning",
-        "downloads": 163902457
+        "downloads": 164685981
       }
     },
     {
@@ -154,7 +154,7 @@
       "curseforge": {
         "slug": "alternate-current",
         "title": "Alternate Current",
-        "downloads": 81811897
+        "downloads": 82389142
       }
     },
     {
@@ -200,7 +200,7 @@
       "curseforge": {
         "slug": "armor-stand-arms",
         "title": "Armor Stand Arms (RPG Theme)",
-        "downloads": 3341963
+        "downloads": 3361828
       }
     },
     {
@@ -223,7 +223,7 @@
       "curseforge": {
         "slug": "attributefix",
         "title": "AttributeFix",
-        "downloads": 242376274
+        "downloads": 243650994
       }
     },
     {
@@ -246,7 +246,7 @@
       "curseforge": {
         "slug": "bad-mobs",
         "title": "Bad Mobs",
-        "downloads": 61969768
+        "downloads": 62246844
       }
     },
     {
@@ -269,7 +269,7 @@
       "curseforge": {
         "slug": "badoptimizations",
         "title": "BadOptimizations",
-        "downloads": 87240743
+        "downloads": 88409741
       }
     },
     {
@@ -313,8 +313,8 @@
       "side": "cliente",
       "curseforge": {
         "slug": "beautiful-enchanted-books",
-        "title": "Beautiful Enchanted Books [MOD EDITION] | 6.0 UPDATE!",
-        "downloads": 15290284
+        "title": "Beautiful Enchanted Books [MOD EDITION] | 7.0 UPDATE!",
+        "downloads": 15492400
       }
     },
     {
@@ -337,7 +337,7 @@
       "curseforge": {
         "slug": "beautiful-potions",
         "title": "Beautiful Potions [MOD EDITION] | 2.0 UPDATE! ",
-        "downloads": 4943514
+        "downloads": 5045953
       }
     },
     {
@@ -360,7 +360,7 @@
       "curseforge": {
         "slug": "better-block-entities",
         "title": "Better Block Entities",
-        "downloads": 2403441
+        "downloads": 2495567
       }
     },
     {
@@ -383,7 +383,7 @@
       "curseforge": {
         "slug": "better-climbing",
         "title": "Better Climbing",
-        "downloads": 12750777
+        "downloads": 12837415
       }
     },
     {
@@ -406,7 +406,30 @@
       "curseforge": {
         "slug": "better-compatibility-checker",
         "title": "Better Compatibility Checker",
-        "downloads": 128057684
+        "downloads": 128885216
+      }
+    },
+    {
+      "slug": "better-lanterns",
+      "title": "Better Lanterns",
+      "projectId": "PGGrfcvL",
+      "type": "resourcepack",
+      "category": "texture packs",
+      "explicit": true,
+      "versionId": "jRAsb6KQ",
+      "versionNumber": "1.2+1.21",
+      "versionType": "release",
+      "published": "2024-06-13",
+      "path": "resourcepacks/Better+Lanterns+v1.2(mc-1.21).zip",
+      "url": "https://cdn.modrinth.com/data/PGGrfcvL/versions/jRAsb6KQ/Better%2BLanterns%2Bv1.2%28mc-1.21%29.zip",
+      "sha1": "fa1e0dc78b535df918dca5ba453ebbdb6415ce48",
+      "size": 51529,
+      "requiredBy": [],
+      "side": "cliente",
+      "curseforge": {
+        "slug": "better-lanterns",
+        "title": "Better Lanterns",
+        "downloads": 9236243
       }
     },
     {
@@ -429,7 +452,7 @@
       "curseforge": {
         "slug": "better-ping-display",
         "title": "Better Ping Display",
-        "downloads": 12202340
+        "downloads": 12254291
       }
     },
     {
@@ -452,7 +475,7 @@
       "curseforge": {
         "slug": "betterf3",
         "title": "BetterF3",
-        "downloads": 82944059
+        "downloads": 83476663
       }
     },
     {
@@ -519,7 +542,7 @@
       "curseforge": {
         "slug": "bossesrise",
         "title": "Bosses'Rise - Epic Souls like boss fights",
-        "downloads": 11929259
+        "downloads": 12198337
       }
     },
     {
@@ -542,7 +565,7 @@
       "curseforge": {
         "slug": "bridging-mod",
         "title": "Bridging Mod",
-        "downloads": 33658896
+        "downloads": 33990945
       }
     },
     {
@@ -588,6 +611,28 @@
       "side": "ambos"
     },
     {
+      "slug": "cameraoverhaul",
+      "title": "Camera Overhaul",
+      "projectId": "m0oRwcZx",
+      "type": "mod",
+      "category": "visual e som",
+      "explicit": true,
+      "versionId": "rZdpFGSR",
+      "versionNumber": "2.1.2-neoforge+mc.1.21-1.21.1",
+      "versionType": "release",
+      "published": "2026-09-26",
+      "path": "mods/CameraOverhaul-v2.1.2-neoforge+mc[1.21-1.21.1].jar",
+      "url": "https://cdn.modrinth.com/data/m0oRwcZx/versions/rZdpFGSR/CameraOverhaul-v2.1.2-neoforge%2Bmc%5B1.21-1.21.1%5D.jar",
+      "sha1": "bffa09a609a1c59efe976e00e8c83dd484fc7ba8",
+      "size": 139528,
+      "requiredBy": [],
+      "side": "cliente",
+      "curseforge": {
+        "slug": "cameraoverhaul",
+        "downloads": null
+      }
+    },
+    {
       "slug": "carry-on",
       "title": "Carry On",
       "projectId": "joEfVgkn",
@@ -607,7 +652,7 @@
       "curseforge": {
         "slug": "carry-on",
         "title": "Carry On",
-        "downloads": 230575584
+        "downloads": 231961912
       }
     },
     {
@@ -630,7 +675,7 @@
       "curseforge": {
         "slug": "cataclysm-reimagined",
         "title": "L_Ender 's Cataclysm Reimagined",
-        "downloads": 2389738
+        "downloads": 2440725
       }
     },
     {
@@ -653,7 +698,7 @@
       "curseforge": {
         "slug": "certain-questing-additions",
         "title": "Certain Questing Additions",
-        "downloads": 11305089
+        "downloads": 11506435
       }
     },
     {
@@ -676,7 +721,7 @@
       "curseforge": {
         "slug": "cerulean",
         "title": "Cerulean",
-        "downloads": 16106363
+        "downloads": 16342270
       }
     },
     {
@@ -699,7 +744,7 @@
       "curseforge": {
         "slug": "charm-of-undying",
         "title": "Charm of Undying (Fabric/Forge/Quilt)",
-        "downloads": 94913872
+        "downloads": 95212547
       }
     },
     {
@@ -717,12 +762,13 @@
       "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/ZPylso9i/chat_heads-0.15.7-neoforge-1.21.jar",
       "sha1": "536b2af675229d2a33eb4cf5afbe7148a62d5f3f",
       "size": 91948,
+      "latest": "0.15.9",
       "requiredBy": [],
       "side": "cliente",
       "curseforge": {
         "slug": "chat-heads",
         "title": "Chat Heads",
-        "downloads": 125022820
+        "downloads": 125981331
       }
     },
     {
@@ -745,7 +791,7 @@
       "curseforge": {
         "slug": "chatanimation",
         "title": "Chat Animation [Smooth Chat]",
-        "downloads": 13969810
+        "downloads": 14151925
       }
     },
     {
@@ -787,6 +833,7 @@
       "size": 1164704,
       "requiredBy": [
         "betterf3",
+        "cameraoverhaul",
         "cristel-lib",
         "enhanced-boss-bars-mod",
         "moreculling"
@@ -813,7 +860,7 @@
       "curseforge": {
         "slug": "clumps",
         "title": "Clumps",
-        "downloads": 384760387
+        "downloads": 386001782
       }
     },
     {
@@ -857,7 +904,7 @@
       "curseforge": {
         "slug": "colorwheel",
         "title": "Colorwheel",
-        "downloads": 31351655
+        "downloads": 31909505
       }
     },
     {
@@ -900,7 +947,7 @@
       "curseforge": {
         "slug": "complementary-reimagined",
         "title": "Complementary Shaders - Reimagined",
-        "downloads": 190417630
+        "downloads": 192063558
       }
     },
     {
@@ -944,7 +991,7 @@
       "curseforge": {
         "slug": "controlify",
         "title": "Controlify (Controller support)",
-        "downloads": 8855070
+        "downloads": 8931860
       }
     },
     {
@@ -967,7 +1014,7 @@
       "curseforge": {
         "slug": "controlling",
         "title": "Controlling",
-        "downloads": 406386127
+        "downloads": 407627619
       }
     },
     {
@@ -1006,10 +1053,34 @@
       "url": "https://cdn.modrinth.com/data/Nn8Wasaq/versions/e962b1SA/CraterLib-Neoforge-1.21-3.1.3.jar",
       "sha1": "b20a3a2ada7f1dbd6e6413e6a287a12f1b53ff66",
       "size": 1485401,
+      "latest": "1.21-3.1.4",
       "requiredBy": [
         "sdlink"
       ],
       "side": "servidor"
+    },
+    {
+      "slug": "crawl-on-demand",
+      "title": "Crawl on Demand",
+      "projectId": "wcXLQVhg",
+      "type": "mod",
+      "category": "qualidade de vida",
+      "explicit": true,
+      "versionId": "TTGD5iKj",
+      "versionNumber": "1.21-1.21.5-1.2.1+neoforge",
+      "versionType": "release",
+      "published": "2026-12-15",
+      "path": "mods/crawlondemand-1.21-1.21.5-1.2.1+neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/wcXLQVhg/versions/TTGD5iKj/crawlondemand-1.21-1.21.5-1.2.1%2Bneoforge.jar",
+      "sha1": "4a7ba0c57de5766fb45a074076b14f308b7026a6",
+      "size": 26816,
+      "requiredBy": [],
+      "side": "ambos",
+      "curseforge": {
+        "slug": "crawl-on-demand",
+        "title": "Crawl on Demand",
+        "downloads": 15089843
+      }
     },
     {
       "slug": "create",
@@ -1038,7 +1109,7 @@
       "curseforge": {
         "slug": "create",
         "title": "Create",
-        "downloads": 224610800
+        "downloads": 225950382
       }
     },
     {
@@ -1061,7 +1132,7 @@
       "curseforge": {
         "slug": "create-central-kitchen",
         "title": "Create: Central Kitchen",
-        "downloads": 39577205
+        "downloads": 39916339
       }
     },
     {
@@ -1084,7 +1155,7 @@
       "curseforge": {
         "slug": "create-connected",
         "title": "Create: Connected",
-        "downloads": 24757096
+        "downloads": 25037366
       }
     },
     {
@@ -1129,7 +1200,30 @@
       "curseforge": {
         "slug": "create-enchantment-industry",
         "title": "Create: Enchantment Industry",
-        "downloads": 64262075
+        "downloads": 64724062
+      }
+    },
+    {
+      "slug": "create-sophisticated-backpacks",
+      "title": "Create Style Sophisticated Backpacks",
+      "projectId": "srJbhHkf",
+      "type": "resourcepack",
+      "category": "texture packs",
+      "explicit": true,
+      "versionId": "3WMwR0Mh",
+      "versionNumber": "1.2",
+      "versionType": "release",
+      "published": "2026-03-04",
+      "path": "resourcepacks/CreateSophBackpacks.zip",
+      "url": "https://cdn.modrinth.com/data/srJbhHkf/versions/3WMwR0Mh/CreateSophBackpacks.zip",
+      "sha1": "0c834a3a13d3d597b6d1273375d2bd049fc3d728",
+      "size": 557473,
+      "requiredBy": [],
+      "side": "cliente",
+      "curseforge": {
+        "slug": "create-sophisticated-backpacks",
+        "title": "Create Style Sophisticated Backpacks",
+        "downloads": 12730486
       }
     },
     {
@@ -1214,7 +1308,30 @@
       "curseforge": {
         "slug": "crops-love-rain",
         "title": "Crops Love Rain",
-        "downloads": 4191747
+        "downloads": 4249169
+      }
+    },
+    {
+      "slug": "cubic-sun-moon",
+      "title": "Cubic Sun & Moon",
+      "projectId": "g4bSYbrU",
+      "type": "resourcepack",
+      "category": "texture packs",
+      "explicit": true,
+      "versionId": "zHa4qeKn",
+      "versionNumber": "1.8.5",
+      "versionType": "release",
+      "published": "2025-12-26",
+      "path": "resourcepacks/cubic-sun-moon-v1.8.5.zip",
+      "url": "https://cdn.modrinth.com/data/g4bSYbrU/versions/zHa4qeKn/cubic-sun-moon-v1.8.5.zip",
+      "sha1": "16c5dbbe6214e5f2d7560707afaca9c71a8107fe",
+      "size": 16194897,
+      "requiredBy": [],
+      "side": "cliente",
+      "curseforge": {
+        "slug": "cubic-sun-moon",
+        "title": "Cubic Sun & Moon",
+        "downloads": 5750118
       }
     },
     {
@@ -1259,7 +1376,7 @@
       "curseforge": {
         "slug": "cut-through",
         "title": "Cut Through",
-        "downloads": 24320224
+        "downloads": 24535577
       }
     },
     {
@@ -1282,7 +1399,7 @@
       "curseforge": {
         "slug": "deeperdarker",
         "title": "Deeper and Darker",
-        "downloads": 98380003
+        "downloads": 98909685
       }
     },
     {
@@ -1348,7 +1465,7 @@
       "curseforge": {
         "slug": "easy-anvils",
         "title": "Easy Anvils",
-        "downloads": 71358255
+        "downloads": 71845151
       }
     },
     {
@@ -1388,12 +1505,36 @@
       "url": "https://cdn.modrinth.com/data/DYtfQEYj/versions/YxnBXtLv/effortlessbuilding-4.2%2B1.21.1.jar",
       "sha1": "34af0d5e57f771fa9a37e6b1b5e59c38a03afd01",
       "size": 958842,
+      "latest": "4.4",
       "requiredBy": [],
       "side": "ambos",
       "curseforge": {
         "slug": "effortless-building",
         "title": "Effortless Building",
-        "downloads": 13545194
+        "downloads": 13687019
+      }
+    },
+    {
+      "slug": "elytra-physics",
+      "title": "Elytra Physics",
+      "projectId": "jfvCMH0K",
+      "type": "mod",
+      "category": "visual e som",
+      "explicit": true,
+      "versionId": "uoh62ttN",
+      "versionNumber": "2.6.2_mc1.21.1",
+      "versionType": "release",
+      "published": "2026-06-23",
+      "path": "mods/elytra_physics-neoforge-2.6.2_mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/jfvCMH0K/versions/uoh62ttN/elytra_physics-neoforge-2.6.2_mc1.21.1.jar",
+      "sha1": "47ed706b9f0031f65482893ab9615b0d8ab20c0d",
+      "size": 479798,
+      "requiredBy": [],
+      "side": "cliente",
+      "curseforge": {
+        "slug": "elytra-physics",
+        "title": "Elytra Physics",
+        "downloads": 2104489
       }
     },
     {
@@ -1416,7 +1557,30 @@
       "curseforge": {
         "slug": "elytra-slot",
         "title": "Elytra Slot",
-        "downloads": 124658560
+        "downloads": 125184616
+      }
+    },
+    {
+      "slug": "enchant-icons-countxd",
+      "title": "Enchant Icons",
+      "projectId": "6vhHOIKw",
+      "type": "resourcepack",
+      "category": "texture packs",
+      "explicit": true,
+      "versionId": "L6NvKcZN",
+      "versionNumber": "v1.3",
+      "versionType": "release",
+      "published": "2024-06-13",
+      "path": "resourcepacks/enchant icons 1.21 v1.3.zip",
+      "url": "https://cdn.modrinth.com/data/6vhHOIKw/versions/L6NvKcZN/enchant%20icons%201.21%20v1.3.zip",
+      "sha1": "f6f810c40d178b636b36a24bce40e91be9afe8ce",
+      "size": 168408,
+      "requiredBy": [],
+      "side": "cliente",
+      "curseforge": {
+        "slug": "enchant-icons-countxd",
+        "title": "Enchant Icons",
+        "downloads": 7278256
       }
     },
     {
@@ -1439,7 +1603,7 @@
       "curseforge": {
         "slug": "enchantment-descriptions",
         "title": "Enchantment Descriptions",
-        "downloads": 306964372
+        "downloads": 308550650
       }
     },
     {
@@ -1462,7 +1626,7 @@
       "curseforge": {
         "slug": "enders-delight",
         "title": "Ender's Delight",
-        "downloads": 42399998
+        "downloads": 42604162
       }
     },
     {
@@ -1480,12 +1644,13 @@
       "url": "https://cdn.modrinth.com/data/TDdoftI1/versions/weAqEPWr/enhancedai-4.3.9.1.jar",
       "sha1": "980a338da69f45f12419809278c47e6b68cc2901",
       "size": 1472089,
+      "latest": "4.3.10.0",
       "requiredBy": [],
       "side": "ambos",
       "curseforge": {
         "slug": "enhanced-ai",
         "title": "Enhanced AI",
-        "downloads": 22639004
+        "downloads": 22807219
       }
     },
     {
@@ -1508,7 +1673,7 @@
       "curseforge": {
         "slug": "enhanced-boss-bars",
         "title": "Enhanced Boss Bars (Fabric/Forge/NeoForge)",
-        "downloads": 11283313
+        "downloads": 11399518
       }
     },
     {
@@ -1553,7 +1718,7 @@
       "curseforge": {
         "slug": "explorers-compass",
         "title": "Explorer's Compass",
-        "downloads": 107159799
+        "downloads": 107990586
       }
     },
     {
@@ -1576,7 +1741,30 @@
       "curseforge": {
         "slug": "fancy-crops",
         "title": "(Bee's) Fancy Crops",
-        "downloads": 19224767
+        "downloads": 19420703
+      }
+    },
+    {
+      "slug": "fancy-toasts",
+      "title": "Fancy Toasts | Better Advancements",
+      "projectId": "eUziWqPC",
+      "type": "mod",
+      "category": "interface",
+      "explicit": true,
+      "versionId": "pcB0lYUK",
+      "versionNumber": "1.6.1-neoforge-1.21.1",
+      "versionType": "release",
+      "published": "2026-12-18",
+      "path": "mods/fancytoasts-1.6.1-neoforge-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/eUziWqPC/versions/pcB0lYUK/fancytoasts-1.6.1-neoforge-1.21.1.jar",
+      "sha1": "185af92aced2bcdd9307a3146dd26718725347ae",
+      "size": 297713,
+      "requiredBy": [],
+      "side": "cliente",
+      "curseforge": {
+        "slug": "fancy-toasts",
+        "title": "Fancy Toasts | Better Advancements",
+        "downloads": 10161068
       }
     },
     {
@@ -1602,7 +1790,7 @@
       "curseforge": {
         "slug": "farmers-delight",
         "title": "Farmer's Delight",
-        "downloads": 250207406
+        "downloads": 251815753
       }
     },
     {
@@ -1625,7 +1813,7 @@
       "curseforge": {
         "slug": "fast-ip-ping",
         "title": "Fast IP Ping",
-        "downloads": 57647910
+        "downloads": 58134204
       }
     },
     {
@@ -1692,7 +1880,7 @@
       "curseforge": {
         "slug": "followers-teleport-too",
         "title": "Followers Teleport Too",
-        "downloads": 1198500
+        "downloads": 1205075
       }
     },
     {
@@ -1715,7 +1903,7 @@
       "curseforge": {
         "slug": "fresh-waystones-texture",
         "title": "Fresh Waystones Texture",
-        "downloads": 30764086
+        "downloads": 30980815
       }
     },
     {
@@ -1756,7 +1944,7 @@
       "url": "https://cdn.modrinth.com/data/p19vrgc2/versions/nSvATzNI/fusion-1.3.18.1-neoforge-mc1.21.1.jar",
       "sha1": "1a5718e18098e87f33956828f818d12c062ecca4",
       "size": 952690,
-      "latest": "1.3.19-neoforge-mc1.21.1",
+      "latest": "1.3.20-neoforge-mc1.21.1",
       "requiredBy": [
         "fusion-connected-glass"
       ],
@@ -1832,7 +2020,7 @@
       "curseforge": {
         "slug": "get-it-together-drops",
         "title": "Get It Together, Drops!",
-        "downloads": 63800073
+        "downloads": 64218558
       }
     },
     {
@@ -1855,7 +2043,7 @@
       "curseforge": {
         "slug": "globalpacks",
         "title": "Global Packs",
-        "downloads": 43155804
+        "downloads": 43350815
       }
     },
     {
@@ -1878,7 +2066,7 @@
       "curseforge": {
         "slug": "guard-villagers",
         "title": "Guard Villagers",
-        "downloads": 95830617
+        "downloads": 96361523
       }
     },
     {
@@ -1901,7 +2089,7 @@
       "curseforge": {
         "slug": "handcrafted",
         "title": "Handcrafted",
-        "downloads": 118396769
+        "downloads": 119250970
       }
     },
     {
@@ -1924,7 +2112,7 @@
       "curseforge": {
         "slug": "hopo-better-ruined-portals",
         "title": "Hopo Better Ruined Portals",
-        "downloads": 16334089
+        "downloads": 16437141
       }
     },
     {
@@ -1947,7 +2135,7 @@
       "curseforge": {
         "slug": "hopo-better-underwater-ruins",
         "title": "Hopo Better Underwater Ruins",
-        "downloads": 12195693
+        "downloads": 12282052
       }
     },
     {
@@ -1970,7 +2158,7 @@
       "curseforge": {
         "slug": "horseman",
         "title": "Horseman",
-        "downloads": 10770893
+        "downloads": 10941210
       }
     },
     {
@@ -2013,7 +2201,7 @@
       "curseforge": {
         "slug": "hybrid-aquatic",
         "title": "Hybrid Aquatic",
-        "downloads": 6031168
+        "downloads": 6142285
       }
     },
     {
@@ -2040,6 +2228,26 @@
       }
     },
     {
+      "slug": "iceberg",
+      "title": "Iceberg",
+      "projectId": "5faXoLqX",
+      "type": "mod",
+      "category": "dependências",
+      "explicit": false,
+      "versionId": "fp4uVyPx",
+      "versionNumber": "1.3.3",
+      "versionType": "release",
+      "published": "2026-12-09",
+      "path": "mods/Iceberg-1.21.1-neoforge-1.3.3.jar",
+      "url": "https://cdn.modrinth.com/data/5faXoLqX/versions/fp4uVyPx/Iceberg-1.21.1-neoforge-1.3.3.jar",
+      "sha1": "684ec83e3b13191d0b759d62135ade3e4deea99b",
+      "size": 212936,
+      "requiredBy": [
+        "legendary-tooltips"
+      ],
+      "side": "cliente"
+    },
+    {
       "slug": "icon-xaeros",
       "title": "Icon Xaero's",
       "projectId": "LWGq2eg6",
@@ -2059,7 +2267,7 @@
       "curseforge": {
         "slug": "icon-xaeros",
         "title": "Icon Xaero's",
-        "downloads": 24168184
+        "downloads": 24303579
       }
     },
     {
@@ -2082,7 +2290,7 @@
       "curseforge": {
         "slug": "illager-invasion",
         "title": "Illager Invasion",
-        "downloads": 34926211
+        "downloads": 35168960
       }
     },
     {
@@ -2105,7 +2313,7 @@
       "curseforge": {
         "slug": "immediatelyfast",
         "title": "ImmediatelyFast",
-        "downloads": 205472409
+        "downloads": 207791084
       }
     },
     {
@@ -2123,12 +2331,13 @@
       "url": "https://cdn.modrinth.com/data/x3HZvrj6/versions/xO17G766/immersive_aircraft-neoforge-1.7.0%2B1.21.1.jar",
       "sha1": "5cf33cd634a88ec5728668bf13421645f11fbbe4",
       "size": 2543237,
+      "latest": "1.8.0+1.21.1",
       "requiredBy": [],
       "side": "ambos",
       "curseforge": {
         "slug": "immersive-aircraft",
         "title": "Immersive Aircraft",
-        "downloads": 52574474
+        "downloads": 53002978
       }
     },
     {
@@ -2151,7 +2360,7 @@
       "curseforge": {
         "slug": "immersive-armor-hud",
         "title": "Immersive Armor HUD",
-        "downloads": 8886734
+        "downloads": 9013124
       }
     },
     {
@@ -2174,7 +2383,7 @@
       "curseforge": {
         "slug": "immersive-melodies",
         "title": "Immersive Melodies",
-        "downloads": 23818919
+        "downloads": 24091908
       }
     },
     {
@@ -2197,7 +2406,7 @@
       "curseforge": {
         "slug": "immersive-optimization",
         "title": "Immersive Optimization",
-        "downloads": 18673653
+        "downloads": 19044624
       }
     },
     {
@@ -2220,7 +2429,7 @@
       "curseforge": {
         "slug": "immersive-paintings",
         "title": "Immersive Paintings",
-        "downloads": 22378295
+        "downloads": 22569516
       }
     },
     {
@@ -2243,7 +2452,7 @@
       "curseforge": {
         "slug": "immersive-ui",
         "title": "Immersive UI",
-        "downloads": 26750952
+        "downloads": 27088142
       }
     },
     {
@@ -2311,7 +2520,7 @@
       "curseforge": {
         "slug": "iron-furnaces",
         "title": "Iron Furnaces",
-        "downloads": 101232229
+        "downloads": 101772065
       }
     },
     {
@@ -2334,7 +2543,7 @@
       "curseforge": {
         "slug": "itemphysic-lite",
         "title": "ItemPhysic Lite",
-        "downloads": 30262888
+        "downloads": 30389642
       }
     },
     {
@@ -2358,7 +2567,7 @@
       "curseforge": {
         "slug": "jade",
         "title": "Jade 🔍",
-        "downloads": 293652482
+        "downloads": 296027983
       }
     },
     {
@@ -2402,7 +2611,7 @@
       "curseforge": {
         "slug": "jei",
         "title": "Just Enough Items (JEI)",
-        "downloads": 658986308
+        "downloads": 662210628
       }
     },
     {
@@ -2425,7 +2634,7 @@
       "curseforge": {
         "slug": "just-zoom",
         "title": "Just Zoom",
-        "downloads": 82375032
+        "downloads": 83091907
       }
     },
     {
@@ -2464,6 +2673,7 @@
       "url": "https://cdn.modrinth.com/data/ordsPcFz/versions/9ZlVvei8/kotlinforforge-5.13.0-all.jar",
       "sha1": "b1d5563f4e3db9ec4a4a2b371560aa171d6de237",
       "size": 7364729,
+      "latest": "5.14.0",
       "requiredBy": [
         "fzzy-config",
         "hybrid-api",
@@ -2492,7 +2702,7 @@
       "curseforge": {
         "slug": "krypton-fnp",
         "title": "Krypton Reno",
-        "downloads": 11865231
+        "downloads": 12208228
       }
     },
     {
@@ -2515,7 +2725,7 @@
       "curseforge": {
         "slug": "ksyxis",
         "title": "Ksyxis",
-        "downloads": 11876343
+        "downloads": 12014361
       }
     },
     {
@@ -2538,7 +2748,7 @@
       "curseforge": {
         "slug": "lendercataclysm",
         "title": "L_Ender 's Cataclysm",
-        "downloads": 124648216
+        "downloads": 125550693
       }
     },
     {
@@ -2561,7 +2771,7 @@
       "curseforge": {
         "slug": "leaves-be-gone",
         "title": "Leaves Be Gone",
-        "downloads": 62132616
+        "downloads": 62500478
       }
     },
     {
@@ -2584,7 +2794,30 @@
       "curseforge": {
         "slug": "legendary-monsters",
         "title": "Legendary Monsters",
-        "downloads": 13690929
+        "downloads": 13900173
+      }
+    },
+    {
+      "slug": "legendary-tooltips",
+      "title": "Legendary Tooltips",
+      "projectId": "atHH8NyV",
+      "type": "mod",
+      "category": "interface",
+      "explicit": true,
+      "versionId": "BabRJO04",
+      "versionNumber": "1.5.5",
+      "versionType": "release",
+      "published": "2025-04-08",
+      "path": "mods/LegendaryTooltips-1.21.1-neoforge-1.5.5.jar",
+      "url": "https://cdn.modrinth.com/data/atHH8NyV/versions/BabRJO04/LegendaryTooltips-1.21.1-neoforge-1.5.5.jar",
+      "sha1": "e7d3b66f3afe115c709749739f26f807ca8e827b",
+      "size": 81808,
+      "requiredBy": [],
+      "side": "cliente",
+      "curseforge": {
+        "slug": "legendary-tooltips",
+        "title": "Legendary Tooltips [Neo/Forge]",
+        "downloads": 107005506
       }
     },
     {
@@ -2627,7 +2860,7 @@
       "curseforge": {
         "slug": "lithium",
         "title": "Lithium (Fabric/NeoForge)",
-        "downloads": 106596468
+        "downloads": 107635327
       }
     },
     {
@@ -2671,7 +2904,7 @@
       "curseforge": {
         "slug": "let-me-despawn",
         "title": "Let Me Despawn",
-        "downloads": 78247964
+        "downloads": 78795773
       }
     },
     {
@@ -2694,7 +2927,7 @@
       "curseforge": {
         "slug": "lmft",
         "title": "Load My F***ing Tags",
-        "downloads": 79728810
+        "downloads": 80452440
       }
     },
     {
@@ -2717,7 +2950,7 @@
       "curseforge": {
         "slug": "log-begone",
         "title": "Log Begone",
-        "downloads": 69123098
+        "downloads": 69583127
       }
     },
     {
@@ -2740,7 +2973,7 @@
       "curseforge": {
         "slug": "low-on-fire",
         "title": "Low On Fire",
-        "downloads": 20665175
+        "downloads": 20899857
       }
     },
     {
@@ -2785,7 +3018,7 @@
       "curseforge": {
         "slug": "lukis-crazy-chambers",
         "title": "Luki's Crazy Chambers",
-        "downloads": 4729580
+        "downloads": 4770952
       }
     },
     {
@@ -2831,7 +3064,7 @@
       "curseforge": {
         "slug": "moogs-end-structures",
         "title": "MES - Moog's End Structures",
-        "downloads": 64003919
+        "downloads": 64686345
       }
     },
     {
@@ -2874,7 +3107,30 @@
       "curseforge": {
         "slug": "mindful-darkness",
         "title": "Mindful Darkness",
-        "downloads": 27734580
+        "downloads": 27838948
+      }
+    },
+    {
+      "slug": "minecraft-cursor",
+      "title": "Cursors Extended",
+      "projectId": "o5fhgLeQ",
+      "type": "mod",
+      "category": "interface",
+      "explicit": true,
+      "versionId": "hOGb4sKV",
+      "versionNumber": "3.11.3+1.21.1",
+      "versionType": "release",
+      "published": "2026-04-21",
+      "path": "mods/minecraft-cursor-neoforge-3.11.3+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/o5fhgLeQ/versions/hOGb4sKV/minecraft-cursor-neoforge-3.11.3%2B1.21.1.jar",
+      "sha1": "4bfe5b677b18bc610ff1e381f3abb4f5953b7eba",
+      "size": 289244,
+      "requiredBy": [],
+      "side": "cliente",
+      "curseforge": {
+        "slug": "minecraft-cursor",
+        "title": "Cursors Extended",
+        "downloads": 6730971
       }
     },
     {
@@ -2897,7 +3153,7 @@
       "curseforge": {
         "slug": "mmmmmmmmmmmm",
         "title": "MmmMmmMmmMmm (Target Dummy)",
-        "downloads": 175232353
+        "downloads": 176254156
       }
     },
     {
@@ -2920,7 +3176,7 @@
       "curseforge": {
         "slug": "mns-moogs-nether-structures",
         "title": "MNS - Moog's Nether Structures",
-        "downloads": 40147100
+        "downloads": 40681155
       }
     },
     {
@@ -2938,12 +3194,13 @@
       "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/ujMe59ec/modernfix-neoforge-5.29.1%2Bmc1.21.1.jar",
       "sha1": "43820cc4c44b75bd3b932adb8452ae4d553a29c0",
       "size": 633064,
+      "latest": "5.29.2+mc1.21.1",
       "requiredBy": [],
       "side": "ambos",
       "curseforge": {
         "slug": "modernfix",
         "title": "ModernFix",
-        "downloads": 265372237
+        "downloads": 267925862
       }
     },
     {
@@ -2982,6 +3239,7 @@
       "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/Knz2URAH/moonlight-1.21.1-3.9.7-neoforge.jar",
       "sha1": "54524dfe517241d70a1702b39c1da881cfc3cdc4",
       "size": 2394080,
+      "latest": "1.21.1-3.9.9",
       "requiredBy": [
         "mmmmmmmmmmmm",
         "smarter-farmers-farmers-replant"
@@ -3008,7 +3266,7 @@
       "curseforge": {
         "slug": "moreculling",
         "title": "MoreCulling",
-        "downloads": 31519583
+        "downloads": 32036464
       }
     },
     {
@@ -3031,7 +3289,7 @@
       "curseforge": {
         "slug": "mouse-tweaks",
         "title": "Mouse Tweaks",
-        "downloads": 493542537
+        "downloads": 495251357
       }
     },
     {
@@ -3054,7 +3312,7 @@
       "curseforge": {
         "slug": "mowzies-mobs",
         "title": "Mowzie's Mobs",
-        "downloads": 119341114
+        "downloads": 119984361
       }
     },
     {
@@ -3077,7 +3335,7 @@
       "curseforge": {
         "slug": "mutant-monsters",
         "title": "Mutant Monsters",
-        "downloads": 52553581
+        "downloads": 53024296
       }
     },
     {
@@ -3100,7 +3358,7 @@
       "curseforge": {
         "slug": "my-nethers-delight",
         "title": "My Nether's Delight",
-        "downloads": 23246421
+        "downloads": 23476089
       }
     },
     {
@@ -3118,12 +3376,13 @@
       "url": "https://cdn.modrinth.com/data/F8BQNPWX/versions/9Yn8ig4c/naturalist-2.0.7-neoforge-1.21.1.jar",
       "sha1": "a7f9f6d9991880c377d2248af5c1ea05a0aa1039",
       "size": 11347884,
+      "latest": "2.1.1+1.21.1-neoforge",
       "requiredBy": [],
       "side": "ambos",
       "curseforge": {
         "slug": "naturalist",
         "title": "Naturalist",
-        "downloads": 58701495
+        "downloads": 59161942
       }
     },
     {
@@ -3146,7 +3405,7 @@
       "curseforge": {
         "slug": "natures-compass",
         "title": "Nature's Compass",
-        "downloads": 314297354
+        "downloads": 315807687
       }
     },
     {
@@ -3169,7 +3428,7 @@
       "curseforge": {
         "slug": "neruina",
         "title": "Neruina - Ticking Entity Fixer",
-        "downloads": 63969440
+        "downloads": 64523084
       }
     },
     {
@@ -3192,7 +3451,7 @@
       "curseforge": {
         "slug": "netherportalfix",
         "title": "NetherPortalFix",
-        "downloads": 171355908
+        "downloads": 172157123
       }
     },
     {
@@ -3215,7 +3474,7 @@
       "curseforge": {
         "slug": "no-chat-reports",
         "title": "No Chat Reports",
-        "downloads": 128293875
+        "downloads": 128512585
       }
     },
     {
@@ -3238,7 +3497,7 @@
       "curseforge": {
         "slug": "noisium",
         "title": "Noisium (archived)",
-        "downloads": 45488679
+        "downloads": 45558836
       }
     },
     {
@@ -3283,7 +3542,7 @@
       "curseforge": {
         "slug": "notenoughrecipebook",
         "title": "Not Enough Recipe Book [NERB]",
-        "downloads": 76986536
+        "downloads": 77711078
       }
     },
     {
@@ -3306,7 +3565,7 @@
       "curseforge": {
         "slug": "nyfs-spiders",
         "title": "Nyf's Spiders",
-        "downloads": 31120542
+        "downloads": 31290208
       }
     },
     {
@@ -3329,7 +3588,7 @@
       "curseforge": {
         "slug": "oceans-delight",
         "title": "Ocean's Delight",
-        "downloads": 64509902
+        "downloads": 64839323
       }
     },
     {
@@ -3352,7 +3611,7 @@
       "curseforge": {
         "slug": "open-parties-and-claims",
         "title": "Open Parties and Claims",
-        "downloads": 68128180
+        "downloads": 68642533
       }
     },
     {
@@ -3375,7 +3634,7 @@
       "curseforge": {
         "slug": "packet-fixer",
         "title": "Packet Fixer",
-        "downloads": 120460071
+        "downloads": 121543715
       }
     },
     {
@@ -3398,7 +3657,7 @@
       "curseforge": {
         "slug": "particle-core",
         "title": "Particle Core",
-        "downloads": 40515395
+        "downloads": 41160873
       }
     },
     {
@@ -3445,7 +3704,7 @@
       "curseforge": {
         "slug": "ping-wheel",
         "title": "Ping Wheel",
-        "downloads": 52458563
+        "downloads": 52951216
       }
     },
     {
@@ -3489,7 +3748,7 @@
       "curseforge": {
         "slug": "polymorph",
         "title": "Polymorph",
-        "downloads": 238184436
+        "downloads": 239412001
       }
     },
     {
@@ -3512,6 +3771,48 @@
         "enchantment-descriptions"
       ],
       "side": "ambos"
+    },
+    {
+      "slug": "prism-lib",
+      "title": "Prism",
+      "projectId": "1OE8wbN0",
+      "type": "mod",
+      "category": "dependências",
+      "explicit": false,
+      "versionId": "kMcz2lDj",
+      "versionNumber": "1.0.11",
+      "versionType": "release",
+      "published": "2025-04-01",
+      "path": "mods/Prism-1.21.1-neoforge-1.0.11.jar",
+      "url": "https://cdn.modrinth.com/data/1OE8wbN0/versions/kMcz2lDj/Prism-1.21.1-neoforge-1.0.11.jar",
+      "sha1": "1ae6f7be2ba8f963344dbf27e552920a7bc7a35f",
+      "size": 62031,
+      "requiredBy": [
+        "legendary-tooltips"
+      ],
+      "side": "cliente"
+    },
+    {
+      "slug": "punchy-fpa",
+      "title": "Punchy!",
+      "projectId": "8aoMKplv",
+      "type": "mod",
+      "category": "visual e som",
+      "explicit": true,
+      "versionId": "UdhuOSin",
+      "versionNumber": "3.2c",
+      "versionType": "release",
+      "published": "2026-12-08",
+      "path": "mods/punchy-3.2c-neoforge-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/8aoMKplv/versions/UdhuOSin/punchy-3.2c-neoforge-1.21.1.jar",
+      "sha1": "531ec97da41bab8212ba3dbae4525bfea9e908be",
+      "size": 4196618,
+      "requiredBy": [],
+      "side": "cliente",
+      "curseforge": {
+        "slug": "punchy-fpa",
+        "downloads": null
+      }
     },
     {
       "slug": "puzzles-lib",
@@ -3561,7 +3862,7 @@
       "curseforge": {
         "slug": "redirected",
         "title": "Redirected",
-        "downloads": 36217263
+        "downloads": 36606911
       }
     },
     {
@@ -3584,7 +3885,7 @@
       "curseforge": {
         "slug": "reeses-sodium-options",
         "title": "Reese's Sodium Options",
-        "downloads": 82349372
+        "downloads": 82981336
       }
     },
     {
@@ -3718,7 +4019,7 @@
       "curseforge": {
         "slug": "revampedwolf",
         "title": "RevampedWolf",
-        "downloads": 27249812
+        "downloads": 27338551
       }
     },
     {
@@ -3764,7 +4065,7 @@
       "curseforge": {
         "slug": "scalablelux",
         "title": "ScalableLux",
-        "downloads": 14073912
+        "downloads": 14322529
       }
     },
     {
@@ -3782,6 +4083,7 @@
       "url": "https://cdn.modrinth.com/data/Sh0YauEf/versions/gRJBLNWh/SimpleDiscordLink-Universal-3.4.5.jar",
       "sha1": "6321b1003c1e6df824b1f851a7e5089a53441c41",
       "size": 10071903,
+      "latest": "3.4.6",
       "requiredBy": [],
       "side": "servidor",
       "curseforge": {
@@ -3850,7 +4152,7 @@
       "curseforge": {
         "slug": "shulkerboxtooltip",
         "title": "Shulker Box Tooltip [Fabric/Forge/NeoForge]",
-        "downloads": 21641717
+        "downloads": 21801025
       }
     },
     {
@@ -3873,7 +4175,7 @@
       "curseforge": {
         "slug": "simple-grass-flowers",
         "title": "Simple Grass Flowers",
-        "downloads": 5944296
+        "downloads": 6006653
       }
     },
     {
@@ -3919,7 +4221,30 @@
       "curseforge": {
         "slug": "smarter-farmers-farmers-replant",
         "title": "Smarter Farmers (farmers replant)",
-        "downloads": 51592065
+        "downloads": 51877465
+      }
+    },
+    {
+      "slug": "smooth-gui",
+      "title": "Smooth Gui",
+      "projectId": "j6yrZogB",
+      "type": "mod",
+      "category": "interface",
+      "explicit": true,
+      "versionId": "9ZU08Cfw",
+      "versionNumber": "2.1.1+neoforge-1.21",
+      "versionType": "release",
+      "published": "2026-12-14",
+      "path": "mods/smoothgui-neoforge-2.1.1+mc1.21.jar",
+      "url": "https://cdn.modrinth.com/data/j6yrZogB/versions/9ZU08Cfw/smoothgui-neoforge-2.1.1%2Bmc1.21.jar",
+      "sha1": "9e9cce033e04b843f3a9e730efce74dd03def0ae",
+      "size": 723111,
+      "requiredBy": [],
+      "side": "cliente",
+      "curseforge": {
+        "slug": "smooth-gui",
+        "title": "Smooth Gui",
+        "downloads": 3046627
       }
     },
     {
@@ -3942,7 +4267,7 @@
       "curseforge": {
         "slug": "smooth-swapping",
         "title": "Smooth Swapping",
-        "downloads": 8027072
+        "downloads": 8120011
       }
     },
     {
@@ -3971,7 +4296,7 @@
       "curseforge": {
         "slug": "sodium",
         "title": "Sodium",
-        "downloads": 172208941
+        "downloads": 174343688
       }
     },
     {
@@ -4076,12 +4401,13 @@
       "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/vhkbiwCN/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
       "sha1": "c255c4f2e6d1eb493a2d47e9d04430b94f9650fb",
       "size": 1377347,
+      "latest": "1.21.1-3.26.28.2310",
       "requiredBy": [],
       "side": "ambos",
       "curseforge": {
         "slug": "sophisticated-backpacks",
         "title": "Sophisticated Backpacks",
-        "downloads": 263778716
+        "downloads": 265717894
       }
     },
     {
@@ -4099,7 +4425,7 @@
       "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/1LO8b7wj/sophisticatedcore-1.21.1-1.5.52.2544.jar",
       "sha1": "9a05a777a9132dd56791c0d92c1ff70e4d525d77",
       "size": 1888177,
-      "latest": "1.21.1-1.5.53.2551",
+      "latest": "1.21.1-1.5.55.2561",
       "requiredBy": [
         "sophisticated-backpacks"
       ],
@@ -4125,7 +4451,7 @@
       "curseforge": {
         "slug": "sound-physics-remastered",
         "title": "Sound Physics Remastered",
-        "downloads": 161649279
+        "downloads": 163104366
       }
     },
     {
@@ -4148,7 +4474,7 @@
       "curseforge": {
         "slug": "spark",
         "title": "spark",
-        "downloads": 226494350
+        "downloads": 227993794
       }
     },
     {
@@ -4193,7 +4519,7 @@
       "curseforge": {
         "slug": "storage-drawers",
         "title": "Storage Drawers",
-        "downloads": 245205200
+        "downloads": 245743837
       }
     },
     {
@@ -4216,7 +4542,7 @@
       "curseforge": {
         "slug": "structure-layout-optimizer",
         "title": "Structure Layout Optimizer",
-        "downloads": 33765849
+        "downloads": 34343509
       }
     },
     {
@@ -4239,7 +4565,7 @@
       "curseforge": {
         "slug": "tectonic",
         "title": "Tectonic",
-        "downloads": 37049232
+        "downloads": 37567321
       }
     },
     {
@@ -4262,7 +4588,7 @@
       "curseforge": {
         "slug": "tidal-towns",
         "title": "Tidal Towns",
-        "downloads": 16657772
+        "downloads": 16883720
       }
     },
     {
@@ -4285,7 +4611,7 @@
       "curseforge": {
         "slug": "toms-storage",
         "title": "Tom's Simple Storage Mod",
-        "downloads": 57956938
+        "downloads": 58372475
       }
     },
     {
@@ -4308,7 +4634,30 @@
       "curseforge": {
         "slug": "too-fast",
         "title": "Too Fast",
-        "downloads": 71791110
+        "downloads": 72280179
+      }
+    },
+    {
+      "slug": "torches-reimagined",
+      "title": "Torches Reimagined",
+      "projectId": "pfnQDIWs",
+      "type": "resourcepack",
+      "category": "texture packs",
+      "explicit": true,
+      "versionId": "8LDDztpb",
+      "versionNumber": "v1.10",
+      "versionType": "release",
+      "published": "2026-10-22",
+      "path": "resourcepacks/§eTorches§8-§eReimagined§0_§8[v1.10]§0.zip",
+      "url": "https://cdn.modrinth.com/data/pfnQDIWs/versions/8LDDztpb/%C2%A7eTorches%C2%A78-%C2%A7eReimagined%C2%A70_%C2%A78%5Bv1.10%5D%C2%A70.zip",
+      "sha1": "ad11f146736e4cbecb427e87edb7770393382fc4",
+      "size": 191667,
+      "requiredBy": [],
+      "side": "cliente",
+      "curseforge": {
+        "slug": "torches-reimagined",
+        "title": "Torches Reimagined",
+        "downloads": 6275737
       }
     },
     {
@@ -4331,7 +4680,7 @@
       "curseforge": {
         "slug": "towns-and-towers",
         "title": "Towns and Towers",
-        "downloads": 109862707
+        "downloads": 110671677
       }
     },
     {
@@ -4354,7 +4703,7 @@
       "curseforge": {
         "slug": "trade-cycling",
         "title": "Trade Cycling",
-        "downloads": 35597668
+        "downloads": 35906370
       }
     },
     {
@@ -4372,12 +4721,13 @@
       "url": "https://cdn.modrinth.com/data/yfDziwn1/versions/4FTfregF/SodiumTranslations.zip",
       "sha1": "97fd04a6bf31a944b1947b6c0e8bafa17a4015d0",
       "size": 292497,
+      "latest": "v9.6.0",
       "requiredBy": [],
       "side": "cliente",
       "curseforge": {
         "slug": "translations-for-sodium",
         "title": "Translations for Sodium",
-        "downloads": 9046969
+        "downloads": 9108019
       }
     },
     {
@@ -4400,7 +4750,7 @@
       "curseforge": {
         "slug": "trashslot",
         "title": "TrashSlot",
-        "downloads": 134266680
+        "downloads": 135153203
       }
     },
     {
@@ -4445,7 +4795,7 @@
       "curseforge": {
         "slug": "universal-bone-meal",
         "title": "Universal Bone Meal",
-        "downloads": 18845346
+        "downloads": 19038430
       }
     },
     {
@@ -4491,7 +4841,7 @@
       "curseforge": {
         "slug": "variants-and-ventures",
         "title": "Variants&Ventures",
-        "downloads": 20416492
+        "downloads": 20661063
       }
     },
     {
@@ -4514,7 +4864,7 @@
       "curseforge": {
         "slug": "villages-and-pillages",
         "title": "Villages&Pillages",
-        "downloads": 35463610
+        "downloads": 35806536
       }
     },
     {
@@ -4537,7 +4887,7 @@
       "curseforge": {
         "slug": "visual-workbench",
         "title": "Visual Workbench",
-        "downloads": 97934390
+        "downloads": 98550348
       }
     },
     {
@@ -4560,7 +4910,7 @@
       "curseforge": {
         "slug": "wall-jump-txf",
         "title": "Wall-Jump TXF",
-        "downloads": 5198051
+        "downloads": 5232251
       }
     },
     {
@@ -4583,7 +4933,7 @@
       "curseforge": {
         "slug": "waterframes",
         "title": "WATERFrAMES: Multimedia Displays",
-        "downloads": 7564259
+        "downloads": 7669995
       }
     },
     {
@@ -4669,7 +5019,7 @@
       "curseforge": {
         "slug": "waystones",
         "title": "Waystones",
-        "downloads": 337928144
+        "downloads": 339908757
       }
     },
     {
@@ -4692,7 +5042,7 @@
       "curseforge": {
         "slug": "what-are-they-up-to",
         "title": "What Are They Up To (Watut)",
-        "downloads": 92464522
+        "downloads": 93237637
       }
     },
     {
@@ -4715,7 +5065,7 @@
       "curseforge": {
         "slug": "xaeros-minimap",
         "title": "Xaero's Minimap",
-        "downloads": 267658169
+        "downloads": 269509263
       }
     },
     {
@@ -4738,7 +5088,7 @@
       "curseforge": {
         "slug": "xaeros-world-map",
         "title": "Xaero's World Map",
-        "downloads": 235150757
+        "downloads": 236924527
       }
     },
     {
@@ -4761,7 +5111,7 @@
       "curseforge": {
         "slug": "xp-tome",
         "title": "XP Tome",
-        "downloads": 89954182
+        "downloads": 90363044
       }
     },
     {
@@ -4837,7 +5187,7 @@
       "curseforge": {
         "slug": "yungs-better-desert-temples",
         "title": "YUNG's Better Desert Temples (Forge/NeoForge)",
-        "downloads": 71682879
+        "downloads": 72040589
       }
     },
     {
@@ -4882,7 +5232,7 @@
       "curseforge": {
         "slug": "yungs-better-end-island",
         "title": "YUNG's Better End Island (Forge/NeoForge)",
-        "downloads": 75117653
+        "downloads": 75518341
       }
     },
     {
@@ -4905,7 +5255,7 @@
       "curseforge": {
         "slug": "yungs-better-jungle-temples",
         "title": "YUNG's Better Jungle Temples (Forge/NeoForge)",
-        "downloads": 64578614
+        "downloads": 64933632
       }
     },
     {
@@ -4950,7 +5300,7 @@
       "curseforge": {
         "slug": "yungs-better-nether-fortresses",
         "title": "YUNG's Better Nether Fortresses (Forge/NeoForge)",
-        "downloads": 89819531
+        "downloads": 90319500
       }
     },
     {
@@ -4973,7 +5323,7 @@
       "curseforge": {
         "slug": "yungs-better-ocean-monuments",
         "title": "YUNG's Better Ocean Monuments (Forge/NeoForge)",
-        "downloads": 90943895
+        "downloads": 91374709
       }
     },
     {
@@ -5018,7 +5368,7 @@
       "curseforge": {
         "slug": "yungs-better-witch-huts",
         "title": "YUNG's Better Witch Huts (Forge/NeoForge)",
-        "downloads": 70917444
+        "downloads": 71222409
       }
     },
     {
@@ -5063,7 +5413,7 @@
       "curseforge": {
         "slug": "yungs-extras",
         "title": "YUNG's Extras (Forge/NeoForge)",
-        "downloads": 69531562
+        "downloads": 69788468
       }
     }
   ]

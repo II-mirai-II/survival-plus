@@ -15,6 +15,10 @@
  *           --jvm-arg=X  argumento a mais para a JVM (repetível), ex.: --jvm-arg=-javaagent:.survival-plus/agente.jar
  *                        para testar o Survival Plus Updater como um launcher o chamaria
  *
+ * A janela não aparece e o jogo fica mudo (regra do usuário; ver janela.mjs). Quando ele precisar ver ou ouvir:
+ *   --visivel      abre na tela, sem a música e com o mouse e o teclado dele
+ *   --tela-cheia   começa em tela cheia
+ *
  * Login offline: só entra em servidor com online-mode=false (o de teste é assim).
  * Servidor de verdade (online-mode=true + authlib-injector), como o launcher faz:
  *   node tools/test-client.mjs --session=192.168.18.189:25585 --join=192.168.18.189 --name=TesteSurvival
@@ -29,6 +33,7 @@ import { createHash, randomUUID } from 'node:crypto'
 import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { abrir } from './janela.mjs'
 import { download, ensureJava, UA, WIN } from './lib/java.mjs'
 import { materialize, readManifest } from './lib/packfiles.mjs'
 
@@ -292,7 +297,7 @@ const java = await ensureJava(CACHE, { gui: true })
 mkdirSync(join(INST, 'logs'), { recursive: true })
 console.log(`Abrindo Minecraft ${manifest.minecraft} + NeoForge ${manifest.neoforge} como ${NAME}${JOIN ? `, entrando em ${JOIN}` : ''}...`)
 const started = Date.now()
-const proc = spawn(java, [`@${argfile}`], { cwd: INST })
+const proc = abrir(java, [`@${argfile}`], { inst: INST, visivel: has('visivel'), telaCheia: has('tela-cheia'), cwd: INST })
 const secs = () => ((Date.now() - started) / 1000).toFixed(0)
 let buf = ''
 let connecting = false

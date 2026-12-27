@@ -5,7 +5,7 @@ Parte do mod único do grupo ([README](../README.md)).
 Nos dois lados: um título escrito abaixo do nick de cada jogador, com um efeito passivo pequeno.
 
 - Todo mundo começa como **Novato**.
-- Cada capítulo completo do Livro de Missões dá um título. O progresso é do time do FTB Teams, então todos do time ganham, inclusive quem entra no time depois.
+- Cada capítulo completo do Livro de Missões dá um título. **O progresso é individual** (desde o pack 2.3.0): num time, só ganha quem fez. As exceções são o Quebra-Selos e o Vencedor dos Sete, porque a party abre os portais junto (veja *Progresso individual*).
 - Alguns títulos vêm de fora do livro: matar o Dragão do End, 100 horas de jogo e ter entrado até 31/12/2026.
 - Na tela, o balão de cada título que falta mostra o que o livro pede agora: o nome do capítulo, "X de Y missões obrigatórias" e as três primeiras que faltam. O Mestre do Livro mostra os capítulos, e o Veterano, as horas. Isso sai do livro carregado no jogo, então acompanha as mudanças dele sozinho. As missões opcionais não contam.
 - O jogador escolhe o título em uso na tela (Shift+L ou `/titulo`). **Só o efeito do título em uso vale**, e nenhum passa de um ajuste pequeno.
@@ -59,6 +59,26 @@ O capítulo-mapa não dá título. Um capítulo vazio também não conta para o 
 **A ligação com o livro é pela chave do capítulo** (o nome do `.snbt`, como `cozinha`). Renomear a chave de um capítulo quebra o título dele, e o servidor avisa no log quando não acha um capítulo. Capítulo novo no livro: acrescente o título dele aqui, ou ele fica sem título. Renomear um capítulo não quebra nada, mas atualize o texto fixo (`titulos.origem.<id>`), que aparece quando o livro ainda não carregou.
 
 **Nunca mude o id de um título publicado:** os títulos ganhos ficam salvos por id em `world/data/titulos.dat`.
+
+## Progresso individual
+
+O FTB Quests guarda o progresso do time inteiro: o que um faz completa a missão de todos. O livro continua assim. Os títulos, não: `Individual.java` guarda, para cada pessoa, as tarefas que **ela** cumpriu. Pedido do mirai em 27/12/2026.
+
+| Tipo de tarefa | Vale para a pessoa quando |
+|---|---|
+| Item | ela está com ele no inventário, ou já o fabricou, pegou do chão ou usou (as estatísticas do jogo) |
+| Conquista (chefes, na maioria) | ela tem a conquista. Nas de derrotar uma criatura, basta ter ajudado: a estatística de mortes conta para todos que feriram o chefe (veja `Chefes`, no ranking) |
+| Derrotar criaturas | a estatística de mortes dela chega ao número pedido |
+| Estrutura ou dimensão | ela entra nela |
+| Leitura (marcar como lida) | o time a marcou e ela abriu a missão no livro. O FTB Quests só deixa marcar uma vez por time |
+
+- Uma tarefa cumprida fica marcada para sempre, em `titulos.dat` (`feitas`), mesmo se a pessoa guardar o item ou sair do time.
+- O que a pessoa fez jogando sozinha vale todo.
+- Os capítulos `portal_nether` e `portal_end` (`Livro.DO_TIME`) continuam do time.
+- **Na mudança** (a primeira abertura com a 2.3.0): quem já tinha um título fica com ele. Do que o time fez antes, cada um leva só o que não dá para provar depois: leituras, estruturas e dimensões. O log diz, uma vez por pessoa, `títulos que vieram só pelo time`, e um op pode tirá-los com `/titulo tirar`.
+- Na tela (Shift+L), o balão do título conta o progresso da pessoa e mostra `(seu time já fez, falta você)` nas missões que o livro já dá como completas.
+
+A conferida leva perto de 0,26 ms por jogador, uma vez por segundo, cada um num tick diferente.
 
 ## Inscrições
 
@@ -117,12 +137,12 @@ Os textos ficam em `titulos.titulo.<id>.2` e `.3`, nos dois idiomas. Título nov
 | `/titulo tirar <jogador> <id>` | op | Tira um título. Se era o ativo, volta ao Novato |
 | `/titulo tempo <jogador> <id> <dias>` | op | Muda o tempo de uso de um título (para testes ou para corrigir) |
 
-O servidor confere os títulos de quem está online na entrada e a cada 10 s.
+O servidor confere os títulos de quem está online na entrada e a cada 10 s; o progresso individual, a cada segundo.
 
 ## Como funciona
 
-- **Servidor:** `Servico` (conquista e escolha), `Dados` (o `SavedData`, com o tempo e a inscrição escolhida de cada título), `Inscricao` (os três níveis), `Livro` (lê o FTB Quests) e `Efeitos`. Os efeitos de atributo usam um modificador de id `titulos:efeito`, que não é salvo e é reaplicado na entrada, no respawn e a cada troca. Os outros (XP, saturação, dano por tipo, regeneração) são eventos da NeoForge.
-- **Rede:** `Rede` registra os pacotes: os títulos do jogador, os de campeão (`coroas`), o título em uso de cada jogador online, o pedido para abrir a tela e o pedido de troca (conferido no servidor).
+- **Servidor:** `Servico` (conquista e escolha), `Dados` (o `SavedData`, com o tempo e a inscrição escolhida de cada título), `Inscricao` (os três níveis), `Livro` (lê o FTB Quests), `Individual` (o que cada pessoa fez) e `Efeitos`. Os efeitos de atributo usam um modificador de id `titulos:efeito`, que não é salvo e é reaplicado na entrada, no respawn e a cada troca. Os outros (XP, saturação, dano por tipo, regeneração) são eventos da NeoForge.
+- **Rede:** `Rede` registra os pacotes: os títulos do jogador, os de campeão (`coroas`), o título em uso de cada jogador online, o pedido para abrir a tela e o pedido de troca (conferido no servidor). Os dois do progresso individual (`Feitas`, as missões completas da pessoa, e `Leu`, a missão de leitura que ela abriu) são opcionais: quem está numa versão anterior do mod continua entrando.
 - **Jogador:** `cliente/Desenho` escreve o título no lugar do nick e sobe o nick uma linha, do mesmo jeito que o placar `belowName` do vanilla. Some junto com o nick (agachado, invisível ou longe). `cliente/TelaTitulos` é a tela, e `cliente/Progresso` lê no livro o que falta.
 - **Mixins:** `KeepAliveMixin` e `PlayerListMixin` (ping, só servidor) e `PlayerRendererMixin` (desenho, só jogador).
 

@@ -15,6 +15,9 @@
   "titulos.progresso.capitulos": "%s de %s capítulos",
   "titulos.progresso.horas": "%s de %s horas jogadas",
   "titulos.progresso.mais": "e mais %s",
+  "titulos.progresso.time_ja_fez": "%s (seu time já fez, falta você)",
+  "titulos.progresso.individual": "Só conta o que você mesmo fez, mesmo num time.",
+  "titulos.progresso.do_time": "Vale o progresso do time inteiro.",
 
   "titulos.ganhou": "Novo título: %s (%s).",
   "titulos.ganhou.todos": "%s conquistou o título %s",

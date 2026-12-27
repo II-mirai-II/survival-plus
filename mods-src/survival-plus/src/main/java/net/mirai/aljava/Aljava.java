@@ -42,8 +42,8 @@ import top.theillusivec4.curios.api.CuriosApi;
 import top.theillusivec4.curios.api.type.inventory.ICurioStacksHandler;
 
 /**
- * A aljava: guarda as flechas fora do inventário, num espaço de acessório próprio (Curios). Vestida, o arco e a besta
- * usam primeiro as flechas dela, e as que o jogador pega do chão vão para ela.
+ * A aljava: guarda as flechas e abastece o arco e a besta direto. Basta estar com o jogador, em qualquer lugar do
+ * inventário ou vestida no espaço de acessório dela (Curios). As flechas que ele pega do chão vão para ela.
  *
  * <p>As flechas moram no próprio item ({@link DataComponents#CONTAINER}), que é imutável. O jogo e os outros mods, porém,
  * gastam a munição mexendo na pilha que recebem: por isso a aljava entrega uma cópia e depois desconta dela o que sumiu.
@@ -90,6 +90,19 @@ public final class Aljava {
         return item.is(ITEM.get()) ? item : ItemStack.EMPTY;
     }
 
+    /** As aljavas que o jogador leva, na ordem de uso: a vestida, as da barra, as do inventário e a da outra mão. */
+    public static List<ItemStack> comigo(Player jogador) {
+        List<ItemStack> aljavas = new ArrayList<>(2);
+        ItemStack vestida = vestida(jogador);
+        if (!vestida.isEmpty()) aljavas.add(vestida);
+        Inventory inventario = jogador.getInventory();
+        for (int i = 0; i < inventario.getContainerSize(); i++) {
+            ItemStack item = inventario.getItem(i);
+            if (item.is(ITEM.get())) aljavas.add(item);
+        }
+        return aljavas;
+    }
+
     public static ItemContainerContents conteudo(ItemStack aljava) {
         return aljava.getOrDefault(DataComponents.CONTAINER, ItemContainerContents.EMPTY);
     }
@@ -124,13 +137,21 @@ public final class Aljava {
         return entraram;
     }
 
-    /** As flechas da aljava vestida que esta arma atira, na ordem de uso. */
+    private static int guardarComigo(Player jogador, ItemStack novas) {
+        int entraram = 0;
+        for (ItemStack aljava : comigo(jogador)) entraram += guardar(aljava, novas);
+        return entraram;
+    }
+
+    /** As flechas das aljavas do jogador que esta arma atira, na ordem de uso. */
     public static List<ItemStack> flechasPara(Player jogador, ItemStack arma) {
         if (!(arma.getItem() instanceof ProjectileWeaponItem tipo)) return List.of();
         Predicate<ItemStack> serve = tipo.getAllSupportedProjectiles(arma);
         List<ItemStack> flechas = new ArrayList<>();
-        for (ItemStack pilha : conteudo(vestida(jogador)).nonEmptyItems()) {
-            if (serve.test(pilha)) flechas.add(pilha);
+        for (ItemStack aljava : comigo(jogador)) {
+            for (ItemStack pilha : conteudo(aljava).nonEmptyItems()) {
+                if (serve.test(pilha)) flechas.add(pilha);
+            }
         }
         return flechas;
     }
@@ -138,28 +159,30 @@ public final class Aljava {
     private static void escolherFlecha(LivingGetProjectileEvent e) {
         ItemStack arma = e.getProjectileWeaponItemStack();
         if (!(e.getEntity() instanceof Player jogador) || !(arma.getItem() instanceof ProjectileWeaponItem tipo)) return;
-        ItemStack aljava = vestida(jogador);
-        if (aljava.isEmpty()) return;
+        List<ItemStack> aljavas = comigo(jogador);
+        if (aljavas.isEmpty()) return;
         // A munição que o jogador põe na outra mão foi escolhida por ele: continua na frente.
         if (!ProjectileWeaponItem.getHeldProjectile(jogador, tipo.getSupportedHeldProjectiles(arma)).isEmpty()) return;
         boolean noServidor = !jogador.level().isClientSide;
         if (noServidor) descontar(jogador);
         Predicate<ItemStack> serve = tipo.getAllSupportedProjectiles(arma);
-        NonNullList<ItemStack> flechas = abrir(aljava);
-        for (int i = 0; i < flechas.size(); i++) {
-            ItemStack pilha = flechas.get(i);
-            if (pilha.isEmpty() || !serve.test(pilha)) continue;
-            if (noServidor) {
-                // Quem pedir duas vezes antes de atirar recebe a mesma pilha, para o desconto não se perder.
-                Entrega ultima = ENTREGAS.get(jogador);
-                if (ultima != null && ultima.aljava == aljava && ultima.espaco == i && ItemStack.matches(ultima.pilha, pilha)) {
-                    pilha = ultima.pilha;
-                } else {
-                    ENTREGAS.put(jogador, new Entrega(aljava, i, pilha, pilha.getCount()));
+        for (ItemStack aljava : aljavas) {
+            NonNullList<ItemStack> flechas = abrir(aljava);
+            for (int i = 0; i < flechas.size(); i++) {
+                ItemStack pilha = flechas.get(i);
+                if (pilha.isEmpty() || !serve.test(pilha)) continue;
+                if (noServidor) {
+                    // Quem pedir duas vezes antes de atirar recebe a mesma pilha, para o desconto não se perder.
+                    Entrega ultima = ENTREGAS.get(jogador);
+                    if (ultima != null && ultima.aljava == aljava && ultima.espaco == i && ItemStack.matches(ultima.pilha, pilha)) {
+                        pilha = ultima.pilha;
+                    } else {
+                        ENTREGAS.put(jogador, new Entrega(aljava, i, pilha, pilha.getCount()));
+                    }
                 }
+                e.setProjectileItemStack(pilha);
+                return;
             }
-            e.setProjectileItemStack(pilha);
-            return;
         }
     }
 
@@ -182,7 +205,7 @@ public final class Aljava {
         ItemStack flechas = solto.getItem();
         if (jogador.level().isClientSide || e.canPickup().isFalse() || solto.hasPickUpDelay() || !aceita(flechas)) return;
         ItemStack tipo = flechas.copy();
-        int entraram = guardar(vestida(jogador), flechas);
+        int entraram = guardarComigo(jogador, flechas);
         if (entraram == 0) return;
         jogador.take(solto, entraram);
         jogador.awardStat(Stats.ITEM_PICKED_UP.get(tipo.getItem()), entraram);
@@ -196,7 +219,7 @@ public final class Aljava {
 
     /** A flecha cravada num bloco. */
     public static boolean recolher(Player jogador, ItemStack flecha) {
-        return guardar(vestida(jogador), flecha) > 0 && flecha.isEmpty();
+        return guardarComigo(jogador, flecha) > 0 && flecha.isEmpty();
     }
 
     /** {@code espaco}: onde a aljava está no inventário, ou -1 para a que está vestida. */

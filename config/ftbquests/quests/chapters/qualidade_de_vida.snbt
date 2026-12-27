@@ -257,6 +257,29 @@
 			y: 0.0d
 		}
 		{
+			dependencies: ["1E1E345377325FA5"]
+			icon: {
+				id: "minecraft:leather_boots"
+			}
+			id: "37F99331644430F2"
+			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "21486D78E20C80BC"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 0.8d
+			tags: ["opcional"]
+			tasks: [{
+				id: "74A6479ADA5B6D09"
+				type: "checkmark"
+			}]
+			x: -3.75d
+			y: 0.0d
+		}
+		{
 			dependencies: ["0D1CE8929EAC08AD"]
 			icon: {
 				id: "minecraft:enchanting_table"

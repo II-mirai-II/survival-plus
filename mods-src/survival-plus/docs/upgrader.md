@@ -25,7 +25,8 @@ O mod dá um preço a todo item registrado. O que não tem receita comum recebe 
 - **Teto de 2.000 por giro** (5 diamantes, ou 80 ferros). Cada giro cheio rende em média 4 diamantes, por 80 ferros. Sem o limite de giros, uma fazenda de ferro grande vira diamante no ritmo em que produz. Um lingote de netherita (10.200) sai em 16% dos giros cheios.
 - **A sobra volta.** O mod gastava a pilha inteira, mesmo com a chance no máximo. Agora só vai o que aumenta a chance.
 - **O prêmio vai para o inventário.** No mod, ele ficava no espaço da aposta, e outro clique em girar o apostaria. Com o inventário cheio, ele espera ali.
-- **Som a 40% do original** (desde a 1.3.1 do mod, a pedido do mirai). O mod toca o resultado duas vezes: na tela de quem gira (0,35, igual à roleta e aos cliques) e no mundo, para quem está perto (0,7). As duas baixam juntas, pelo `VOLUME` em `Regras.java`. O volume fica no código: mudar pede uma versão nova do pack.
+- **Som a 10% do original** (desde a 1.4.0 do mod; o mirai comparou 100, 40, 20 e 10% de ouvido e escolheu). O mod toca o resultado duas vezes: na tela de quem gira (0,35, igual à roleta e aos cliques) e no mundo, para quem está perto (0,7). As duas baixam juntas, pelo `VOLUME` em `Regras.java`. O volume fica no código: mudar pede uma versão nova do pack.
+- **Os textos dos itens aparecem** (desde a 1.4.0). O mod não mostrava nada ao passar o mouse no inventário e na aposta, e a lista de prêmios só dizia nome, valor e chance. Agora vem o texto completo do item, com encantamentos, efeitos e descrição.
 - **Só item comum.** Encantado, com nome ou com algo guardado dentro não entra na aposta. Ferramenta gasta entra, valendo menos.
 
 ## Ajustar

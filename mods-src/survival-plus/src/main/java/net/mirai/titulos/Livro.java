@@ -4,6 +4,7 @@ import com.mojang.logging.LogUtils;
 import dev.ftb.mods.ftbquests.quest.Chapter;
 import dev.ftb.mods.ftbquests.quest.ServerQuestFile;
 import dev.ftb.mods.ftbquests.quest.TeamData;
+import it.unimi.dsi.fastutil.longs.LongSet;
 import java.lang.reflect.Field;
 import java.util.HashSet;
 import java.util.Optional;
@@ -12,14 +13,17 @@ import net.minecraft.server.level.ServerPlayer;
 import org.slf4j.Logger;
 
 /**
- * O que o time do jogador já completou no Livro de Missões. O progresso do FTB Quests é do time (a party do FTB
- * Teams), então quem entra num time que já completou um capítulo também o tem.
+ * Os capítulos do Livro de Missões que o jogador completou. O progresso do FTB Quests é do time; para os títulos, conta o
+ * que cada um fez ({@link Individual}), menos nos portais, que o grupo abre junto.
  */
 public final class Livro {
     private static final Logger LOG = LogUtils.getLogger();
 
     /** O FTB Quests não expõe o nome do arquivo do capítulo, que é a chave dele em {@code quests-src}. */
     private static final Field ARQUIVO = campoArquivo();
+
+    /** Os capítulos que valem para o time inteiro: a party do Dynamic Portals abre os portais junto. */
+    public static final Set<String> DO_TIME = Set.of("portal_nether", "portal_end");
 
     private static final Set<String> AVISADOS = new HashSet<>();
 
@@ -45,16 +49,19 @@ public final class Livro {
         }
     }
 
-    /** Arquivos dos capítulos que o time do jogador completou. Vazio se o livro ainda não carregou. */
+    /** Arquivos dos capítulos que contam como completos para o jogador. Vazio se o livro ainda não carregou. */
     static Set<String> capitulosCompletos(ServerPlayer player) {
         Set<String> completos = new HashSet<>();
         if (ARQUIVO == null) return completos;
         Optional<ServerQuestFile> arquivo = ServerQuestFile.getInstance();
         if (arquivo.isEmpty()) return completos;
         Optional<TeamData> time = arquivo.get().getTeamData(player);
-        if (time.isEmpty()) return completos;
+        LongSet feitas = Dados.de(player.server).feitas.get(player.getUUID());
+        if (time.isEmpty() || feitas == null) return completos;
         for (Chapter capitulo : arquivo.get().getAllChapters()) {
-            if (!capitulo.getQuests().isEmpty() && time.get().isCompleted(capitulo)) completos.add(arquivo(capitulo));
+            if (capitulo.getQuests().isEmpty()) continue;
+            String chave = arquivo(capitulo);
+            if (DO_TIME.contains(chave) ? time.get().isCompleted(capitulo) : Individual.completou(capitulo, feitas)) completos.add(chave);
         }
         return completos;
     }

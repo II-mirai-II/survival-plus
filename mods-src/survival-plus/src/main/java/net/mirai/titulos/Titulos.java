@@ -57,6 +57,8 @@ public final class Titulos {
     /** Espera depois da entrada para o FTB Teams montar o time do jogador. */
     private static final int ESPERA_ENTRADA = 40;
     private static final int INTERVALO_CONFERIR = 200;
+    /** De quanto em quanto tempo se olha o que cada um tem na mão e onde está: um item de passagem também conta. */
+    private static final int INTERVALO_INDIVIDUAL = 20;
 
     private final Map<UUID, Integer> entrando = new HashMap<>();
     private boolean reenviarAtivos;
@@ -137,6 +139,7 @@ public final class Titulos {
             ServerPlayer player = server.getPlayerList().getPlayer(entrada.getKey());
             if (player == null) continue;
             Servico.conferir(player);
+            Servico.enviarFeitas(player);
             Servico.apresentarCoroas(player);
             // Na primeira entrada o Novato só passa a valer agora.
             Efeitos.aplicar(player, Dados.de(server).emUso(player.getUUID()));
@@ -145,6 +148,12 @@ public final class Titulos {
         if (agora % INTERVALO_CONFERIR == 0) {
             for (ServerPlayer player : server.getPlayerList().getPlayers()) {
                 if (!entrando.containsKey(player.getUUID())) Servico.conferir(player);
+            }
+        }
+        for (ServerPlayer player : server.getPlayerList().getPlayers()) {
+            // Cada um no seu tick, para não juntar a conta de todos.
+            if ((agora + player.getId()) % INTERVALO_INDIVIDUAL == 0 && !entrando.containsKey(player.getUUID()) && Individual.conferir(player)) {
+                Servico.enviarFeitas(player);
             }
         }
         if (reenviarAtivos) {
