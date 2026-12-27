@@ -1,5 +1,5 @@
 <!--
-Canal 👾・confiabilidade do Discord. GERADO por "node tools/virustotal.mjs" em 27/12/2026, 18:55:39: não edite à mão.
+Canal 👾・confiabilidade do Discord. GERADO por "node tools/virustotal.mjs" em 27/12/2026, 20:21:33: não edite à mão.
 Para mudar os textos, mude a ferramenta. As fotos ficam em .cache/virustotal/fotos (fora do git).
 Publicar: node tools/virustotal.mjs --publicar (ou node tools/discord.mjs confiabilidade --publicar).
 -->
@@ -20,24 +20,24 @@ Não precisa acreditar só na gente:
 
 ---
 
-# 🚀 Mirai Launcher 2.5.8
+# 🚀 Mirai Launcher 2.5.9
 Instalador · `Mirai-Launcher-Setup.exe`
 
 ✅ **Nenhum dos 66 antivírus encontrou nada**
 
-🔗 <https://www.virustotal.com/gui/file/1dcb3de9ad1e906688854ee70dc074453587a148a16a83d923dc45c12c0b6a74>
--# Analisado em 27/12/2026 · SHA-256: `1dcb3de9ad1e906688854ee70dc074453587a148a16a83d923dc45c12c0b6a74`
+🔗 <https://www.virustotal.com/gui/file/f014cc92bff47671162738bf2dcf98477ca2c83121b6f3998ee94aff68489b5f>
+-# Analisado em 27/12/2026 · SHA-256: `f014cc92bff47671162738bf2dcf98477ca2c83121b6f3998ee94aff68489b5f`
 [anexo: .cache/virustotal/fotos/launcher.png]
 
 ---
 
-# 🔄 Survival Plus Updater 1.0.0
+# 🔄 Survival Plus Updater 1.0.1
 Programa · `Survival-Plus-Updater.exe`
 
 ✅ **Nenhum dos 70 antivírus encontrou nada**
 
-🔗 <https://www.virustotal.com/gui/file/c1f738d9bfc64f477462e3d294eba0be0076c91999c1311142d17ef683104052>
--# Analisado em 25/12/2026 · SHA-256: `c1f738d9bfc64f477462e3d294eba0be0076c91999c1311142d17ef683104052`
+🔗 <https://www.virustotal.com/gui/file/84870224808b7455ccc8c0577115cec994aba31936baeca0269c962acecd07a6>
+-# Analisado em 27/12/2026 · SHA-256: `84870224808b7455ccc8c0577115cec994aba31936baeca0269c962acecd07a6`
 [anexo: .cache/virustotal/fotos/updater.png]
 
 ---
@@ -56,10 +56,10 @@ Modpack para Prism e Modrinth App · `Survival-Plus.mrpack`
 # 🗜️ Survival Plus 2.3.0 completo
 Zip com todos os arquivos, mods do grupo inclusos · `Survival-Plus-Completo.zip`
 
-✅ **Nenhum dos 35 antivírus encontrou nada**
+✅ **Nenhum dos 34 antivírus encontrou nada**
 
-🔗 <https://www.virustotal.com/gui/file/cbdd5bb1d1cd16b99a8f3c9758c6fe7845cae89ee84ff92e254564200cae2781>
--# Analisado em 27/12/2026 · SHA-256: `cbdd5bb1d1cd16b99a8f3c9758c6fe7845cae89ee84ff92e254564200cae2781`
+🔗 <https://www.virustotal.com/gui/file/81c95ba25b8993d578ffbbed6134d220664786c1e55f3732608b56176d63201a>
+-# Analisado em 27/12/2026 · SHA-256: `81c95ba25b8993d578ffbbed6134d220664786c1e55f3732608b56176d63201a`
 [anexo: .cache/virustotal/fotos/zip.png]
 
 ---
