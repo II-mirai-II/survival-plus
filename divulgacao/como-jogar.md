@@ -57,9 +57,9 @@ Ao abrir, ele mostra os launchers do seu PC:
 # 🧰 Outras formas de baixar
 Também para quem tem Minecraft original.
 
-**CurseForge:** perfil do Survival Plus 2.4.1, válido até **04/01**
-<https://www.curseforge.com/minecraft/share/ST6dbeBt>
-No app: **Import > Use Profile Code** > `ST6dbeBt`. Depois, o **Atualizar** no Updater (mensagem acima), senão o servidor recusa a entrada.
+**CurseForge:** perfil do Survival Plus 2.4.2, válido até **04/01**
+<https://www.curseforge.com/minecraft/share/RkkzLjCz>
+No app: **Import > Use Profile Code** > `RkkzLjCz`. Depois, o **Atualizar** no Updater (mensagem acima), senão o servidor recusa a entrada.
 -# Código vencido? Crie no CurseForge um perfil vazio (**Minecraft 1.21.1** e **NeoForge 21.1.268**) e, no Updater, use **Instalar aqui > Usar este perfil**.
 
 **.mrpack (Prism e Modrinth App, sem o Updater)**
@@ -104,6 +104,7 @@ O mod **Distant Horizons** desenha montanhas, vilas e construções muito além 
 3. Abra o jogo. A configuração já vem pronta: 4 km de horizonte, num ajuste leve. Em **Opções > Vídeo**, deixe a **Distância de renderização** em até 10.
 4. Com o shader Complementary, a neblina esconde parte do horizonte: nas opções do shader, em **Atmosphere > Fog**, ponha **Atmospheric Fog Distance** em 300.
 -# Outra versão do mod pode não funcionar no servidor. O Updater não apaga esse arquivo.
+-# Seu pack já passou pela 2.4.0 ou 2.4.1? Apague **config/DistantHorizons.toml** e clique em Jogar: ele volta com o ajuste novo, bem mais leve.
 
 **Ficou pesado?** Em **Opções**, o botão ao lado do campo de visão abre o menu do mod: baixe a **qualidade** ou a **distância**. Para desligar de vez, tire o arquivo da pasta **mods**.
 -# Na primeira vez, o jogo fica mais pesado por uns 3 minutos, enquanto o terreno chega: um aviso aparece no canto da tela. Depois, ele fica guardado no seu PC e aparece na hora.

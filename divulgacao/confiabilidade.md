@@ -1,5 +1,5 @@
 <!--
-Canal 👾・confiabilidade do Discord. GERADO por "node tools/virustotal.mjs" em 28/12/2026, 07:29:19: não edite à mão.
+Canal 👾・confiabilidade do Discord. GERADO por "node tools/virustotal.mjs" em 28/12/2026, 12:43:17: não edite à mão.
 Para mudar os textos, mude a ferramenta. As fotos ficam em .cache/virustotal/fotos (fora do git).
 Publicar: node tools/virustotal.mjs --publicar (ou node tools/discord.mjs confiabilidade --publicar).
 -->
@@ -20,13 +20,13 @@ Não precisa acreditar só na gente:
 
 ---
 
-# 🚀 Mirai Launcher 2.7.0
+# 🚀 Mirai Launcher 2.7.1
 Instalador · `Mirai-Launcher-Setup.exe`
 
 ✅ **Nenhum dos 67 antivírus encontrou nada**
 
-🔗 <https://www.virustotal.com/gui/file/c2b7a6cdbd1507fd341c8914c4397041ebb88d2f78ac70b3a42fc627707ebf4b>
--# Analisado em 28/12/2026 · SHA-256: `c2b7a6cdbd1507fd341c8914c4397041ebb88d2f78ac70b3a42fc627707ebf4b`
+🔗 <https://www.virustotal.com/gui/file/5d5436271320ccb9afc96fa5c426ea29bd6da75e37ce2b3e5ee8a2bc10336ae2>
+-# Analisado em 28/12/2026 · SHA-256: `5d5436271320ccb9afc96fa5c426ea29bd6da75e37ce2b3e5ee8a2bc10336ae2`
 [anexo: .cache/virustotal/fotos/launcher.png]
 
 ---
@@ -42,24 +42,24 @@ Programa · `Survival-Plus-Updater.exe`
 
 ---
 
-# 📦 Survival Plus 2.4.1
+# 📦 Survival Plus 2.4.2
 Modpack para Prism e Modrinth App · `Survival-Plus.mrpack`
 
 ✅ **Nenhum dos 63 antivírus encontrou nada**
 
-🔗 <https://www.virustotal.com/gui/file/952c8b945df5defe69b9d84d9db0c602090a26c44bef93ed12ffdc6bf6ac6b87>
--# Analisado em 28/12/2026 · SHA-256: `952c8b945df5defe69b9d84d9db0c602090a26c44bef93ed12ffdc6bf6ac6b87`
+🔗 <https://www.virustotal.com/gui/file/125a926e4e87e19cbf29472ce397a45b04339fa36ad17e8955b747e1d3374975>
+-# Analisado em 28/12/2026 · SHA-256: `125a926e4e87e19cbf29472ce397a45b04339fa36ad17e8955b747e1d3374975`
 [anexo: .cache/virustotal/fotos/mrpack.png]
 
 ---
 
-# 🗜️ Survival Plus 2.4.1 completo
+# 🗜️ Survival Plus 2.4.2 completo
 Zip com todos os arquivos, mods do grupo inclusos · `Survival-Plus-Completo.zip`
 
-✅ **Nenhum dos 36 antivírus encontrou nada**
+✅ **Nenhum dos 34 antivírus encontrou nada**
 
-🔗 <https://www.virustotal.com/gui/file/36f0f0a607334189de7d43c433b85ebb1d67012893b344756a73fef27e61d2f4>
--# Analisado em 28/12/2026 · SHA-256: `36f0f0a607334189de7d43c433b85ebb1d67012893b344756a73fef27e61d2f4`
+🔗 <https://www.virustotal.com/gui/file/604cd990e68cfca536ad56f21e7908f3031c055f444b98993f89ba61abe7bc7c>
+-# Analisado em 28/12/2026 · SHA-256: `604cd990e68cfca536ad56f21e7908f3031c055f444b98993f89ba61abe7bc7c`
 [anexo: .cache/virustotal/fotos/zip.png]
 
 ---
@@ -74,10 +74,10 @@ Zip com todos os arquivos, mods do grupo inclusos · `Survival-Plus-Completo.zip
 ## 🔐 Tailscale 1.106.6
 Instalador oficial · `tailscale-setup-1.106.6.exe`
 
-✅ **Nenhum dos 69 antivírus encontrou nada**
+✅ **Nenhum dos 66 antivírus encontrou nada**
 
 ℹ️ O instalador é assinado digitalmente pela Tailscale Inc. (assinatura conferida em 22/12/2026), e o Microsoft Defender do próprio Windows, atualizado e com a proteção na nuvem ligada, não acusa nada nele (testado em 22/12/2026).
 
 🔗 <https://www.virustotal.com/gui/file/91d41e542cf8869f071e3c7cc6d4b932fc7003d32d23e61a092cfcddea047045>
--# Analisado em 27/12/2026 · SHA-256: `91d41e542cf8869f071e3c7cc6d4b932fc7003d32d23e61a092cfcddea047045`
+-# Analisado em 28/12/2026 · SHA-256: `91d41e542cf8869f071e3c7cc6d4b932fc7003d32d23e61a092cfcddea047045`
 [anexo: .cache/virustotal/fotos/tailscale.png]
