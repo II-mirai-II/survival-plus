@@ -106,4 +106,4 @@ O mod **Distant Horizons** desenha montanhas, vilas e construções muito além 
 -# Outra versão do mod pode não funcionar no servidor. O Updater não apaga esse arquivo.
 
 **Ficou pesado?** Em **Opções**, o botão ao lado do campo de visão abre o menu do mod: baixe a **qualidade** ou a **distância**. Para desligar de vez, tire o arquivo da pasta **mods**.
--# Na primeira vez, o terreno chega aos poucos. Ele fica guardado no seu PC e, depois, aparece na hora.
+-# Na primeira vez, o jogo fica mais pesado por uns 3 minutos, enquanto o terreno chega: um aviso aparece no canto da tela. Depois, ele fica guardado no seu PC e aparece na hora.

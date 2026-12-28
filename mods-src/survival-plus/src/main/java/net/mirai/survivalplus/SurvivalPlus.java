@@ -6,6 +6,7 @@ import net.mirai.claimguard.ClaimGuard;
 import net.mirai.correcoes.cliente.LuzesDeBlocos;
 import net.mirai.escavar.Escavar;
 import net.mirai.fluidez.Fluidez;
+import net.mirai.horizonte.Horizonte;
 import net.mirai.medidor.Medidor;
 import net.mirai.obeliscos.Obeliscos;
 import net.mirai.ranking.Ranking;
@@ -34,6 +35,7 @@ public final class SurvivalPlus {
             new Medidor(modBus);
             LuzesDeBlocos.liga(modBus);
             Fluidez.liga(modBus);
+            Horizonte.liga();
         }
         // Só no servidor do grupo: no jogo de cada um, estas partes não têm o que fazer.
         if (FMLEnvironment.dist == Dist.DEDICATED_SERVER) {

@@ -1668,7 +1668,7 @@
       "url": "https://cdn.modrinth.com/data/TDdoftI1/versions/weAqEPWr/enhancedai-4.3.9.1.jar",
       "sha1": "980a338da69f45f12419809278c47e6b68cc2901",
       "size": 1472089,
-      "latest": "4.3.10.0",
+      "latest": "4.3.10.1",
       "requiredBy": [],
       "side": "ambos",
       "curseforge": {
@@ -3264,7 +3264,7 @@
       "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/Knz2URAH/moonlight-1.21.1-3.9.7-neoforge.jar",
       "sha1": "54524dfe517241d70a1702b39c1da881cfc3cdc4",
       "size": 2394080,
-      "latest": "1.21.1-3.9.9",
+      "latest": "1.21.1-3.9.10",
       "requiredBy": [
         "mmmmmmmmmmmm",
         "smarter-farmers-farmers-replant"

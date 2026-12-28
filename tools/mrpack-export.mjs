@@ -47,8 +47,11 @@ const manifest = JSON.parse(readFileSync(join(ROOT, 'mirai-pack.json'), 'utf8'))
 
 /** Nível de gráficos fixo (o launcher escolhe pela máquina; aqui não dá). */
 const PRESET = 'medio'
-/** O horizonte para quem puser o Distant Horizons à mão: longe, no ajuste que pesa menos (a distância quase não pesa). */
-const HORIZON = { distance: 256, quality: 'baixa', shader: 'complementary' }
+/**
+ * O horizonte para quem puser o Distant Horizons à mão: longe, no ajuste que pesa menos (a distância quase não pesa). Os
+ * fios são os do launcher num PC de 12 (horizonThreads); a metade, que é o padrão do mod, pesa demais na primeira vez.
+ */
+const HORIZON = { distance: 256, quality: 'baixa', shader: 'complementary', threads: 3 }
 const SESSION_CSL = 'http://100.96.77.4:25585/csl/'
 /** Formato de resource pack do Minecraft 1.21.1. */
 const PACK_FORMAT = 34

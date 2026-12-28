@@ -86,5 +86,10 @@
   "survivalplus.upgrader.portais": "Itens do Nether e do End: só com o portal aberto",
   "survivalplus.upgrader.comum": "Encantados, chefes, relíquias e máquinas não entram",
   "survivalplus.upgrader.sorte_grande": "★ %s tirou a sorte grande no Upgrader: %s, com %s%% de chance!",
-  "survivalplus.upgrader.espera": "VOLTA EM %s"
+  "survivalplus.upgrader.espera": "VOLTA EM %s",
+
+  "survivalplus.horizonte.chegando": "Horizonte a caminho",
+  "survivalplus.horizonte.chegando.texto": "O terreno distante está chegando do servidor. O jogo fica mais pesado por uns 3 minutos, só nesta primeira vez.",
+  "survivalplus.horizonte.pronto": "Horizonte pronto",
+  "survivalplus.horizonte.pronto.texto": "O terreno distante chegou e fica guardado neste computador."
 }

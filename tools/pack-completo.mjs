@@ -155,8 +155,8 @@ em PC mais fraco, jogue sem. A configuração já vem pronta neste pack.
 2. No jogo, em Opções > Vídeo, deixe a Distância de renderização em até 10.
 3. Com o shader Complementary, a neblina esconde parte do horizonte. Nas opções do shader,
   em Atmosphere > Fog, ponha Atmospheric Fog Distance em 300.
-O horizonte vem do servidor aos poucos, nos primeiros minutos. Para desligar, tire o
-arquivo da pasta mods.
+Na primeira vez, o jogo fica mais pesado por uns 3 minutos, enquanto o terreno chega do
+servidor. Para desligar, tire o arquivo da pasta mods.
 
 ` : ''}ATUALIZAR PARA UMA VERSÃO NOVA
 1. Baixe o zip novo: o link do Discord entrega sempre a versão mais recente.

@@ -26,6 +26,8 @@ dependencies {
     compileOnly files("../../.cache/jars/${lockJar('curios')}")
     // Correções: a opção das luzes dinâmicas que ninguém usa.
     compileOnly files("../../.cache/jars/${lockJar('sodium-dynamic-lights')}")
+    // Correções de desempenho: o Distant Horizons, o Iris e o minimapa do Xaero são alvos de mixins.
+    compileOnly files("../../.cache/jars/${lockJar('distanthorizons')}", "../../.cache/jars/${lockJar('iris')}", "../../.cache/jars/${lockJar('xaeros-minimap')}")
     // Upgrader: os preços e as regras do grupo são mixins nele.
     compileOnly files("../../.cache/jars/${lockJar('upgrade-items')}")
 }

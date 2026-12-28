@@ -86,5 +86,10 @@
   "survivalplus.upgrader.portais": "Nether and End items: only once the portal is open",
   "survivalplus.upgrader.comum": "No enchanted items, boss loot, relics or machines",
   "survivalplus.upgrader.sorte_grande": "★ %s hit the jackpot on the Upgrader: %s, at %s%% odds!",
-  "survivalplus.upgrader.espera": "BACK IN %s"
+  "survivalplus.upgrader.espera": "BACK IN %s",
+
+  "survivalplus.horizonte.chegando": "Horizon on its way",
+  "survivalplus.horizonte.chegando.texto": "Distant terrain is coming from the server. The game runs heavier for about 3 minutes, only this first time.",
+  "survivalplus.horizonte.pronto": "Horizon ready",
+  "survivalplus.horizonte.pronto.texto": "The distant terrain has arrived and stays saved on this computer."
 }

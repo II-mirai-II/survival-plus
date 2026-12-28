@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "name": "Survival Plus",
-  "version": "2.4.1",
+  "version": "2.4.2",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
@@ -13,7 +13,7 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha1": "dfee5d00f9916a739edbab451ed97cde7a016e61",
+      "sha1": "890f9a0bdd4b87c5b47961f0920df93f783af21d",
       "size": 393
     },
     {
@@ -28,8 +28,8 @@
     },
     {
       "path": "config/DistantHorizons.toml",
-      "sha1": "3598854fd70e886da1b8d763720d7164c10af03c",
-      "size": 1461
+      "sha1": "dcaea84ecbbbfb679003ad881142d6d94e20b5d1",
+      "size": 1811
     },
     {
       "path": "config/dynamicportals-common.toml",
@@ -1215,9 +1215,9 @@
       "url": "https://cdn.modrinth.com/data/ayPU0OHc/versions/aLLYkEeX/structure_layout_optimizer-neoforge-1.0.14.jar"
     },
     {
-      "path": "mods/survivalplus-1.5.0.jar",
-      "sha1": "9e22d59b176d908070775c1c7071eb629a27b816",
-      "size": 348248
+      "path": "mods/survivalplus-1.6.0.jar",
+      "sha1": "13804de6051cfb48f9637e74a3bcb53b93c960b5",
+      "size": 361155
     },
     {
       "path": "mods/t_and_t-fabric-neoforge-1.13.11.jar",

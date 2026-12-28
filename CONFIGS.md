@@ -144,21 +144,26 @@ Pedido do mirai em 27/12/2026. A página **Horizontes** do launcher liga o [Dist
 
 ### O par: distância de renderização × horizonte
 
-As duas opções disputam o mesmo tempo da placa, então o launcher escolhe as duas juntas. Medido em 27/12/2026 numa GTX 1660 com Ryzen 5 3600, Complementary no Médio, 1080p, no mais pesado de dois lugares do mapa do servidor. Entre parênteses, o FPS:
+As duas opções disputam o mesmo tempo da placa, então o launcher escolhe as duas juntas. Medido em 28/12/2026, já com as correções do mod do grupo (Horizonte leve e Minimapa leve), numa GTX 1660 com Ryzen 5 3600, 1080p, ligado a um servidor. Em FPS, com 4 km de horizonte:
 
-| Distância de renderização | Sem horizonte | Baixa, 2 km | Média, 2 km | Alta, 2 km |
-|---|---|---|---|---|
-| 8 | 7,2 ms (117) | 10,7 ms (85) | 11,0 ms (91) | 12,8 ms (78) |
-| 10 | 7,3 ms (110) | | | |
-| 12 | 8,8 ms (101) | 10,8 ms (86) | 11,2 ms (85) | 12,9 ms (75) |
+| Lugar | Distância de renderização | Sem horizonte | Baixa | Média | Alta |
+|---|---|---|---|---|---|
+| O mais pesado, Alto | 8 | 124 | | 86 | |
+| | 10 | 122 | | 89 | |
+| | 12 | 111 a 121 | 90 | 85 a 88 | 74 |
+| Base do mirai, Alto | 10 | 129 a 141 | | 110 | 94 |
+| Base do mirai, Médio | 10 | 147 a 161 | 133 | 128 | 115 |
+| Base do mirai, sem shader | 10 | 326 | 256 | 229 | 165 |
 
 O que isso decide:
 
-- **Baixar a distância de renderização não devolve o FPS do horizonte.** Entre 8 e 12 a diferença com o horizonte ligado é de 0,2 ms. Por isso a sugestão usa 10, e 8 só no par mais leve: perto do jogador, o terreno de verdade é mais bonito que o do mod.
+- **Baixar a distância de renderização não devolve o FPS do horizonte.** De 12 para 8, a diferença com ele ligado some no ruído. Por isso a sugestão usa 10, e 8 só no par mais leve: perto do jogador, o terreno de verdade é mais bonito que o do mod.
 - **12 perde no voo:** o 1% mais lento cai de 40 a 43 FPS para 24 a 39, porque há mais chunks para montar. Só o par mais bonito, para PC com folga, usa 12.
-- **A distância do horizonte quase não pesa.** De 2 para 4 km, soma 0,1 ms na Baixa, 0,6 na Média e 1,2 na Alta; de 4 para 6 km, nada. Por isso os pares começam em 4 km.
-- **O que pesa é ligar:** de 3,5 ms (Baixa) a 5,6 ms (Alta). Voando a 4 km, Baixa e Média empatam (de 90 a 95 FPS) e a Alta faz 76.
-- **Sem shader é barato:** de 1,4 ms (Baixa) a 4,8 ms (Alta).
+- **A distância do horizonte quase não pesa.** De 2 para 4 km, na base, o Médio vai de 134 para 133 FPS na Baixa e de 133 para 128 na Média. Por isso os pares começam em 4 km.
+- **O que pesa é ligar:** no lugar mais pesado, 2,4 ms na placa com a Baixa, 2,9 com a Média e 4,9 com a Alta. O processador também paga, de 0,7 a 1,9 ms, porque decide o que desenhar de longe.
+- **Sem shader é barato:** de 0,8 ms (Baixa) a 3 ms (Alta).
+
+**A conta do launcher contra a realidade:** com esta tabela (`cost`), ela foi comparada com 71 medições em três lugares. Nos dois mais pesados, erra de -5 a +4%. Na base do mirai, mais leve, fica de 3% acima a 28% abaixo do real. A tabela anterior, feita antes das correções e com a janela de carregamento do NeoForge no caminho, chegava a ficar 39% abaixo com o horizonte e prometia até 13% a mais sem ele.
 
 **Os pares (`steps`), do mais bonito ao mais leve:**
 
@@ -171,7 +176,7 @@ O que isso decide:
 
 O launcher estima o FPS de cada par em cada nível do shader e fica com o mais bonito que entrega os quadros do monitor do jogador, ou o mais perto disso (a regra está no README do launcher, "A sugestão"). A distância de renderização do par nunca passa da que o nível já usava. Se nem o par mais leve segura o piso (60 FPS, ou 85 em monitor de 120 Hz ou mais), a sugestão é deixar desligado.
 
-**A Mínima fica fora da sugestão:** é a mais leve (1,5 ms), mas o mar vira uma chapa azul e as torres viram blocos. Quem quiser escolhe à mão.
+**A Mínima fica fora da sugestão:** é a mais leve (1 ms), mas o mar vira uma chapa azul e as torres viram blocos. Quem quiser escolhe à mão.
 
 **Os outros shaders (`cost.factor`)** pagam uma fração do que o Complementary paga: Hysteria 0,26, Derivative 0,30, iterationT 0,32, Photon 0,63, Eclipse 0,77, Bliss 0,81 e Solas 1,11.
 
@@ -236,9 +241,29 @@ O mod entra no pack só no servidor (`sides`). Quem não o tem entra normalmente
 | `generatorPlan`, `chunkGeneratorMode` | `CHUNKS_ONLY`, `PRE_EXISTING_ONLY` | Com o primeiro em `DISABLED`, de qualquer um dos lados, os pedidos do jogador não são atendidos. |
 | `numberOfThreads` | 2 | O processador é do jogo. |
 | `serverId`, `serverKey` | fixos | São o nome do mapa no PC de cada jogador. Se mudarem, todos baixam o horizonte de novo. Num mundo novo, troque o `serverKey`. |
-| `playerBandwidthLimit`, `globalBandwidthLimit` | 500 e 2.000 KB/s | A internet da casa. |
+| `generationRequestRateLimit` | 100 | Quantos pedaços do mapa cada jogador pede por segundo. Vale o menor entre o servidor e o jogador, e por isso está também no `horizontes.json` (`config.always`). |
+| `playerBandwidthLimit`, `globalBandwidthLimit` | 2.000 e 6.000 KB/s | A internet da casa, que manda uns 10.000 KB/s (medido em 28/12/2026). O limite do jogador é tirado pelo launcher (abaixo). |
 | `realTimeUpdateDistanceRadiusInChunks` | 384 | O que alguém constrói aparece no horizonte dos outros. |
 | `enableAutoUpdater` | `false` | A versão precisa ser a do pack. |
+
+**A primeira vez** (medido em 28/12/2026 na base do mirai, com o servidor de teste no mesmo PC; Ryzen 5 3600, 4 km na Média). O mirai viu 60 FPS onde o launcher prometia 100, e o culpado era este carregamento:
+
+| | Padrão do mod | Como ficou |
+|---|---|---|
+| Paisagem completa | 40 s | 30 a 45 s |
+| Processador livre de novo | uns 18 minutos (estimado pelo ritmo) | **3 minutos** |
+| Pedaços baixados | uns 14 mil | **354** |
+| Espaço no PC do jogador | 480 MB | **153 MB** |
+| Núcleos ocupados enquanto carrega | 6,5 | 3,5 |
+| FPS depois de 1 minuto | 76 a 86 | 101 a 121 |
+
+O que muda isso, tudo em `config.always` do `horizontes.json`, menos o último:
+
+- **`surfaceRegenMaxDistancePercent = "0.0"`: o que mais pesa.** Com a paisagem pronta, o mod continuava baixando o detalhe máximo de **toda** a área, até do que está a 4 km e aparece simplificado. O texto dele diz que a opção só vale para outro modo de geração, mas o código também a usa no que vem do servidor. O detalhe de um lugar continua chegando quando o jogador se aproxima.
+- **`playerBandwidthLimit = 0` no jogador:** ele tem um limite próprio, de 500 KB/s, e vale o menor entre o dele e o do servidor. Sem tirar o dele, mudar o do servidor não faz nada.
+- **Um quarto dos núcleos** (`horizonThreads`, no launcher), e não a metade: 6 fios em vez de 3 só adiantavam o mapa em 20%.
+
+O mod do grupo avisa na tela quando o mapa começa a chegar e quando ele chegou (`docs/horizonte.md` do mod).
 
 **Aviso inofensivo no log, uma vez por abertura:** `Failed to create cached rough sampler` (`ClassCastException` com o C2ME). É de um modo de geração que não usamos, e o próprio mod troca de método sozinho.
 

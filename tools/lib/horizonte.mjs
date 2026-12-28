@@ -62,13 +62,14 @@ export function horizonCatalog(h, mod) {
   }
 }
 
-/** Configuração de quem joga sem o Mirai Launcher: o mod completa o que falta (os núcleos, pelo processador). */
-export function horizonToml(h, { distance, quality, shader }, header) {
+/** Configuração de quem joga sem o Mirai Launcher: o mod completa o que falta. */
+export function horizonToml(h, { distance, quality, shader, threads }, header) {
   const settings = {
     ...h.config.always,
     ...h.config.qualities[quality],
     [h.config.keys.distance]: distance,
-    [h.config.keys.overdraw]: h.overdraw[shader] ?? h.overdraw.outro
+    [h.config.keys.overdraw]: h.overdraw[shader] ?? h.overdraw.outro,
+    [h.config.keys.threads]: threads
   }
   const sections = new Map()
   for (const [path, value] of Object.entries(settings)) {

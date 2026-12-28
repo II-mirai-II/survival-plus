@@ -36,6 +36,9 @@ config = "upgrader.mixins.json"
 [[mixins]]
 config = "fluidez.mixins.json"
 
+[[mixins]]
+config = "horizonte.mixins.json"
+
 [[dependencies.survivalplus]]
 modId = "neoforge"
 type = "required"
