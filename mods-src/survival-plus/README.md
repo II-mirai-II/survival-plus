@@ -11,6 +11,7 @@ Um mod só, nos dois lados, com tudo o que o grupo fez para o servidor. **Tudo o
 | [Aljava](docs/aljava.md) | `net.mirai.aljava` | ambos | Guarda as flechas e abastece o arco e a besta sozinha, no inventário ou vestida num espaço de acessório próprio |
 | [Upgrader](docs/upgrader.md) | `net.mirai.upgrader` | ambos | Os preços, a lista e as regras do mod Upgrader (aposta de itens), para ele não furar os portais, os chefes nem as máquinas |
 | [Medidor de FPS](docs/medidor.md) | `net.mirai.medidor` | cliente | FPS, uso e temperatura do processador e da placa de vídeo num canto da tela; quem configura é o Mirai Launcher |
+| [Fluidez](docs/fluidez.md) | `net.mirai.fluidez` | cliente | Resposta rápida (menos atraso entre o mouse e a tela) e upscaler com o FSR 1 da AMD, em qualquer placa; quem decide é o Mirai Launcher |
 | [Obeliscos](docs/obeliscos.md) | `net.mirai.obeliscos` | servidor, e uma tela no cliente | O obelisco (Waystones) que alguém coloca ou ativa entra na lista de viagem de todos |
 | [Boas-vindas](docs/boas-vindas.md) | `net.mirai.boasvindas` | servidor | Mensagem no chat de quem entra (`config/boasvindas.json`) |
 | Correções | `net.mirai.correcoes` | ambos | Falhas de outros mods, corrigidas por mixin (tabela abaixo) |

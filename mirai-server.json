@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "name": "Survival Plus",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
@@ -13,7 +13,7 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha1": "0d0cad35e79815fdaa6a8cf3df081e3fd0c7eea5",
+      "sha1": "16ff1989ce77cedbaba137a6404338bbf15ada21",
       "size": 393
     },
     {
@@ -25,6 +25,11 @@
       "path": "config/carryon-common.toml",
       "sha1": "3e18c74bf77bf15cdd5603a8332f7bc66bb171ba",
       "size": 9239
+    },
+    {
+      "path": "config/DistantHorizons.toml",
+      "sha1": "3598854fd70e886da1b8d763720d7164c10af03c",
+      "size": 1461
     },
     {
       "path": "config/dynamicportals-common.toml",
@@ -596,6 +601,12 @@
       "sha1": "39316243af4b4fea410d4688f1a3e2c888ee0723",
       "size": 2212799,
       "url": "https://cdn.modrinth.com/data/OZhUIuou/versions/U1gvTCze/deployer-1.4.0.jar"
+    },
+    {
+      "path": "mods/DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar",
+      "sha1": "796018fcae060183766e11ae803f8064c722b9e3",
+      "size": 30336220,
+      "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/tEprc6zx/DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar"
     },
     {
       "path": "mods/dummmmmmy-1.21-2.1.2-neoforge.jar",
@@ -1205,9 +1216,9 @@
       "url": "https://cdn.modrinth.com/data/ayPU0OHc/versions/aLLYkEeX/structure_layout_optimizer-neoforge-1.0.14.jar"
     },
     {
-      "path": "mods/survivalplus-1.4.0.jar",
-      "sha1": "bd9d71ef1c2a21e00a71156f1b6d96d8ca3c6e25",
-      "size": 286140
+      "path": "mods/survivalplus-1.5.0.jar",
+      "sha1": "9e22d59b176d908070775c1c7071eb629a27b816",
+      "size": 348248
     },
     {
       "path": "mods/t_and_t-fabric-neoforge-1.13.11.jar",

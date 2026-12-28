@@ -32,6 +32,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { crc32, deflateRawSync } from 'node:zlib'
+import { horizonToml, readHorizon } from './lib/horizonte.mjs'
 import { openZip } from './lib/zip.mjs'
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..')
@@ -46,6 +47,8 @@ const manifest = JSON.parse(readFileSync(join(ROOT, 'mirai-pack.json'), 'utf8'))
 
 /** Nível de gráficos fixo (o launcher escolhe pela máquina; aqui não dá). */
 const PRESET = 'medio'
+/** O horizonte para quem puser o Distant Horizons à mão: longe, no ajuste que pesa menos (a distância quase não pesa). */
+const HORIZON = { distance: 256, quality: 'baixa', shader: 'complementary' }
 const SESSION_CSL = 'http://100.96.77.4:25585/csl/'
 /** Formato de resource pack do Minecraft 1.21.1. */
 const PACK_FORMAT = 34
@@ -239,6 +242,16 @@ if (Object.keys(preset?.sodium ?? {}).length) {
     node[keys.at(-1)] = /^-?\d+$/.test(value) ? Number(value) : value === 'true' || value === 'false' ? value === 'true' : value
   }
   overrides.set('config/sodium-options.json', Buffer.from(`${JSON.stringify(sodium, null, 2)}\n`))
+}
+
+// Horizonte distante: no launcher é um botão; aqui, o jogador põe o jar à mão se quiser (o link está no LEIA-ME do zip e
+// no 🎮・como-jogar). A configuração já vai pronta e, sem o mod, não faz nada.
+if (cfg.client?.horizon) {
+  const { horizon } = readHorizon(ROOT, cfg.client.horizon)
+  overrides.set(horizon.config.file, Buffer.from(horizonToml(horizon, HORIZON, [
+    'Survival Plus: configuração do Distant Horizons, um mod opcional que desenha o terreno a quilômetros de distância.',
+    'Sem o mod na pasta mods, este arquivo não faz nada. O mod completa o que falta aqui com o padrão dele.'
+  ])))
 }
 
 /* ------------------------------------------------------------------ survival-plus.json (Survival Plus Updater) */

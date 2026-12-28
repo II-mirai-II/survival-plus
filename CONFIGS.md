@@ -130,6 +130,161 @@ Os números são milissegundos da placa por quadro numa GTX 1660 em 1080p, na ba
 2. Meça os cinco níveis e preencha `gpuMs`. Sem isso ele funciona, mas o launcher não estima o FPS.
 3. Fotos no launcher: `src/renderer/assets/shaders/<id>_<nível>_<cena>.avif`, 1280×720, nas cenas `dia` (2500), `tarde` (12350) e `noite` (15000), com a câmera em `-1258 70 -1440`, giro 75 e inclinação 4, no mundo de testes `estudio`. As ferramentas estão em `.cache/ajudantes-teste/shaders/` (`gera.py`, `roda.sh`, `tabela.py` e `converte.py`).
 
+## Horizontes (opcional: o jogador liga no launcher)
+
+Pedido do mirai em 27/12/2026. A página **Horizontes** do launcher liga o [Distant Horizons](https://modrinth.com/mod/distanthorizons) (LGPL-3.0), que desenha o terreno a quilômetros de distância. Vem desligado: quem não liga não baixa nada. Tudo o que o launcher precisa está no `horizontes.json`, que o build copia para `client.horizon` no `mirai-pack.json`.
+
+**Por que o Distant Horizons,** entre os três analisados:
+
+| Mod | Situação em 27/12/2026 |
+|---|---|
+| **Distant Horizons 3.5.0** | Versão para 1.21.1 com NeoForge, lado do servidor próprio e suporte nos oito shaders do launcher. **Escolhido.** |
+| Voxy | Sem versão para o nosso jogo e sem lado do servidor. |
+| SGVK (SeedGen Vulkanite) | Ainda não funciona por inteiro em multiplayer. |
+
+### O par: distância de renderização × horizonte
+
+As duas opções disputam o mesmo tempo da placa, então o launcher escolhe as duas juntas. Medido em 27/12/2026 numa GTX 1660 com Ryzen 5 3600, Complementary no Médio, 1080p, no mais pesado de dois lugares do mapa do servidor. Entre parênteses, o FPS:
+
+| Distância de renderização | Sem horizonte | Baixa, 2 km | Média, 2 km | Alta, 2 km |
+|---|---|---|---|---|
+| 8 | 7,2 ms (117) | 10,7 ms (85) | 11,0 ms (91) | 12,8 ms (78) |
+| 10 | 7,3 ms (110) | | | |
+| 12 | 8,8 ms (101) | 10,8 ms (86) | 11,2 ms (85) | 12,9 ms (75) |
+
+O que isso decide:
+
+- **Baixar a distância de renderização não devolve o FPS do horizonte.** Entre 8 e 12 a diferença com o horizonte ligado é de 0,2 ms. Por isso a sugestão usa 10, e 8 só no par mais leve: perto do jogador, o terreno de verdade é mais bonito que o do mod.
+- **12 perde no voo:** o 1% mais lento cai de 40 a 43 FPS para 24 a 39, porque há mais chunks para montar. Só o par mais bonito, para PC com folga, usa 12.
+- **A distância do horizonte quase não pesa.** De 2 para 4 km, soma 0,1 ms na Baixa, 0,6 na Média e 1,2 na Alta; de 4 para 6 km, nada. Por isso os pares começam em 4 km.
+- **O que pesa é ligar:** de 3,5 ms (Baixa) a 5,6 ms (Alta). Voando a 4 km, Baixa e Média empatam (de 90 a 95 FPS) e a Alta faz 76.
+- **Sem shader é barato:** de 1,4 ms (Baixa) a 4,8 ms (Alta).
+
+**Os pares (`steps`), do mais bonito ao mais leve:**
+
+| Horizonte | Qualidade | Distância de renderização |
+|---|---|---|
+| 4 km | Alta | 12 |
+| 4 km | Média | 10 |
+| 4 km | Baixa | 10 |
+| 2 km | Baixa | 8 |
+
+O launcher estima o FPS de cada par em cada nível do shader e fica com o mais bonito que entrega os quadros do monitor do jogador, ou o mais perto disso (a regra está no README do launcher, "A sugestão"). A distância de renderização do par nunca passa da que o nível já usava. Se nem o par mais leve segura o piso (60 FPS, ou 85 em monitor de 120 Hz ou mais), a sugestão é deixar desligado.
+
+**A Mínima fica fora da sugestão:** é a mais leve (1,5 ms), mas o mar vira uma chapa azul e as torres viram blocos. Quem quiser escolhe à mão.
+
+**Os outros shaders (`cost.factor`)** pagam uma fração do que o Complementary paga: Hysteria 0,26, Derivative 0,30, iterationT 0,32, Photon 0,63, Eclipse 0,77, Bliss 0,81 e Solas 1,11.
+
+**A conta acerta?** Em seis combinações que não entraram nela, cinco ficaram a menos de 10% do medido. A sexta (Complementary no Baixo) saiu 14% mais pesada do que é, e assim o erro vai para o lado seguro. Só há medição em placa NVIDIA.
+
+**Com o upscaler** (28/12/2026, Complementary no Médio, já com o horizonte carregado):
+
+| Par | Imagem inteira | A 77% |
+|---|---|---|
+| Sem horizonte, distância 10 | 143 FPS | 181 |
+| 4 km, Alta, distância 12 | 83 | 101 |
+| 4 km, Média, distância 10 | 100 | 126 |
+| 4 km, Baixa, distância 10 | 106 | 134 |
+| 2 km, Baixa, distância 8 | 115 | 151 |
+
+### Qualidades
+
+As quatro partem das predefinições do mod, com ajustes que saíram das medições (`config.qualities`). As predefinições só existem na tela dele, então cada valor está escrito.
+
+| Qualidade | O que muda da predefinição do mod | Como fica |
+|---|---|---|
+| Mínima | detalhe horizontal `LOW` | Só o topo do terreno: construções sem vãos e água opaca. |
+| Baixa | blocos de 2 em 2 (`TWO_BLOCKS`) e detalhe vertical `MEDIUM` | Vãos e pontes aparecem. Água opaca. |
+| Média | `TWO_BLOCKS` e detalhe vertical `HIGH` | Água transparente, sombra nos cantos e formas dos blocos. |
+| Alta | descarte de cavernas ligado | Bloco a bloco, com o detalhe indo mais longe. |
+
+O que se aprendeu, em ms por quadro da placa (Complementary no Médio, 2 km):
+
+- **Cavernas:** a predefinição Alta desenha o que está embaixo da terra. Custa 5,5 ms, e ninguém vê.
+- **De 2 em 2 blocos** poupa 1,2 ms, e de longe a diferença não aparece.
+- **Detalhe vertical** acima do `MEDIUM` quase não custa na placa, e é ele que segura torres, pontes e árvores.
+- **Mistura de biomas, textura de ruído e formato dos blocos** não mudam o tempo: ficam como no mod.
+
+### Emenda entre o jogo e o horizonte
+
+O mod desenha o horizonte também por trás do terreno de verdade. O `overdrawPrevention` diz onde ele começa, em fração da distância de renderização; fica no automático (`-1.0`), que o mod ajusta na hora: 0,2 com shader e de 0,3 a 0,9 sem ele. Um número fixo pouparia de 0,2 a 0,4 ms com shader, mas quem desligasse o shader dentro do jogo (tecla K) veria o terreno simplificado por cima do de verdade a 50 blocos de distância: aconteceu com 0,4 nas fotos de 28/12/2026.
+
+### Neblina
+
+Os shaders escondem o que está longe com uma neblina pensada para poucos chunks. Com o horizonte ligado, o launcher grava só estas opções por cima do nível (`fog`); ao desligar, elas voltam. Os valores saíram de fotos do mesmo lugar, com 4 km à frente, de dia e no fim da tarde.
+
+| Shader | Opção | De fábrica | Com o horizonte |
+|---|---|---|---|
+| Complementary | `ATM_FOG_DISTANCE` | 100 | 300 |
+| Photon | `OVERWORLD_FOG_INTENSITY` | 1.00 | 0.50 |
+| Bliss e Eclipse | `Haze_amount` | 1.0 | 0.4 |
+| Solas | `FOG_DENSITY` e `FOG_DISTANCE` | 0.5 e 120 | 0.2 e 200 |
+| Hysteria | `WEATHER_D0_FOGGINESS` a `D11` | 4.50 | 0.20 |
+| Hysteria | `AIR_FOG_MIE_DENSITY_*` (cinco) | 0.0050 a 0.0370 | 0.0030 |
+| Derivative | `BORDER_FOG` | desligado | ligado: esconde a borda do mapa |
+| iterationT | | | de fábrica já combina |
+
+O Hysteria era o caso grave: o `FOGGINESS` multiplica a neblina por 10 em todos os climas, e o horizonte inteiro sumia. Baixar só a densidade não resolve.
+
+### No servidor
+
+O mod entra no pack só no servidor (`sides`). Quem não o tem entra normalmente e não recebe nada. A configuração é a `config/DistantHorizons.toml`:
+
+| Chave | Valor | Por quê |
+|---|---|---|
+| `savedLodsOnly` | `true` | O servidor só manda o que já está pronto. No padrão do mod, ele geraria terreno com gente jogando. |
+| `generatorPlan`, `chunkGeneratorMode` | `CHUNKS_ONLY`, `PRE_EXISTING_ONLY` | Com o primeiro em `DISABLED`, de qualquer um dos lados, os pedidos do jogador não são atendidos. |
+| `numberOfThreads` | 2 | O processador é do jogo. |
+| `serverId`, `serverKey` | fixos | São o nome do mapa no PC de cada jogador. Se mudarem, todos baixam o horizonte de novo. Num mundo novo, troque o `serverKey`. |
+| `playerBandwidthLimit`, `globalBandwidthLimit` | 500 e 2.000 KB/s | A internet da casa. |
+| `realTimeUpdateDistanceRadiusInChunks` | 384 | O que alguém constrói aparece no horizonte dos outros. |
+| `enableAutoUpdater` | `false` | A versão precisa ser a do pack. |
+
+**Aviso inofensivo no log, uma vez por abertura:** `Failed to create cached rough sampler` (`ClassCastException` com o C2ME). É de um modo de geração que não usamos, e o próprio mod troca de método sozinho.
+
+O mapa (6 km em volta do centro, com o terreno que ninguém explorou, e 2 km em volta das bases distantes) é feito de madrugada, numa cópia do mundo, pelo `scripts/horizonte.sh` do servidor. Está no `servidor-linux/LEIA-ME.txt`, seção *Horizonte*. As coordenadas das bases ficam só no servidor: este repositório pode ser lido por qualquer launcher.
+
+### Quem joga sem o Mirai Launcher
+
+O `.mrpack` e o zip levam a `config/DistantHorizons.toml` pronta, com o par de um PC médio (`HORIZON`, em `tools/mrpack-export.mjs`). Sem o mod, ela não faz nada. O jar o jogador baixa à mão, na versão exata: o link está no 🎮・como-jogar e no LEIA-ME do zip. O Updater não mexe nele.
+
+### Trocar a versão do mod
+
+1. Mude o `pins` do `distanthorizons` e rode o build: ele dá ERRO até o `horizontes.json` ser conferido.
+2. Confira se as chaves de `config` ainda existem na configuração que o mod novo gera, e a `_version` dela.
+3. Meça de novo (ferramentas em `.cache/ajudantes-teste/horizonte/`: `lotes.py` gera os roteiros, `roda.sh` abre o jogo oculto e `tabelas.py` monta as tabelas), preencha `cost` e troque `measured` e `version`.
+4. O jar do servidor e o do jogador trocam juntos: o launcher lê o endereço e o hash do mesmo registro.
+
+## Fluidez: upscaler e resposta rápida (só jogadores)
+
+Pedido do mirai em 27/12/2026: mais FPS e menos atraso entre o mouse e a tela, em qualquer placa. As duas partes são do mod do grupo (como funcionam: `mods-src/survival-plus/docs/fluidez.md`), e quem decide é o Mirai Launcher, na mesma conta do shader, da distância de renderização e do horizonte. O que ele precisa saber está no `fluidez.json`, que o build copia para `client.fluidity` no `mirai-pack.json`.
+
+- **Resposta rápida:** ligada para todos. Sem o launcher, também: o mod nasce com ela ligada.
+- **Upscaler:** o mundo é desenhado a 77% ou a 67% da tela e ampliado com o FSR 1. Entra **só quando compensa**: quando a imagem inteira não alcança os quadros do monitor e a menor permite um nível mais bonito, ou o horizonte. Sem o launcher, o mundo sai no tamanho da tela.
+
+**Os valores do `fluidez.json`:**
+
+- **`steps`:** os tamanhos e quanto cada um perde em beleza, contado em níveis do shader. A 77%, meio nível: o Alto a 77% ganha do Médio inteiro. A 67%, 1,2: o Alto a 67% só entra se o Médio inteiro também não couber. Foi julgado por fotos do mesmo lugar, em 1080p. Em 1440p e 4K o launcher desconta menos, porque sobra mais pixel. Abaixo de 67% a sugestão não vai: as folhas e o que está longe viram ruído.
+- **`passMs`:** o que a ampliação custa por quadro (medido: 0,33 ms).
+- **`pixels`:** a parte do tempo da placa que depende dos pixels, em cada shader. O resto (sombras, criaturas, vértices) não encolhe com a imagem.
+
+| Shader | Imagem inteira | A 77% | A 67% | Parte dos pixels |
+|---|---|---|---|---|
+| Complementary (Ultra) | 10,4 ms | 7,9 ms | 6,9 ms | 0,63 |
+| Photon | 8,3 ms | 6,5 ms | 5,8 ms | 0,62 |
+| Bliss | 8,2 ms | 6,8 ms | 6,2 ms | 0,52 |
+| Eclipse | 12,4 ms | 9,2 ms | 7,9 ms | 0,69 |
+| Solas | 8,2 ms | 6,4 ms | 5,7 ms | 0,64 |
+| Hysteria | 8,5 ms | 6,8 ms | 6,2 ms | 0,56 |
+| Derivative | 8,0 ms | 6,9 ms | 6,3 ms | 0,45 |
+| iterationT | 15,2 ms | 11,1 ms | 9,3 ms | 0,71 |
+
+Medido em 28/12/2026 na base do mirai (GTX 1660, 1080p, nível Médio dos shaders sem nível citado), já com o passe incluído e sem a janela de carregamento do NeoForge. Vale sempre a menor parte entre os dois tamanhos (no Complementary, entre todos os níveis), para a estimativa errar para o lado seguro.
+
+**Medir de novo** (shader novo ou atualizado): em `.cache/fps-estudo/sessoes/`, `gera.py pixels3` escreve o roteiro, `CONFS="$PWD/conf-semjanela" roda.sh pixels3 r-pixels3.txt` abre o jogo oculto e `partes3.py res-pixels3 p3` faz a conta. Ela mede o mesmo lugar com a imagem inteira e com a menor: `parte = (1 − (tempo menor − passe) ÷ tempo inteiro) ÷ (1 − tamanho²)`. **Cuidado com dois enganos:** no modo oculto, a placa da NVIDIA segura os quadros no ritmo do monitor (o roteiro usa `troca nao` para evitar), e com a janela de carregamento ligada a imagem menor sai mais lenta do que deveria.
+
+**A janela de carregamento:** o `fml.toml` do pack a deixa ligada, e o launcher a desliga só em placa NVIDIA (`earlyWindowControl`). Com ela, qualquer mudança de tamanho da imagem deixava o jogo uns 20% mais lento até fechar. O porquê está em `mods-src/survival-plus/docs/fluidez.md`. Não ponha o `fml.toml` nas configs gerenciadas: o build a ligaria de novo a cada abertura.
+
 ## Vidros conectados (só jogadores)
 
 Desde a 2.1.0, o mod **Fusion** com o resource pack **Fusion Connected Glass** tira as bordas entre vidros iguais que se tocam: comum, colorido e escurecido, em bloco e em vidraça. O desenho do vidro continua o do Minecraft (escolha do dono do servidor em 24/12/2026).
@@ -189,7 +344,7 @@ A `baseline` é o padrão de cada ação: o `options.txt` original do pack, o pa
 | Arquivo | Mudança | Por quê |
 |---|---|---|
 | `xaero/lib/common.cfg` | `allow_internet_access = false`; `everyone_tracks_everyone = true` | A biblioteca do Xaero não consulta a internet (checagem de versão e Patreon). "Todos rastreiam todos" é o que põe a cabeça de cada jogador no minimapa e no mapa-múndi a qualquer distância, e não só quando está perto (sem isso, só os da mesma party do FTB Teams apareceriam de longe). Quem decide é o servidor. |
-| `fml.toml` | `versionCheck = false`; janela de carregamento 1280×720, `earlyWindowMaximized = true` | Sem checagem de versão de cada mod ao abrir. O launcher não define o tamanho da janela, então o jogo abria em 854×480. Agora abre maximizado. |
+| `fml.toml` | `versionCheck = false`; janela de carregamento 1280×720, `earlyWindowMaximized = true` | Sem checagem de versão de cada mod ao abrir. O launcher não define o tamanho da janela, então o jogo abria em 854×480. Agora abre maximizado. Em placa NVIDIA, o launcher troca `earlyWindowControl` para `false` (ver *Fluidez*), e quem abre maximizado é o mod do grupo. |
 | `serilum/collective.json` | `enableUpdateChecker = false` | Mesma ideia: não procura atualização dos mods da Serilum. |
 | `bcc-common.toml` | `modpackName = "Survival Plus"`, `modpackVersion` = versão do pack | O Better Compatibility Checker mostra o pack e a versão na lista de servidores e avisa quando o jogador está com outra versão. O build mantém os dois valores iguais ao `pack.config.json`, e o arquivo é sempre regravado. |
 | `xaero/minimap/server_profiles/default.cfg`, `xaero/world-map/server_profiles/default.cfg` | Só o nome do perfil, sem impor nenhum valor (até 20/12/2026: `minimap_cave_mode_allowed = false` e `cave_mode_allowed = false`) | O Xaero aplica o perfil `default` do servidor a todos os jogadores, por cima do que cada um escolheu. Ele proibia o modo caverna, porque a troca de camada derrubava o FPS. Em 20/12/2026 o dono do servidor liberou: cada jogador escolhe no próprio minimapa. Os arquivos continuam gerenciados para a liberação chegar também ao servidor já instalado. Para mudar com o servidor ligado, sem reiniciar: um operador abre "Minimap Server Settings" e as configurações de servidor do World Map, de dentro do jogo. |

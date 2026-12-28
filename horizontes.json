@@ -1,0 +1,428 @@
+{
+  "notes": "Horizonte distante do Mirai Launcher (página Horizontes). Vai no mirai-pack.json como client.horizon: o launcher baixa o mod só para quem liga e escolhe, para cada PC, o par distância de renderização × horizonte. slug = projeto do Modrinth, que está no pack só no servidor (sides do pack.config.json); endereço, sha1 e tamanho saem dele, para os dois lados terem sempre a mesma versão. measured = a versão conferida aqui: se o pack travar outra, o build dá ERRO até a nova ser medida. config = chaves do config/DistantHorizons.toml do jogador; as predefinições de qualidade só existem na tela do mod, então cada valor está escrito, e o tipo importa (número decimal vai entre aspas). overdraw = onde o horizonte começa, em fração da distância de renderização, por shader (-1.0 = o mod decide na hora: 0,2 com shader e mais longe sem ele). fog = opções da neblina de cada shader que só valem com o horizonte ligado, por cima do nível. steps = do mais bonito ao mais leve; renderDistance é o teto da distância de renderização naquele par. loss = quanto o par perde em beleza para o primeiro, em níveis do shader, para ele concorrer com o tamanho da imagem do upscaler (fluidez.json). cost = na placa e no processador de referência do shaders.json: ms por quadro (mediana, no mais pesado dos lugares medidos); renderDistance é a diferença para 12 chunks, horizon e cpuMs são o que o horizonte acrescenta, factor é o peso dele em cada shader e vramMb é a memória de vídeo usada no total. Como medir e por que cada valor: CONFIGS.md, \"Horizontes\".",
+  "slug": "distanthorizons",
+  "measured": "3.5.0-1.21.1",
+  "name": "Distant Horizons",
+  "version": "3.5.0",
+  "author": "James Seibel",
+  "page": "https://modrinth.com/mod/distanthorizons",
+  "mapKm": 6,
+  "minRamMb": 7000,
+  "config": {
+    "file": "config/DistantHorizons.toml",
+    "version": 6,
+    "keys": {
+      "distance": "client.advanced.graphics.quality.lodChunkRenderDistanceRadius",
+      "overdraw": "client.advanced.graphics.culling.overdrawPrevention",
+      "threads": "common.multiThreading.numberOfThreads"
+    },
+    "always": {
+      "client.advanced.graphics.overrideVanillaGraphicsSettings": false,
+      "client.advanced.autoUpdater.enableAutoUpdater": false,
+      "common.logging.warning.showLowMemoryWarningOnStartup": false,
+      "common.logging.warning.showPoolInsufficientMemoryWarning": false,
+      "common.logging.warning.showHighVanillaRenderDistanceWarning": false,
+      "common.logging.warning.showSlowWorldGenSettingWarnings": false,
+      "common.logging.warning.showModCompatibilityWarningsOnStartup": false,
+      "common.logging.warning.showGarbageCollectorWarning": false
+    },
+    "qualities": {
+      "minima": {
+        "client.advanced.graphics.quality.maxHorizontalResolution": "TWO_BLOCKS",
+        "client.advanced.graphics.quality.verticalQuality": "HEIGHT_MAP",
+        "client.advanced.graphics.quality.horizontalQuality": "LOW",
+        "client.advanced.graphics.quality.transparency": "DISABLED",
+        "client.advanced.graphics.quality.vanillaFadeMode": "NONE",
+        "client.advanced.graphics.quality.ditherDhFade": false,
+        "client.advanced.graphics.quality.lodBiomeBlending": 0,
+        "client.advanced.graphics.quality.grassSideRendering": "FADE_TO_DIRT",
+        "client.advanced.graphics.enableSsao": false,
+        "client.advanced.graphics.enableAntiAliasing": false,
+        "client.advanced.graphics.culling.enableCaveCulling": true,
+        "client.advanced.graphics.model.enableBlockModels": false,
+        "client.advanced.graphics.model.enableNonCollidingBlockModels": false
+      },
+      "baixa": {
+        "client.advanced.graphics.quality.maxHorizontalResolution": "TWO_BLOCKS",
+        "client.advanced.graphics.quality.verticalQuality": "MEDIUM",
+        "client.advanced.graphics.quality.horizontalQuality": "LOW",
+        "client.advanced.graphics.quality.transparency": "DISABLED",
+        "client.advanced.graphics.quality.vanillaFadeMode": "SINGLE_PASS",
+        "client.advanced.graphics.quality.ditherDhFade": true,
+        "client.advanced.graphics.quality.lodBiomeBlending": 1,
+        "client.advanced.graphics.quality.grassSideRendering": "FADE_TO_DIRT",
+        "client.advanced.graphics.enableSsao": false,
+        "client.advanced.graphics.enableAntiAliasing": true,
+        "client.advanced.graphics.culling.enableCaveCulling": true,
+        "client.advanced.graphics.model.enableBlockModels": false,
+        "client.advanced.graphics.model.enableNonCollidingBlockModels": false
+      },
+      "media": {
+        "client.advanced.graphics.quality.maxHorizontalResolution": "TWO_BLOCKS",
+        "client.advanced.graphics.quality.verticalQuality": "HIGH",
+        "client.advanced.graphics.quality.horizontalQuality": "MEDIUM",
+        "client.advanced.graphics.quality.transparency": "COMPLETE",
+        "client.advanced.graphics.quality.vanillaFadeMode": "DOUBLE_PASS",
+        "client.advanced.graphics.quality.ditherDhFade": true,
+        "client.advanced.graphics.quality.lodBiomeBlending": 3,
+        "client.advanced.graphics.quality.grassSideRendering": "GRASS_TOP_BLOCK",
+        "client.advanced.graphics.enableSsao": true,
+        "client.advanced.graphics.enableAntiAliasing": true,
+        "client.advanced.graphics.culling.enableCaveCulling": true,
+        "client.advanced.graphics.model.enableBlockModels": true,
+        "client.advanced.graphics.model.enableNonCollidingBlockModels": true
+      },
+      "alta": {
+        "client.advanced.graphics.quality.maxHorizontalResolution": "BLOCK",
+        "client.advanced.graphics.quality.verticalQuality": "HIGH",
+        "client.advanced.graphics.quality.horizontalQuality": "HIGH",
+        "client.advanced.graphics.quality.transparency": "COMPLETE",
+        "client.advanced.graphics.quality.vanillaFadeMode": "DOUBLE_PASS",
+        "client.advanced.graphics.quality.ditherDhFade": true,
+        "client.advanced.graphics.quality.lodBiomeBlending": 3,
+        "client.advanced.graphics.quality.grassSideRendering": "GRASS_TOP_BLOCK",
+        "client.advanced.graphics.enableSsao": true,
+        "client.advanced.graphics.enableAntiAliasing": true,
+        "client.advanced.graphics.culling.enableCaveCulling": true,
+        "client.advanced.graphics.model.enableBlockModels": true,
+        "client.advanced.graphics.model.enableNonCollidingBlockModels": true
+      }
+    }
+  },
+  "overdraw": {
+    "nenhum": "-1.0",
+    "outro": "-1.0"
+  },
+  "fog": {
+    "complementary": {
+      "ATM_FOG_DISTANCE": "300"
+    },
+    "photon": {
+      "OVERWORLD_FOG_INTENSITY": "0.50"
+    },
+    "bliss": {
+      "Haze_amount": "0.4"
+    },
+    "eclipse": {
+      "Haze_amount": "0.4"
+    },
+    "solas": {
+      "FOG_DENSITY": "0.2",
+      "FOG_DISTANCE": "200"
+    },
+    "hysteria": {
+      "WEATHER_D0_FOGGINESS": "0.20",
+      "WEATHER_D1_FOGGINESS": "0.20",
+      "WEATHER_D2_FOGGINESS": "0.20",
+      "WEATHER_D3_FOGGINESS": "0.20",
+      "WEATHER_D4_FOGGINESS": "0.20",
+      "WEATHER_D5_FOGGINESS": "0.20",
+      "WEATHER_D6_FOGGINESS": "0.20",
+      "WEATHER_D7_FOGGINESS": "0.20",
+      "WEATHER_D8_FOGGINESS": "0.20",
+      "WEATHER_D9_FOGGINESS": "0.20",
+      "WEATHER_D10_FOGGINESS": "0.20",
+      "WEATHER_D11_FOGGINESS": "0.20",
+      "AIR_FOG_MIE_DENSITY_MORNING": "0.0030",
+      "AIR_FOG_MIE_DENSITY_NOON": "0.0030",
+      "AIR_FOG_MIE_DENSITY_EVENING": "0.0030",
+      "AIR_FOG_MIE_DENSITY_MIDNIGHT": "0.0030",
+      "AIR_FOG_MIE_DENSITY_BLUE_HOUR": "0.0030"
+    },
+    "derivative": {
+      "BORDER_FOG": "true"
+    }
+  },
+  "steps": [
+    {
+      "distance": 256,
+      "quality": "alta",
+      "renderDistance": 12,
+      "loss": 0
+    },
+    {
+      "distance": 256,
+      "quality": "media",
+      "renderDistance": 10,
+      "loss": 0.4
+    },
+    {
+      "distance": 256,
+      "quality": "baixa",
+      "renderDistance": 10,
+      "loss": 1
+    },
+    {
+      "distance": 128,
+      "quality": "baixa",
+      "renderDistance": 8,
+      "loss": 2
+    }
+  ],
+  "cost": {
+    "plainMs": 1.87,
+    "plain": {
+      "renderDistance": {
+        "6": -0.25,
+        "7": -0.26,
+        "8": -0.2,
+        "10": -0.11,
+        "12": 0.0
+      },
+      "horizon": {
+        "minima": {
+          "8": {
+            "64": 0.63,
+            "128": 0.52,
+            "192": 0.58,
+            "256": 0.75,
+            "384": 0.77
+          },
+          "10": {
+            "64": 0.67,
+            "128": 0.56,
+            "192": 0.62,
+            "256": 0.79,
+            "384": 0.81
+          },
+          "12": {
+            "64": 0.68,
+            "128": 0.58,
+            "192": 0.64,
+            "256": 0.8,
+            "384": 0.82
+          }
+        },
+        "baixa": {
+          "8": {
+            "64": 1.47,
+            "128": 1.44,
+            "192": 1.69,
+            "256": 1.73,
+            "384": 1.62
+          },
+          "10": {
+            "64": 1.51,
+            "128": 1.48,
+            "192": 1.73,
+            "256": 1.77,
+            "384": 1.66
+          },
+          "12": {
+            "64": 1.52,
+            "128": 1.49,
+            "192": 1.74,
+            "256": 1.78,
+            "384": 1.68
+          }
+        },
+        "media": {
+          "8": {
+            "64": 2.37,
+            "128": 2.88,
+            "192": 3.07,
+            "256": 3.2,
+            "384": 3.25
+          },
+          "10": {
+            "64": 2.37,
+            "128": 2.88,
+            "192": 3.07,
+            "256": 3.2,
+            "384": 3.25
+          },
+          "12": {
+            "64": 2.36,
+            "128": 2.87,
+            "192": 3.06,
+            "256": 3.19,
+            "384": 3.24
+          }
+        },
+        "alta": {
+          "8": {
+            "64": 4.13,
+            "128": 4.8,
+            "192": 5.31,
+            "256": 5.73,
+            "384": 5.68
+          },
+          "10": {
+            "64": 4.11,
+            "128": 4.78,
+            "192": 5.29,
+            "256": 5.71,
+            "384": 5.66
+          },
+          "12": {
+            "64": 4.07,
+            "128": 4.74,
+            "192": 5.25,
+            "256": 5.67,
+            "384": 5.62
+          }
+        }
+      }
+    },
+    "shader": {
+      "renderDistance": {
+        "6": -2.08,
+        "8": -1.62,
+        "10": -1.51,
+        "12": 0.0
+      },
+      "horizon": {
+        "minima": {
+          "8": {
+            "64": 1.45,
+            "128": 1.53,
+            "192": 1.53,
+            "256": 1.5,
+            "384": 1.35
+          },
+          "10": {
+            "64": 1.53,
+            "128": 1.61,
+            "192": 1.61,
+            "256": 1.58,
+            "384": 1.44
+          },
+          "12": {
+            "64": 0.22,
+            "128": 0.3,
+            "192": 0.3,
+            "256": 0.27,
+            "384": 0.12
+          }
+        },
+        "baixa": {
+          "8": {
+            "64": 2.83,
+            "128": 3.51,
+            "192": 3.71,
+            "256": 3.64,
+            "384": 3.69
+          },
+          "10": {
+            "64": 2.79,
+            "128": 3.47,
+            "192": 3.67,
+            "256": 3.59,
+            "384": 3.64
+          },
+          "12": {
+            "64": 1.34,
+            "128": 2.03,
+            "192": 2.22,
+            "256": 2.15,
+            "384": 2.2
+          }
+        },
+        "media": {
+          "8": {
+            "64": 3.0,
+            "128": 3.77,
+            "192": 4.32,
+            "256": 4.38,
+            "384": 4.38
+          },
+          "10": {
+            "64": 3.02,
+            "128": 3.79,
+            "192": 4.34,
+            "256": 4.4,
+            "384": 4.4
+          },
+          "12": {
+            "64": 1.64,
+            "128": 2.41,
+            "192": 2.96,
+            "256": 3.02,
+            "384": 3.02
+          }
+        },
+        "alta": {
+          "8": {
+            "64": 4.32,
+            "128": 5.56,
+            "192": 6.22,
+            "256": 6.73,
+            "384": 6.7
+          },
+          "10": {
+            "64": 4.28,
+            "128": 5.52,
+            "192": 6.18,
+            "256": 6.69,
+            "384": 6.66
+          },
+          "12": {
+            "64": 2.84,
+            "128": 4.09,
+            "192": 4.75,
+            "256": 5.25,
+            "384": 5.22
+          }
+        }
+      }
+    },
+    "factor": {
+      "complementary": 1,
+      "photon": 0.63,
+      "bliss": 0.81,
+      "eclipse": 0.77,
+      "solas": 1.11,
+      "hysteria": 0.26,
+      "derivative": 0.3,
+      "iterationt": 0.32
+    },
+    "cpuMs": {
+      "minima": {
+        "64": 1.5,
+        "128": 1.5,
+        "192": 1.5,
+        "256": 2.1,
+        "384": 2.1
+      },
+      "baixa": {
+        "64": 1.6,
+        "128": 1.9,
+        "192": 1.9,
+        "256": 1.9,
+        "384": 1.9
+      },
+      "media": {
+        "64": 1.7,
+        "128": 1.8,
+        "192": 2.3,
+        "256": 2.3,
+        "384": 2.3
+      },
+      "alta": {
+        "64": 3.2,
+        "128": 3.6,
+        "192": 4.2,
+        "256": 5.5,
+        "384": 5.5
+      }
+    },
+    "vramMb": {
+      "minima": {
+        "128": 1920,
+        "384": 1967
+      },
+      "baixa": {
+        "128": 2142,
+        "384": 2159
+      },
+      "media": {
+        "128": 2218,
+        "384": 2342
+      },
+      "alta": {
+        "128": 2595,
+        "384": 2883
+      }
+    }
+  }
+}

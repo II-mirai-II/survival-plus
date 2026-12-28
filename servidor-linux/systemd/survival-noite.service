@@ -3,5 +3,6 @@ Description=Survival Plus - avisa, fecha o mundo e economiza energia (horarios.c
 
 [Service]
 Type=oneshot
-TimeoutStartSec=15min
+# O mapa do horizonte (scripts/horizonte.sh) leva ate 3 h, nas noites em que foi pedido.
+TimeoutStartSec=4h
 ExecStart=/home/nilvs/survival/energia/noite.sh --agendado

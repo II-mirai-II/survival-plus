@@ -68,7 +68,7 @@ async function pool(items, fn, n = 8) {
 
 // Shaders: só entra no zip (que nós hospedamos) o que o autor deixa redistribuir.
 const catalog = JSON.parse(readFileSync(join(ROOT, 'shaders.json'), 'utf8')).shaders
-const packShaders = JSON.parse(readFileSync(join(ROOT, 'mirai-pack.json'), 'utf8')).client?.shaders ?? []
+const { shaders: packShaders = [], horizon } = JSON.parse(readFileSync(join(ROOT, 'mirai-pack.json'), 'utf8')).client ?? {}
 const mayHost = new Set(catalog.filter((s) => s.zip === true).map((s) => packShaders.find((p) => p.id === s.id)?.file).filter(Boolean))
 const isShaderZip = (path) => /^shaderpacks\/.*\.zip$/i.test(path)
 const linkOnly = index.files.filter((f) => isShaderZip(f.path) && !mayHost.has(f.path))
@@ -145,12 +145,24 @@ ${shaderLinks.join('\n')}
 O pack já traz os ajustes de cada um.${defaultMissing ? ' O recomendado liga sozinho na próxima vez que o jogo\nabrir; sem ele, o jogo abre com o visual comum do Minecraft.' : ''} Para trocar:
 Opções > Vídeo > Shaders. Em PC mais fraco, jogue sem shader.
 
+` : ''}${horizon ? `HORIZONTE (opcional)
+O ${horizon.name} desenha o terreno a quilômetros de distância. Ele pesa na placa de vídeo:
+em PC mais fraco, jogue sem. A configuração já vem pronta neste pack.
+1. Baixe exatamente esta versão e ponha na pasta mods, sem mudar o nome:
+  arquivo: ${horizon.file}
+  baixar:  ${horizon.url}
+2. No jogo, em Opções > Vídeo, deixe a Distância de renderização em até 10.
+3. Com o shader Complementary, a neblina esconde parte do horizonte. Nas opções do shader,
+  em Atmosphere > Fog, ponha Atmospheric Fog Distance em 300.
+O horizonte vem do servidor aos poucos, nos primeiros minutos. Para desligar, tire o
+arquivo da pasta mods.
+
 ` : ''}ATUALIZAR PARA UMA VERSÃO NOVA
 1. Baixe o zip novo: o link do Discord entrega sempre a versão mais recente.
 2. APAGUE a pasta mods da instância. Mod velho junto com o novo impede o jogo de abrir.
 3. Extraia o zip novo por cima, substituindo os arquivos. Para manter as suas teclas e
    opções de vídeo, não substitua o options.txt.
-4. Se você tinha mods seus, ponha-os de volta na pasta mods.
+4. Se você tinha mods seus, ponha-os de volta na pasta mods.${horizon ? ` O do horizonte precisa ser a\n   versão que está neste arquivo.` : ''}
 `.replace(/\n/g, '\r\n')
 entries.set(LEIA_ME, Buffer.concat([Buffer.from([0xef, 0xbb, 0xbf]), Buffer.from(leiaMe, 'utf8')]))
 

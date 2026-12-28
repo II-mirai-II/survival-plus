@@ -1,6 +1,6 @@
-# Survival Plus 2.3.0
+# Survival Plus 2.4.0
 
-Minecraft 1.21.1 · NeoForge 21.1.268 · 255 projetos (210 escolhidos + 45 dependências)
+Minecraft 1.21.1 · NeoForge 21.1.268 · 256 projetos (211 escolhidos + 45 dependências)
 
 > Gerado por `node tools/build.mjs`. Não edite à mão.
 
@@ -9,9 +9,9 @@ Minecraft 1.21.1 · NeoForge 21.1.268 · 255 projetos (210 escolhidos + 45 depen
 | Manifesto | Quem usa | Mods | Download |
 |---|---|---|---|
 | `mirai-pack.json` | Jogadores (launcher) | 179 | 595 MB |
-| `mirai-server.json` | Servidor dedicado (`node tools/server-pack.mjs`) | 181 | 399 MB |
+| `mirai-server.json` | Servidor dedicado (`node tools/server-pack.mjs`) | 182 | 428 MB |
 
-Lado: **ambos** (124) vai nos dois; **cliente** (74) só nos jogadores (visual, interface, som); **servidor** (57) só no servidor (geração de mundo, IA, otimização do servidor). Os mods de servidor não precisam estar no jogador: não registram blocos nem itens e seus canais de rede são opcionais.
+Lado: **ambos** (124) vai nos dois; **cliente** (74) só nos jogadores (visual, interface, som); **servidor** (58) só no servidor (geração de mundo, IA, otimização do servidor). Os mods de servidor não precisam estar no jogador: não registram blocos nem itens e seus canais de rede são opcionais.
 
 ## Performance (34)
 
@@ -206,7 +206,7 @@ Lado: **ambos** (124) vai nos dois; **cliente** (74) só nos jogadores (visual, 
 | [YUNG's Bridges](https://modrinth.com/mod/yungs-bridges) | 1.21.1-NeoForge-5.1.1 | servidor | ? |
 | [YUNG's Extras](https://modrinth.com/mod/yungs-extras) | 1.21.1-NeoForge-5.1.1 | servidor | 69,8 mi |
 
-## Visual e som (12)
+## Visual e som (13)
 
 | Projeto | Versão | Lado | Downloads CF |
 |---|---|---|---|
@@ -214,6 +214,7 @@ Lado: **ambos** (124) vai nos dois; **cliente** (74) só nos jogadores (visual, 
 | [Beautiful Enchanted Books [MOD EDITION]](https://modrinth.com/mod/beautiful-enchanted-books-mod-edition) | 7.0.0 | cliente | 15,5 mi |
 | [Beautiful Potions [MOD EDITION]](https://modrinth.com/mod/beautiful-potions-mod-edition) | 2.0.1 | cliente | 5,0 mi |
 | [Camera Overhaul](https://modrinth.com/mod/cameraoverhaul) | 2.1.2-neoforge+mc.1.21-1.21.1 | cliente | ? |
+| [Distant Horizons](https://modrinth.com/mod/distanthorizons) | 3.5.0-1.21.1 | servidor | 31,1 mi |
 | [Elytra Physics](https://modrinth.com/mod/elytra-physics) | 2.6.2_mc1.21.1 | cliente | 2,1 mi |
 | [Fusion (Connected Textures)](https://modrinth.com/mod/fusion-connected-textures) | 1.3.18.1-neoforge-mc1.21.1 | cliente | 116,2 mi |
 | [ItemPhysic Lite](https://modrinth.com/mod/itemphysic-lite) | 1.6.13 | cliente | 30,4 mi |
@@ -342,7 +343,7 @@ Lado: **ambos** (124) vai nos dois; **cliente** (74) só nos jogadores (visual, 
 | [FTB XMod Compat](https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat) | ftb-xmod-compat-neoforge-21.1.15.jar | interface | ambos | 143,2 mi |
 | [Soul Debt](https://github.com/II-mirai-II/Soul-Debt-v4) | souldebt-4.2.0.jar | qualidade de vida | ambos | mod do grupo |
 | [Dynamic Portals](https://github.com/II-mirai-II/Dynamic-Portals) | dynamicportals-3.1.1.jar | chefes e criaturas | ambos | mod do grupo |
-| [Survival Plus (mod do grupo)](https://github.com/II-mirai-II/survival-plus/tree/main/mods-src/survival-plus) | survivalplus-1.4.0.jar | servidor | ambos | mod do grupo |
+| [Survival Plus (mod do grupo)](https://github.com/II-mirai-II/survival-plus/tree/main/mods-src/survival-plus) | survivalplus-1.5.0.jar | servidor | ambos | mod do grupo |
 | [Cosmetic Armor Reworked](https://www.curseforge.com/minecraft/mc-mods/cosmetic-armor-reworked) | cosmeticarmorreworked-1.21.1-v1-neoforge.jar | qualidade de vida | ambos | 210,3 mi |
 | [YDM's Weapon Master](https://www.curseforge.com/minecraft/mc-mods/ydms-weapon-master) | weaponmaster_ydm-1.21.1-neoforge-4.2.7.jar | qualidade de vida | ambos | 32,2 mi |
 | [Smooth Chunk Save](https://www.curseforge.com/minecraft/mc-mods/smooth-chunk-save) | smoothchunk-1.21-4.4.jar | performance | servidor | 130,6 mi |

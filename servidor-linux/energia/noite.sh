@@ -32,6 +32,13 @@ logger -t survival-energia "mundo fechado, CPU em powersave; volta ${VOLTA_TXT}"
 if [ -f "$DIR/../MANUTENCAO" ]; then ESTADO=manutencao; else ESTADO=offline; fi
 timeout 150 python3 "$DIR/../scripts/discord-status.py" "$ESTADO" --esperar 120 >/dev/null 2>&1 || true
 
+# Mapa do horizonte pedido (scripts/horizonte.sh --pedir): e a hora, com o mundo fechado e o backup feito. Ele mesmo para
+# antes da proxima abertura, e o vigia devolve a velocidade normal ao processador enquanto ele roda.
+if [ -f "$DIR/../horizonte/PENDENTE" ]; then
+  runuser -u nilvs -- "$DIR/../scripts/horizonte.sh" || true
+  "$DIR/cpu.sh" powersave
+fi
+
 if [ -f "$DIR/SUSPENDER" ] && [ -n "$VOLTA_TS" ]; then
   WAKE=$((VOLTA_TS - 180))
   # So suspende se a proxima abertura estiver a mais de 10 minutos.

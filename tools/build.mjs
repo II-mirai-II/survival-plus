@@ -12,6 +12,7 @@ import { createHash } from 'node:crypto'
 import { existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs'
 import { dirname, join, relative, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { horizonCatalog, readHorizon } from './lib/horizonte.mjs'
 import { compareVersions, inRange, readJarInfo } from './lib/modinfo.mjs'
 import { buildLocalResourcePacks } from './lib/packzip.mjs'
 import { buildQuests } from './lib/quests.mjs'
@@ -587,6 +588,45 @@ function shaderCatalog(ref, presets, fileOf) {
 }
 
 /**
+ * Página Horizontes do launcher (horizontes.json). O mod está no pack só do lado do servidor: quem joga baixa pelo
+ * launcher, se quiser, exatamente o mesmo jar.
+ */
+function horizonBlock(ref, mods, shaders) {
+  const { horizon, problems } = readHorizon(ROOT, ref)
+  for (const p of problems) errors.push(`${ref}: ${p}`)
+  const mod = mods.find((m) => m.slug === horizon.slug)
+  if (!mod) {
+    errors.push(`${ref}: "${horizon.slug}" não está na lista do pack.`)
+    return undefined
+  }
+  if (mod.side !== 'servidor') errors.push(`${ref}: ${mod.title} precisa ser só do servidor (sides); nos jogadores ele é opcional e vem pelo launcher.`)
+  if (mod.versionNumber !== horizon.measured) errors.push(`${ref}: o pack travou o ${mod.title} ${mod.versionNumber}, mas as chaves e os custos são da ${horizon.measured}. Meça a nova e troque "measured".`)
+  const ids = new Set(shaders.map((s) => s.id))
+  for (const id of ids) if (!(id in (horizon.cost?.factor ?? {}))) warnings.push(`${ref}: cost.factor sem o shader "${id}" (o launcher usa o peso do Complementary).`)
+  for (const id of ['overdraw', 'fog'].flatMap((k) => Object.keys(horizon[k] ?? {})).concat(Object.keys(horizon.cost?.factor ?? {}))) {
+    if (!ids.has(id) && !['nenhum', 'outro'].includes(id)) errors.push(`${ref}: "${id}" não é um shader do catálogo.`)
+  }
+  return horizonCatalog(horizon, mod)
+}
+
+/**
+ * Upscaler e resposta rápida do mod do grupo (fluidez.json): o que o launcher precisa para pôr o tamanho da imagem na
+ * mesma sugestão dos gráficos. Quem desenha é a parte Fluidez do Survival Plus.
+ */
+function fluidityBlock(ref, shaders) {
+  const f = JSON.parse(readFileSync(join(ROOT, ref), 'utf8'))
+  const fail = (text) => errors.push(`${ref}: ${text}`)
+  if (!f.steps?.length || !f.steps.every((s) => Number.isInteger(s.scale) && s.scale >= 50 && s.scale < 100 && s.loss > 0)) fail('steps precisa de scale (de 50 a 99) e loss.')
+  if (!(f.passMs >= 0)) fail('falta passMs.')
+  const share = Object.entries(f.pixels ?? {})
+  if (!share.every(([, v]) => v >= 0 && v <= 1) || f.pixels?.outro === undefined || f.pixels?.nenhum === undefined) fail('pixels precisa de "nenhum", "outro" e valores de 0 a 1.')
+  const ids = shaders.map((s) => s.id)
+  for (const id of ids) if (!(id in (f.pixels ?? {}))) warnings.push(`${ref}: pixels sem o shader "${id}" (o launcher usa "outro").`)
+  for (const [id] of share) if (!ids.includes(id) && !['nenhum', 'outro'].includes(id)) fail(`"${id}" não é um shader do catálogo.`)
+  return { steps: f.steps, passMs: f.passMs, pixels: f.pixels }
+}
+
+/**
  * Bloco "client" do mirai-pack.json (lido pelo launcher): troca os slugs de pack.config.json pelo caminho
  * do arquivo no pack. Assim, quando um shader ou texture pack muda de versão (e de nome de arquivo),
  * o manifesto acompanha sozinho.
@@ -648,6 +688,8 @@ function clientDefaults(mods) {
     }
   }
   if (cfg.client.shaders) client.shaders = shaderCatalog(cfg.client.shaders, client.presets, fileOf)
+  if (cfg.client.horizon) client.horizon = horizonBlock(cfg.client.horizon, mods, client.shaders ?? [])
+  if (cfg.client.fluidity) client.fluidity = fluidityBlock(cfg.client.fluidity, client.shaders ?? [])
   if (cfg.client.videoBaseline) client.videoBaseline = cfg.client.videoBaseline
   const keybinds = loadKeybinds()
   if (keybinds) {

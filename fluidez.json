@@ -1,0 +1,20 @@
+{
+  "notes": "Upscaler do mod do grupo (parte Fluidez do Survival Plus), para o launcher pôr o tamanho da imagem na mesma sugestão dos gráficos. Vai no mirai-pack.json como client.fluidity. steps = tamanhos menores que a tela, em %, e quanto cada um perde em beleza, contado em níveis do shader (0.5 = um nível com a imagem a 77% ainda é mais bonito que o nível de baixo com ela inteira). passMs = tempo da ampliação por quadro. pixels = parte do tempo da placa que depende dos pixels, por shader; \"nenhum\" = sem shader, \"outro\" = shader fora da lista. Tudo na placa de referência do shaders.json (GTX 1660, 1080p). Como medir: CONFIGS.md, \"Fluidez\".",
+  "steps": [
+    { "scale": 77, "loss": 0.5 },
+    { "scale": 67, "loss": 1.2 }
+  ],
+  "passMs": 0.35,
+  "pixels": {
+    "nenhum": 0,
+    "complementary": 0.63,
+    "photon": 0.62,
+    "bliss": 0.52,
+    "eclipse": 0.69,
+    "solas": 0.64,
+    "hysteria": 0.56,
+    "derivative": 0.45,
+    "iterationt": 0.71,
+    "outro": 0.5
+  }
+}

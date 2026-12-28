@@ -26,7 +26,7 @@ O launcher e o pack são projetos separados. O pack decide o conteúdo, as confi
 | **Armazenamento** | Sophisticated Backpacks, Storage Drawers, Tom's Simple Storage (rede e terminal sem fio) |
 | **Qualidade de vida** | Waystones, Carry On, Effortless Building, Ore Excavation, RightClickHarvest, Easy Anvils, Easy Magic, Elytra Slot, Wall-Jump, Cosmetic Armor Reworked, YDM's Weapon Master, Crawl on Demand (rastejar, Shift+Z) e outros |
 | **Interface** | JEI, Jade, Xaero's Minimap e World Map, Ping Wheel, Chat Heads, F3 organizado (BetterF3), Tab com ping em número e o título de cada um, ranking do servidor (Shift+Tab), Inventory Sorter; jogo completo no controle (Controlify, com os botões do resource pack **Mirai Controles**) |
-| **Visual e som** | Iris com oito shaders para escolher (o padrão é o Complementary Reimagined), Sodium Dynamic Lights, 3D Skin Layers, Not Enough Animations, Sound Physics Remastered, vidros conectados (Fusion) e texture packs. Animações: mãos e itens (Punchy), câmera (Camera Overhaul), élitro (Elytra Physics), telas (Smooth Gui), avisos (Fancy Toasts), descrições (Legendary Tooltips) e ponteiro do mouse (Cursors Extended) |
+| **Visual e som** | Iris com oito shaders para escolher (o padrão é o Complementary Reimagined), horizonte distante opcional (Distant Horizons, ligado pelo launcher), Sodium Dynamic Lights, 3D Skin Layers, Not Enough Animations, Sound Physics Remastered, vidros conectados (Fusion) e texture packs. Animações: mãos e itens (Punchy), câmera (Camera Overhaul), élitro (Elytra Physics), telas (Smooth Gui), avisos (Fancy Toasts), descrições (Legendary Tooltips) e ponteiro do mouse (Cursors Extended) |
 | **Decoração** | Handcrafted, Immersive Paintings, WaterFrames (imagens e vídeos em telas) |
 | **Voz** | Simple Voice Chat, por proximidade |
 | **Desempenho** | 34 mods, entre eles Sodium, Lithium, ModernFix, FerriteCore, ScalableLux, Entity Culling e ImmediatelyFast; só no servidor, C2ME, Noisium, Smooth Chunk Save e Get It Together, Drops! |
@@ -59,6 +59,8 @@ Pronto: os jogadores recebem a versão nova na próxima vez que abrirem o launch
 | `options.txt` | Padrões do jogador: gráficos, idioma e teclas (só na primeira instalação, ou para todos na versão de `resetOptionsIn`) | Sim |
 | `keybinds.json` | Mapa de teclas do pack. O build grava as linhas `key_` do `options.txt` e copia o mapa para o `mirai-pack.json`; o launcher aplica em quem já joga sem apagar as teclas do jogador | **Sim** (suba `revision`) |
 | `shaders.json` | Catálogo de shaders da página Shaders do launcher: de onde vem cada um, o perfil de cada nível e o peso medido (como acrescentar: [CONFIGS.md](CONFIGS.md)) | **Sim** |
+| `horizontes.json` | O mod opcional da página Horizontes do launcher: as chaves da configuração, os pares sugeridos e os custos medidos (como medir: [CONFIGS.md](CONFIGS.md)). O mod entra no pack só do lado do servidor; o jogador que liga baixa o mesmo jar | **Sim** |
+| `fluidez.json` | O upscaler do mod do grupo na sugestão do launcher: os tamanhos da imagem, quanto cada um perde em beleza e quanto cada shader ganha com eles (como medir: [CONFIGS.md](CONFIGS.md)). |
 | `servers.dat` | Lista de Multijogador com o servidor do grupo (só na primeira instalação) | Raramente |
 | `servidor-linux/` | Cópia da configuração do servidor dedicado do grupo (não vai para os jogadores) | Sim, junto com o servidor |
 | `config/`, `defaultconfigs/` | Configs distribuídas, só os arquivos que o pack muda (o que e por quê: [CONFIGS.md](CONFIGS.md)) | Sim |
@@ -150,7 +152,8 @@ O Ubuntu do grupo (`192.168.18.189` na rede de casa, `100.96.77.4` no Tailscale)
 | `servidor/` | Minecraft + NeoForge. `servidor/.pack/` é um clone deste repositório. |
 | `sessao/` | Servidor de sessão do Mirai Launcher (skins, capas, login), porta 25585. |
 | `energia/` | Horários de funcionamento, suspensão com despertar pelo RTC e Wake-on-LAN. |
-| `scripts/` | `iniciar.sh`, `parar.sh`, `console.sh`, `atualizar-pack.sh`, `status.py`, `whitelist.sh`, `backup.sh`, `restaurar-backup.sh`, `discord-status.py`. |
+| `scripts/` | `iniciar.sh`, `parar.sh`, `console.sh`, `atualizar-pack.sh`, `status.py`, `whitelist.sh`, `backup.sh`, `restaurar-backup.sh`, `discord-status.py`, `horizonte.sh`. |
+| `horizonte/` | As áreas e o pedido do mapa do horizonte, feito de madrugada numa cópia do mundo pelo `scripts/horizonte.sh`. |
 | `backups/` | Cópias do mundo por hardlink: de hora em hora com gente online e toda noite antes de dormir. |
 
 - `survival-pack.timer` roda `scripts/atualizar-pack.sh` a cada 10 minutos: com commit novo no GitHub que muda o `mirai-server.json`, baixa os jars (`--baixar`), avisa no chat e reinicia; os outros commits só são registrados. Antes de abrir o mundo, `scripts/iniciar.sh` sincroniza (`git` + `server-pack.mjs`) e instala o NeoForge se a versão mudou. O mundo e o `server.properties` nunca são tocados.

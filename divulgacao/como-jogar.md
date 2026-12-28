@@ -88,3 +88,20 @@ Ainda travou? Mande um print para o <@293809450790420480>.
 - Chat do jogo, mortes e conquistas: <#1581368827826937966>
 - Lista completa de mods: <https://github.com/II-mirai-II/survival-plus/blob/main/MODS.md>
 - O Mirai Launcher é código aberto: <https://github.com/II-mirai-II/mirai-launcher>
+
+---
+
+# 🔭 Horizontes: ver a quilômetros (opcional)
+O mod **Distant Horizons** desenha montanhas, vilas e construções muito além do que o jogo mostra sozinho. O servidor já tem o terreno pronto até **6 km** do centro. Sem o mod, tudo continua igual.
+
+**No Mirai Launcher:** abra **Horizontes** no menu e clique em **Baixar e ligar**. A sugestão já é feita para o seu PC, com o FPS esperado.
+
+**Nos outros launchers** (pack 2.4.0 ou mais novo):
+1. Baixe exatamente esta versão, do site oficial: <https://cdn.modrinth.com/data/uCdwusMi/versions/tEprc6zx/DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar>
+2. Com o jogo fechado, ponha o arquivo na pasta **mods** da sua instância do Survival Plus.
+3. Abra o jogo. A configuração já vem pronta: 4 km de horizonte, num ajuste leve. Em **Opções > Vídeo**, deixe a **Distância de renderização** em até 10.
+4. Com o shader Complementary, a neblina esconde parte do horizonte: nas opções do shader, em **Atmosphere > Fog**, ponha **Atmospheric Fog Distance** em 300.
+-# Outra versão do mod pode não funcionar no servidor. O Updater não apaga esse arquivo.
+
+**Ficou pesado?** Em **Opções**, o botão ao lado do campo de visão abre o menu do mod: baixe a **qualidade** ou a **distância**. Para desligar de vez, tire o arquivo da pasta **mods**.
+-# Na primeira vez, o terreno chega aos poucos. Ele fica guardado no seu PC e, depois, aparece na hora.

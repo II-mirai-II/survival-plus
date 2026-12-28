@@ -172,7 +172,8 @@
     "watermedia": "Dependência do WaterFrames: toca vídeo e música com FFmpeg e resolve YouTube, Twitch, Kick, TikTok, X, Bluesky, SoundCloud, Instagram, Facebook e outros (yt-dlp baixado e conferido por SHA-256 na primeira vez). O WaterFrames 3 o exige também no servidor. Fixado na 3.0.4, junto com os binários.",
     "watermedia-binaries": "FFmpeg 9 do Watermedia (153 MB), com decodificação de vídeo pela placa de vídeo. Só nos jogadores: no servidor o Watermedia funciona sem ele.",
     "smooth-chunk-save": "Espalha o salvamento de chunks no tempo, em vez de gravar tudo de uma vez (só no servidor). Tira os picos de lag do autosave. Precisa do Cupboard.",
-    "cupboard": "Biblioteca do Smooth Chunk Save (só no servidor)."
+    "cupboard": "Biblioteca do Smooth Chunk Save (só no servidor).",
+    "distanthorizons": "Horizonte distante: desenha o terreno a quilômetros de distância com um modelo simplificado. No pack ele está só no servidor, que tem o mapa pronto e manda para quem usa; no jogador é opcional, pela página Horizontes do launcher. Escolhido no lugar do Voxy (sem versão para NeoForge 1.21.1 nem lado servidor) e do SeedGen Vulkanite (sem multiplayer completo)."
   },
   "out": [
     {
@@ -354,6 +355,7 @@
     "responsiveshields": "O Modrinth marca só servidor, mas o mixin em LivingEntity.isBlocking roda nos dois lados: no jogador, deixa o mundo single-player sem o atraso do escudo e mantém a previsão do bloqueio igual à do servidor (a config é de servidor e chega ao jogador ao entrar).",
     "watermedia": "O Modrinth marca só cliente, mas o WaterFrames 3 o exige nos dois lados (neoforge.mods.toml, side BOTH): sem ele o servidor não abre.",
     "watermedia-binaries": "O Modrinth marca os dois lados, mas o Watermedia só o exige no cliente (neoforge.mods.toml, side CLIENT). São 153 MB que o servidor não usa.",
-    "bad-mobs": "Decide o spawn, que é do servidor: o jogador não precisa dele."
+    "bad-mobs": "Decide o spawn, que é do servidor: o jogador não precisa dele.",
+    "distanthorizons": "Opcional no jogador: quem liga a página Horizontes do launcher baixa o mesmo jar do servidor. Quem não tem o mod entra normalmente."
   }
 }

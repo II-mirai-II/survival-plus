@@ -1,0 +1,32 @@
+# Survival Plus: o lado do servidor do horizonte distante (Distant Horizons). O que não está aqui fica no padrão do mod,
+# que completa este arquivo sozinho. A configuração do jogador é outra (horizontes.json), gravada pelo launcher.
+#
+# O mapa do horizonte é feito de madrugada, numa cópia do mundo (scripts/horizonte.sh, no servidor). Com gente jogando,
+# o servidor só manda o que já está pronto e refaz o pedaço que alguém mudou: ele nunca gera terreno.
+_version = 6
+
+[common.worldGenerator]
+	# Precisa estar ligado para o servidor responder aos jogadores, mas só com o terreno que já existe.
+	generatorPlan = "CHUNKS_ONLY"
+	chunkGeneratorMode = "PRE_EXISTING_ONLY"
+
+[common.multiThreading]
+	# O processador é do jogo: refazer o pedaço que mudou cabe em dois núcleos.
+	numberOfThreads = 2
+
+[server]
+	# Só manda o que já está pronto.
+	savedLodsOnly = true
+	# O nome do mapa no PC de cada jogador. Não mude: todos baixariam o horizonte de novo. Num mundo novo, troque o
+	# serverKey, senão o horizonte do mundo antigo aparece no novo.
+	serverId = 20261227
+	serverKey = "survival-plus"
+	# Quem constrói aparece no horizonte dos outros até onde o horizonte alcança (6 km).
+	realTimeUpdateDistanceRadiusInChunks = 384
+	# Internet da casa, em KB/s: por jogador e no total.
+	playerBandwidthLimit = 500
+	globalBandwidthLimit = 2000
+
+[client.advanced.autoUpdater]
+	# A versão do mod precisa ser a mesma do pack.
+	enableAutoUpdater = false

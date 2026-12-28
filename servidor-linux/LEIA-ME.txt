@@ -7,7 +7,9 @@ Pastas
   sessao/     Servidor de sessao do Mirai Launcher (skins, capas e login). Dados em sessao/dados (FACA BACKUP:
               a chave de la identifica o servidor para os launchers)
   energia/    Horarios, suspensao e economia de CPU
-  scripts/    iniciar.sh, parar.sh, console.sh, atualizar-pack.sh, status.py, whitelist.sh, discord-liberar.py
+  scripts/    iniciar.sh, parar.sh, console.sh, atualizar-pack.sh, status.py, whitelist.sh, discord-liberar.py,
+              horizonte.sh
+  horizonte/  Mapa do horizonte: areas.conf, o pedido (PENDENTE), o mapa anterior e o log da ultima vez
   node/       Node.js usado pela sessao e pela sincronizacao do pack
 
 Enderecos para os amigos (o launcher ja vem com tudo isso embutido)
@@ -39,6 +41,7 @@ Manutencao (mundo fechado ate segunda ordem)
 Backup do mundo (automatico, pasta ~/survival/backups)
   Leva: world/, server.properties, ops/whitelist/bans, config/, chave do Discord (sdlinkstorage) e os dados da
   sessao (perfis, skins e a chave que identifica o servidor para os launchers).
+  Nao leva o mapa do horizonte (DistantHorizons.sqlite, uns 2 GB): ele se refaz do mundo.
   Quando: de hora em hora enquanto ha alguem online (survival-backup.timer; o mundo para de salvar por ~5 s,
   grava tudo e volta) e todo fechamento da noite com o mundo ja fechado (energia/noite.sh).
   Cada backup e uma pasta completa, mas o que nao mudou e hardlink do anterior: so as regioes alteradas
@@ -56,6 +59,28 @@ Backup do mundo (automatico, pasta ~/survival/backups)
   ATENCAO: fica no MESMO disco do servidor. Protege de griefing, mundo corrompido e erro humano; nao protege
   se o SSD morrer. Para isso, copie de vez em quando um backup para outro lugar.
   Nao edite arquivos dentro de backups/: sao hardlinks compartilhados entre os backups (copie para fora antes).
+
+Horizonte (mod Distant Horizons, desde o pack 2.4.0)
+  Quem liga os Horizontes no launcher ve o terreno a quilometros. O servidor manda esse terreno ja pronto e
+  atualiza o que alguem constroi; com gente jogando, ele nunca gera terreno para isso. Quem nao usa o mod
+  entra normalmente e nao recebe nada.
+  O mapa fica em servidor/world/data/DistantHorizons.sqlite (um arquivo por dimensao) e e feito de madrugada
+  pelo scripts/horizonte.sh, numa copia do mundo: o mundo de verdade so recebe o arquivo pronto.
+    ~/survival/scripts/horizonte.sh --pedir      faz na proxima madrugada, depois do backup
+    ~/survival/scripts/horizonte.sh --situacao   tamanho, pedido e a ultima vez
+    ~/survival/scripts/horizonte.sh              faz agora (so com o servidor fechado)
+  Areas: horizonte/areas.conf, uma por linha: x z raio (blocos, blocos e chunks; 64 chunks = 1 km). O
+  centro tem 6 km (0 0 384); base longe dali ganha uma linha propria. As coordenadas das bases ficam so aqui:
+  o repositorio do pack e publico. Area nova: acrescente a linha e peca de novo; o que ja existe e pulado.
+  Tempo: 6 km levam cerca de 1 h (medido num processador igual, 27/12/2026). Passou de 3 h, ou faltam 20 min para
+  abrir? O que ficou pronto entra no mundo e o resto fica para a noite seguinte. Abrir o servidor no meio
+  tambem pode: o mapa guarda o que fez e sai antes.
+  Regras do servidor: config/DistantHorizons.toml do repositorio do pack (velocidade de envio, nucleos).
+  Internet pesada com muita gente entrando? Baixe playerBandwidthLimit e globalBandwidthLimit (KB/s).
+  Mundo novo: apague servidor/world (o mapa vai junto) e troque o serverKey no config/DistantHorizons.toml do
+  repositorio. Sem isso, o horizonte do mundo antigo, guardado no PC dos jogadores, aparece no novo.
+  Desligar tudo: tire o mod do pack; o mapa pode ser apagado a mao.
+  Historico: journalctl -t survival-horizonte.  Log do servidor temporario: horizonte/ultimo.log
 
 Modpack: atualiza SOZINHO pelo GitHub
   Fluxo: no PC, edite o pack (pasta mirai-pack), rode "node tools/build.mjs", aumente a versao, commit e push.
@@ -215,6 +240,7 @@ Regras do mundo
   Mundo novo: com o servidor parado, apague servidor/world e servidor/config/chunky/tasks e abra de novo.
     Assim que o mundo novo responde, o survival-vigia aplica a regra de dormir e comeca a pre-geracao
     sozinho, uma vez (marca world/.survival-preparado). Seed nova a cada vez (level-seed vazio).
+    Troque tambem o serverKey do horizonte (secao Horizonte).
 
 Livro de missoes (FTB Quests, desde o pack 1.7.0; tecla L no jogo)
   As missoes nascem no repositorio do pack (quests-src/, gerado pelo node tools/build.mjs; ver QUESTS.md)

@@ -50,6 +50,12 @@ fi
 cd "$SERVIDOR"
 mv world "$ANTIGO"
 cp -a "$FOTO/servidor/world" world
+# O mapa do horizonte nao vai no backup: o mundo restaurado segue com o de agora (um arquivo por dimensao), e o mod acerta
+# cada pedaco quando alguem passa por la.
+(cd "$ANTIGO" && find . -name 'DistantHorizons.sqlite*' -type f) | while read -r mapa; do
+  mkdir -p "world/$(dirname "$mapa")"
+  cp -a "$ANTIGO/$mapa" "world/$mapa"
+done
 logger -t survival-backup "mundo restaurado do backup $NOME (o anterior ficou em servidor/$ANTIGO)"
 echo "Mundo restaurado. O anterior ficou em servidor/$ANTIGO."
 

@@ -8,6 +8,8 @@ RAIZ="$(cd "$(dirname "$0")/.." && pwd)"
 SERVIDOR="$RAIZ/servidor"
 JAVA=/usr/lib/jvm/java-21-openjdk-amd64/bin/java
 cd "$SERVIDOR" || exit 1
+# Mapa do horizonte sendo feito (scripts/horizonte.sh): ele guarda o que ja fez e sai antes de o mundo abrir.
+"$RAIZ/scripts/horizonte.sh" --dar-lugar
 while true; do
   "$RAIZ/scripts/atualizar-pack.sh" --sem-reiniciar || echo ">>> Pack nao sincronizado; abrindo com os arquivos atuais."
   NEO="$(cat .neoforge-instalado 2>/dev/null)"

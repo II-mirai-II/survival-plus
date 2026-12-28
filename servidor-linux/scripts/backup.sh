@@ -15,6 +15,8 @@
 #   fechamento   todas dos ultimos 14 dias; depois, a ultima de cada semana por 8 semanas e a de cada mes por 6 meses
 #   manual       30 dias
 # Com menos de 15 GB livres no disco, as mais antigas saem primeiro (a mais recente nunca).
+# O mapa do horizonte (DistantHorizons.sqlite, uns 2 GB que mudam a cada hora) fica de fora: ele se refaz do mundo, com o
+# scripts/horizonte.sh.
 # Restaurar: scripts/restaurar-backup.sh.  Historico: journalctl -t survival-backup
 set -u
 RAIZ="$(cd "$(dirname "$0")/.." && pwd)"
@@ -85,7 +87,7 @@ done
 INICIO=$(date +%s)
 cd "$RAIZ" || exit 1
 # shellcheck disable=SC2086
-rsync -a --relative --exclude=session.lock ${ULTIMO:+--link-dest="$ULTIMO"} $ITENS "$TMP/"
+rsync -a --relative --exclude=session.lock --exclude='DistantHorizons.sqlite*' ${ULTIMO:+--link-dest="$ULTIMO"} $ITENS "$TMP/"
 CODIGO=$?
 if rodando; then console "save-on"; fi
 trap - EXIT INT TERM
