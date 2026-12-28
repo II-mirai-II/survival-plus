@@ -74,6 +74,7 @@ Os arquivos do pack (590 MB), para extrair na pasta do jogo, com um LEIA-ME que 
 ---
 
 # 🆘 Deu problema?
+- **Cliquei em Jogar e nada aparece:** espere. O jogo carrega sem mostrar nada, e a janela dele pode levar até um minuto.
 - **Não acha o servidor ou dá tempo esgotado:** o Tailscale está ligado? Você aceitou o convite? O servidor abre das **8h às 4h**.
 - **Versão diferente da do servidor ou mods incompatíveis:** no Mirai Launcher, feche o jogo e clique em **Jogar** de novo. Nos outros launchers, abra o Updater e clique em **Atualizar**.
 - **O antivírus ou o Windows reclamou:** veja as análises e o porquê do aviso em <#1585055319770276153>.

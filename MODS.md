@@ -1,4 +1,4 @@
-# Survival Plus 2.4.0
+# Survival Plus 2.4.1
 
 Minecraft 1.21.1 · NeoForge 21.1.268 · 256 projetos (211 escolhidos + 45 dependências)
 

@@ -58,7 +58,7 @@ Medido no mesmo lugar, com a resposta rápida ligada:
 
 No Médio a 67% não rende mais que a 77%: ali o processador passa a ser o limite.
 
-## Abertura sem a janela de carregamento (placas NVIDIA)
+## Abertura sem a janela de carregamento
 
 O NeoForge abre uma janela própria enquanto carrega (`earlyWindowControl`, no `config/fml.toml`). Em placa NVIDIA, ela deixava o jogo mais lento depois: só a **primeira** imagem grande criada pelo jogo ganhava o atalho da placa que descarta de uma vez o que está escondido. Ligou o upscaler, apertou F11 ou mudou a janela, e o mundo passava a sair uns 20% mais devagar até fechar o jogo. Era o que segurava o upscaler (medido na GTX 1660, Complementary no Ultra):
 
@@ -68,9 +68,9 @@ O NeoForge abre uma janela própria enquanto carrega (`earlyWindowControl`, no `
 | 77% | 104 a 106 | **123 a 124** |
 | 67% | 123 | **143** |
 
-- **Quem a desliga é o launcher,** só em placa NVIDIA (`withLoadingWindow`, em `src/shared/fluidity.ts`). Em AMD e Intel não há medição, e ela fica. Quem joga por outro launcher continua com ela.
+- **Desligada para todo mundo** (decisão do usuário, 28/12/2026, pack 2.4.1): o `config/fml.toml` do pack, que é gerenciado, vai com `earlyWindowControl = false`, e vale em qualquer launcher. A lentidão só foi medida em NVIDIA, mas AMD e Intel podem ter o mesmo problema, e sem a janela ninguém corre esse risco.
 - **O que ela fazia de bom, o mod refaz** (`Abertura`): pede ao driver o OpenGL mais novo, do 4.6 para baixo, e abre o jogo maximizado. Sem isso, o Minecraft pediria o 3.2, e o Iris perderia recursos.
-- **Enquanto o jogo carrega, não aparece nada** por uns 20 segundos (mais em PC lento). Por isso o launcher continua na tela, com o aviso "Abrindo o jogo", até a janela aparecer.
+- **Enquanto o jogo carrega, não aparece nada** por uns 20 segundos (mais em PC lento). Por isso o Mirai Launcher continua na tela, com o aviso "Abrindo o jogo", até a janela aparecer. Nos outros launchers, é só esperar.
 - **Com a janela de carregamento ligada, esta parte não faz nada.** Se uma versão do NeoForge mudar os métodos, ela também não entra, e o jogo abre do jeito dele (`require = 0`).
 - **Não adiantou:** recriar a imagem várias vezes, mudar o formato dela, trocar a ordem, outro contexto de OpenGL dentro do jogo. Fora do jogo, a mesma placa não tem o problema.
 

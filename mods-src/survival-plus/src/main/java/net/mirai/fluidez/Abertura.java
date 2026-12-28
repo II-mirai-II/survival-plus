@@ -11,7 +11,7 @@ import org.lwjgl.glfw.GLFWErrorCallback;
  *
  * Com aquela janela, numa placa NVIDIA (medido na GTX 1660), só a primeira imagem grande criada pelo jogo ganha o atalho
  * que descarta de uma vez o que está escondido. Mudou o tamanho (upscaler, F11, janela), e o mundo passa a sair uns 20%
- * mais devagar. Sem ela, todas ganham. Quem a desliga é o launcher, só em NVIDIA.
+ * mais devagar. Sem ela, todas ganham. O pack a desliga para todo mundo.
  *
  * Mas é ela quem pede ao driver o OpenGL mais novo e abre o jogo maximizado. Sem ela, o Minecraft pede o 3.2, e o Iris e
  * outros mods perdem recursos. Aqui o jogo faz os dois pedidos sozinho.

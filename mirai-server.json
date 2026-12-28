@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "name": "Survival Plus",
-  "version": "2.4.0",
+  "version": "2.4.1",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "files": [
@@ -13,7 +13,7 @@
     },
     {
       "path": "config/bcc-common.toml",
-      "sha1": "16ff1989ce77cedbaba137a6404338bbf15ada21",
+      "sha1": "dfee5d00f9916a739edbab451ed97cde7a016e61",
       "size": 393
     },
     {
@@ -43,9 +43,8 @@
     },
     {
       "path": "config/fml.toml",
-      "sha1": "1007ec01b844f2196ecc156a6cf035d8d9f1316d",
-      "size": 1551,
-      "overwrite": false
+      "sha1": "bef56d6d012238720f9d9861275e69cb23bc1102",
+      "size": 1552
     },
     {
       "path": "config/ftbquests/quests/chapter_groups.snbt",

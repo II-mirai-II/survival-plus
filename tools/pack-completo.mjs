@@ -134,7 +134,8 @@ PRIMEIRA INSTALAÇÃO
    - Minecraft original: em Instalações, edite o perfil do NeoForge e, em Pasta do
      jogo, escolha uma pasta só para o pack (seus mundos de sempre ficam onde estão).
 3. Extraia todo o conteúdo deste zip nessa pasta (menos este LEIA-ME, se quiser).
-4. Abra o jogo. O servidor Survival Plus já aparece em Multijogador. Na primeira vez a
+4. Abra o jogo. A janela dele pode levar até um minuto para aparecer: espere.
+5. O servidor Survival Plus já aparece em Multijogador. Na primeira vez a
    entrada é recusada até o mirai liberar o seu nick: é normal.
 
 ${shaderLinks.length ? `SHADERS (opcional)
