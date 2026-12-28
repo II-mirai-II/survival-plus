@@ -1,5 +1,5 @@
 <!--
-Canal 👾・confiabilidade do Discord. GERADO por "node tools/virustotal.mjs" em 27/12/2026, 20:21:33: não edite à mão.
+Canal 👾・confiabilidade do Discord. GERADO por "node tools/virustotal.mjs" em 28/12/2026, 05:58:34: não edite à mão.
 Para mudar os textos, mude a ferramenta. As fotos ficam em .cache/virustotal/fotos (fora do git).
 Publicar: node tools/virustotal.mjs --publicar (ou node tools/discord.mjs confiabilidade --publicar).
 -->
@@ -11,7 +11,7 @@ A cada versão nova, tudo o que você baixa para jogar passa pelo **VirusTotal**
 O Mirai Launcher e o Updater ainda não têm certificado digital, que é pago e caro. Por isso o Windows avisa na primeira vez: o aviso quer dizer que o programa é novo e pouco baixado, não que achou vírus. Clique em **Mais informações > Executar assim mesmo**.
 
 ## 🤔 E quando 1 ou 2 antivírus apontam algo?
-Às vezes um antivírus acusa por palpite automático (nomes com "ML", "Generic" ou "Heur"), principalmente em programa novo e sem certificado. Até o instalador oficial do Tailscale, assinado por uma empresa grande, tem 1 aviso assim (veja no fim do canal). O que vale é o conjunto, e o que dizem os grandes.
+Às vezes um antivírus acusa por palpite automático (nomes com "ML", "Generic" ou "Heur"), principalmente em programa novo e sem certificado. O que vale é o conjunto, e o que dizem os grandes.
 
 ## 🔎 Confira você mesmo
 Não precisa acreditar só na gente:
@@ -20,13 +20,13 @@ Não precisa acreditar só na gente:
 
 ---
 
-# 🚀 Mirai Launcher 2.5.9
+# 🚀 Mirai Launcher 2.6.0
 Instalador · `Mirai-Launcher-Setup.exe`
 
-✅ **Nenhum dos 66 antivírus encontrou nada**
+✅ **Nenhum dos 63 antivírus encontrou nada**
 
-🔗 <https://www.virustotal.com/gui/file/f014cc92bff47671162738bf2dcf98477ca2c83121b6f3998ee94aff68489b5f>
--# Analisado em 27/12/2026 · SHA-256: `f014cc92bff47671162738bf2dcf98477ca2c83121b6f3998ee94aff68489b5f`
+🔗 <https://www.virustotal.com/gui/file/5a82db04f21fd4b5f571415b11e57a851e06d675babcd19e633561b6e8b06520>
+-# Analisado em 28/12/2026 · SHA-256: `5a82db04f21fd4b5f571415b11e57a851e06d675babcd19e633561b6e8b06520`
 [anexo: .cache/virustotal/fotos/launcher.png]
 
 ---
@@ -42,24 +42,24 @@ Programa · `Survival-Plus-Updater.exe`
 
 ---
 
-# 📦 Survival Plus 2.3.0
+# 📦 Survival Plus 2.4.0
 Modpack para Prism e Modrinth App · `Survival-Plus.mrpack`
 
-✅ **Nenhum dos 62 antivírus encontrou nada**
+✅ **Nenhum dos 65 antivírus encontrou nada**
 
-🔗 <https://www.virustotal.com/gui/file/c7fa3f5ec0cfe800c58795fb878225b9b39e3444a7fb9e88175cb270f7bef135>
--# Analisado em 27/12/2026 · SHA-256: `c7fa3f5ec0cfe800c58795fb878225b9b39e3444a7fb9e88175cb270f7bef135`
+🔗 <https://www.virustotal.com/gui/file/3ea28c3abb298934c569e859011b651fc040b4c9701518041299072b0364e786>
+-# Analisado em 28/12/2026 · SHA-256: `3ea28c3abb298934c569e859011b651fc040b4c9701518041299072b0364e786`
 [anexo: .cache/virustotal/fotos/mrpack.png]
 
 ---
 
-# 🗜️ Survival Plus 2.3.0 completo
+# 🗜️ Survival Plus 2.4.0 completo
 Zip com todos os arquivos, mods do grupo inclusos · `Survival-Plus-Completo.zip`
 
-✅ **Nenhum dos 34 antivírus encontrou nada**
+✅ **Nenhum dos 35 antivírus encontrou nada**
 
-🔗 <https://www.virustotal.com/gui/file/81c95ba25b8993d578ffbbed6134d220664786c1e55f3732608b56176d63201a>
--# Analisado em 27/12/2026 · SHA-256: `81c95ba25b8993d578ffbbed6134d220664786c1e55f3732608b56176d63201a`
+🔗 <https://www.virustotal.com/gui/file/a1365468e13f84013f28cb4e6986af007015fa9c3cd29e844b6d0c935cccf829>
+-# Analisado em 28/12/2026 · SHA-256: `a1365468e13f84013f28cb4e6986af007015fa9c3cd29e844b6d0c935cccf829`
 [anexo: .cache/virustotal/fotos/zip.png]
 
 ---
@@ -74,8 +74,7 @@ Zip com todos os arquivos, mods do grupo inclusos · `Survival-Plus-Completo.zip
 ## 🔐 Tailscale 1.106.6
 Instalador oficial · `tailscale-setup-1.106.6.exe`
 
-⚠️ **1 de 69 antivírus apontou algo:** Zillya (`Trojan.Shellcode.Win32.2882`)
-Microsoft Defender, Kaspersky, BitDefender, ESET, Avast e Malwarebytes não encontraram nada.
+✅ **Nenhum dos 69 antivírus encontrou nada**
 
 ℹ️ O instalador é assinado digitalmente pela Tailscale Inc. (assinatura conferida em 22/12/2026), e o Microsoft Defender do próprio Windows, atualizado e com a proteção na nuvem ligada, não acusa nada nele (testado em 22/12/2026).
 
