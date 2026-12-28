@@ -1,5 +1,5 @@
 <!--
-Canal 👾・confiabilidade do Discord. GERADO por "node tools/virustotal.mjs" em 28/12/2026, 05:58:34: não edite à mão.
+Canal 👾・confiabilidade do Discord. GERADO por "node tools/virustotal.mjs" em 28/12/2026, 07:29:19: não edite à mão.
 Para mudar os textos, mude a ferramenta. As fotos ficam em .cache/virustotal/fotos (fora do git).
 Publicar: node tools/virustotal.mjs --publicar (ou node tools/discord.mjs confiabilidade --publicar).
 -->
@@ -20,13 +20,13 @@ Não precisa acreditar só na gente:
 
 ---
 
-# 🚀 Mirai Launcher 2.6.0
+# 🚀 Mirai Launcher 2.7.0
 Instalador · `Mirai-Launcher-Setup.exe`
 
-✅ **Nenhum dos 63 antivírus encontrou nada**
+✅ **Nenhum dos 67 antivírus encontrou nada**
 
-🔗 <https://www.virustotal.com/gui/file/5a82db04f21fd4b5f571415b11e57a851e06d675babcd19e633561b6e8b06520>
--# Analisado em 28/12/2026 · SHA-256: `5a82db04f21fd4b5f571415b11e57a851e06d675babcd19e633561b6e8b06520`
+🔗 <https://www.virustotal.com/gui/file/c2b7a6cdbd1507fd341c8914c4397041ebb88d2f78ac70b3a42fc627707ebf4b>
+-# Analisado em 28/12/2026 · SHA-256: `c2b7a6cdbd1507fd341c8914c4397041ebb88d2f78ac70b3a42fc627707ebf4b`
 [anexo: .cache/virustotal/fotos/launcher.png]
 
 ---
@@ -42,24 +42,24 @@ Programa · `Survival-Plus-Updater.exe`
 
 ---
 
-# 📦 Survival Plus 2.4.0
+# 📦 Survival Plus 2.4.1
 Modpack para Prism e Modrinth App · `Survival-Plus.mrpack`
 
-✅ **Nenhum dos 65 antivírus encontrou nada**
+✅ **Nenhum dos 63 antivírus encontrou nada**
 
-🔗 <https://www.virustotal.com/gui/file/3ea28c3abb298934c569e859011b651fc040b4c9701518041299072b0364e786>
--# Analisado em 28/12/2026 · SHA-256: `3ea28c3abb298934c569e859011b651fc040b4c9701518041299072b0364e786`
+🔗 <https://www.virustotal.com/gui/file/952c8b945df5defe69b9d84d9db0c602090a26c44bef93ed12ffdc6bf6ac6b87>
+-# Analisado em 28/12/2026 · SHA-256: `952c8b945df5defe69b9d84d9db0c602090a26c44bef93ed12ffdc6bf6ac6b87`
 [anexo: .cache/virustotal/fotos/mrpack.png]
 
 ---
 
-# 🗜️ Survival Plus 2.4.0 completo
+# 🗜️ Survival Plus 2.4.1 completo
 Zip com todos os arquivos, mods do grupo inclusos · `Survival-Plus-Completo.zip`
 
-✅ **Nenhum dos 35 antivírus encontrou nada**
+✅ **Nenhum dos 36 antivírus encontrou nada**
 
-🔗 <https://www.virustotal.com/gui/file/a1365468e13f84013f28cb4e6986af007015fa9c3cd29e844b6d0c935cccf829>
--# Analisado em 28/12/2026 · SHA-256: `a1365468e13f84013f28cb4e6986af007015fa9c3cd29e844b6d0c935cccf829`
+🔗 <https://www.virustotal.com/gui/file/36f0f0a607334189de7d43c433b85ebb1d67012893b344756a73fef27e61d2f4>
+-# Analisado em 28/12/2026 · SHA-256: `36f0f0a607334189de7d43c433b85ebb1d67012893b344756a73fef27e61d2f4`
 [anexo: .cache/virustotal/fotos/zip.png]
 
 ---
