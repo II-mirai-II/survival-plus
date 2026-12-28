@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Liberar jogadores pelo celular: avisa o dono no Discord quando alguém quer entrar e não está na whitelist.
+"""Mensagens diretas do bot para o dono: jogadores para liberar e relatos de erro do jogo.
+
+Liberar jogadores pelo celular: avisa o dono no Discord quando alguém quer entrar e não está na whitelist.
 
   discord-liberar.py          fica rodando (serviço survival-liberar)
   discord-liberar.py ver      avisos abertos e ignorados
@@ -18,6 +20,10 @@ depois ainda libera). Só vale a reação da conta LIBERAR_DONO. Cada nick gera 
 
 Nick já liberado com outras maiúsculas ("Destru" e "destru"): o aviso só explica. Para o jogo são dois
 personagens, e liberar o segundo faria o jogador começar do zero.
+
+Relatos de erro (launcher 2.7.0 em diante): quando o jogo de alguém fecha com erro, o launcher oferece mandar os registros.
+O servidor de sessão guarda o .zip em sessao/dados/relatos/, e aqui ele vai anexado numa mensagem direta ao dono. Os
+últimos 40 ficam no servidor.
 
 Configuração em ~/survival/discord-status.env (a mesma do discord-status.py, com o mesmo bot):
   LIBERAR_DONO=<id da conta do Discord que libera>
@@ -41,6 +47,7 @@ WHITELIST = os.path.join(RAIZ, 'scripts', 'whitelist.sh')
 REGISTRO = os.path.join(RAIZ, '.discord-liberar.json')
 PEDIDOS = os.path.join(RAIZ, 'sessao', 'dados', 'pedidos-liberacao.txt')
 CONTAS = os.path.join(RAIZ, 'sessao', 'dados', 'contas-mojang.txt')
+RELATOS = os.path.join(RAIZ, 'sessao', 'dados', 'relatos')
 PERFIS = 'http://127.0.0.1:25585/api/profiles/minecraft'
 PEDIDO_TESTE = os.path.join(RAIZ, '.discord-liberar.teste')
 
@@ -116,6 +123,29 @@ def texto_do_aviso(nick, original):
     return f'🔑 `{nick}` quer entrar no servidor e não está na whitelist.\n{SIM} libera · {NAO} ignora'
 
 
+MOTIVOS = {'game': 'faltou memória para o jogo', 'system': 'faltou memória no PC', 'driver': 'driver da placa de vídeo',
+           'report': 'o próprio jogo anotou qual foi', 'unknown': 'o jogo não disse o motivo'}
+
+
+def limpo(texto):
+    """Texto de fora, sem o que o Discord formataria."""
+    return re.sub(r'([\\*_~|>#\[\]])', r'\\\1', ' '.join(str(texto).replace('`', "'").split()))
+
+
+def texto_do_relato(r):
+    erro = ' '.join(str(r.get('detail', '')).replace('`', "'").split())
+    linhas = [f'💥 O jogo de `{r["nick"]}` fechou com erro: {MOTIVOS.get(r.get("reason"), "motivo desconhecido")}.',
+              f'> {limpo(r["message"])}' if r.get('message') else '-# Não disse o que estava fazendo.']
+    if erro:
+        linhas.append(f'`{erro}`')
+    if r.get('suspect'):
+        linhas.append(f'Mod que aparece no erro: {limpo(r["suspect"])} (é um palpite)')
+    dados = [f'{rotulo}{r[campo]}' for campo, rotulo in (('pack', 'pack '), ('launcher', 'launcher '), ('played', 'jogou '), ('pc', '')) if r.get(campo)]
+    if dados:
+        linhas.append('-# ' + limpo(' · '.join(dados)))
+    return '\n'.join(linhas)[:1900]
+
+
 class Liberador:
     def __init__(self, cfg):
         self.token, self.dono, self.canal_fixo = cfg['TOKEN'], cfg['LIBERAR_DONO'], cfg.get('LIBERAR_CANAL', '')
@@ -136,15 +166,15 @@ class Liberador:
         os.replace(tmp, REGISTRO)
         self.gravado = atual
 
-    def api(self, metodo, caminho, corpo=None):
+    def api(self, metodo, caminho, corpo=None, arquivo=None):
         """Dados da resposta; None se a mensagem não existe mais; False se é para tentar depois."""
         if time.time() < self.pausa:
             return False
-        codigo, dados = discord.api(metodo, caminho, self.token, corpo)
+        codigo, dados = discord.api(metodo, caminho, self.token, corpo, arquivo)
         if 200 <= codigo < 300:
             self.ultimo_erro = ''
             return dados if dados is not None else {}
-        if codigo == 404:
+        if codigo == 404 or (arquivo and codigo in (400, 413)):  # o anexo foi recusado: insistir travaria os outros avisos
             return None
         dados = dados if isinstance(dados, dict) else {}
         if codigo == 429:
@@ -331,8 +361,43 @@ class Liberador:
                              texto=f'🚫 `{nick}` ignorado. Não aviso mais sobre ele.\nMudou de ideia? Toque em {SIM}.')
                     log(f'{nick}: ignorado pelo dono')
 
+    # --- relatos de erro do jogo ---
+
+    def entregar_relatos(self):
+        """Manda ao dono cada relato novo, com o .zip anexado. O "enviado" fica no próprio .json."""
+        try:
+            nomes = sorted(n for n in os.listdir(RELATOS) if n.endswith('.json'))
+        except OSError:
+            return
+        for nome in nomes:
+            caminho = os.path.join(RELATOS, nome)
+            r = ler_json(caminho, None)
+            if not isinstance(r, dict) or 'enviado' in r or not NICK.fullmatch(str(r.get('nick', ''))):
+                continue
+            canal = self.canal()
+            if not canal:
+                return
+            try:
+                with open(caminho[:-5] + '.zip', 'rb') as f:
+                    dados = f.read()
+            except OSError:
+                continue
+            corpo = {'content': texto_do_relato(r), 'allowed_mentions': {'parse': []}, 'nonce': f'r{r.get("at", 0)}'[:25], 'enforce_nonce': True}
+            resposta = self.api('POST', f'/channels/{canal}/messages', corpo, (nome[:-5] + '.zip', dados))
+            if resposta is None:
+                corpo['content'] += f'\n⚠️ O Discord recusou o anexo. O arquivo está no servidor: `sessao/dados/relatos/{nome[:-5]}.zip`'
+                resposta = self.api('POST', f'/channels/{canal}/messages', corpo)
+            if resposta is False:
+                return  # sem internet ou no limite do Discord: tenta na próxima volta
+            r['enviado'] = resposta['id'] if resposta else 'falhou'
+            with open(caminho + '.tmp', 'w', encoding='utf-8') as f:
+                json.dump(r, f, ensure_ascii=False)
+            os.replace(caminho + '.tmp', caminho)
+            log(f'{r["nick"]}: relato de erro entregue ({len(dados) // 1024} KB)')
+
     def ciclo(self):
         avisos = self.reg['avisos']
+        self.entregar_relatos()
         for nick in self.pedidos():
             self.abrir(nick)
         for nick, sem_sessao in self.recusados():

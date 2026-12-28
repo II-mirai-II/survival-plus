@@ -242,7 +242,7 @@ O mod entra no pack só no servidor (`sides`). Quem não o tem entra normalmente
 
 **Aviso inofensivo no log, uma vez por abertura:** `Failed to create cached rough sampler` (`ClassCastException` com o C2ME). É de um modo de geração que não usamos, e o próprio mod troca de método sozinho.
 
-O mapa (6 km em volta do centro, com o terreno que ninguém explorou, e 2 km em volta das bases distantes) é feito de madrugada, numa cópia do mundo, pelo `scripts/horizonte.sh` do servidor. Está no `servidor-linux/LEIA-ME.txt`, seção *Horizonte*. As coordenadas das bases ficam só no servidor: este repositório pode ser lido por qualquer launcher.
+O mapa (6 km em volta do centro, com o terreno que ninguém explorou, e 2 km em volta das bases distantes; desde 28/12/2026 o pedido é de 12 km, que ficam prontos em cerca de duas madrugadas) é feito de madrugada, numa cópia do mundo, pelo `scripts/horizonte.sh` do servidor. Está no `servidor-linux/LEIA-ME.txt`, seção *Horizonte*. As coordenadas das bases ficam só no servidor: este repositório pode ser lido por qualquer launcher.
 
 ### Quem joga sem o Mirai Launcher
 

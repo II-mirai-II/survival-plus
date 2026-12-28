@@ -41,7 +41,7 @@ Manutencao (mundo fechado ate segunda ordem)
 Backup do mundo (automatico, pasta ~/survival/backups)
   Leva: world/, server.properties, ops/whitelist/bans, config/, chave do Discord (sdlinkstorage) e os dados da
   sessao (perfis, skins e a chave que identifica o servidor para os launchers).
-  Nao leva o mapa do horizonte (DistantHorizons.sqlite, uns 2 GB): ele se refaz do mundo.
+  Nao leva o mapa do horizonte (DistantHorizons.sqlite, de 2 a 9 GB): ele se refaz do mundo.
   Quando: de hora em hora enquanto ha alguem online (survival-backup.timer; o mundo para de salvar por ~5 s,
   grava tudo e volta) e todo fechamento da noite com o mundo ja fechado (energia/noite.sh).
   Cada backup e uma pasta completa, mas o que nao mudou e hardlink do anterior: so as regioes alteradas
@@ -70,11 +70,13 @@ Horizonte (mod Distant Horizons, desde o pack 2.4.0)
     ~/survival/scripts/horizonte.sh --situacao   tamanho, pedido e a ultima vez
     ~/survival/scripts/horizonte.sh              faz agora (so com o servidor fechado)
   Areas: horizonte/areas.conf, uma por linha: x z raio (blocos, blocos e chunks; 64 chunks = 1 km). O
-  centro tem 6 km (0 0 384); base longe dali ganha uma linha propria. As coordenadas das bases ficam so aqui:
+  centro pede 12 km (0 0 768) desde 28/12/2026; base longe dali ganha uma linha propria. As coordenadas das bases ficam so aqui:
   o repositorio do pack e publico. Area nova: acrescente a linha e peca de novo; o que ja existe e pulado.
-  Tempo: 6 km levam cerca de 1 h (medido num processador igual, 27/12/2026). Passou de 3 h, ou faltam 20 min para
-  abrir? O que ficou pronto entra no mundo e o resto fica para a noite seguinte. Abrir o servidor no meio
-  tambem pode: o mapa guarda o que fez e sai antes.
+  Tempo e tamanho, medidos aqui em 28/12/2026: os 6 km e as bases levaram 1h35 (698.656 chunks, 2,3 GB). Dobrar o
+  alcance quadruplica a area: 12 km pedem umas 5 h e de 8 a 9 GB, entao saem em duas noites. O mapa cresce do centro
+  para fora e pula o que ja existe.
+  Passou de 3h30 (LIMITE), ou faltam 20 min para abrir? O que ficou pronto entra no mundo e o resto fica para a
+  noite seguinte. Abrir o servidor no meio tambem pode: o mapa guarda o que fez e sai antes.
   Regras do servidor: config/DistantHorizons.toml do repositorio do pack (velocidade de envio, nucleos).
   Internet pesada com muita gente entrando? Baixe playerBandwidthLimit e globalBandwidthLimit (KB/s).
   Mundo novo: apague servidor/world (o mapa vai junto) e troque o serverKey no config/DistantHorizons.toml do
@@ -177,6 +179,11 @@ Whitelist: LIGADA (so entra no mundo quem estiver na lista; enforce-whitelist ex
     journalctl -u survival-liberar                         historico
     Config: LIBERAR_DONO (id da conta do Discord) em ~/survival/discord-status.env. Para avisar num canal em
     vez da mensagem direta: LIBERAR_CANAL=<id>. Mudou? sudo systemctl restart survival-liberar
+  JOGO QUE FECHOU COM ERRO (launcher 2.7.0 em diante): o jogador clica em "Mandar para o mirai", o servidor de sessao
+  guarda o arquivo em sessao/dados/relatos/ (<data>.zip e <data>.json, os ultimos 40) e o mesmo servico o entrega na
+  mensagem direta, com o zip anexado. O zip traz o relatorio do erro, os logs da partida, as configuracoes, a lista
+  de mods e os dados do PC, ja sem senhas e sem o nome do usuario do Windows. Ate 5 por hora de cada jogador.
+    ls -lt ~/survival/sessao/dados/relatos        os que chegaram ("enviado" no .json = ja foi para o Discord)
     Nao chega mensagem: o log mostra o motivo. HTTP 403 = mensagem direta bloqueada (no Discord, libere as
     mensagens diretas de membros do servidor) ou o bot sem acesso ao canal.
 
@@ -189,7 +196,7 @@ Nicks (servidor de sessao): cada nick pertence ao primeiro launcher que entrou c
     (+ whitelist.sh add). O servidor de sessao confirma com a Mojang quem entrou; o Mirai Launcher nao
     registra esses nicks; tirar a linha corta o acesso. Hoje: Erico205 e MateusAshbel. Detalhes em COMO-LIBERAR-JOGADOR.md.
   Skins para quem joga sem o launcher: /csl/<nick>.json (formato CustomSkinAPI do mod CustomSkinLoader).
-  Versao anterior do servidor de sessao: sessao/mirai-session-server.cjs.antes-2026-12-20
+  Versao anterior do servidor de sessao: sessao/mirai-session-server.cjs.antes-2026-12-28
     (e as de antes dela: .antes-2026-12-16 e .antes-2026-12-15)
 
 Senha da sessao: DESLIGADA (o Tailscale ja barra quem nao recebeu convite)

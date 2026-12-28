@@ -9,9 +9,10 @@
 #   horizonte.sh --dar-lugar   mapa em andamento guarda o que fez e sai (o iniciar.sh chama antes de abrir o mundo)
 #
 # As areas ficam em ~/survival/horizonte/areas.conf, uma por linha: "x z raio" (blocos, blocos, chunks; 64 chunks = 1 km).
-# O que ja esta no mapa e pulado em segundos, entao repetir so completa o que falta. Se o tempo acabar (3 h, ou 20 min
+# O que ja esta no mapa e pulado em segundos, entao repetir so completa o que falta. Se o tempo acabar (3 h 30, ou 20 min
 # antes da proxima abertura), o que ficou pronto entra no mundo e o pedido continua para a noite seguinte.
-# Medido em 27/12/2026: raio de 256 chunks em 25 min e 0,9 GB; cada chunk ocupa uns 3,6 KB.
+# Medido em 27 e 28/12/2026: raio de 256 chunks em 25 min e 0,9 GB, e de 384 em 80 min e 2 GB. Terreno que ninguem visitou
+# sai a uns 95 chunks por segundo, e cada chunk ocupa uns 3,6 KB.
 # Historico: journalctl -t survival-horizonte.  Log do servidor temporario: ~/survival/horizonte/ultimo.log
 set -u
 RAIZ="$(cd "$(dirname "$0")/.." && pwd)"
@@ -21,7 +22,7 @@ COPIA="$PASTA/copia"
 MAPA=world/data/DistantHorizons.sqlite
 JAVA=/usr/lib/jvm/java-21-openjdk-amd64/bin/java
 MEMORIA=8G
-LIMITE="${HORIZONTE_LIMITE:-10800}"
+LIMITE="${HORIZONTE_LIMITE:-12600}"
 
 log() { echo "[horizonte] $*"; logger -t survival-horizonte -- "$*" 2>/dev/null || true; }
 aberto() { screen -list 2>/dev/null | grep -q '\.survival[[:space:]]'; }
@@ -75,7 +76,7 @@ rm -f "$PASTA/.parar"
 [ -s "$PASTA/areas.conf" ] || { log "falta $PASTA/areas.conf"; exit 1; }
 aberto && { echo "O servidor esta aberto. Use --pedir (faz de madrugada) ou feche antes com scripts/parar.sh."; exit 1; }
 
-# Quanto tempo ha: ate 3 h, sem passar de 20 min antes da proxima abertura.
+# Quanto tempo ha: ate 3 h 30, sem passar de 20 min antes da proxima abertura.
 INICIO=$(agora)
 ABRE=$(python3 "$RAIZ/energia/horario.py" proxima-abertura 2>/dev/null | cut -d' ' -f1)
 FIM=$((INICIO + LIMITE))

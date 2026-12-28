@@ -57,9 +57,9 @@ Ao abrir, ele mostra os launchers do seu PC:
 # 🧰 Outras formas de baixar
 Também para quem tem Minecraft original.
 
-**CurseForge:** perfil do Survival Plus 2.4.0, válido até **04/01**
-<https://www.curseforge.com/minecraft/share/oFQGFJcd>
-No app: **Import > Use Profile Code** > `oFQGFJcd`. Depois, o **Atualizar** no Updater (mensagem acima), senão o servidor recusa a entrada.
+**CurseForge:** perfil do Survival Plus 2.4.1, válido até **04/01**
+<https://www.curseforge.com/minecraft/share/ST6dbeBt>
+No app: **Import > Use Profile Code** > `ST6dbeBt`. Depois, o **Atualizar** no Updater (mensagem acima), senão o servidor recusa a entrada.
 -# Código vencido? Crie no CurseForge um perfil vazio (**Minecraft 1.21.1** e **NeoForge 21.1.268**) e, no Updater, use **Instalar aqui > Usar este perfil**.
 
 **.mrpack (Prism e Modrinth App, sem o Updater)**
@@ -75,12 +75,13 @@ Os arquivos do pack (590 MB), para extrair na pasta do jogo, com um LEIA-ME que 
 
 # 🆘 Deu problema?
 - **Cliquei em Jogar e nada aparece:** espere. O jogo carrega sem mostrar nada, e a janela dele pode levar até um minuto.
+- **O jogo fechou sozinho:** o Mirai Launcher mostra uma janela com o erro. Clique em **Mandar para o mirai** e aperte **Enter**: os registros chegam para ele no Discord.
 - **Não acha o servidor ou dá tempo esgotado:** o Tailscale está ligado? Você aceitou o convite? O servidor abre das **8h às 4h**.
 - **Versão diferente da do servidor ou mods incompatíveis:** no Mirai Launcher, feche o jogo e clique em **Jogar** de novo. Nos outros launchers, abra o Updater e clique em **Atualizar**.
 - **O antivírus ou o Windows reclamou:** veja as análises e o porquê do aviso em <#1585055319770276153>.
 - **O Updater não achou o meu launcher** (portátil ou noutra pasta): **Procurar pasta…** e escolha a pasta da instância.
 - **Jogo pesado:** a tecla **K** liga e desliga o shader, e **Opções > Vídeo** tem a distância de renderização. No Mirai Launcher, a página **Shaders** tem níveis prontos e mostra o recomendado para o seu PC.
-Ainda travou? Mande um print para o <@293809450790420480>.
+Outro problema? Mande um print para o <@293809450790420480>.
 
 **📎 Links úteis**
 - O que é o servidor e as regras da casa: <#1431237847163080825>

@@ -68,20 +68,36 @@ def gravar_registro(reg):
     os.replace(tmp, REGISTRO)
 
 
-def api(metodo, caminho, token, corpo=None):
+def formulario(corpo, arquivo):
+    """Mensagem com anexo: o JSON e o arquivo (nome, bytes) no formato de formulário que o Discord espera."""
+    nome, dados = arquivo
+    marca = 'mirai-' + os.urandom(16).hex()
+    partes = (
+        f'--{marca}\r\nContent-Disposition: form-data; name="payload_json"\r\nContent-Type: application/json\r\n\r\n'
+        f'{json.dumps(corpo)}\r\n--{marca}\r\nContent-Disposition: form-data; name="files[0]"; filename="{nome}"\r\n'
+        'Content-Type: application/octet-stream\r\n\r\n'
+    ).encode('utf-8')
+    return partes + dados + f'\r\n--{marca}--\r\n'.encode('ascii'), f'multipart/form-data; boundary={marca}'
+
+
+def api(metodo, caminho, token, corpo=None, arquivo=None):
+    dados = json.dumps(corpo).encode('utf-8') if corpo is not None else None
+    tipo = 'application/json'
+    if arquivo:
+        dados, tipo = formulario(corpo, arquivo)
     req = urllib.request.Request(
         API + caminho,
         method=metodo,
-        data=json.dumps(corpo).encode('utf-8') if corpo is not None else None,
+        data=dados,
         headers={
             'Authorization': f'Bot {token}',
             'User-Agent': 'DiscordBot (https://localhost, 1.0)',
-            'Content-Type': 'application/json',
+            'Content-Type': tipo,
             'X-Audit-Log-Reason': 'Estado do servidor Minecraft',
         },
     )
     try:
-        with urllib.request.urlopen(req, timeout=15) as r:
+        with urllib.request.urlopen(req, timeout=120 if arquivo else 15) as r:
             return r.status, json.loads(r.read() or b'null')
     except urllib.error.HTTPError as e:
         bruto = e.read()
